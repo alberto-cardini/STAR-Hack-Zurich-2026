@@ -51,30 +51,31 @@ usa meno di 20 minuti di capacità al giorno**: c'è tutto lo spazio per aggiung
   Il benchmark (D6) è quindi un **camion pieno su una tratta lunga con 1–2 fermate**, non un giro con tante fermate.
   Questo rende la competizione più difficile: va messo in chiaro nel modello e nel pitch.
 
-## Benchmark del camion diretto (D6, proposta)
+## Benchmark del camion diretto (D6, decisa; aggiornata in fase 3)
 Due benchmark, uno per tipo di destinazione, perché un solo camion "medio" sarebbe contestabile in giuria.
+
+> **Aggiornamento fase 3.** Rispetto alla versione approvata sono cambiate due cose, per rigore:
+> (1) il semirimorchio porta **54 roll container (27 EUP), non 66**: in 13,6 m stanno 3 roll da 0,80 × 0,72 m
+> affiancati per 18 file (misure dei roll da verificare); (2) carico, scarico e fermate usano **gli stessi tempi
+> della catena hub** (1 min per roll container, 10 min fissi per fermata), invece dei 30 + 30 min fissi di prima.
+> I numeri qui sotto vengono dal modello (`src/cst/cost_model.py`).
 
 | | A: depositi dei corrieri | B: micro-hub e punti di ritiro |
 |---|---|---|
 | Veicolo | semirimorchio 40 t diesel | camion 18 t diesel |
-| Capacità | 33 EUP (66 roll container) | 15 EUP (30 roll container) |
+| Capacità | 27 EUP (54 roll container) | 15 EUP (30 roll container) |
 | Riempimento medio | 85% (sensibilità 70–100%) | 85% (sensibilità 70–100%) |
-| Fermate | 1 | 3, con 15 km di giro in città |
-| Tratta | Härkingen → Zurigo, 65 km; ritorno con vuoti e resi | uguale |
-| Tempi | 30 min di carico; 20 min di accosto + 30 min di scarico | 20 min di carico; 20 + 10 min per fermata |
-| **Costo per EUP** | **≈ 21 CHF** senza supplementi, **≈ 24** con traffico e carburante | **≈ 51 CHF** senza supplementi, **≈ 59** con supplementi |
+| Fermate | 1 | in base al volume del corriere per micro-hub (~2,6 per la Posta) |
+| Tratta | Härkingen → Zurigo, 65 km; ritorno con vuoti e resi | uguale, più 6 km dall'autostrada all'area e 2,3 km tra fermate |
+| Tempi | 1 min per roll caricato o scaricato; 10 min fissi per fermata | uguale |
+| **Costo per EUP** | **≈ 26,7 CHF** a costo pieno, **≈ 34,8** con supplementi | **≈ 48 CHF** a costo pieno con 4,25 EUP per fermata, **≈ 60** con supplementi |
 
-Ipotesi nostre: 33 EUP è la capacità standard di un semirimorchio da 13,6 m; 15 EUP per il 18 t viene da D7a;
-velocità di 55 km/h fuori città e 20 km/h in città. Le tariffe sono quelle CST (foglio 1).
-I supplementi del 15,3% sono prezzi, non costi (D5): nel caso base li mostriamo a parte, come effetto della congestione futura.
+Velocità: 55 km/h fuori città, 20 km/h in città. Tariffe CST (foglio 1). I supplementi (traffico, carburante, fuori orario)
+sono prezzi, non costi (D5): li mostriamo sempre affiancati al costo pieno.
 
-**Prima lettura** (solo a spanne, da rifare nel modello):
-- **A, depositi:** la catena hub costa circa 22–32 CHF per EUP (2 movimenti extra a costo pieno, un camion elettrico
-  da 18 t dall'hub al deposito, lo spazio dell'hub). **Contro i 21–24 del camion pieno il margine per la funicolare è
-  nullo o negativo.**
-- **B, micro-hub:** la catena hub costa circa 38–46 CHF per EUP contro 51–59. **Il margine per la funicolare è di circa 5–21 CHF per EUP.**
-- **Messaggio per il pitch:** CST non batte il camion pieno verso un grande deposito. Vince quando unisce i flussi
-  verso tante destinazioni piccole, cioè il bundling tra corrieri.
+**Risultato** (dettagli in `docs/04_modello_costi.md`): **CST non batte il camion pieno verso un grande deposito**
+(margine −7,5 CHF per EUP), **ma vince verso tante destinazioni piccole** (+9,6), e il vantaggio cresce con il
+bundling tra corrieri.
 
 Da chiedere ai mentor: i corrieri hanno deroghe al divieto notturno per i mezzi oltre 3,5 t? Se sì, il benchmark A diventa più flessibile negli orari.
 

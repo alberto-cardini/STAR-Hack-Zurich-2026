@@ -34,11 +34,16 @@ p["H04"] = 1.0 if s.checkbox("Movimento extra al consolidamento (H04)", value=bo
 p["H06"] = 1.0 if s.checkbox("Movimento di carico ultimo miglio (H06)", value=bool(P0["H06"])) else 0.0
 p["D06c"] = s.slider("Riempimento dei mezzi (D06c)", 0.70, 1.00, float(P0["D06c"]), 0.05)
 p["D04"] = s.slider("Distanza consolidamento → città, km (D4)", 50, 80, int(P0["D04"]))
-p["D09e"] = s.slider("Carico o scarico per roll container, min (D09e)", 0.5, 3.0, float(P0["D09e"]), 0.25)
+p["D09e"] = s.slider("Carico o scarico per roll container, min (D09e)", 0.5, 2.0, float(P0["D09e"]), 0.05)
+p["H08"] = s.slider("Indice salariale (H08)", 0.8, 1.2, float(P0["H08"]), 0.05)
+p["L03"] = s.slider("Distanza tra micro-hub, km (L03)", 0.5, 5.0, float(P0["L03"]), 0.1)
+fissa = s.checkbox("Imposta EUP per fermata nel segmento B")
+eup_B = s.slider("EUP per fermata, B (camion e hub)", 0.5, 12.0, 4.0, 0.5, disabled=not fissa)
+eup_B = eup_B if fissa else None
 p["L06"] = s.slider("Ore annue flotta ultimo miglio (L06)", 1200, 2000, int(P0["L06"]), 100)
 p["C08"] = s.slider("Supplemento traffico (C08)", 0.0, 0.25, float(P0["C08"]), 0.01)
 
-viste = {"Costo pieno": cm.calcola(p, False), "Con supplementi": cm.calcola(p, True)}
+viste = {"Costo pieno": cm.calcola(p, False, eup_B), "Con supplementi": cm.calcola(p, True, eup_B)}
 
 # ---------------------------------------------------------------- risultato principale
 cols = st.columns(2)
@@ -71,7 +76,8 @@ st.markdown("**Dettaglio, costo pieno (CHF per EUP)**")
 st.dataframe(pd.DataFrame(righe).round(1), hide_index=True, width="stretch")
 v = r["volumi"]
 st.caption(f"Volume all'hub: {v['pacchi_giorno']:,.0f} pacchi = {v['rc_giorno']:,.0f} roll container = "
-           f"{v['eup_giorno']:,.0f} EUP al giorno. Funicolare: {v['funicolare_min']:.0f} min.")
+           f"{v['eup_giorno']:,.0f} EUP al giorno. Fermata dell'hub ai micro-hub: {r['B']['eup_fermata_hub']:.1f} EUP "
+           f"(il camion diretto porta solo i pacchi del proprio corriere). Funicolare: {v['funicolare_min']:.0f} min.")
 
 # ---------------------------------------------------------------- break-even e bundling
 def linea(x, y, titolo, xlab, nome):
@@ -83,21 +89,34 @@ def linea(x, y, titolo, xlab, nome):
 
 
 st.header("Break-even e bundling (costo pieno)")
-c1, c2, c3 = st.columns(3)
-xs = [i / 2 for i in range(2, 25)]  # da 1 a 12 EUP per fermata
-with c1:
-    st.plotly_chart(linea(xs, cm.curva_eup_fermata(p, xs), "Margine B per fermata", "EUP per fermata", "B"),
-                    width="stretch")
-with c2:
-    qs = [i / 20 for i in range(1, 20)]
-    st.plotly_chart(linea(qs, cm.curva(p, "D11b", qs), "Pesato per quota micro-hub", "quota verso micro-hub",
-                          "pesato"), width="stretch")
-    be = cm.break_even(lambda q: cm.curva(p, "D11b", [q])[0], 0.0, 1.0)
-    st.caption(f"Break-even: quota micro-hub ≥ {be:.0%}." if be is not None else "Nessun break-even sulla quota micro-hub.")
-with c3:
-    ns = [1, 2, 3, 4]
-    st.plotly_chart(linea(ns, cm.curva(p, "D11e", ns, misura=lambda x: x["B"]["margine"]),
-                          "Bundling: margine B", "corrieri", "B"), width="stretch")
+
+
+def con_break_even(col, x, y, titolo, xlab, chiave_be=None, fmt="{:.1f}"):
+    with col:
+        st.plotly_chart(linea(x, y, titolo, xlab, titolo), width="stretch")
+        cambi = [i for i in range(1, len(y)) if (y[i - 1] < 0) != (y[i] < 0)]
+        if cambi:
+            i = cambi[0]
+            x0 = x[i - 1] + (x[i] - x[i - 1]) * (0 - y[i - 1]) / (y[i] - y[i - 1])
+            st.caption("Break-even a " + fmt.format(x0) + ".")
+        else:
+            st.caption("Nessun break-even nell'intervallo: il margine resta " + ("positivo." if y[0] > 0 else "negativo."))
+
+
+r1 = st.columns(3)
+xs = [i / 2 for i in range(1, 25)]
+con_break_even(r1[0], xs, cm.curva_eup_fermata(p, xs), "B: pallet per fermata", "EUP per fermata")
+ls = [i / 2 for i in range(1, 13)]
+con_break_even(r1[1], ls, cm.curva(p, "L03", ls), "Pesato: distanza tra fermate", "km tra micro-hub", fmt="{:.1f} km")
+vs = [2000, 5000, 10000, 20000, 31000, 50000, 80000, 120000]
+con_break_even(r1[2], vs, cm.curva(p, "D11", vs), "Pesato: volume giornaliero", "pacchi Posta al giorno", fmt="{:,.0f} pacchi")
+r2 = st.columns(2)
+qs = [i / 20 for i in range(1, 20)]
+con_break_even(r2[0], qs, cm.curva(p, "D11b", qs), "Pesato: quota verso micro-hub", "quota verso micro-hub", fmt="{:.0%}")
+ns = [1, 2, 3, 4]
+con_break_even(r2[1], ns, cm.curva(p, "D11e", ns), "Bundling: pesato per corrieri aderenti", "corrieri", fmt="{:.1f} corrieri")
+st.caption("Oltre il 40% di quota micro-hub ogni micro-hub riceve circa 8 EUP al giorno o più: non è più una fermata piccola. "
+           "Leggere quel tratto della curva con cautela.")
 
 # ---------------------------------------------------------------- sensibilità
 st.header("Sensibilità del margine pesato (costo pieno)")
@@ -106,11 +125,11 @@ tor = tor[:12][::-1]
 fig = go.Figure()
 etichette = [f"{nomi.get(k, k)} ({k})" for k, *_ in tor]
 fig.add_bar(y=etichette, x=[a - base for _, _, _, a, _ in tor], base=base, orientation="h", name="parametro al minimo",
-            marker_color=CAMION, customdata=[lo for _, lo, _, _, _ in tor],
-            hovertemplate="%{y}<br>al minimo (%{customdata}): %{x:.1f}<extra></extra>")
+            marker_color=CAMION, customdata=[[lo, a] for _, lo, _, a, _ in tor],
+            hovertemplate="%{y}<br>al minimo (%{customdata[0]}): %{customdata[1]:.1f}<extra></extra>")
 fig.add_bar(y=etichette, x=[b - base for *_, b in tor], base=base, orientation="h", name="parametro al massimo",
-            marker_color=HUB, customdata=[hi for _, _, hi, _, _ in tor],
-            hovertemplate="%{y}<br>al massimo (%{customdata}): %{x:.1f}<extra></extra>")
+            marker_color=HUB, customdata=[[hi, b] for _, _, hi, _, b in tor],
+            hovertemplate="%{y}<br>al massimo (%{customdata[0]}): %{customdata[1]:.1f}<extra></extra>")
 fig.add_vline(x=base, line_color="#666666", line_width=1)
 fig.update_layout(barmode="overlay", height=480, margin=dict(t=10, b=10), xaxis_title="Margine pesato, CHF per EUP",
                   legend=dict(orientation="h", y=-0.15))
