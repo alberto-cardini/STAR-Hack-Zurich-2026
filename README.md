@@ -1,1 +1,32 @@
 # STAR-Hack-Zurich-2026
+
+Case CST (Cargo sous terrain): ultimo miglio dal distribution hub, competitivo per pallet con il camion diretto.
+
+> ⚠️ `CST_Data_Pack/` contiene dati riservati: la repo deve restare privata. Da cancellare dopo l'evento.
+
+## Documenti
+- [`docs/01_analisi_e_decisioni.md`](docs/01_analisi_e_decisioni.md): analisi del case, scenario, decisioni aperte D1–D13.
+- [`docs/00_organizzazione.md`](docs/00_organizzazione.md): ruoli, tappe, regole di lavoro.
+- [`data/ipotesi.csv`](data/ipotesi.csv): registro unico di dati CST e nostre ipotesi.
+- [`HANDOVER.md`](HANDOVER.md): stato corrente.
+
+## Struttura
+```
+app/streamlit_app.py   app (modello live, mappa giri, digital twin)
+src/cst/params.py      lettura del registro delle ipotesi
+src/cst/cost_model.py  livello A: costi per EUP, max funicolare, break-even
+src/cst/routing.py     livello B: VRPTW con OR-Tools
+src/cst/simulation.py  SimPy, scenari e registro eventi per il twin
+data/ipotesi.csv       parametri (dati CST + nostre ipotesi)
+```
+
+## Avvio
+```bash
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+streamlit run app/streamlit_app.py
+```
+
+## Regole
+- Niente push diretti su `main`: ognuno lavora sul proprio branch e si unisce con una pull request.
+- Ogni numero nuovo entra in `data/ipotesi.csv` con tipo (CST o nostra) e fonte.
