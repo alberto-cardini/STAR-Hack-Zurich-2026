@@ -49,9 +49,9 @@ ma ci va vicino.
 | Scenario | Margine pesato, costo pieno | Con supplementi |
 |---|---|---|
 | Caso base | −3,3 | −5,1 |
-| Hub urbano invece che al bordo città | +0,1 | 0,0 |
+| Hub urbano invece che al bordo città | −0,6 | −0,9 |
 | 4 corrieri aderenti invece della sola Posta | +1,2 | +0,5 |
-| Hub urbano + 4 corrieri | **+4,4** | **+5,5** |
+| Hub urbano + 4 corrieri | **+3,9** | **+4,8** |
 | Movimentazione al costo pieno minimo (3,25 CHF) | +2,8 | +2,1 |
 | Senza i due movimenti extra (H04 e H06) | +7,3 | +7,4 |
 | Flotta usata solo dalle 4 alle 8 (1.200 ore all'anno) | −6,2 | −9,7 |
@@ -72,7 +72,7 @@ ma ci va vicino.
 3. **Il messaggio per il pitch:** CST conviene come rete di distribuzione neutra e condivisa verso destinazioni piccole,
    non come sostituto del camion verso i grandi depositi.
 4. **Il parametro che pesa di più è la movimentazione** (H01, H04, H06). Va chiarito con i mentor come si conta.
-5. **Hub urbano meglio del bordo città.** L'affitto più caro (+0,8 CHF per EUP) è più che compensato da un ultimo miglio più corto.
+5. **Hub urbano meglio del bordo città.** L'affitto più caro (+0,8 CHF per EUP) è più che compensato da un ultimo miglio più corto. (Valori con L02b = 4 km, calibrata sui giri reali in fase 4; con i giri OR-Tools: −0,6 solo Posta, +3,7 con 4 corrieri.)
 6. **Tempi:** la catena hub è **circa 1–1,2 ore più lenta**, perché la funicolare impiega 108 minuti per 65 km a 36 km/h.
    I pacchi viaggiano di notte, quindi conta l'arrivo prima delle 7, non la velocità.
 
