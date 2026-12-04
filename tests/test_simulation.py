@@ -73,3 +73,13 @@ def test_addetto_assente_peggiora(piano, base):
 def test_traffico_costa_di_piu(piano, base):
     r = sm.simula(P, sm.Scenario("traffico", traffico=0.3), piano=piano)
     assert r["indicatori"]["costo_lm_B_eup"] > base["indicatori"]["costo_lm_B_eup"]
+
+
+def test_fermate_non_servite_contano_come_in_ritardo():
+    q = {**P, "R05": 3}
+    piano3 = rt.risolvi(q, secondi=2)
+    r = sm.simula(q, piano=piano3)
+    i = r["indicatori"]
+    assert i["consegne_B_attese"] == 16
+    assert i["non_servite"] == piano3["non_servite"]
+    assert i["puntuali_B"] <= 16 - len(piano3["non_servite"])

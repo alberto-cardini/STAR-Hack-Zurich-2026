@@ -6,7 +6,6 @@ from pathlib import Path
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
-import streamlit.components.v1 as components
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
@@ -31,7 +30,8 @@ s = st.sidebar
 s.header("Scenario")
 PRESET = {
     "Giornata normale": sm.Scenario(),
-    "Guasto della funicolare (2 h dalle 03:30)": sm.Scenario(guasto_inizio="03:30", guasto_durata=120),
+    "Guasto della funicolare (1 h dalle 02:00)": sm.Scenario(guasto_inizio="02:00", guasto_durata=60),
+    "Guasto lungo della funicolare (2 h dalle 03:30)": sm.Scenario(guasto_inizio="03:30", guasto_durata=120),
     "Picco di domanda (+40%, Black Friday)": sm.Scenario(picco=0.4),
     "Un addetto assente": sm.Scenario(addetti_assenti=1),
     "Traffico lento (-30% velocità)": sm.Scenario(traffico=0.3),
@@ -41,12 +41,13 @@ base_sc = PRESET[scelta]
 with s.expander("Modifica lo scenario", expanded=scelta != "Giornata normale"):
     guasto = st.toggle("Guasto della funicolare", value=base_sc.guasto_durata > 0)
     g_inizio = st.select_slider("Inizio del guasto", [f"{h:02d}:{m:02d}" for h in [22, 23, 0, 1, 2, 3, 4] for m in (0, 30)],
-                                value=base_sc.guasto_inizio or "03:30", disabled=not guasto)
-    g_durata = st.slider("Durata del guasto, min", 15, 240, int(base_sc.guasto_durata or 120), 15, disabled=not guasto)
+                                value=base_sc.guasto_inizio or "02:00", disabled=not guasto)
+    g_durata = st.slider("Durata del guasto, min", 15, 240, int(base_sc.guasto_durata or 60), 15, disabled=not guasto)
     picco = st.slider("Picco di domanda, %", 0, 80, int(base_sc.picco * 100), 10)
     assenti = st.slider("Addetti assenti", 0, 3, base_sc.addetti_assenti)
     traffico = st.slider("Rallentamento del traffico, %", 0, 50, int(base_sc.traffico * 100), 5)
-sc = sm.Scenario(scelta if scelta != "Giornata normale" or guasto or picco or assenti or traffico else scelta,
+modificato = scelta == "Giornata normale" and (guasto or picco or assenti or traffico)
+sc = sm.Scenario("Scenario modificato" if modificato else scelta,
                  guasto_inizio=g_inizio if guasto else None, guasto_durata=g_durata if guasto else 0,
                  picco=picco / 100, addetti_assenti=assenti, traffico=traffico / 100)
 
@@ -69,9 +70,13 @@ def piano(k: tuple, picco: float):
     return rt.risolvi(q, secondi=3)
 
 
+SOLO_SIMULAZIONE = {"H09", "R09"}  # risorse dell'hub: non cambiano il piano dei giri, quindi niente nuovo VRP
+
+
 @st.cache_data(show_spinner="Simulazione della notte…")
 def simula(k: tuple, sc: sm.Scenario):
-    return sm.simula(dict(k), sc, piano=piano(k, sc.picco))
+    k_piano = tuple(x for x in k if x[0] not in SOLO_SIMULAZIONE)
+    return sm.simula(dict(k), sc, piano=piano(k_piano, sc.picco))
 
 
 k = chiave(p)
@@ -94,9 +99,13 @@ c[5].metric("Ultimo miglio B, CHF/EUP", f"{i1['costo_lm_B_eup']:.1f}",
             f"{i1['costo_lm_B_eup'] - i0['costo_lm_B_eup']:+.1f}" if sc != sm.Scenario() else None, delta_color="inverse")
 
 tardive = [e for e in reale["registro"].eventi if e["tipo"] == "consegna tardiva"]
+if i1["non_servite"]:
+    st.error(f"Il piano dei giri non riesce a servire {', '.join(i1['non_servite'])} nella finestra: servono più camion.")
 if tardive:
     st.error(f"{len(tardive)} consegne ai micro-hub dopo le 08:00: " + ", ".join(e["chi"] for e in tardive) +
              ". Leve: più addetti, più camion, sequenza della funicolare.")
+elif i1["non_servite"]:
+    pass
 elif i1["quota_puntuale_A"] < 0.999:
     st.warning("I micro-hub sono serviti in tempo, ma non tutti i roll container arrivano ai depositi entro le 07:00. "
                "Leve: più navette o più addetti.")
@@ -202,7 +211,7 @@ disegna();
 </script>
 """
 st.subheader("La notte sulla mappa")
-components.html(HTML.replace("__DATI__", json.dumps(dati)), height=570)
+st.iframe(HTML.replace("__DATI__", json.dumps(dati)), height=570)
 st.caption("Premi Play o trascina il cursore del tempo. L'animazione parte alle 04:40, poco prima dei primi camion "
            "(divieto notturno fino alle 05:00). Tratti dritti tra le fermate; i tempi della simulazione usano le "
            "distanze stradali OSRM e la velocità media in città.")

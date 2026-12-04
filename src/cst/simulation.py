@@ -203,11 +203,16 @@ def simula(p: dict, scenario: Scenario | None = None, piano: dict | None = None,
     rc_A_totale = cont_A * cm.RC_PER_EUP
 
     def navetta(n):
-        while stato["rc_A_consegnati"] + 1e-6 < rc_A_totale:
-            residuo = rc_A_totale - stato["rc_A_consegnati"]
-            carico = min(cap_A, residuo)
-            while pronti["A"] + 1e-6 < carico:
+        while True:
+            # aspetta un carico pieno, o l'ultimo carico parziale; si ricalcola a ogni scarico
+            while True:
+                residuo = rc_A_totale - stato["rc_A_consegnati"]
+                carico = min(cap_A, residuo)
+                if residuo <= 1e-6 or pronti["A"] + 1e-6 >= carico:
+                    break
                 yield evento_pronto["ev"]
+            if residuo <= 1e-6:
+                return
             pronti["A"] -= carico
             stato["rc_A_consegnati"] += carico
             with addetti.request(priority=0) as req:
@@ -253,8 +258,10 @@ def simula(p: dict, scenario: Scenario | None = None, piano: dict | None = None,
         piano=piano,
         registro=reg,
         indicatori=dict(
-            consegne_B=len(consegne), consegne_B_attese=sum(visite.values()), puntuali_B=puntuali_B,
-            quota_puntuale_B=puntuali_B / max(1, sum(visite.values())),
+            # le fermate che il piano non riesce a servire contano come non puntuali
+            consegne_B=len(consegne), consegne_B_attese=sum(visite.values()) + len(piano["non_servite"]),
+            puntuali_B=puntuali_B, non_servite=list(piano["non_servite"]),
+            quota_puntuale_B=puntuali_B / max(1, sum(visite.values()) + len(piano["non_servite"])),
             ultima_consegna_B=ora(max((t for _, t, _ in consegne), default=0)),
             rc_A_consegnati=sum(c[2] for c in consegne_A), rc_A_attesi=rc_A_totale,
             quota_puntuale_A=sum(c[2] for c in consegne_A if not c[1]) / max(1e-9, rc_A_totale),
