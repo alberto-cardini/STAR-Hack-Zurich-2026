@@ -7,6 +7,9 @@ Case CST (Cargo sous terrain): ultimo miglio dal distribution hub, competitivo p
 ## Documenti
 - [`docs/01_analisi_e_decisioni.md`](docs/01_analisi_e_decisioni.md): analisi del case, scenario, decisioni aperte D1–D13.
 - [`docs/00_organizzazione.md`](docs/00_organizzazione.md): ruoli, tappe, regole di lavoro.
+- [`docs/02_scenario.md`](docs/02_scenario.md): scenario, benchmark del camion diretto.
+- [`docs/03_volumi_e_ipotesi.md`](docs/03_volumi_e_ipotesi.md): destinazioni, volumi, ipotesi.
+- [`docs/04_modello_costi.md`](docs/04_modello_costi.md): modello dei costi, risultati, domande ai mentor.
 - [`data/ipotesi.csv`](data/ipotesi.csv): registro unico di dati CST e nostre ipotesi.
 - [`HANDOVER.md`](HANDOVER.md): stato corrente.
 
@@ -25,6 +28,11 @@ data/ipotesi.csv       parametri (dati CST + nostre ipotesi)
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 streamlit run app/streamlit_app.py
+```
+
+Test del modello dei costi:
+```bash
+.venv/bin/python -m pytest -q tests
 ```
 
 ## Regole
