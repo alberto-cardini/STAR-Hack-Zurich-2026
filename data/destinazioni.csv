@@ -1,0 +1,21 @@
+id,tipo,nome,kreis,corriere,lat,lon,abitanti,quota_popolazione,fonte
+MH-K01-1,micro-hub,Poststelle 8025 Zürich 25 Urania,1,neutro,47.3743,8.53984,5747,0.0127,ufficio postale OSM; popolazione Kreis 1 2025 (Open Data Zürich)
+MH-K02-1,micro-hub,Poststelle 8027 Zürich 27 Enge,2,neutro,47.36497,8.53073,38360,0.08479,ufficio postale OSM; popolazione Kreis 2 2025 (Open Data Zürich)
+MH-K03-1,micro-hub,Poststelle 8036 Zürich 36 Wiedikon,3,neutro,47.37119,8.52288,25804,0.05704,ufficio postale OSM; popolazione Kreis 3 2025 (Open Data Zürich)
+MH-K03-2,micro-hub,Postagentur 8045 Zürich Friesenbergplatz,3,neutro,47.36094,8.50685,25804,0.05704,ufficio postale OSM; popolazione Kreis 3 2025 (Open Data Zürich)
+MH-K04-1,micro-hub,Poststelle 8021 Zürich 1 Sihlpost,4,neutro,47.37733,8.53534,29380,0.06494,ufficio postale OSM; popolazione Kreis 4 2025 (Open Data Zürich)
+MH-K05-1,micro-hub,Poststelle 8031 Zürich 31 Industriequartier,5,neutro,47.38428,8.53252,15954,0.03526,ufficio postale OSM; popolazione Kreis 5 2025 (Open Data Zürich)
+MH-K06-1,micro-hub,Poststelle 8033 Zürich 33 Oberstrass,6,neutro,47.38408,8.54847,36584,0.08086,ufficio postale OSM; popolazione Kreis 6 2025 (Open Data Zürich)
+MH-K07-1,micro-hub,Postagentur 8030 Zürich Hottingen,7,neutro,47.36973,8.55575,40152,0.08875,ufficio postale OSM; popolazione Kreis 7 2025 (Open Data Zürich)
+MH-K08-1,micro-hub,Poststelle 8034 Zürich 34 Riesbach,8,neutro,47.35777,8.55414,17936,0.03964,ufficio postale OSM; popolazione Kreis 8 2025 (Open Data Zürich)
+MH-K09-1,micro-hub,Postfiliale Zürich 48 Altstetten,9,neutro,47.38856,8.48745,30589,0.06761,ufficio postale OSM; popolazione Kreis 9 2025 (Open Data Zürich)
+MH-K09-2,micro-hub,Poststelle 8047 Zürich 47 Albisrieden,9,neutro,47.37615,8.48858,30589,0.06761,ufficio postale OSM; popolazione Kreis 9 2025 (Open Data Zürich)
+MH-K10-1,micro-hub,Poststelle 8037 Zürich 37 Wipkingen,10,neutro,47.3937,8.52955,41726,0.09223,ufficio postale OSM; popolazione Kreis 10 2025 (Open Data Zürich)
+MH-K11-1,micro-hub,Poststelle 8050 Zürich 50 Oerlikon,11,neutro,47.40961,8.54271,26988,0.05965,ufficio postale OSM; popolazione Kreis 11 2025 (Open Data Zürich)
+MH-K11-2,micro-hub,Poststelle 8046 Zürich 46 Affoltern,11,neutro,47.41989,8.50777,26988,0.05965,ufficio postale OSM; popolazione Kreis 11 2025 (Open Data Zürich)
+MH-K11-3,micro-hub,Poststelle 8052 Zürich 52 Seebach,11,neutro,47.419,8.54689,26988,0.05965,ufficio postale OSM; popolazione Kreis 11 2025 (Open Data Zürich)
+MH-K12-1,micro-hub,Poststelle 8051 Zürich 51 Schwamendingen,12,neutro,47.40423,8.57195,32832,0.07257,ufficio postale OSM; popolazione Kreis 12 2025 (Open Data Zürich)
+DEP-PLANZER,deposito,"Planzer Paket, Hermetschloostrasse 12",,Planzer,47.39239,8.48157,,,indirizzo da annuncio di lavoro; geocodifica Nominatim (OSM)
+DEP-POST,deposito,Base di distribuzione pacchi Posta (Zurigo),,Posta,,,,,da individuare: chiedere ai mentor
+DEP-DPD,deposito,Deposito DPD (regione Zurigo),,DPD,,,,,da individuare; sede DPD Schweiz a Buchs ZH
+DEP-DHL,deposito,Deposito DHL Parcel (regione Zurigo),,DHL,,,,,da individuare
