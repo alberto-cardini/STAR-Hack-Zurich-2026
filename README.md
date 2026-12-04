@@ -1,0 +1,1 @@
+# STAR-Hack-Zurich-2026
