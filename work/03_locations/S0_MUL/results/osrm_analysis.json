@@ -1,0 +1,63 @@
+{
+ "MUL_given": {
+  "mean_straight_km": 4.86,
+  "mean_road_km_out": 5.97,
+  "mean_road_km_back": 6.35,
+  "detour_out": 1.228,
+  "detour_back": 1.306,
+  "median_detour_out": 1.223,
+  "mean_min_out": 10.5,
+  "osrm_speed_kmh_out": 34.3,
+  "model_min_out_truck": 21.1,
+  "min_road_km": 3.41,
+  "max_road_km": 10.38
+ },
+ "MUL_rail": {
+  "mean_straight_km": 5.12,
+  "mean_road_km_out": 6.45,
+  "mean_road_km_back": 6.28,
+  "detour_out": 1.259,
+  "detour_back": 1.227,
+  "median_detour_out": 1.23,
+  "mean_min_out": 11.2,
+  "osrm_speed_kmh_out": 34.5,
+  "model_min_out_truck": 22.2,
+  "min_road_km": 4.03,
+  "max_road_km": 10.53
+ },
+ "BINZ": {
+  "mean_straight_km": 2.21,
+  "mean_road_km_out": 3.19,
+  "mean_road_km_back": 3.35,
+  "detour_out": 1.446,
+  "detour_back": 1.517,
+  "median_detour_out": 1.383,
+  "mean_min_out": 6.2,
+  "osrm_speed_kmh_out": 30.8,
+  "model_min_out_truck": 9.6,
+  "min_road_km": 0.39,
+  "max_road_km": 6.91
+ },
+ "HB": {
+  "mean_straight_km": 1.36,
+  "mean_road_km_out": 2.32,
+  "mean_road_km_back": 2.12,
+  "detour_out": 1.705,
+  "detour_back": 1.563,
+  "median_detour_out": 1.613,
+  "mean_min_out": 5.0,
+  "osrm_speed_kmh_out": 28.0,
+  "model_min_out_truck": 5.9,
+  "min_road_km": 0.45,
+  "max_road_km": 5.28
+ },
+ "customer_pairs_lt3km": {
+  "detour": 1.576,
+  "osrm_speed_kmh": 28.6
+ },
+ "customer_nearest_neighbour_hops": {
+  "detour": 2.677,
+  "mean_straight_km": 0.27,
+  "osrm_speed_kmh": 25.1
+ }
+}

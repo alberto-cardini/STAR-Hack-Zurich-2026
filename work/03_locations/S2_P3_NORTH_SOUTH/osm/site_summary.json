@@ -1,0 +1,975 @@
+{
+ "L": {
+  "name": "Leutschenbach/Hagenholz",
+  "landuse": [
+   [
+    36,
+    "grass",
+    ""
+   ],
+   [
+    57,
+    "industrial",
+    "Busgarage Hagenholz"
+   ],
+   [
+    62,
+    "grass",
+    ""
+   ],
+   [
+    68,
+    "grass",
+    ""
+   ],
+   [
+    69,
+    "grass",
+    ""
+   ],
+   [
+    70,
+    "grass",
+    ""
+   ],
+   [
+    81,
+    "grass",
+    ""
+   ],
+   [
+    94,
+    "grass",
+    ""
+   ],
+   [
+    95,
+    "grass",
+    ""
+   ],
+   [
+    108,
+    "grass",
+    ""
+   ],
+   [
+    114,
+    "grass",
+    ""
+   ],
+   [
+    116,
+    "grass",
+    ""
+   ],
+   [
+    118,
+    "grass",
+    ""
+   ],
+   [
+    121,
+    "grass",
+    ""
+   ],
+   [
+    122,
+    "grass",
+    ""
+   ],
+   [
+    125,
+    "grass",
+    ""
+   ],
+   [
+    132,
+    "grass",
+    ""
+   ],
+   [
+    143,
+    "grass",
+    ""
+   ],
+   [
+    145,
+    "industrial",
+    ""
+   ],
+   [
+    147,
+    "grass",
+    ""
+   ],
+   [
+    153,
+    "grass",
+    ""
+   ],
+   [
+    155,
+    "grass",
+    ""
+   ],
+   [
+    162,
+    "industrial",
+    "Logistikzentrum Schutz & Rettung Zürich"
+   ],
+   [
+    162,
+    "residential",
+    "Andreaspark"
+   ],
+   [
+    164,
+    "emergency",
+    ""
+   ],
+   [
+    165,
+    "construction",
+    ""
+   ],
+   [
+    188,
+    "construction",
+    ""
+   ],
+   [
+    189,
+    "residential",
+    "Wohnsiedlung Leutschenbach"
+   ],
+   [
+    190,
+    "grass",
+    ""
+   ],
+   [
+    193,
+    "grass",
+    ""
+   ],
+   [
+    198,
+    "grass",
+    ""
+   ],
+   [
+    201,
+    "grass",
+    ""
+   ],
+   [
+    213,
+    "grass",
+    ""
+   ],
+   [
+    216,
+    "grass",
+    ""
+   ],
+   [
+    220,
+    "residential",
+    "Tower55"
+   ],
+   [
+    227,
+    "grass",
+    ""
+   ],
+   [
+    233,
+    "grass",
+    ""
+   ],
+   [
+    237,
+    "grass",
+    ""
+   ],
+   [
+    237,
+    "residential",
+    "Hunziker Areal"
+   ],
+   [
+    239,
+    "grass",
+    ""
+   ],
+   [
+    244,
+    "grass",
+    ""
+   ],
+   [
+    245,
+    "grass",
+    ""
+   ],
+   [
+    251,
+    "residential",
+    "WolkenWerk"
+   ],
+   [
+    253,
+    "grass",
+    ""
+   ],
+   [
+    254,
+    "grass",
+    ""
+   ],
+   [
+    256,
+    "grass",
+    ""
+   ],
+   [
+    258,
+    "grass",
+    ""
+   ],
+   [
+    259,
+    "grass",
+    ""
+   ],
+   [
+    260,
+    "grass",
+    ""
+   ],
+   [
+    265,
+    "grass",
+    ""
+   ],
+   [
+    267,
+    "grass",
+    ""
+   ],
+   [
+    272,
+    "grass",
+    ""
+   ],
+   [
+    273,
+    "grass",
+    ""
+   ],
+   [
+    279,
+    "grass",
+    ""
+   ],
+   [
+    282,
+    "grass",
+    ""
+   ],
+   [
+    285,
+    "industrial",
+    "Werkhof Riedgrabenweg"
+   ],
+   [
+    286,
+    "grass",
+    ""
+   ],
+   [
+    288,
+    "grass",
+    ""
+   ],
+   [
+    293,
+    "grass",
+    ""
+   ],
+   [
+    298,
+    "residential",
+    ""
+   ],
+   [
+    301,
+    "grass",
+    ""
+   ],
+   [
+    304,
+    "grass",
+    ""
+   ],
+   [
+    320,
+    "grass",
+    ""
+   ],
+   [
+    322,
+    "commercial",
+    ""
+   ],
+   [
+    341,
+    "commercial",
+    ""
+   ],
+   [
+    347,
+    "construction",
+    "55/66 Leutschenbach"
+   ],
+   [
+    355,
+    "commercial",
+    ""
+   ],
+   [
+    892,
+    "railway",
+    ""
+   ],
+   [
+    1192,
+    "residential",
+    ""
+   ]
+  ],
+  "railway": {
+   "rail|||SBB": 6,
+   "tram|||VBG": 5,
+   "platform||Leutschenbach|": 2,
+   "platform||Fernsehstudio|VBG": 2,
+   "platform||Oerlikerhus|": 2
+  },
+  "stations": [],
+  "junctions": [
+   [
+    1021,
+    "Zürich Aubrugg",
+    "4"
+   ],
+   [
+    1035,
+    "Verzweigung Zürich Ost",
+    "5"
+   ],
+   [
+    1122,
+    "Schwamendingen",
+    "3"
+   ],
+   [
+    1276,
+    "Verzweigung Zürich Nord",
+    "63"
+   ],
+   [
+    1346,
+    "Verzweigung Zürich Nord",
+    "63"
+   ],
+   [
+    1384,
+    "Verzweigung Zürich Nord",
+    "63"
+   ],
+   [
+    1523,
+    "Zürich Seebach",
+    "62"
+   ],
+   [
+    1570,
+    "Zürich Unterstrass",
+    "2"
+   ],
+   [
+    1953,
+    "Opfikon",
+    "9"
+   ],
+   [
+    2116,
+    "Zürich Unterstrass",
+    "2"
+   ],
+   [
+    2124,
+    "Zürich Seebach",
+    "62"
+   ],
+   [
+    2493,
+    "Glattbrugg",
+    "8"
+   ],
+   [
+    2723,
+    "Wallisellen",
+    "65"
+   ],
+   [
+    2789,
+    "Glattbrugg",
+    "8"
+   ],
+   [
+    3304,
+    "Verzweigung Zürich Ost",
+    "64"
+   ],
+   [
+    3643,
+    "Zürich Letten",
+    "1"
+   ],
+   [
+    3648,
+    "",
+    ""
+   ],
+   [
+    3655,
+    "Zürich Letten",
+    "1"
+   ],
+   [
+    3840,
+    "Wallisellen",
+    "65"
+   ],
+   [
+    3877,
+    "Flughafen",
+    "6"
+   ],
+   [
+    3948,
+    "Werft",
+    "7"
+   ]
+  ],
+  "roads_120m": {
+   "tertiary|Hagenholzstrasse|maxweight=|maxspeed=50": 5,
+   "residential|Heidi-Abel-Weg|maxweight=|maxspeed=50": 1,
+   "service||maxweight=|maxspeed=": 20,
+   "footway||maxweight=|maxspeed=": 17,
+   "path|Riedgrabenweg|maxweight=|maxspeed=": 2,
+   "path||maxweight=|maxspeed=": 7,
+   "track||maxweight=|maxspeed=": 1,
+   "service||maxweight=|maxspeed=20": 1
+  },
+  "buildings_by_type_200m": {
+   "industrial": 1,
+   "warehouse": 3,
+   "yes": 11,
+   "office": 3,
+   "apartments": 23,
+   "roof": 7,
+   "retail": 1,
+   "residential": 8,
+   "commercial": 2,
+   "construction": 1
+  },
+  "nearest_residential_m": 98,
+  "residential_within_100m": 1,
+  "residential_within_200m": 31,
+  "industrial_buildings": [
+   [
+    64,
+    "industrial",
+    "",
+    "",
+    ""
+   ],
+   [
+    127,
+    "warehouse",
+    "",
+    "Leutschenbachstrasse",
+    "62"
+   ],
+   [
+    137,
+    "warehouse",
+    "",
+    "Leutschenbachstrasse",
+    "62a"
+   ],
+   [
+    157,
+    "warehouse",
+    "",
+    "Leutschenbachstrasse",
+    "60"
+   ],
+   [
+    206,
+    "commercial",
+    "SkyKey",
+    "",
+    ""
+   ],
+   [
+    220,
+    "commercial",
+    "",
+    "Fernsehstrasse",
+    "14"
+   ]
+  ]
+ },
+ "G": {
+  "name": "Giesshuebel/Binz",
+  "landuse": [
+   [
+    82,
+    "forest",
+    ""
+   ],
+   [
+    87,
+    "residential",
+    ""
+   ],
+   [
+    90,
+    "residential",
+    ""
+   ],
+   [
+    92,
+    "commercial",
+    ""
+   ],
+   [
+    98,
+    "construction",
+    ""
+   ],
+   [
+    110,
+    "forest",
+    ""
+   ],
+   [
+    135,
+    "industrial",
+    "Werkhof Bederstrasse"
+   ],
+   [
+    138,
+    "commercial",
+    ""
+   ],
+   [
+    159,
+    "railway",
+    ""
+   ],
+   [
+    196,
+    "brownfield",
+    ""
+   ],
+   [
+    205,
+    "construction",
+    ""
+   ],
+   [
+    215,
+    "commercial",
+    ""
+   ],
+   [
+    223,
+    "forest",
+    ""
+   ],
+   [
+    232,
+    "forest",
+    ""
+   ],
+   [
+    237,
+    "commercial",
+    "HG Commerciale"
+   ],
+   [
+    245,
+    "commercial",
+    ""
+   ],
+   [
+    252,
+    "grass",
+    "Klopstockwiese"
+   ],
+   [
+    287,
+    "residential",
+    "Binz111"
+   ],
+   [
+    294,
+    "residential",
+    ""
+   ],
+   [
+    313,
+    "allotments",
+    "Schülergarten Klopstock"
+   ],
+   [
+    315,
+    "construction",
+    ""
+   ],
+   [
+    315,
+    "military",
+    ""
+   ],
+   [
+    348,
+    "retail",
+    "Sihlcity"
+   ],
+   [
+    362,
+    "forest",
+    ""
+   ],
+   [
+    376,
+    "residential",
+    ""
+   ]
+  ],
+  "railway": {
+   "rail|||SZU": 73,
+   "tram|||VBZ": 19,
+   "platform|||": 4,
+   "disused|||SZU": 1,
+   "razed|spur||SZU": 4,
+   "rail|spur||SZU": 7,
+   "rail|yard||SZU": 77,
+   "rail|siding||SZU": 3,
+   "razed|yard||SZU": 3,
+   "disused|spur||SZU": 1,
+   "platform||Waffenplatzstrasse|VBZ": 2,
+   "rail|siding||SBB": 1,
+   "platform||Sihlcity Nord|VBZ": 2,
+   "platform||Laubegg|VBZ": 2,
+   "rail|||SBB": 3,
+   "disused|spur||": 7,
+   "razed|spur||": 1,
+   "platform||Saalsporthalle|VBZ": 2
+  },
+  "stations": [
+   [
+    179,
+    "Zürich Giesshübel",
+    "station",
+    "SZU"
+   ],
+   [
+    333,
+    "Zürich Saalsporthalle",
+    "station",
+    "SZU"
+   ],
+   [
+    359,
+    "Zürich Binz",
+    "halt",
+    "SZU"
+   ],
+   [
+    749,
+    "Zürich Enge",
+    "station",
+    "SBB"
+   ]
+  ],
+  "junctions": [
+   [
+    765,
+    "Zürich Wiedikon",
+    "1"
+   ],
+   [
+    815,
+    "Zürich Brunau",
+    "2"
+   ],
+   [
+    1450,
+    "Verzweigung Zürich Süd",
+    "32"
+   ],
+   [
+    1479,
+    "",
+    ""
+   ],
+   [
+    1941,
+    "Verzweigung Zürich Süd",
+    "32"
+   ],
+   [
+    2466,
+    "Verzweigung Zürich Süd",
+    "32"
+   ],
+   [
+    2934,
+    "Zürich Letten",
+    "1"
+   ],
+   [
+    2948,
+    "Zürich Letten",
+    "1"
+   ],
+   [
+    3366,
+    "Zürich Wollishofen",
+    "33"
+   ],
+   [
+    3865,
+    "Zürich Wollishofen",
+    "33"
+   ],
+   [
+    4000,
+    "Hardturm",
+    "3"
+   ]
+  ],
+  "roads_120m": {
+   "path|Sihlpromenade|maxweight=|maxspeed=": 1,
+   "residential|Staffelstrasse|maxweight=|maxspeed=30": 3,
+   "residential|Ruhestrasse|maxweight=|maxspeed=30": 1,
+   "residential|Rüdigerstrasse|maxweight=|maxspeed=30": 1,
+   "footway||maxweight=|maxspeed=": 27,
+   "service||maxweight=|maxspeed=50": 1,
+   "motorway_link|Sihlhochstrasse|maxweight=|maxspeed=60": 1,
+   "service||maxweight=|maxspeed=30": 1,
+   "primary|Manessestrasse|maxweight=|maxspeed=50": 6,
+   "residential|Wolframplatz|maxweight=|maxspeed=": 5,
+   "service||maxweight=|maxspeed=": 10,
+   "residential|Edenstrasse|maxweight=|maxspeed=30": 3,
+   "motorway|Sihlhochstrasse|maxweight=|maxspeed=80": 3,
+   "platform|Sihlcity Nord|maxweight=|maxspeed=": 1,
+   "steps||maxweight=|maxspeed=": 2,
+   "cycleway||maxweight=|maxspeed=": 5
+  },
+  "buildings_by_type_200m": {
+   "apartments": 53,
+   "commercial": 16,
+   "school": 1,
+   "industrial": 6,
+   "office": 5,
+   "construction": 1,
+   "silo": 1,
+   "roof": 11,
+   "service": 2,
+   "residential": 1,
+   "shed": 2,
+   "kiosk": 1,
+   "yes": 1
+  },
+  "nearest_residential_m": 18,
+  "residential_within_100m": 27,
+  "residential_within_200m": 54,
+  "industrial_buildings": [
+   [
+    27,
+    "commercial",
+    "",
+    "Rüdigerstrasse",
+    "10"
+   ],
+   [
+    59,
+    "commercial",
+    "",
+    "Staffelstrasse",
+    "8"
+   ],
+   [
+    71,
+    "commercial",
+    "",
+    "Rüdigerstrasse",
+    "15"
+   ],
+   [
+    73,
+    "commercial",
+    "",
+    "Manessestrasse",
+    "172"
+   ],
+   [
+    79,
+    "commercial",
+    "",
+    "Staffelstrasse",
+    "10"
+   ],
+   [
+    81,
+    "commercial",
+    "",
+    "Manessestrasse",
+    "170"
+   ],
+   [
+    92,
+    "commercial",
+    "",
+    "Rüdigerstrasse",
+    "17"
+   ],
+   [
+    116,
+    "commercial",
+    "",
+    "Staffelstrasse",
+    "12"
+   ],
+   [
+    116,
+    "industrial",
+    "",
+    "Bederstrasse",
+    "134"
+   ],
+   [
+    132,
+    "commercial",
+    "",
+    "Edenstrasse",
+    "20"
+   ],
+   [
+    139,
+    "commercial",
+    "",
+    "",
+    ""
+   ],
+   [
+    150,
+    "service",
+    "",
+    "Bederstrasse",
+    "130a"
+   ],
+   [
+    153,
+    "service",
+    "",
+    "Bederstrasse",
+    "130"
+   ],
+   [
+    171,
+    "commercial",
+    "",
+    "Giesshübelstrasse",
+    "15"
+   ],
+   [
+    176,
+    "industrial",
+    "SZU Werkstätte",
+    "Uetlibergstrasse",
+    "71"
+   ],
+   [
+    182,
+    "commercial",
+    "",
+    "Eichstrasse",
+    "23"
+   ],
+   [
+    184,
+    "commercial",
+    "",
+    "",
+    ""
+   ],
+   [
+    188,
+    "industrial",
+    "",
+    "Manessestrasse",
+    "162"
+   ],
+   [
+    189,
+    "industrial",
+    "",
+    "Manessestrasse",
+    "160"
+   ],
+   [
+    197,
+    "commercial",
+    "",
+    "Eichstrasse",
+    "25"
+   ],
+   [
+    204,
+    "industrial",
+    "",
+    "Eichstrasse",
+    "3"
+   ],
+   [
+    217,
+    "commercial",
+    "",
+    "Eichstrasse",
+    "27"
+   ],
+   [
+    237,
+    "industrial",
+    "",
+    "Bubenbergstrasse",
+    "1"
+   ],
+   [
+    243,
+    "commercial",
+    "Sihlcity",
+    "",
+    ""
+   ]
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+## Chain excl. main haul, CHF/EUP: median [min-max] over all runs (repeats, TL 0.5-5 s, clone seeds 7-10); n
+
+| cfg | 62.5 | 100 | 150 | 200 | 250 | 300 | 1000 |
+|---|---|---|---|---|---|---|---|
+| P3_corr | 85.7 [84.7–85.8] n9 | 80.2 [80.2–80.2] n4 | 76.1 [72.2–80.4] n12 | 75.2 [75.2–75.2] n4 | 74.4 [74.4–74.4] n4 | 75.0 [69.7–76.3] n12 | 72.0 [70.8–73.7] n10 |
+| G1_corr | 77.8 [77.8–89.4] n9 | 69.1 [69.1–69.1] n4 | 79.2 [76.0–83.2] n12 | 79.2 [79.2–79.2] n4 | 80.8 [79.6–80.8] n4 | 77.1 [76.3–80.1] n12 | 77.5 [76.5–78.7] n10 |
+| P1_corr | 86.9 [86.9–86.9] n6 | 91.4 [91.4–91.4] n4 | 79.2 [79.2–80.9] n4 | – | – | 82.3 [82.3–82.6] n6 | 78.8 [78.8–78.8] n4 |
+| P2a1_corr | 104.6 [104.2–106.4] n6 | 82.9 [82.9–82.9] n4 | 79.4 [79.1–79.4] n4 | – | – | 77.4 [72.8–78.0] n6 | 77.8 [77.7–78.0] n4 |
+| A1_corr | 83.7 [83.7–85.4] n6 | 86.8 [86.8–86.8] n4 | 82.0 [79.6–82.3] n4 | – | – | 80.5 [80.5–81.3] n6 | 81.4 [81.4–81.4] n4 |
+| P3_orig | 95.7 [95.7–95.7] n4 | 87.0 [85.4–88.9] n4 | 75.4 [75.4–75.4] n4 | – | – | 75.5 [75.5–75.5] n4 | 72.6 [72.4–72.7] n4 |
+| G1_orig | 77.4 [77.4–77.4] n4 | 69.2 [69.2–69.2] n4 | 77.8 [77.8–77.8] n4 | – | – | 76.7 [76.7–76.7] n4 | 76.9 [76.7–77.1] n4 |
+
+## Road, max MH (median), lead time chain/road (median), vehicles, staff (first run)
+
+- P3_corr @62.5: road 104.5, maxMH 18.8, LT 3.20/3.19 h (max 4.50), hub 28.0, LM 57.7, veh {'bike': 2, 'truck': 2, 'van': 4}, staff 2.0+8, split {'Leutschenbach': 16.0, 'Giesshuebel (Manessestr.)': 46.5}, unserved 0, trucks<05 0, motor Altstadt arr<05 0, stops<05 1, shifts>5.5h w/o 15-min gap 1, max shift 6.22 h
+- P3_corr @100: road 106.2, maxMH 26.0, LT 2.98/3.02 h (max 4.50), hub 20.9, LM 59.3, veh {'bike': 4, 'truck': 2, 'van': 9}, staff 2.0+15, split {'Leutschenbach': 20.5, 'Giesshuebel (Manessestr.)': 79.5}, unserved 0, trucks<05 0, motor Altstadt arr<05 0, stops<05 1, shifts>5.5h w/o 15-min gap 0, max shift 7.5 h
+- P3_corr @150: road 105.3, maxMH 29.2, LT 2.99/3.04 h (max 4.57), hub 19.8, LM 56.3, veh {'bike': 6, 'truck': 2, 'van': 12}, staff 3.0+20, split {'Leutschenbach': 31.5, 'Giesshuebel (Manessestr.)': 119.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 1, stops<05 3, shifts>5.5h w/o 15-min gap 0, max shift 7.5 h
+- P3_corr @200: road 104.9, maxMH 29.7, LT 2.90/3.12 h (max 4.53), hub 17.7, LM 57.5, veh {'bike': 8, 'truck': 2, 'van': 19}, staff 3.0+29, split {'Leutschenbach': 43.0, 'Giesshuebel (Manessestr.)': 158.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 0, stops<05 5, shifts>5.5h w/o 15-min gap 0, max shift 6.47 h
+- P3_corr @250: road 104.5, maxMH 30.1, LT 2.94/3.19 h (max 4.53), hub 17.8, LM 56.6, veh {'bike': 8, 'truck': 4, 'van': 22}, staff 4.0+34, split {'Leutschenbach': 59.5, 'Giesshuebel (Manessestr.)': 190.5}, unserved 0, trucks<05 0, motor Altstadt arr<05 0, stops<05 6, shifts>5.5h w/o 15-min gap 0, max shift 6.45 h
+- P3_corr @300: road 104.9, maxMH 29.9, LT 2.84/3.16 h (max 4.49), hub 17.8, LM 57.3, veh {'bike': 10, 'truck': 2, 'van': 30}, staff 5.0+42, split {'Leutschenbach': 66.5, 'Giesshuebel (Manessestr.)': 233.5}, unserved 0, trucks<05 0, motor Altstadt arr<05 0, stops<05 12, shifts>5.5h w/o 15-min gap 1, max shift 6.48 h
+- P3_corr @1000: road 104.5, maxMH 32.6, LT 2.80/3.19 h (max 4.49), hub 15.9, LM 56.1, veh {'bike': 43, 'truck': 8, 'van': 90}, staff 14+141, split {'Leutschenbach': 251.5, 'Giesshuebel (Manessestr.)': 748.5}, unserved 0, trucks<05 0, motor Altstadt arr<05 5, stops<05 44, shifts>5.5h w/o 15-min gap 5, max shift 6.5 h
+- G1_corr @62.5: road 104.5, maxMH 26.7, LT 3.28/3.19 h (max 4.48), hub 20.0, LM 57.8, veh {'bike': 1, 'truck': 3, 'van': 3}, staff 1.5+7, split {'Giesshuebel single': 62.5}, unserved 0, trucks<05 0, motor Altstadt arr<05 0, stops<05 0, shifts>5.5h w/o 15-min gap 0, max shift 5.5 h
+- G1_corr @100: road 106.2, maxMH 37.1, LT 3.14/3.02 h (max 4.52), hub 17.7, LM 51.5, veh {'bike': 1, 'truck': 3, 'van': 6}, staff 2.0+10, split {'Giesshuebel single': 100.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 0, stops<05 0, shifts>5.5h w/o 15-min gap 0, max shift 5.5 h
+- G1_corr @150: road 105.3, maxMH 26.1, LT 2.94/3.04 h (max 4.62), hub 16.9, LM 62.5, veh {'bike': 4, 'truck': 3, 'van': 15}, staff 2.0+22, split {'Giesshuebel single': 150.5}, unserved 0, trucks<05 0, motor Altstadt arr<05 2, stops<05 6, shifts>5.5h w/o 15-min gap 2, max shift 7.22 h
+- G1_corr @200: road 104.9, maxMH 25.7, LT 2.93/3.12 h (max 4.53), hub 16.7, LM 62.5, veh {'bike': 5, 'truck': 3, 'van': 20}, staff 3+28, split {'Giesshuebel single': 201.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 2, stops<05 8, shifts>5.5h w/o 15-min gap 0, max shift 7.38 h
+- G1_corr @250: road 104.5, maxMH 23.8, LT 3.01/3.19 h (max 4.42), hub 17.5, LM 63.2, veh {'bike': 4, 'truck': 6, 'van': 24}, staff 4+34, split {'Giesshuebel single': 250.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 1, stops<05 10, shifts>5.5h w/o 15-min gap 2, max shift 7.52 h
+- G1_corr @300: road 104.9, maxMH 27.8, LT 2.91/3.16 h (max 4.53), hub 16.2, LM 61.0, veh {'bike': 9, 'truck': 4, 'van': 28}, staff 4+41, split {'Giesshuebel single': 300.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 1, stops<05 14, shifts>5.5h w/o 15-min gap 2, max shift 7.55 h
+- G1_corr @1000: road 104.5, maxMH 27.0, LT 2.94/3.19 h (max 4.53), hub 16.2, LM 61.3, veh {'bike': 28, 'truck': 22, 'van': 88}, staff 14+138, split {'Giesshuebel single': 1000.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 7, stops<05 36, shifts>5.5h w/o 15-min gap 8, max shift 7.55 h
+- P1_corr @62.5: road 104.5, maxMH 17.6, LT 3.34/3.19 h (max 4.49), hub 25.9, LM 60.9, veh {'truck': 4, 'van': 2, 'bike': 1}, staff 2.0+7, split {'Altstetten N': 36.0, 'Leutschenbach': 26.5}, unserved 0, trucks<05 0, motor Altstadt arr<05 0, stops<05 0, shifts>5.5h w/o 15-min gap 0, max shift 5.25 h
+- P1_corr @100: road 106.2, maxMH 14.8, LT 3.11/3.02 h (max 4.46), hub 20.1, LM 71.3, veh {'bike': 4, 'truck': 4, 'van': 9}, staff 2.0+17, split {'Altstetten N': 56.5, 'Leutschenbach': 43.5}, unserved 0, trucks<05 0, motor Altstadt arr<05 0, stops<05 0, shifts>5.5h w/o 15-min gap 0, max shift 5.22 h
+- P1_corr @150: road 105.3, maxMH 26.1, LT 3.20/3.04 h (max 4.51), hub 18.3, LM 61.0, veh {'bike': 4, 'truck': 5, 'van': 11}, staff 3.0+20, split {'Altstetten N': 79.0, 'Leutschenbach': 71.5}, unserved 0, trucks<05 0, motor Altstadt arr<05 0, stops<05 0, shifts>5.5h w/o 15-min gap 0, max shift 7.4 h
+- P1_corr @300: road 104.9, maxMH 22.5, LT 2.95/3.16 h (max 4.59), hub 17.3, LM 65.0, veh {'bike': 6, 'truck': 8, 'van': 28}, staff 5.0+42, split {'Altstetten N': 157.0, 'Leutschenbach': 143.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 0, stops<05 12, shifts>5.5h w/o 15-min gap 0, max shift 6.5 h
+- P1_corr @1000: road 104.5, maxMH 25.7, LT 2.96/3.19 h (max 4.61), hub 16.1, LM 62.8, veh {'bike': 31, 'truck': 25, 'van': 82}, staff 14+138, split {'Altstetten N': 506.0, 'Leutschenbach': 494.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 1, stops<05 38, shifts>5.5h w/o 15-min gap 5, max shift 7.48 h
+- P2a1_corr @62.5: road 104.5, maxMH -0.1, LT 2.97/3.19 h (max 4.28), hub 26.1, LM 78.5, veh {'bike': 2, 'truck': 3, 'van': 6}, staff 2.0+11, split {'Altstetten N': 33.5, 'Micro HB': 29.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 1, stops<05 2, shifts>5.5h w/o 15-min gap 0, max shift 6.32 h
+- P2a1_corr @100: road 106.2, maxMH 23.3, LT 2.96/3.02 h (max 4.28), hub 20.4, LM 62.5, veh {'bike': 3, 'truck': 3, 'van': 8}, staff 2.0+14, split {'Altstetten N': 45.0, 'Micro HB': 55.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 3, stops<05 9, shifts>5.5h w/o 15-min gap 0, max shift 5.5 h
+- P2a1_corr @150: road 105.3, maxMH 25.9, LT 2.92/3.04 h (max 4.38), hub 19.8, LM 59.6, veh {'bike': 4, 'truck': 4, 'van': 11}, staff 3.0+19, split {'Altstetten N': 67.5, 'Micro HB': 83.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 3, stops<05 15, shifts>5.5h w/o 15-min gap 1, max shift 7.45 h
+- P2a1_corr @300: road 104.9, maxMH 27.4, LT 2.91/3.16 h (max 4.36), hub 17.9, LM 59.5, veh {'bike': 9, 'truck': 8, 'van': 22}, staff 5.0+39, split {'Altstetten N': 143.0, 'Micro HB': 157.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 4, stops<05 25, shifts>5.5h w/o 15-min gap 1, max shift 7.52 h
+- P2a1_corr @1000: road 104.5, maxMH 26.7, LT 2.86/3.19 h (max 4.41), hub 16.6, LM 61.2, veh {'bike': 34, 'truck': 21, 'van': 88}, staff 14+143, split {'Altstetten N': 510.0, 'Micro HB': 490.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 32, stops<05 109, shifts>5.5h w/o 15-min gap 3, max shift 7.63 h
+- A1_corr @62.5: road 104.5, maxMH 20.8, LT 3.19/3.19 h (max 4.17), hub 19.1, LM 64.6, veh {'bike': 2, 'truck': 4, 'van': 2}, staff 1.0+8, split {'Altstetten N single': 62.5}, unserved 0, trucks<05 0, motor Altstadt arr<05 0, stops<05 0, shifts>5.5h w/o 15-min gap 0, max shift 6.22 h
+- A1_corr @100: road 106.2, maxMH 19.4, LT 3.01/3.02 h (max 4.33), hub 19.9, LM 67.0, veh {'bike': 1, 'truck': 4, 'van': 8}, staff 2+13, split {'Altstetten N single': 100.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 0, stops<05 4, shifts>5.5h w/o 15-min gap 0, max shift 5.2 h
+- A1_corr @150: road 105.3, maxMH 23.3, LT 3.19/3.04 h (max 4.32), hub 16.1, LM 65.9, veh {'bike': 3, 'truck': 8, 'van': 9}, staff 2.0+20, split {'Altstetten N single': 150.5}, unserved 0, trucks<05 0, motor Altstadt arr<05 0, stops<05 0, shifts>5.5h w/o 15-min gap 1, max shift 7.4 h
+- A1_corr @300: road 104.9, maxMH 24.3, LT 2.98/3.16 h (max 4.22), hub 15.8, LM 64.8, veh {'bike': 5, 'truck': 9, 'van': 25}, staff 4.0+39, split {'Altstetten N single': 300.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 0, stops<05 9, shifts>5.5h w/o 15-min gap 1, max shift 7.45 h
+- A1_corr @1000: road 104.5, maxMH 23.1, LT 2.98/3.19 h (max 4.21), hub 15.7, LM 65.8, veh {'bike': 15, 'truck': 32, 'van': 83}, staff 14+130, split {'Altstetten N single': 1000.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 0, stops<05 41, shifts>5.5h w/o 15-min gap 4, max shift 7.63 h
+- P3_orig @62.5: road 104.5, maxMH 8.8, LT 3.19/3.19 h (max 4.52), hub 28.3, LM 67.5, veh {'bike': 4, 'van': 5, 'truck': 2}, staff 2.0+11, split {'Leutschenbach': 13.5, 'Giesshuebel (Ruedigerstr.)': 49.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 0, stops<05 1, shifts>5.5h w/o 15-min gap 0, max shift 6.0 h
+- P3_orig @100: road 106.2, maxMH 19.2, LT 2.93/3.02 h (max 4.29), hub 21.6, LM 65.4, veh {'bike': 4, 'van': 10, 'truck': 2}, staff 2.0+16, split {'Leutschenbach': 18.0, 'Giesshuebel (Ruedigerstr.)': 82.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 0, stops<05 2, shifts>5.5h w/o 15-min gap 0, max shift 7.5 h
+- P3_orig @150: road 105.3, maxMH 29.9, LT 3.09/3.04 h (max 4.54), hub 19.6, LM 55.8, veh {'bike': 6, 'truck': 4, 'van': 11}, staff 3.0+21, split {'Leutschenbach': 29.0, 'Giesshuebel (Ruedigerstr.)': 121.5}, unserved 0, trucks<05 0, motor Altstadt arr<05 0, stops<05 0, shifts>5.5h w/o 15-min gap 1, max shift 6.22 h
+- P3_orig @300: road 104.9, maxMH 29.4, LT 2.84/3.16 h (max 4.53), hub 17.7, LM 57.7, veh {'bike': 11, 'truck': 2, 'van': 30}, staff 5.0+43, split {'Leutschenbach': 64.0, 'Giesshuebel (Ruedigerstr.)': 236.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 1, stops<05 8, shifts>5.5h w/o 15-min gap 0, max shift 6.47 h
+- P3_orig @1000: road 104.5, maxMH 31.9, LT 2.80/3.19 h (max 4.50), hub 16.0, LM 56.6, veh {'bike': 41, 'truck': 9, 'van': 95}, staff 14+145, split {'Leutschenbach': 245.0, 'Giesshuebel (Ruedigerstr.)': 755.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 2, stops<05 40, shifts>5.5h w/o 15-min gap 3, max shift 6.47 h
+- G1_orig @62.5: road 104.5, maxMH 27.1, LT 3.14/3.19 h (max 4.53), hub 18.8, LM 58.6, veh {'bike': 2, 'truck': 3, 'van': 3}, staff 1.0+8, split {'Giesshuebel single (orig)': 62.5}, unserved 0, trucks<05 0, motor Altstadt arr<05 0, stops<05 0, shifts>5.5h w/o 15-min gap 0, max shift 5.5 h
+- G1_orig @100: road 106.2, maxMH 37.0, LT 3.16/3.02 h (max 4.52), hub 18.5, LM 50.8, veh {'bike': 1, 'truck': 3, 'van': 6}, staff 2+10, split {'Giesshuebel single (orig)': 100.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 0, stops<05 0, shifts>5.5h w/o 15-min gap 0, max shift 5.5 h
+- G1_orig @150: road 105.3, maxMH 27.5, LT 3.03/3.04 h (max 4.48), hub 16.5, LM 61.3, veh {'bike': 2, 'truck': 3, 'van': 15}, staff 2.0+20, split {'Giesshuebel single (orig)': 150.5}, unserved 0, trucks<05 0, motor Altstadt arr<05 2, stops<05 5, shifts>5.5h w/o 15-min gap 1, max shift 7.38 h
+- G1_orig @300: road 104.9, maxMH 28.2, LT 2.91/3.16 h (max 4.35), hub 16.2, LM 60.4, veh {'bike': 7, 'truck': 5, 'van': 29}, staff 4+41, split {'Giesshuebel single (orig)': 300.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 2, stops<05 14, shifts>5.5h w/o 15-min gap 2, max shift 7.48 h
+- G1_orig @1000: road 104.5, maxMH 27.6, LT 2.91/3.19 h (max 4.43), hub 16.1, LM 60.8, veh {'bike': 30, 'truck': 19, 'van': 90}, staff 14+139, split {'Giesshuebel single (orig)': 1000.0}, unserved 0, trucks<05 0, motor Altstadt arr<05 5, stops<05 43, shifts>5.5h w/o 15-min gap 5, max shift 7.6 h
+
+## Pair minus single (median chain), CHF/EUP
+
+- P3_corr − G1_corr: 62.5: +7.9, 100: +11.1, 150: -3.1, 200: -4.0, 250: -6.3, 300: -2.1, 1000: -5.5
+- P1_corr − G1_corr: 62.5: +9.1, 100: +22.3, 150: +0.1, 300: +5.3, 1000: +1.3
+- P2a1_corr − G1_corr: 62.5: +26.8, 100: +13.8, 150: +0.2, 300: +0.4, 1000: +0.3
+- P3_orig − G1_orig: 62.5: +18.4, 100: +17.8, 150: -2.4, 300: -1.2, 1000: -4.3
+- P1_corr − A1_corr: 62.5: +3.2, 100: +4.6, 150: -2.7, 300: +1.8, 1000: -2.6
+
+## Noise decomposition (P3_corr / G1_corr)
+
+- P3_corr @62.5: identical-input repeats [85.75, 85.75, 85.75, 85.75]; other time limits [84.67, 85.69, 85.69, 85.69, 85.69]; other clone seeds []
+- P3_corr @100: identical-input repeats [80.22, 80.22, 80.22, 80.22]; other time limits []; other clone seeds []
+- P3_corr @150: identical-input repeats [76.12, 76.12, 76.12, 76.12]; other time limits [72.15, 72.19, 76.33, 77.32, 80.25]; other clone seeds [75.8, 79.68, 80.39]
+- P3_corr @200: identical-input repeats [75.17, 75.17, 75.17, 75.17]; other time limits []; other clone seeds []
+- P3_corr @250: identical-input repeats [74.41, 74.41, 74.41, 74.41]; other time limits []; other clone seeds []
+- P3_corr @300: identical-input repeats [75.12, 75.12, 75.12, 75.12]; other time limits [69.68, 69.68, 71.55, 74.28, 76.05]; other clone seeds [71.71, 74.85, 76.27]
+- P3_corr @1000: identical-input repeats [71.92, 71.92, 71.92, 72.0]; other time limits [70.78, 71.25, 72.79]; other clone seeds [72.91, 73.42, 73.67]
+- G1_corr @62.5: identical-input repeats [77.78, 77.78, 77.78, 77.78]; other time limits [77.78, 77.78, 84.54, 84.54, 89.39]; other clone seeds []
+- G1_corr @100: identical-input repeats [69.11, 69.11, 69.11, 69.11]; other time limits []; other clone seeds []
+- G1_corr @150: identical-input repeats [79.13, 79.13, 79.13, 79.13]; other time limits [76.02, 76.42, 79.25, 81.12, 81.72]; other clone seeds [80.85, 83.02, 83.22]
+- G1_corr @200: identical-input repeats [79.22, 79.22, 79.22, 79.22]; other time limits []; other clone seeds []
+- G1_corr @250: identical-input repeats [79.61, 80.75, 80.75, 80.75]; other time limits []; other clone seeds []
+- G1_corr @300: identical-input repeats [77.06, 77.06, 77.06, 77.06]; other time limits [76.35, 76.61, 77.0, 77.89, 80.1]; other clone seeds [77.31, 77.42, 77.92]
+- G1_corr @1000: identical-input repeats [77.36, 77.64, 77.69, 77.73]; other time limits [77.15, 77.31, 77.53]; other clone seeds [76.45, 77.46, 78.65]

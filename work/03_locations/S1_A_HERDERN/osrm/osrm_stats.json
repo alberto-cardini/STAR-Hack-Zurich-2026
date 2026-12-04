@@ -1,0 +1,86 @@
+{
+ "A_orig": {
+  "out": {
+   "pairs": 44,
+   "detour_weighted": 1.391,
+   "detour_median": 1.421,
+   "mean_crow_km": 2.76,
+   "mean_road_km": 3.84,
+   "mean_freeflow_min": 7.4,
+   "max_road_km": 7.66,
+   "kreis78_out_mean_road_km": 6.18,
+   "kreis78_out_mean_min_freeflow": 11.6,
+   "kreis78_out_max_road_km": 7.66,
+   "kreis78_crow_mean_km": 4.68,
+   "to_HB_area": null
+  },
+  "back": {
+   "pairs": 44,
+   "detour_weighted": 1.424,
+   "detour_median": 1.437,
+   "mean_crow_km": 2.76,
+   "mean_road_km": 3.93,
+   "mean_freeflow_min": 7.4,
+   "max_road_km": 7.34
+  }
+ },
+ "A1_schlachthof": {
+  "out": {
+   "pairs": 44,
+   "detour_weighted": 1.431,
+   "detour_median": 1.449,
+   "mean_crow_km": 2.88,
+   "mean_road_km": 4.12,
+   "mean_freeflow_min": 8.4,
+   "max_road_km": 8.01,
+   "kreis78_out_mean_road_km": 6.47,
+   "kreis78_out_mean_min_freeflow": 12.6,
+   "kreis78_out_max_road_km": 8.01,
+   "kreis78_crow_mean_km": 4.83,
+   "to_HB_area": null
+  },
+  "back": {
+   "pairs": 44,
+   "detour_weighted": 1.479,
+   "detour_median": 1.581,
+   "mean_crow_km": 2.88,
+   "mean_road_km": 4.26,
+   "mean_freeflow_min": 8.5,
+   "max_road_km": 7.69
+  }
+ },
+ "A2_pfingstweid": {
+  "out": {
+   "pairs": 44,
+   "detour_weighted": 1.483,
+   "detour_median": 1.516,
+   "mean_crow_km": 3.05,
+   "mean_road_km": 4.53,
+   "mean_freeflow_min": 9.4,
+   "max_road_km": 7.65,
+   "kreis78_out_mean_road_km": 6.8,
+   "kreis78_out_mean_min_freeflow": 13.6,
+   "kreis78_out_max_road_km": 7.65,
+   "kreis78_crow_mean_km": 5.03,
+   "to_HB_area": null
+  },
+  "back": {
+   "pairs": 44,
+   "detour_weighted": 1.577,
+   "detour_median": 1.575,
+   "mean_crow_km": 3.05,
+   "mean_road_km": 4.82,
+   "mean_freeflow_min": 9.7,
+   "max_road_km": 7.7
+  }
+ },
+ "customer_to_customer": {
+  "pairs": 1884,
+  "detour_weighted": 1.461,
+  "detour_median": 1.448,
+  "mean_crow_km": 2.54,
+  "mean_road_km": 3.71,
+  "mean_freeflow_min": 7.3,
+  "max_road_km": 8.86
+ }
+}

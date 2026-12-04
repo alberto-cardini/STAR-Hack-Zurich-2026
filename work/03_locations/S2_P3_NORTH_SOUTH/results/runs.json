@@ -1,0 +1,4287 @@
+[
+ {
+  "case": "base|s2|P3",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 28.23,
+  "last_mile_chf_eup": 58.81,
+  "chain_chf_eup": 87.04,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 17.48,
+  "LT_chain_h": 3.17,
+  "LT_chain_max_h": 4.52,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.088,
+  "km_day": 165.5,
+  "km_per_eup": 2.65,
+  "co2_lm_kg_eup": 0.467,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 2,
+   "truck": 2,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "drivers_riders": 9,
+  "driver_paid_h": 39.3,
+  "hub_paid_h": 14.6,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 15.5,
+    "n": 13,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 3.17,
+    "fleet": {
+     "bike": 1,
+     "truck": 1,
+     "van": 1
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 47.0,
+    "n": 35,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.17,
+    "fleet": {
+     "bike": 1,
+     "truck": 1,
+     "van": 4
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   87.04,
+   88.98,
+   88.98,
+   88.98
+  ],
+  "mode": "s2",
+  "hubs": "P3",
+  "cspec": {},
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "base|s2|SINGLE_GIESSHUEBEL",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 18.18,
+  "last_mile_chf_eup": 54.46,
+  "chain_chf_eup": 72.63,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 31.88,
+  "LT_chain_h": 3.28,
+  "LT_chain_max_h": 4.56,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.032,
+  "km_day": 170.9,
+  "km_per_eup": 2.73,
+  "co2_lm_kg_eup": 0.671,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "drivers_riders": 7,
+  "driver_paid_h": 30.7,
+  "hub_paid_h": 6.0,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 62.5,
+    "n": 48,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.28,
+    "fleet": {
+     "bike": 1,
+     "truck": 3,
+     "van": 3
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   72.63,
+   80.7,
+   82.76,
+   82.76
+  ],
+  "mode": "s2",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {},
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "base|s2|SINGLE_ALTSTETTEN",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 18.18,
+  "last_mile_chf_eup": 65.28,
+  "chain_chf_eup": 83.46,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 21.06,
+  "LT_chain_h": 3.3,
+  "LT_chain_max_h": 4.41,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.048,
+  "km_day": 193.7,
+  "km_per_eup": 3.1,
+  "co2_lm_kg_eup": 0.836,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 1,
+   "truck": 4,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "drivers_riders": 8,
+  "driver_paid_h": 35.5,
+  "hub_paid_h": 6.0,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 62.5,
+    "n": 48,
+    "workers": 1.0,
+    "funicular_km": 50.0,
+    "LT_avg_h": 3.3,
+    "fleet": {
+     "bike": 1,
+     "truck": 4,
+     "van": 3
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   84.36,
+   83.46,
+   83.66,
+   83.67
+  ],
+  "mode": "s2",
+  "hubs": "SINGLE_ALTSTETTEN",
+  "cspec": {},
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "base|s2|SINGLE_LEUTSCHENBACH",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 18.07,
+  "last_mile_chf_eup": 62.02,
+  "chain_chf_eup": 80.1,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 24.42,
+  "LT_chain_h": 3.32,
+  "LT_chain_max_h": 4.25,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.008,
+  "km_day": 242.2,
+  "km_per_eup": 3.88,
+  "co2_lm_kg_eup": 1.005,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "drivers_riders": 7,
+  "driver_paid_h": 33.5,
+  "hub_paid_h": 6.9,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 62.5,
+    "n": 48,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 3.32,
+    "fleet": {
+     "bike": 1,
+     "truck": 3,
+     "van": 3
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   91.45,
+   80.1,
+   80.1,
+   80.14
+  ],
+  "mode": "s2",
+  "hubs": "SINGLE_LEUTSCHENBACH",
+  "cspec": {},
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "base|osrmf|P3",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 28.59,
+  "last_mile_chf_eup": 58.07,
+  "chain_chf_eup": 86.66,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 17.86,
+  "LT_chain_h": 3.14,
+  "LT_chain_max_h": 4.56,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.08,
+  "km_day": 196.4,
+  "km_per_eup": 3.14,
+  "co2_lm_kg_eup": 0.525,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 2,
+   "van": 6,
+   "truck": 1
+  },
+  "hub_workers": 2.0,
+  "drivers_riders": 9,
+  "driver_paid_h": 40.4,
+  "hub_paid_h": 15.5,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 15.5,
+    "n": 13,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 2.81,
+    "fleet": {
+     "bike": 1,
+     "van": 2
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 47.0,
+    "n": 35,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.25,
+    "fleet": {
+     "bike": 1,
+     "truck": 1,
+     "van": 4
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   86.66,
+   90.05,
+   90.08,
+   90.08
+  ],
+  "mode": "osrmf",
+  "hubs": "P3",
+  "cspec": {},
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "base|osrmf|SINGLE_GIESSHUEBEL",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 18.54,
+  "last_mile_chf_eup": 56.22,
+  "chain_chf_eup": 74.75,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 29.76,
+  "LT_chain_h": 3.3,
+  "LT_chain_max_h": 4.48,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.064,
+  "km_day": 179.7,
+  "km_per_eup": 2.87,
+  "co2_lm_kg_eup": 0.716,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 2,
+   "truck": 3,
+   "van": 2
+  },
+  "hub_workers": 1.0,
+  "drivers_riders": 7,
+  "driver_paid_h": 32.8,
+  "hub_paid_h": 6.9,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 62.5,
+    "n": 48,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.3,
+    "fleet": {
+     "bike": 2,
+     "truck": 3,
+     "van": 2
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   85.64,
+   75.35,
+   75.68,
+   74.75
+  ],
+  "mode": "osrmf",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {},
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "base|osrmf|SINGLE_ALTSTETTEN",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 18.24,
+  "last_mile_chf_eup": 66.26,
+  "chain_chf_eup": 84.5,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 20.02,
+  "LT_chain_h": 3.3,
+  "LT_chain_max_h": 4.32,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.008,
+  "km_day": 220.3,
+  "km_per_eup": 3.52,
+  "co2_lm_kg_eup": 1.0,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 1,
+   "truck": 4,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "drivers_riders": 8,
+  "driver_paid_h": 35.4,
+  "hub_paid_h": 6.0,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 62.5,
+    "n": 48,
+    "workers": 1.0,
+    "funicular_km": 50.0,
+    "LT_avg_h": 3.3,
+    "fleet": {
+     "bike": 1,
+     "truck": 4,
+     "van": 3
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   84.73,
+   84.5,
+   84.5,
+   84.5
+  ],
+  "mode": "osrmf",
+  "hubs": "SINGLE_ALTSTETTEN",
+  "cspec": {},
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "base|osrmf|SINGLE_LEUTSCHENBACH",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 19.69,
+  "last_mile_chf_eup": 62.37,
+  "chain_chf_eup": 82.06,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 22.46,
+  "LT_chain_h": 3.45,
+  "LT_chain_max_h": 4.35,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.032,
+  "km_day": 203.0,
+  "km_per_eup": 3.25,
+  "co2_lm_kg_eup": 0.915,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 1,
+   "truck": 4,
+   "van": 2
+  },
+  "hub_workers": 1.5,
+  "drivers_riders": 7,
+  "driver_paid_h": 31.6,
+  "hub_paid_h": 8.8,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 62.5,
+    "n": 48,
+    "workers": 1.5,
+    "funicular_km": 57.3,
+    "LT_avg_h": 3.45,
+    "fleet": {
+     "bike": 1,
+     "truck": 4,
+     "van": 2
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   82.43,
+   82.43,
+   82.06,
+   82.06
+  ],
+  "mode": "osrmf",
+  "hubs": "SINGLE_LEUTSCHENBACH",
+  "cspec": {},
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "base|osrmm|P3",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 27.98,
+  "last_mile_chf_eup": 60.96,
+  "chain_chf_eup": 88.94,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 15.58,
+  "LT_chain_h": 3.07,
+  "LT_chain_max_h": 4.48,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.04,
+  "km_day": 197.8,
+  "km_per_eup": 3.16,
+  "co2_lm_kg_eup": 0.571,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 2,
+   "van": 6,
+   "truck": 1
+  },
+  "hub_workers": 2.0,
+  "drivers_riders": 9,
+  "driver_paid_h": 41.1,
+  "hub_paid_h": 14.5,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 13.5,
+    "n": 12,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 2.81,
+    "fleet": {
+     "bike": 1,
+     "van": 2
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 49.0,
+    "n": 36,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.14,
+    "fleet": {
+     "bike": 1,
+     "truck": 1,
+     "van": 4
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   88.94,
+   96.18,
+   96.18,
+   96.44
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {},
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "base|osrmm|SINGLE_GIESSHUEBEL",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 18.5,
+  "last_mile_chf_eup": 53.81,
+  "chain_chf_eup": 72.32,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 32.2,
+  "LT_chain_h": 3.28,
+  "LT_chain_max_h": 4.43,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.056,
+  "km_day": 180.8,
+  "km_per_eup": 2.89,
+  "co2_lm_kg_eup": 0.733,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 2
+  },
+  "hub_workers": 1.0,
+  "drivers_riders": 6,
+  "driver_paid_h": 28.6,
+  "hub_paid_h": 6.9,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 62.5,
+    "n": 48,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.28,
+    "fleet": {
+     "bike": 1,
+     "truck": 3,
+     "van": 2
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   77.7,
+   77.66,
+   77.66,
+   72.32
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {},
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "base|osrmm|SINGLE_ALTSTETTEN",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 18.39,
+  "last_mile_chf_eup": 61.82,
+  "chain_chf_eup": 80.21,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 24.31,
+  "LT_chain_h": 3.28,
+  "LT_chain_max_h": 4.27,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.016,
+  "km_day": 201.1,
+  "km_per_eup": 3.22,
+  "co2_lm_kg_eup": 0.92,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 1,
+   "truck": 4,
+   "van": 2
+  },
+  "hub_workers": 1.0,
+  "drivers_riders": 7,
+  "driver_paid_h": 31.4,
+  "hub_paid_h": 6.8,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 62.5,
+    "n": 48,
+    "workers": 1.0,
+    "funicular_km": 50.0,
+    "LT_avg_h": 3.28,
+    "fleet": {
+     "bike": 1,
+     "truck": 4,
+     "van": 2
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   80.21,
+   80.21,
+   80.21,
+   80.21
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_ALTSTETTEN",
+  "cspec": {},
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "base|osrmm|SINGLE_LEUTSCHENBACH",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 18.45,
+  "last_mile_chf_eup": 61.68,
+  "chain_chf_eup": 80.13,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 24.39,
+  "LT_chain_h": 3.45,
+  "LT_chain_max_h": 4.51,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.04,
+  "km_day": 210.2,
+  "km_per_eup": 3.36,
+  "co2_lm_kg_eup": 0.919,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 1,
+   "truck": 4,
+   "van": 2
+  },
+  "hub_workers": 1.0,
+  "drivers_riders": 7,
+  "driver_paid_h": 32.2,
+  "hub_paid_h": 7.1,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 62.5,
+    "n": 48,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 3.45,
+    "fleet": {
+     "bike": 1,
+     "truck": 4,
+     "van": 2
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   80.27,
+   80.21,
+   80.13,
+   80.13
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_LEUTSCHENBACH",
+  "cspec": {},
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "volume|20|osrmm|P3",
+  "EUP_d": 20.0,
+  "n_cust": 10,
+  "hub_chf_eup": 54.12,
+  "last_mile_chf_eup": 81.81,
+  "chain_chf_eup": 135.95,
+  "road_chf_eup": 101.93,
+  "max_MH_chf_eup": -34.01,
+  "LT_chain_h": 3.26,
+  "LT_chain_max_h": 4.41,
+  "LT_road_h": 1.88,
+  "bike_share_eup": 0.0,
+  "km_day": 33.2,
+  "km_per_eup": 1.66,
+  "co2_lm_kg_eup": 0.404,
+  "co2_road_kg_eup": 17.31,
+  "vehicles": {
+   "van": 3,
+   "truck": 1
+  },
+  "hub_workers": 2.0,
+  "drivers_riders": 4,
+  "driver_paid_h": 16.0,
+  "hub_paid_h": 8.0,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 2.0,
+    "n": 1,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 2.69,
+    "fleet": {
+     "van": 1
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 18.0,
+    "n": 9,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.32,
+    "fleet": {
+     "truck": 1,
+     "van": 2
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   135.95,
+   135.95,
+   135.95,
+   135.95
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {
+   "shippers": [
+    "cafe_chain"
+   ]
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "volume|20|osrmm|SINGLE_GIESSHUEBEL",
+  "EUP_d": 20.0,
+  "n_cust": 10,
+  "hub_chf_eup": 32.2,
+  "last_mile_chf_eup": 59.01,
+  "chain_chf_eup": 91.22,
+  "road_chf_eup": 101.93,
+  "max_MH_chf_eup": 10.71,
+  "LT_chain_h": 3.29,
+  "LT_chain_max_h": 4.13,
+  "LT_road_h": 1.88,
+  "bike_share_eup": 0.0,
+  "km_day": 26.7,
+  "km_per_eup": 1.33,
+  "co2_lm_kg_eup": 0.461,
+  "co2_road_kg_eup": 17.31,
+  "vehicles": {
+   "truck": 2
+  },
+  "hub_workers": 1.0,
+  "drivers_riders": 2,
+  "driver_paid_h": 8.0,
+  "hub_paid_h": 4.0,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 20.0,
+    "n": 10,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.29,
+    "fleet": {
+     "truck": 2
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   91.22,
+   91.22,
+   91.22,
+   91.22
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {
+   "shippers": [
+    "cafe_chain"
+   ]
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "volume|45|osrmm|P3",
+  "EUP_d": 45.0,
+  "n_cust": 40,
+  "hub_chf_eup": 35.73,
+  "last_mile_chf_eup": 75.3,
+  "chain_chf_eup": 111.04,
+  "road_chf_eup": 114.7,
+  "max_MH_chf_eup": 3.67,
+  "LT_chain_h": 3.01,
+  "LT_chain_max_h": 4.43,
+  "LT_road_h": 2.72,
+  "bike_share_eup": 0.2,
+  "km_day": 176.3,
+  "km_per_eup": 3.92,
+  "co2_lm_kg_eup": 0.485,
+  "co2_road_kg_eup": 15.47,
+  "vehicles": {
+   "bike": 4,
+   "van": 5,
+   "truck": 1
+  },
+  "hub_workers": 2.0,
+  "drivers_riders": 10,
+  "driver_paid_h": 41.5,
+  "hub_paid_h": 12.6,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 8.5,
+    "n": 9,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 2.8,
+    "fleet": {
+     "bike": 1,
+     "van": 1
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 36.5,
+    "n": 31,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.06,
+    "fleet": {
+     "bike": 3,
+     "truck": 1,
+     "van": 4
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   113.66,
+   111.04,
+   111.04,
+   111.49
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {
+   "shippers": [
+    "cafe_chain",
+    "fv_wholesaler"
+   ]
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "volume|45|osrmm|SINGLE_GIESSHUEBEL",
+  "EUP_d": 45.0,
+  "n_cust": 40,
+  "hub_chf_eup": 22.62,
+  "last_mile_chf_eup": 73.27,
+  "chain_chf_eup": 95.89,
+  "road_chf_eup": 114.7,
+  "max_MH_chf_eup": 18.81,
+  "LT_chain_h": 3.17,
+  "LT_chain_max_h": 4.45,
+  "LT_road_h": 2.72,
+  "bike_share_eup": 0.167,
+  "km_day": 158.2,
+  "km_per_eup": 3.52,
+  "co2_lm_kg_eup": 0.696,
+  "co2_road_kg_eup": 15.47,
+  "vehicles": {
+   "bike": 3,
+   "truck": 3,
+   "van": 2
+  },
+  "hub_workers": 1.0,
+  "drivers_riders": 8,
+  "driver_paid_h": 33.1,
+  "hub_paid_h": 5.7,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 45.0,
+    "n": 40,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.17,
+    "fleet": {
+     "bike": 3,
+     "truck": 3,
+     "van": 2
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   95.89,
+   95.89,
+   95.89,
+   95.89
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {
+   "shippers": [
+    "cafe_chain",
+    "fv_wholesaler"
+   ]
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "volume|100|osrmm|P3",
+  "EUP_d": 100.0,
+  "n_cust": 72,
+  "hub_chf_eup": 22.81,
+  "last_mile_chf_eup": 59.5,
+  "chain_chf_eup": 82.3,
+  "road_chf_eup": 106.25,
+  "max_MH_chf_eup": 23.94,
+  "LT_chain_h": 3.04,
+  "LT_chain_max_h": 4.4,
+  "LT_road_h": 3.02,
+  "bike_share_eup": 0.105,
+  "km_day": 285.1,
+  "km_per_eup": 2.85,
+  "co2_lm_kg_eup": 0.448,
+  "co2_road_kg_eup": 14.6,
+  "vehicles": {
+   "bike": 5,
+   "truck": 3,
+   "van": 8
+  },
+  "hub_workers": 2.5,
+  "drivers_riders": 16,
+  "driver_paid_h": 67.5,
+  "hub_paid_h": 18.3,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 18.0,
+    "n": 14,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 3.08,
+    "fleet": {
+     "bike": 1,
+     "truck": 1,
+     "van": 1
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 82.0,
+    "n": 58,
+    "workers": 1.5,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.03,
+    "fleet": {
+     "bike": 4,
+     "truck": 2,
+     "van": 7
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   84.8,
+   82.3,
+   82.3,
+   82.3
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {
+   "scale": 100
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "volume|100|osrmm|SINGLE_GIESSHUEBEL",
+  "EUP_d": 100.0,
+  "n_cust": 72,
+  "hub_chf_eup": 18.35,
+  "last_mile_chf_eup": 50.62,
+  "chain_chf_eup": 68.97,
+  "road_chf_eup": 106.25,
+  "max_MH_chf_eup": 37.27,
+  "LT_chain_h": 3.23,
+  "LT_chain_max_h": 4.51,
+  "LT_road_h": 3.02,
+  "bike_share_eup": 0.055,
+  "km_day": 264.3,
+  "km_per_eup": 2.64,
+  "co2_lm_kg_eup": 0.575,
+  "co2_road_kg_eup": 14.6,
+  "vehicles": {
+   "bike": 3,
+   "truck": 3,
+   "van": 5
+  },
+  "hub_workers": 2,
+  "drivers_riders": 11,
+  "driver_paid_h": 49.1,
+  "hub_paid_h": 14.3,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 100.0,
+    "n": 72,
+    "workers": 2,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.23,
+    "fleet": {
+     "bike": 3,
+     "truck": 3,
+     "van": 5
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   87.9,
+   68.97,
+   75.93,
+   75.93
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {
+   "scale": 100
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "volume|150|osrmm|P3",
+  "EUP_d": 150.5,
+  "n_cust": 109,
+  "hub_chf_eup": 19.7,
+  "last_mile_chf_eup": 55.99,
+  "chain_chf_eup": 75.69,
+  "road_chf_eup": 105.3,
+  "max_MH_chf_eup": 29.61,
+  "LT_chain_h": 3.09,
+  "LT_chain_max_h": 4.54,
+  "LT_road_h": 3.04,
+  "bike_share_eup": 0.076,
+  "km_day": 379.6,
+  "km_per_eup": 2.52,
+  "co2_lm_kg_eup": 0.445,
+  "co2_road_kg_eup": 14.51,
+  "vehicles": {
+   "bike": 5,
+   "truck": 4,
+   "van": 12
+  },
+  "hub_workers": 3.0,
+  "drivers_riders": 21,
+  "driver_paid_h": 91.2,
+  "hub_paid_h": 22.4,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 29.0,
+    "n": 24,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 3.24,
+    "fleet": {
+     "bike": 1,
+     "truck": 1,
+     "van": 2
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 121.5,
+    "n": 85,
+    "workers": 2,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.05,
+    "fleet": {
+     "bike": 4,
+     "truck": 3,
+     "van": 10
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   78.4,
+   75.69,
+   75.69,
+   75.69
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {
+   "scale": 150
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "volume|150|osrmm|SINGLE_GIESSHUEBEL",
+  "EUP_d": 150.5,
+  "n_cust": 109,
+  "hub_chf_eup": 16.43,
+  "last_mile_chf_eup": 60.86,
+  "chain_chf_eup": 77.29,
+  "road_chf_eup": 105.3,
+  "max_MH_chf_eup": 28.01,
+  "LT_chain_h": 3.05,
+  "LT_chain_max_h": 4.46,
+  "LT_road_h": 3.04,
+  "bike_share_eup": 0.07,
+  "km_day": 469.4,
+  "km_per_eup": 3.12,
+  "co2_lm_kg_eup": 0.614,
+  "co2_road_kg_eup": 14.51,
+  "vehicles": {
+   "bike": 4,
+   "truck": 3,
+   "van": 14
+  },
+  "hub_workers": 2.0,
+  "drivers_riders": 21,
+  "driver_paid_h": 92.5,
+  "hub_paid_h": 15.8,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 150.5,
+    "n": 109,
+    "workers": 2.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.05,
+    "fleet": {
+     "bike": 4,
+     "truck": 3,
+     "van": 14
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   83.09,
+   79.28,
+   77.29,
+   77.84
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {
+   "scale": 150
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "volume|200|osrmm|P3",
+  "EUP_d": 201.0,
+  "n_cust": 150,
+  "hub_chf_eup": 17.48,
+  "last_mile_chf_eup": 56.05,
+  "chain_chf_eup": 73.54,
+  "road_chf_eup": 104.9,
+  "max_MH_chf_eup": 31.37,
+  "LT_chain_h": 2.95,
+  "LT_chain_max_h": 4.54,
+  "LT_road_h": 3.12,
+  "bike_share_eup": 0.104,
+  "km_day": 586.4,
+  "km_per_eup": 2.92,
+  "co2_lm_kg_eup": 0.459,
+  "co2_road_kg_eup": 14.25,
+  "vehicles": {
+   "bike": 7,
+   "truck": 3,
+   "van": 18
+  },
+  "hub_workers": 3.0,
+  "drivers_riders": 28,
+  "driver_paid_h": 126.2,
+  "hub_paid_h": 24.0,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 40.5,
+    "n": 36,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 3.15,
+    "fleet": {
+     "bike": 2,
+     "truck": 1,
+     "van": 2
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 160.5,
+    "n": 114,
+    "workers": 2.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.9,
+    "fleet": {
+     "bike": 5,
+     "truck": 2,
+     "van": 16
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   74.08,
+   74.08,
+   73.54,
+   74.21
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {
+   "scale": 200
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "volume|200|osrmm|SINGLE_GIESSHUEBEL",
+  "EUP_d": 201.0,
+  "n_cust": 150,
+  "hub_chf_eup": 17.16,
+  "last_mile_chf_eup": 62.11,
+  "chain_chf_eup": 79.27,
+  "road_chf_eup": 104.9,
+  "max_MH_chf_eup": 25.63,
+  "LT_chain_h": 2.88,
+  "LT_chain_max_h": 4.52,
+  "LT_road_h": 3.12,
+  "bike_share_eup": 0.112,
+  "km_day": 739.5,
+  "km_per_eup": 3.68,
+  "co2_lm_kg_eup": 0.614,
+  "co2_road_kg_eup": 14.25,
+  "vehicles": {
+   "bike": 5,
+   "truck": 3,
+   "van": 21
+  },
+  "hub_workers": 3,
+  "drivers_riders": 29,
+  "driver_paid_h": 127.6,
+  "hub_paid_h": 25.8,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 201.0,
+    "n": 150,
+    "workers": 3,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.88,
+    "fleet": {
+     "bike": 5,
+     "truck": 3,
+     "van": 21
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   79.27,
+   80.45,
+   79.72,
+   80.45
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {
+   "scale": 200
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "volume|250|osrmm|P3",
+  "EUP_d": 250.0,
+  "n_cust": 192,
+  "hub_chf_eup": 17.66,
+  "last_mile_chf_eup": 55.77,
+  "chain_chf_eup": 73.43,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 31.09,
+  "LT_chain_h": 2.92,
+  "LT_chain_max_h": 4.62,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.116,
+  "km_day": 781.8,
+  "km_per_eup": 3.13,
+  "co2_lm_kg_eup": 0.474,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 9,
+   "truck": 3,
+   "van": 22
+  },
+  "hub_workers": 4.0,
+  "drivers_riders": 34,
+  "driver_paid_h": 157.6,
+  "hub_paid_h": 33.8,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 57.0,
+    "n": 51,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 3.29,
+    "fleet": {
+     "bike": 2,
+     "truck": 2,
+     "van": 2
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 193.0,
+    "n": 141,
+    "workers": 3,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.82,
+    "fleet": {
+     "bike": 7,
+     "truck": 1,
+     "van": 20
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   74.08,
+   73.6,
+   73.65,
+   73.43
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {
+   "scale": 250
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "volume|250|osrmm|SINGLE_GIESSHUEBEL",
+  "EUP_d": 250.0,
+  "n_cust": 192,
+  "hub_chf_eup": 17.65,
+  "last_mile_chf_eup": 63.0,
+  "chain_chf_eup": 80.64,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 23.88,
+  "LT_chain_h": 2.93,
+  "LT_chain_max_h": 4.31,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.088,
+  "km_day": 882.4,
+  "km_per_eup": 3.53,
+  "co2_lm_kg_eup": 0.635,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 5,
+   "truck": 6,
+   "van": 24
+  },
+  "hub_workers": 4,
+  "drivers_riders": 35,
+  "driver_paid_h": 154.3,
+  "hub_paid_h": 35.0,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 250.0,
+    "n": 192,
+    "workers": 4,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.93,
+    "fleet": {
+     "bike": 5,
+     "truck": 6,
+     "van": 24
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   80.65,
+   80.64,
+   80.64,
+   80.64
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {
+   "scale": 250
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "volume|300|osrmm|P3",
+  "EUP_d": 300.0,
+  "n_cust": 226,
+  "hub_chf_eup": 17.41,
+  "last_mile_chf_eup": 55.3,
+  "chain_chf_eup": 72.72,
+  "road_chf_eup": 104.87,
+  "max_MH_chf_eup": 32.16,
+  "LT_chain_h": 2.93,
+  "LT_chain_max_h": 4.43,
+  "LT_road_h": 3.16,
+  "bike_share_eup": 0.127,
+  "km_day": 992.6,
+  "km_per_eup": 3.31,
+  "co2_lm_kg_eup": 0.47,
+  "co2_road_kg_eup": 14.11,
+  "vehicles": {
+   "bike": 12,
+   "truck": 4,
+   "van": 27
+  },
+  "hub_workers": 5.0,
+  "drivers_riders": 43,
+  "driver_paid_h": 189.8,
+  "hub_paid_h": 40.0,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 64.0,
+    "n": 55,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 3.01,
+    "fleet": {
+     "bike": 3,
+     "truck": 1,
+     "van": 5
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 236.0,
+    "n": 171,
+    "workers": 4,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.91,
+    "fleet": {
+     "bike": 9,
+     "truck": 3,
+     "van": 22
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   75.43,
+   75.69,
+   75.69,
+   72.72
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {
+   "scale": 300
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "volume|300|osrmm|SINGLE_GIESSHUEBEL",
+  "EUP_d": 300.0,
+  "n_cust": 226,
+  "hub_chf_eup": 16.28,
+  "last_mile_chf_eup": 59.84,
+  "chain_chf_eup": 76.11,
+  "road_chf_eup": 104.87,
+  "max_MH_chf_eup": 28.76,
+  "LT_chain_h": 2.91,
+  "LT_chain_max_h": 4.3,
+  "LT_road_h": 3.16,
+  "bike_share_eup": 0.105,
+  "km_day": 1044.9,
+  "km_per_eup": 3.48,
+  "co2_lm_kg_eup": 0.599,
+  "co2_road_kg_eup": 14.11,
+  "vehicles": {
+   "bike": 8,
+   "truck": 5,
+   "van": 28
+  },
+  "hub_workers": 4,
+  "drivers_riders": 41,
+  "driver_paid_h": 183.1,
+  "hub_paid_h": 35.0,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 300.0,
+    "n": 226,
+    "workers": 4,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.91,
+    "fleet": {
+     "bike": 8,
+     "truck": 5,
+     "van": 28
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   76.13,
+   76.75,
+   76.13,
+   76.11
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {
+   "scale": 300
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "volume|1000|osrmm|P3",
+  "EUP_d": 1000.0,
+  "n_cust": 768,
+  "hub_chf_eup": 15.95,
+  "last_mile_chf_eup": 56.84,
+  "chain_chf_eup": 72.78,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 31.73,
+  "LT_chain_h": 2.78,
+  "LT_chain_max_h": 4.44,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.177,
+  "km_day": 3297.6,
+  "km_per_eup": 3.3,
+  "co2_lm_kg_eup": 0.426,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 49,
+   "truck": 8,
+   "van": 94
+  },
+  "hub_workers": 14,
+  "drivers_riders": 151,
+  "driver_paid_h": 664.5,
+  "hub_paid_h": 122.0,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 245.0,
+    "n": 214,
+    "workers": 4,
+    "funicular_km": 57.3,
+    "LT_avg_h": 2.87,
+    "fleet": {
+     "bike": 15,
+     "truck": 3,
+     "van": 18
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 755.0,
+    "n": 554,
+    "workers": 10,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.76,
+    "fleet": {
+     "bike": 34,
+     "truck": 5,
+     "van": 76
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   74.46,
+   73.49,
+   73.29,
+   72.78
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {
+   "scale": 1000
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "volume|1000|osrmm|SINGLE_GIESSHUEBEL",
+  "EUP_d": 1000.0,
+  "n_cust": 768,
+  "hub_chf_eup": 16.06,
+  "last_mile_chf_eup": 59.22,
+  "chain_chf_eup": 75.28,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 29.24,
+  "LT_chain_h": 2.93,
+  "LT_chain_max_h": 4.53,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.121,
+  "km_day": 3410.2,
+  "km_per_eup": 3.41,
+  "co2_lm_kg_eup": 0.567,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 35,
+   "truck": 19,
+   "van": 86
+  },
+  "hub_workers": 14,
+  "drivers_riders": 140,
+  "driver_paid_h": 619.5,
+  "hub_paid_h": 122.5,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 1000.0,
+    "n": 768,
+    "workers": 14,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.93,
+    "fleet": {
+     "bike": 35,
+     "truck": 19,
+     "van": 86
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   78.81,
+   77.78,
+   76.94,
+   75.28
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {
+   "scale": 1000
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "volume|62.5|osrmm|SINGLE_ALTSTETTEN",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 18.39,
+  "last_mile_chf_eup": 61.82,
+  "chain_chf_eup": 80.21,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 24.31,
+  "LT_chain_h": 3.28,
+  "LT_chain_max_h": 4.27,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.016,
+  "km_day": 201.1,
+  "km_per_eup": 3.22,
+  "co2_lm_kg_eup": 0.92,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 1,
+   "truck": 4,
+   "van": 2
+  },
+  "hub_workers": 1.0,
+  "drivers_riders": 7,
+  "driver_paid_h": 31.4,
+  "hub_paid_h": 6.8,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 62.5,
+    "n": 48,
+    "workers": 1.0,
+    "funicular_km": 50.0,
+    "LT_avg_h": 3.28,
+    "fleet": {
+     "bike": 1,
+     "truck": 4,
+     "van": 2
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   80.21,
+   80.21,
+   80.21,
+   84.36
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_ALTSTETTEN",
+  "cspec": {},
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "volume|300|osrmm|SINGLE_ALTSTETTEN",
+  "EUP_d": 300.0,
+  "n_cust": 226,
+  "hub_chf_eup": 15.69,
+  "last_mile_chf_eup": 63.35,
+  "chain_chf_eup": 79.03,
+  "road_chf_eup": 104.87,
+  "max_MH_chf_eup": 25.84,
+  "LT_chain_h": 2.96,
+  "LT_chain_max_h": 4.27,
+  "LT_road_h": 3.16,
+  "bike_share_eup": 0.052,
+  "km_day": 1314.3,
+  "km_per_eup": 4.38,
+  "co2_lm_kg_eup": 0.892,
+  "co2_road_kg_eup": 14.11,
+  "vehicles": {
+   "bike": 5,
+   "truck": 8,
+   "van": 25
+  },
+  "hub_workers": 4.0,
+  "drivers_riders": 38,
+  "driver_paid_h": 169.6,
+  "hub_paid_h": 32.1,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 300.0,
+    "n": 226,
+    "workers": 4.0,
+    "funicular_km": 50.0,
+    "LT_avg_h": 2.96,
+    "fleet": {
+     "bike": 5,
+     "truck": 8,
+     "van": 25
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   79.03,
+   79.05,
+   79.12,
+   79.15
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_ALTSTETTEN",
+  "cspec": {
+   "scale": 300
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "volume|1000|osrmm|SINGLE_ALTSTETTEN",
+  "EUP_d": 1000.0,
+  "n_cust": 768,
+  "hub_chf_eup": 15.99,
+  "last_mile_chf_eup": 65.09,
+  "chain_chf_eup": 81.07,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 23.45,
+  "LT_chain_h": 2.98,
+  "LT_chain_max_h": 4.33,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.061,
+  "km_day": 4316.5,
+  "km_per_eup": 4.32,
+  "co2_lm_kg_eup": 0.856,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 16,
+   "truck": 31,
+   "van": 84
+  },
+  "hub_workers": 14,
+  "drivers_riders": 131,
+  "driver_paid_h": 598.0,
+  "hub_paid_h": 120.9,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 1000.0,
+    "n": 768,
+    "workers": 14,
+    "funicular_km": 50.0,
+    "LT_avg_h": 2.98,
+    "fleet": {
+     "bike": 16,
+     "truck": 31,
+     "van": 84
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   82.2,
+   81.63,
+   81.14,
+   81.07
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_ALTSTETTEN",
+  "cspec": {
+   "scale": 1000
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "sens|62.5|rent low|P3",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 27.37,
+  "last_mile_chf_eup": 60.89,
+  "chain_chf_eup": 88.25,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 16.27,
+  "LT_chain_h": 3.07,
+  "LT_chain_max_h": 4.53,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.064,
+  "km_day": 202.5,
+  "km_per_eup": 3.24,
+  "co2_lm_kg_eup": 0.561,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 2,
+   "van": 6,
+   "truck": 1
+  },
+  "hub_workers": 2.0,
+  "drivers_riders": 9,
+  "driver_paid_h": 41.1,
+  "hub_paid_h": 14.5,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 13.5,
+    "n": 12,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 2.81,
+    "fleet": {
+     "bike": 1,
+     "van": 2
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 49.0,
+    "n": 36,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.15,
+    "fleet": {
+     "bike": 1,
+     "truck": 1,
+     "van": 4
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   88.33,
+   88.25,
+   95.81,
+   95.81
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {},
+  "overrides": {},
+  "extra": {
+   "rent": {
+    "L": 110,
+    "G": 140
+   }
+  }
+ },
+ {
+  "case": "sens|62.5|rent high|P3",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 28.78,
+  "last_mile_chf_eup": 60.96,
+  "chain_chf_eup": 89.73,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 14.78,
+  "LT_chain_h": 3.07,
+  "LT_chain_max_h": 4.48,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.04,
+  "km_day": 197.8,
+  "km_per_eup": 3.16,
+  "co2_lm_kg_eup": 0.571,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 2,
+   "van": 6,
+   "truck": 1
+  },
+  "hub_workers": 2.0,
+  "drivers_riders": 9,
+  "driver_paid_h": 41.1,
+  "hub_paid_h": 14.5,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 13.5,
+    "n": 12,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 2.81,
+    "fleet": {
+     "bike": 1,
+     "van": 2
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 49.0,
+    "n": 36,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.14,
+    "fleet": {
+     "bike": 1,
+     "truck": 1,
+     "van": 4
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   89.73,
+   95.22,
+   97.27,
+   97.27
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {},
+  "overrides": {},
+  "extra": {
+   "rent": {
+    "L": 150,
+    "G": 190
+   }
+  }
+ },
+ {
+  "case": "sens|62.5|stop +5 min|P3",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 28.42,
+  "last_mile_chf_eup": 68.67,
+  "chain_chf_eup": 97.09,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 7.43,
+  "LT_chain_h": 3.08,
+  "LT_chain_max_h": 4.61,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.168,
+  "km_day": 238.2,
+  "km_per_eup": 3.81,
+  "co2_lm_kg_eup": 0.511,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 5,
+   "van": 5,
+   "truck": 1
+  },
+  "hub_workers": 2.0,
+  "drivers_riders": 11,
+  "driver_paid_h": 51.4,
+  "hub_paid_h": 15.3,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 13.5,
+    "n": 12,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 2.91,
+    "fleet": {
+     "bike": 2,
+     "van": 2
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 49.0,
+    "n": 36,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.13,
+    "fleet": {
+     "bike": 3,
+     "truck": 1,
+     "van": 3
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   98.12,
+   98.12,
+   97.09,
+   97.09
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {},
+  "overrides": {
+   "stop_fixed_min": {
+    "bike": 10.0,
+    "van": 13.0,
+    "truck": 15.0
+   }
+  },
+  "extra": {}
+ },
+ {
+  "case": "sens|62.5|min staff 2/hub|P3",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 37.89,
+  "last_mile_chf_eup": 60.96,
+  "chain_chf_eup": 98.85,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 5.67,
+  "LT_chain_h": 3.07,
+  "LT_chain_max_h": 4.48,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.04,
+  "km_day": 197.8,
+  "km_per_eup": 3.16,
+  "co2_lm_kg_eup": 0.571,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 2,
+   "van": 6,
+   "truck": 1
+  },
+  "hub_workers": 4.0,
+  "drivers_riders": 9,
+  "driver_paid_h": 41.1,
+  "hub_paid_h": 29.0,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 13.5,
+    "n": 12,
+    "workers": 2.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 2.81,
+    "fleet": {
+     "bike": 1,
+     "van": 2
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 49.0,
+    "n": 36,
+    "workers": 2.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.14,
+    "fleet": {
+     "bike": 1,
+     "truck": 1,
+     "van": 4
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   98.85,
+   106.12,
+   106.37,
+   106.37
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {},
+  "overrides": {
+   "min_staff_per_hub": 2.0
+  },
+  "extra": {}
+ },
+ {
+  "case": "sens|62.5|noise: no departure <06:00 at Giesshuebel|P3",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 28.02,
+  "last_mile_chf_eup": 67.12,
+  "chain_chf_eup": 95.14,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 9.38,
+  "LT_chain_h": 3.09,
+  "LT_chain_max_h": 4.4,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.056,
+  "km_day": 186.4,
+  "km_per_eup": 2.98,
+  "co2_lm_kg_eup": 0.592,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 2,
+   "truck": 3,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "drivers_riders": 10,
+  "driver_paid_h": 44.0,
+  "hub_paid_h": 13.7,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 13.5,
+    "n": 12,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 3.19,
+    "fleet": {
+     "bike": 1,
+     "truck": 1,
+     "van": 1
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 49.0,
+    "n": 36,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.06,
+    "fleet": {
+     "bike": 1,
+     "truck": 2,
+     "van": 4
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   106.77,
+   95.14,
+   113.11,
+   118.58
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {},
+  "overrides": {},
+  "extra": {
+   "noise_hubs": [
+    "GIES"
+   ]
+  }
+ },
+ {
+  "case": "sens|62.5|noise: no departure <06:00 at both|P3",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 26.76,
+  "last_mile_chf_eup": 68.02,
+  "chain_chf_eup": 94.78,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 9.74,
+  "LT_chain_h": 3.0,
+  "LT_chain_max_h": 4.39,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.056,
+  "km_day": 203.4,
+  "km_per_eup": 3.25,
+  "co2_lm_kg_eup": 0.585,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 2,
+   "van": 7,
+   "truck": 2
+  },
+  "hub_workers": 2.0,
+  "drivers_riders": 11,
+  "driver_paid_h": 46.5,
+  "hub_paid_h": 11.9,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 13.5,
+    "n": 12,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 2.81,
+    "fleet": {
+     "bike": 1,
+     "van": 3
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 49.0,
+    "n": 36,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.06,
+    "fleet": {
+     "bike": 1,
+     "truck": 2,
+     "van": 4
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   108.2,
+   94.78,
+   112.75,
+   118.22
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {},
+  "overrides": {},
+  "extra": {
+   "noise_hubs": [
+    "ALL"
+   ]
+  }
+ },
+ {
+  "case": "sens|62.5|rent low|SINGLE_GIESSHUEBEL",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 18.03,
+  "last_mile_chf_eup": 53.81,
+  "chain_chf_eup": 71.84,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 32.67,
+  "LT_chain_h": 3.28,
+  "LT_chain_max_h": 4.43,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.056,
+  "km_day": 180.8,
+  "km_per_eup": 2.89,
+  "co2_lm_kg_eup": 0.733,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 2
+  },
+  "hub_workers": 1.0,
+  "drivers_riders": 6,
+  "driver_paid_h": 28.6,
+  "hub_paid_h": 6.9,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 62.5,
+    "n": 48,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.28,
+    "fleet": {
+     "bike": 1,
+     "truck": 3,
+     "van": 2
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   77.21,
+   77.17,
+   80.2,
+   71.84
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {},
+  "overrides": {},
+  "extra": {
+   "rent": {
+    "L": 110,
+    "G": 140
+   }
+  }
+ },
+ {
+  "case": "sens|62.5|rent high|SINGLE_GIESSHUEBEL",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 19.19,
+  "last_mile_chf_eup": 53.81,
+  "chain_chf_eup": 73.0,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 31.52,
+  "LT_chain_h": 3.28,
+  "LT_chain_max_h": 4.43,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.056,
+  "km_day": 180.8,
+  "km_per_eup": 2.89,
+  "co2_lm_kg_eup": 0.733,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 2
+  },
+  "hub_workers": 1.0,
+  "drivers_riders": 6,
+  "driver_paid_h": 28.6,
+  "hub_paid_h": 6.9,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 62.5,
+    "n": 48,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.28,
+    "fleet": {
+     "bike": 1,
+     "truck": 3,
+     "van": 2
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   78.42,
+   78.37,
+   73.0,
+   73.0
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {},
+  "overrides": {},
+  "extra": {
+   "rent": {
+    "L": 150,
+    "G": 190
+   }
+  }
+ },
+ {
+  "case": "sens|62.5|stop +5 min|SINGLE_GIESSHUEBEL",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 19.41,
+  "last_mile_chf_eup": 67.19,
+  "chain_chf_eup": 86.6,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 17.91,
+  "LT_chain_h": 3.27,
+  "LT_chain_max_h": 4.58,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.136,
+  "km_day": 237.7,
+  "km_per_eup": 3.8,
+  "co2_lm_kg_eup": 0.8,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 3,
+   "truck": 3,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "drivers_riders": 9,
+  "driver_paid_h": 42.0,
+  "hub_paid_h": 7.9,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 62.5,
+    "n": 48,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.27,
+    "fleet": {
+     "bike": 3,
+     "truck": 3,
+     "van": 3
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   86.61,
+   86.6,
+   86.73,
+   87.14
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {},
+  "overrides": {
+   "stop_fixed_min": {
+    "bike": 10.0,
+    "van": 13.0,
+    "truck": 15.0
+   }
+  },
+  "extra": {}
+ },
+ {
+  "case": "sens|62.5|min staff 2/hub|SINGLE_GIESSHUEBEL",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 23.2,
+  "last_mile_chf_eup": 53.81,
+  "chain_chf_eup": 77.02,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 27.49,
+  "LT_chain_h": 3.28,
+  "LT_chain_max_h": 4.43,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.056,
+  "km_day": 180.8,
+  "km_per_eup": 2.89,
+  "co2_lm_kg_eup": 0.733,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 2
+  },
+  "hub_workers": 2.0,
+  "drivers_riders": 6,
+  "driver_paid_h": 28.6,
+  "hub_paid_h": 13.8,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 62.5,
+    "n": 48,
+    "workers": 2.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.28,
+    "fleet": {
+     "bike": 1,
+     "truck": 3,
+     "van": 2
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   82.41,
+   82.37,
+   77.02,
+   77.02
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {},
+  "overrides": {
+   "min_staff_per_hub": 2.0
+  },
+  "extra": {}
+ },
+ {
+  "case": "sens|62.5|noise: no departure <06:00 at Giesshuebel|SINGLE_GIESSHUEBEL",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 19.01,
+  "last_mile_chf_eup": 66.19,
+  "chain_chf_eup": 85.2,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 19.32,
+  "LT_chain_h": 3.16,
+  "LT_chain_max_h": 4.42,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.056,
+  "km_day": 191.2,
+  "km_per_eup": 3.06,
+  "co2_lm_kg_eup": 0.751,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 1,
+   "truck": 4,
+   "van": 4
+  },
+  "hub_workers": 1.0,
+  "drivers_riders": 9,
+  "driver_paid_h": 37.5,
+  "hub_paid_h": 6.2,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 62.5,
+    "n": 48,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.16,
+    "fleet": {
+     "bike": 1,
+     "truck": 4,
+     "van": 4
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   85.2,
+   85.64,
+   85.64,
+   85.64
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {},
+  "overrides": {},
+  "extra": {
+   "noise_hubs": [
+    "GIES"
+   ]
+  }
+ },
+ {
+  "case": "sens|62.5|noise: no departure <06:00 at both|SINGLE_GIESSHUEBEL",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 19.01,
+  "last_mile_chf_eup": 66.19,
+  "chain_chf_eup": 85.2,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 19.32,
+  "LT_chain_h": 3.16,
+  "LT_chain_max_h": 4.42,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.056,
+  "km_day": 191.2,
+  "km_per_eup": 3.06,
+  "co2_lm_kg_eup": 0.751,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 1,
+   "truck": 4,
+   "van": 4
+  },
+  "hub_workers": 1.0,
+  "drivers_riders": 9,
+  "driver_paid_h": 37.5,
+  "hub_paid_h": 6.2,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 62.5,
+    "n": 48,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.16,
+    "fleet": {
+     "bike": 1,
+     "truck": 4,
+     "van": 4
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   85.2,
+   85.64,
+   85.64,
+   85.64
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {},
+  "overrides": {},
+  "extra": {
+   "noise_hubs": [
+    "ALL"
+   ]
+  }
+ },
+ {
+  "case": "sens|62.5|north spur +5 km funicular|P3",
+  "EUP_d": 62.5,
+  "n_cust": 48,
+  "hub_chf_eup": 27.98,
+  "last_mile_chf_eup": 60.96,
+  "chain_chf_eup": 88.94,
+  "road_chf_eup": 104.52,
+  "max_MH_chf_eup": 15.58,
+  "LT_chain_h": 3.1,
+  "LT_chain_max_h": 4.48,
+  "LT_road_h": 3.19,
+  "bike_share_eup": 0.04,
+  "km_day": 197.8,
+  "km_per_eup": 3.16,
+  "co2_lm_kg_eup": 0.571,
+  "co2_road_kg_eup": 14.02,
+  "vehicles": {
+   "bike": 2,
+   "van": 6,
+   "truck": 1
+  },
+  "hub_workers": 2.0,
+  "drivers_riders": 9,
+  "driver_paid_h": 41.1,
+  "hub_paid_h": 14.5,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 13.5,
+    "n": 12,
+    "workers": 1.0,
+    "funicular_km": 62.3,
+    "LT_avg_h": 2.95,
+    "fleet": {
+     "bike": 1,
+     "van": 2
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 49.0,
+    "n": 36,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.14,
+    "fleet": {
+     "bike": 1,
+     "truck": 1,
+     "van": 4
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   88.94,
+   96.18,
+   96.44,
+   96.44
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {},
+  "overrides": {},
+  "extra": {
+   "north_extra_km": 5
+  }
+ },
+ {
+  "case": "sens|300|rent low|P3",
+  "EUP_d": 300.0,
+  "n_cust": 226,
+  "hub_chf_eup": 17.26,
+  "last_mile_chf_eup": 55.72,
+  "chain_chf_eup": 72.98,
+  "road_chf_eup": 104.87,
+  "max_MH_chf_eup": 31.89,
+  "LT_chain_h": 2.96,
+  "LT_chain_max_h": 4.48,
+  "LT_road_h": 3.16,
+  "bike_share_eup": 0.117,
+  "km_day": 892.5,
+  "km_per_eup": 2.98,
+  "co2_lm_kg_eup": 0.446,
+  "co2_road_kg_eup": 14.11,
+  "vehicles": {
+   "bike": 11,
+   "truck": 6,
+   "van": 26
+  },
+  "hub_workers": 5.0,
+  "drivers_riders": 43,
+  "driver_paid_h": 187.2,
+  "hub_paid_h": 40.0,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 64.0,
+    "n": 55,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 3.13,
+    "fleet": {
+     "bike": 2,
+     "truck": 3,
+     "van": 4
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 236.0,
+    "n": 171,
+    "workers": 4,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.91,
+    "fleet": {
+     "bike": 9,
+     "truck": 3,
+     "van": 22
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   75.4,
+   75.4,
+   75.97,
+   72.98
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {
+   "scale": 300
+  },
+  "overrides": {},
+  "extra": {
+   "rent": {
+    "L": 110,
+    "G": 140
+   }
+  }
+ },
+ {
+  "case": "sens|300|rent high|P3",
+  "EUP_d": 300.0,
+  "n_cust": 226,
+  "hub_chf_eup": 17.98,
+  "last_mile_chf_eup": 55.72,
+  "chain_chf_eup": 73.7,
+  "road_chf_eup": 104.87,
+  "max_MH_chf_eup": 31.17,
+  "LT_chain_h": 2.96,
+  "LT_chain_max_h": 4.48,
+  "LT_road_h": 3.16,
+  "bike_share_eup": 0.117,
+  "km_day": 892.5,
+  "km_per_eup": 2.98,
+  "co2_lm_kg_eup": 0.446,
+  "co2_road_kg_eup": 14.11,
+  "vehicles": {
+   "bike": 11,
+   "truck": 6,
+   "van": 26
+  },
+  "hub_workers": 5.0,
+  "drivers_riders": 43,
+  "driver_paid_h": 187.2,
+  "hub_paid_h": 40.0,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 64.0,
+    "n": 55,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 3.13,
+    "fleet": {
+     "bike": 2,
+     "truck": 3,
+     "van": 4
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 236.0,
+    "n": 171,
+    "workers": 4,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.91,
+    "fleet": {
+     "bike": 9,
+     "truck": 3,
+     "van": 22
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   76.1,
+   76.1,
+   76.72,
+   73.7
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {
+   "scale": 300
+  },
+  "overrides": {},
+  "extra": {
+   "rent": {
+    "L": 150,
+    "G": 190
+   }
+  }
+ },
+ {
+  "case": "sens|300|stop +5 min|P3",
+  "EUP_d": 300.0,
+  "n_cust": 226,
+  "hub_chf_eup": 18.0,
+  "last_mile_chf_eup": 64.41,
+  "chain_chf_eup": 82.41,
+  "road_chf_eup": 104.87,
+  "max_MH_chf_eup": 22.46,
+  "LT_chain_h": 2.92,
+  "LT_chain_max_h": 4.65,
+  "LT_road_h": 3.16,
+  "bike_share_eup": 0.193,
+  "km_day": 1091.9,
+  "km_per_eup": 3.64,
+  "co2_lm_kg_eup": 0.484,
+  "co2_road_kg_eup": 14.11,
+  "vehicles": {
+   "bike": 17,
+   "truck": 4,
+   "van": 29
+  },
+  "hub_workers": 5.0,
+  "drivers_riders": 50,
+  "driver_paid_h": 224.0,
+  "hub_paid_h": 43.1,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 64.0,
+    "n": 55,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 3.19,
+    "fleet": {
+     "bike": 4,
+     "truck": 2,
+     "van": 4
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 236.0,
+    "n": 171,
+    "workers": 4,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.84,
+    "fleet": {
+     "bike": 13,
+     "truck": 2,
+     "van": 25
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   83.16,
+   82.41,
+   82.5,
+   82.91
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {
+   "scale": 300
+  },
+  "overrides": {
+   "stop_fixed_min": {
+    "bike": 10.0,
+    "van": 13.0,
+    "truck": 15.0
+   }
+  },
+  "extra": {}
+ },
+ {
+  "case": "sens|300|min staff 2/hub|P3",
+  "EUP_d": 300.0,
+  "n_cust": 226,
+  "hub_chf_eup": 18.66,
+  "last_mile_chf_eup": 55.72,
+  "chain_chf_eup": 74.37,
+  "road_chf_eup": 104.87,
+  "max_MH_chf_eup": 30.5,
+  "LT_chain_h": 2.96,
+  "LT_chain_max_h": 4.48,
+  "LT_road_h": 3.16,
+  "bike_share_eup": 0.117,
+  "km_day": 892.5,
+  "km_per_eup": 2.98,
+  "co2_lm_kg_eup": 0.446,
+  "co2_road_kg_eup": 14.11,
+  "vehicles": {
+   "bike": 11,
+   "truck": 6,
+   "van": 26
+  },
+  "hub_workers": 6.0,
+  "drivers_riders": 43,
+  "driver_paid_h": 187.2,
+  "hub_paid_h": 47.7,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 64.0,
+    "n": 55,
+    "workers": 2.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 3.13,
+    "fleet": {
+     "bike": 2,
+     "truck": 3,
+     "van": 4
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 236.0,
+    "n": 171,
+    "workers": 4,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.91,
+    "fleet": {
+     "bike": 9,
+     "truck": 3,
+     "van": 22
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   76.78,
+   76.78,
+   76.94,
+   74.37
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {
+   "scale": 300
+  },
+  "overrides": {
+   "min_staff_per_hub": 2.0
+  },
+  "extra": {}
+ },
+ {
+  "case": "sens|300|noise: no departure <06:00 at Giesshuebel|P3",
+  "EUP_d": 300.0,
+  "n_cust": 226,
+  "hub_chf_eup": 17.93,
+  "last_mile_chf_eup": 72.21,
+  "chain_chf_eup": 90.14,
+  "road_chf_eup": 104.87,
+  "max_MH_chf_eup": 14.73,
+  "LT_chain_h": 2.87,
+  "LT_chain_max_h": 4.42,
+  "LT_road_h": 3.16,
+  "bike_share_eup": 0.112,
+  "km_day": 944.3,
+  "km_per_eup": 3.15,
+  "co2_lm_kg_eup": 0.473,
+  "co2_road_kg_eup": 14.11,
+  "vehicles": {
+   "bike": 10,
+   "truck": 6,
+   "van": 43
+  },
+  "hub_workers": 5.0,
+  "drivers_riders": 59,
+  "driver_paid_h": 250.5,
+  "hub_paid_h": 36.1,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 64.0,
+    "n": 55,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 3.09,
+    "fleet": {
+     "bike": 3,
+     "truck": 2,
+     "van": 4
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 236.0,
+    "n": 171,
+    "workers": 4,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.81,
+    "fleet": {
+     "bike": 7,
+     "truck": 4,
+     "van": 39
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   90.24,
+   90.24,
+   90.14,
+   90.79
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {
+   "scale": 300
+  },
+  "overrides": {},
+  "extra": {
+   "noise_hubs": [
+    "GIES"
+   ]
+  }
+ },
+ {
+  "case": "sens|300|noise: no departure <06:00 at both|P3",
+  "EUP_d": 300.0,
+  "n_cust": 226,
+  "hub_chf_eup": 17.97,
+  "last_mile_chf_eup": 73.47,
+  "chain_chf_eup": 91.43,
+  "road_chf_eup": 104.87,
+  "max_MH_chf_eup": 13.44,
+  "LT_chain_h": 2.88,
+  "LT_chain_max_h": 4.58,
+  "LT_road_h": 3.16,
+  "bike_share_eup": 0.108,
+  "km_day": 913.2,
+  "km_per_eup": 3.04,
+  "co2_lm_kg_eup": 0.475,
+  "co2_road_kg_eup": 14.11,
+  "vehicles": {
+   "bike": 9,
+   "truck": 7,
+   "van": 44
+  },
+  "hub_workers": 5.0,
+  "drivers_riders": 60,
+  "driver_paid_h": 251.9,
+  "hub_paid_h": 35.4,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 64.0,
+    "n": 55,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 3.13,
+    "fleet": {
+     "bike": 2,
+     "truck": 3,
+     "van": 5
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 236.0,
+    "n": 171,
+    "workers": 4,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.81,
+    "fleet": {
+     "bike": 7,
+     "truck": 4,
+     "van": 39
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   94.97,
+   94.99,
+   93.48,
+   91.43
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {
+   "scale": 300
+  },
+  "overrides": {},
+  "extra": {
+   "noise_hubs": [
+    "ALL"
+   ]
+  }
+ },
+ {
+  "case": "sens|300|rent low|SINGLE_GIESSHUEBEL",
+  "EUP_d": 300.0,
+  "n_cust": 226,
+  "hub_chf_eup": 15.96,
+  "last_mile_chf_eup": 59.83,
+  "chain_chf_eup": 75.79,
+  "road_chf_eup": 104.87,
+  "max_MH_chf_eup": 29.08,
+  "LT_chain_h": 2.9,
+  "LT_chain_max_h": 4.28,
+  "LT_road_h": 3.16,
+  "bike_share_eup": 0.102,
+  "km_day": 1038.7,
+  "km_per_eup": 3.46,
+  "co2_lm_kg_eup": 0.599,
+  "co2_road_kg_eup": 14.11,
+  "vehicles": {
+   "bike": 8,
+   "truck": 5,
+   "van": 28
+  },
+  "hub_workers": 4,
+  "drivers_riders": 41,
+  "driver_paid_h": 183.2,
+  "hub_paid_h": 35.0,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 300.0,
+    "n": 226,
+    "workers": 4,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.9,
+    "fleet": {
+     "bike": 8,
+     "truck": 5,
+     "van": 28
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   76.43,
+   75.79,
+   75.79,
+   75.79
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {
+   "scale": 300
+  },
+  "overrides": {},
+  "extra": {
+   "rent": {
+    "L": 110,
+    "G": 140
+   }
+  }
+ },
+ {
+  "case": "sens|300|rent high|SINGLE_GIESSHUEBEL",
+  "EUP_d": 300.0,
+  "n_cust": 226,
+  "hub_chf_eup": 16.74,
+  "last_mile_chf_eup": 59.81,
+  "chain_chf_eup": 76.56,
+  "road_chf_eup": 104.87,
+  "max_MH_chf_eup": 28.31,
+  "LT_chain_h": 2.9,
+  "LT_chain_max_h": 4.31,
+  "LT_road_h": 3.16,
+  "bike_share_eup": 0.102,
+  "km_day": 1036.9,
+  "km_per_eup": 3.46,
+  "co2_lm_kg_eup": 0.598,
+  "co2_road_kg_eup": 14.11,
+  "vehicles": {
+   "bike": 8,
+   "truck": 5,
+   "van": 28
+  },
+  "hub_workers": 4,
+  "drivers_riders": 41,
+  "driver_paid_h": 183.1,
+  "hub_paid_h": 35.0,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 300.0,
+    "n": 226,
+    "workers": 4,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.9,
+    "fleet": {
+     "bike": 8,
+     "truck": 5,
+     "van": 28
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   77.23,
+   76.56,
+   76.57,
+   76.57
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {
+   "scale": 300
+  },
+  "overrides": {},
+  "extra": {
+   "rent": {
+    "L": 150,
+    "G": 190
+   }
+  }
+ },
+ {
+  "case": "sens|300|stop +5 min|SINGLE_GIESSHUEBEL",
+  "EUP_d": 300.0,
+  "n_cust": 226,
+  "hub_chf_eup": 16.58,
+  "last_mile_chf_eup": 71.06,
+  "chain_chf_eup": 87.64,
+  "road_chf_eup": 104.87,
+  "max_MH_chf_eup": 17.23,
+  "LT_chain_h": 2.99,
+  "LT_chain_max_h": 4.43,
+  "LT_road_h": 3.16,
+  "bike_share_eup": 0.147,
+  "km_day": 1139.8,
+  "km_per_eup": 3.8,
+  "co2_lm_kg_eup": 0.659,
+  "co2_road_kg_eup": 14.11,
+  "vehicles": {
+   "bike": 13,
+   "truck": 8,
+   "van": 29
+  },
+  "hub_workers": 4,
+  "drivers_riders": 50,
+  "driver_paid_h": 220.7,
+  "hub_paid_h": 34.2,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 300.0,
+    "n": 226,
+    "workers": 4,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.99,
+    "fleet": {
+     "bike": 13,
+     "truck": 8,
+     "van": 29
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   87.65,
+   87.64,
+   87.64,
+   87.64
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {
+   "scale": 300
+  },
+  "overrides": {
+   "stop_fixed_min": {
+    "bike": 10.0,
+    "van": 13.0,
+    "truck": 15.0
+   }
+  },
+  "extra": {}
+ },
+ {
+  "case": "sens|300|min staff 2/hub|SINGLE_GIESSHUEBEL",
+  "EUP_d": 300.0,
+  "n_cust": 226,
+  "hub_chf_eup": 16.28,
+  "last_mile_chf_eup": 59.83,
+  "chain_chf_eup": 76.11,
+  "road_chf_eup": 104.87,
+  "max_MH_chf_eup": 28.76,
+  "LT_chain_h": 2.92,
+  "LT_chain_max_h": 4.3,
+  "LT_road_h": 3.16,
+  "bike_share_eup": 0.098,
+  "km_day": 1032.0,
+  "km_per_eup": 3.44,
+  "co2_lm_kg_eup": 0.6,
+  "co2_road_kg_eup": 14.11,
+  "vehicles": {
+   "bike": 8,
+   "truck": 5,
+   "van": 28
+  },
+  "hub_workers": 4,
+  "drivers_riders": 41,
+  "driver_paid_h": 183.1,
+  "hub_paid_h": 35.0,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 300.0,
+    "n": 226,
+    "workers": 4,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.92,
+    "fleet": {
+     "bike": 8,
+     "truck": 5,
+     "van": 28
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   76.8,
+   76.14,
+   76.11,
+   76.11
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {
+   "scale": 300
+  },
+  "overrides": {
+   "min_staff_per_hub": 2.0
+  },
+  "extra": {}
+ },
+ {
+  "case": "sens|300|noise: no departure <06:00 at Giesshuebel|SINGLE_GIESSHUEBEL",
+  "EUP_d": 300.0,
+  "n_cust": 226,
+  "hub_chf_eup": 16.45,
+  "last_mile_chf_eup": 73.36,
+  "chain_chf_eup": 89.81,
+  "road_chf_eup": 104.87,
+  "max_MH_chf_eup": 15.06,
+  "LT_chain_h": 2.96,
+  "LT_chain_max_h": 4.43,
+  "LT_road_h": 3.16,
+  "bike_share_eup": 0.092,
+  "km_day": 938.2,
+  "km_per_eup": 3.13,
+  "co2_lm_kg_eup": 0.581,
+  "co2_road_kg_eup": 14.11,
+  "vehicles": {
+   "bike": 7,
+   "truck": 9,
+   "van": 40
+  },
+  "hub_workers": 4.0,
+  "drivers_riders": 56,
+  "driver_paid_h": 237.4,
+  "hub_paid_h": 28.7,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 300.0,
+    "n": 226,
+    "workers": 4.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.96,
+    "fleet": {
+     "bike": 7,
+     "truck": 9,
+     "van": 40
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   95.76,
+   95.64,
+   89.81,
+   89.81
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {
+   "scale": 300
+  },
+  "overrides": {},
+  "extra": {
+   "noise_hubs": [
+    "GIES"
+   ]
+  }
+ },
+ {
+  "case": "sens|300|noise: no departure <06:00 at both|SINGLE_GIESSHUEBEL",
+  "EUP_d": 300.0,
+  "n_cust": 226,
+  "hub_chf_eup": 16.45,
+  "last_mile_chf_eup": 73.36,
+  "chain_chf_eup": 89.81,
+  "road_chf_eup": 104.87,
+  "max_MH_chf_eup": 15.06,
+  "LT_chain_h": 2.96,
+  "LT_chain_max_h": 4.43,
+  "LT_road_h": 3.16,
+  "bike_share_eup": 0.092,
+  "km_day": 938.2,
+  "km_per_eup": 3.13,
+  "co2_lm_kg_eup": 0.581,
+  "co2_road_kg_eup": 14.11,
+  "vehicles": {
+   "bike": 7,
+   "truck": 9,
+   "van": 40
+  },
+  "hub_workers": 4.0,
+  "drivers_riders": 56,
+  "driver_paid_h": 237.4,
+  "hub_paid_h": 28.7,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 300.0,
+    "n": 226,
+    "workers": 4.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.96,
+    "fleet": {
+     "bike": 7,
+     "truck": 9,
+     "van": 40
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   95.76,
+   95.64,
+   89.81,
+   89.81
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {
+   "scale": 300
+  },
+  "overrides": {},
+  "extra": {
+   "noise_hubs": [
+    "ALL"
+   ]
+  }
+ },
+ {
+  "case": "sens|300|north spur +5 km funicular|P3",
+  "EUP_d": 300.0,
+  "n_cust": 226,
+  "hub_chf_eup": 17.57,
+  "last_mile_chf_eup": 55.75,
+  "chain_chf_eup": 73.32,
+  "road_chf_eup": 104.87,
+  "max_MH_chf_eup": 31.56,
+  "LT_chain_h": 2.99,
+  "LT_chain_max_h": 4.53,
+  "LT_road_h": 3.16,
+  "bike_share_eup": 0.117,
+  "km_day": 895.9,
+  "km_per_eup": 2.99,
+  "co2_lm_kg_eup": 0.448,
+  "co2_road_kg_eup": 14.11,
+  "vehicles": {
+   "bike": 11,
+   "truck": 6,
+   "van": 26
+  },
+  "hub_workers": 5.0,
+  "drivers_riders": 43,
+  "driver_paid_h": 187.2,
+  "hub_paid_h": 40.0,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 64.0,
+    "n": 55,
+    "workers": 1.0,
+    "funicular_km": 62.3,
+    "LT_avg_h": 3.27,
+    "fleet": {
+     "bike": 2,
+     "truck": 3,
+     "van": 4
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 236.0,
+    "n": 171,
+    "workers": 4,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.91,
+    "fleet": {
+     "bike": 9,
+     "truck": 3,
+     "van": 22
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   75.69,
+   75.69,
+   75.6,
+   73.32
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {
+   "scale": 300
+  },
+  "overrides": {},
+  "extra": {
+   "north_extra_km": 5
+  }
+ },
+ {
+  "case": "skew|100|north 35%|P3",
+  "EUP_d": 102.0,
+  "n_cust": 74,
+  "hub_chf_eup": 20.52,
+  "last_mile_chf_eup": 56.65,
+  "chain_chf_eup": 77.16,
+  "road_chf_eup": 105.89,
+  "max_MH_chf_eup": 28.73,
+  "LT_chain_h": 3.11,
+  "LT_chain_max_h": 4.62,
+  "LT_road_h": 3.05,
+  "bike_share_eup": 0.074,
+  "km_day": 253.1,
+  "km_per_eup": 2.48,
+  "co2_lm_kg_eup": 0.447,
+  "co2_road_kg_eup": 14.54,
+  "vehicles": {
+   "bike": 4,
+   "truck": 2,
+   "van": 8
+  },
+  "hub_workers": 2.0,
+  "drivers_riders": 14,
+  "driver_paid_h": 62.5,
+  "hub_paid_h": 14.4,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 34.5,
+    "n": 28,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 3.34,
+    "fleet": {
+     "bike": 2,
+     "truck": 1,
+     "van": 1
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 67.5,
+    "n": 46,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.99,
+    "fleet": {
+     "bike": 2,
+     "truck": 1,
+     "van": 7
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   77.16,
+   77.16,
+   78.02,
+   82.47
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {
+   "skew": [
+    100,
+    0.35
+   ]
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "skew|100|north 35%|SINGLE_GIESSHUEBEL",
+  "EUP_d": 102.0,
+  "n_cust": 74,
+  "hub_chf_eup": 19.28,
+  "last_mile_chf_eup": 63.42,
+  "chain_chf_eup": 82.7,
+  "road_chf_eup": 105.89,
+  "max_MH_chf_eup": 23.19,
+  "LT_chain_h": 3.08,
+  "LT_chain_max_h": 4.52,
+  "LT_road_h": 3.05,
+  "bike_share_eup": 0.078,
+  "km_day": 335.8,
+  "km_per_eup": 3.29,
+  "co2_lm_kg_eup": 0.676,
+  "co2_road_kg_eup": 14.54,
+  "vehicles": {
+   "bike": 2,
+   "truck": 3,
+   "van": 8
+  },
+  "hub_workers": 2,
+  "drivers_riders": 13,
+  "driver_paid_h": 61.2,
+  "hub_paid_h": 15.9,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 102.0,
+    "n": 74,
+    "workers": 2,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.08,
+    "fleet": {
+     "bike": 2,
+     "truck": 3,
+     "van": 8
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   82.85,
+   82.7,
+   84.41,
+   84.22
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {
+   "skew": [
+    100,
+    0.35
+   ]
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "skew|100|north 50%|P3",
+  "EUP_d": 101.5,
+  "n_cust": 80,
+  "hub_chf_eup": 20.5,
+  "last_mile_chf_eup": 59.29,
+  "chain_chf_eup": 79.8,
+  "road_chf_eup": 105.74,
+  "max_MH_chf_eup": 25.94,
+  "LT_chain_h": 3.08,
+  "LT_chain_max_h": 4.51,
+  "LT_road_h": 3.28,
+  "bike_share_eup": 0.094,
+  "km_day": 260.3,
+  "km_per_eup": 2.56,
+  "co2_lm_kg_eup": 0.457,
+  "co2_road_kg_eup": 13.91,
+  "vehicles": {
+   "bike": 4,
+   "truck": 3,
+   "van": 8
+  },
+  "hub_workers": 2.0,
+  "drivers_riders": 15,
+  "driver_paid_h": 65.4,
+  "hub_paid_h": 13.5,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 49.0,
+    "n": 41,
+    "workers": 1.0,
+    "funicular_km": 57.3,
+    "LT_avg_h": 3.05,
+    "fleet": {
+     "bike": 2,
+     "truck": 2,
+     "van": 3
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 52.5,
+    "n": 39,
+    "workers": 1.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.1,
+    "fleet": {
+     "bike": 2,
+     "truck": 1,
+     "van": 5
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   79.8,
+   81.83,
+   81.09,
+   82.21
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {
+   "skew": [
+    100,
+    0.5
+   ]
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "skew|100|north 50%|SINGLE_GIESSHUEBEL",
+  "EUP_d": 101.5,
+  "n_cust": 80,
+  "hub_chf_eup": 18.61,
+  "last_mile_chf_eup": 59.27,
+  "chain_chf_eup": 77.87,
+  "road_chf_eup": 105.74,
+  "max_MH_chf_eup": 27.87,
+  "LT_chain_h": 3.31,
+  "LT_chain_max_h": 4.43,
+  "LT_road_h": 3.28,
+  "bike_share_eup": 0.059,
+  "km_day": 318.5,
+  "km_per_eup": 3.14,
+  "co2_lm_kg_eup": 0.742,
+  "co2_road_kg_eup": 13.91,
+  "vehicles": {
+   "bike": 2,
+   "truck": 4,
+   "van": 6
+  },
+  "hub_workers": 2,
+  "drivers_riders": 12,
+  "driver_paid_h": 55.2,
+  "hub_paid_h": 13.9,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 101.5,
+    "n": 80,
+    "workers": 2,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.31,
+    "fleet": {
+     "bike": 2,
+     "truck": 4,
+     "van": 6
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   91.41,
+   91.41,
+   81.55,
+   77.87
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {
+   "skew": [
+    100,
+    0.5
+   ]
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "skew|300|north 35%|P3",
+  "EUP_d": 300.5,
+  "n_cust": 235,
+  "hub_chf_eup": 17.62,
+  "last_mile_chf_eup": 54.13,
+  "chain_chf_eup": 71.76,
+  "road_chf_eup": 105.05,
+  "max_MH_chf_eup": 33.29,
+  "LT_chain_h": 2.85,
+  "LT_chain_max_h": 4.3,
+  "LT_road_h": 3.25,
+  "bike_share_eup": 0.15,
+  "km_day": 958.4,
+  "km_per_eup": 3.19,
+  "co2_lm_kg_eup": 0.456,
+  "co2_road_kg_eup": 13.93,
+  "vehicles": {
+   "bike": 10,
+   "truck": 4,
+   "van": 25
+  },
+  "hub_workers": 5,
+  "drivers_riders": 39,
+  "driver_paid_h": 180.4,
+  "hub_paid_h": 43.0,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 110.5,
+    "n": 96,
+    "workers": 2,
+    "funicular_km": 57.3,
+    "LT_avg_h": 2.89,
+    "fleet": {
+     "bike": 4,
+     "truck": 2,
+     "van": 6
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 190.0,
+    "n": 139,
+    "workers": 3,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.82,
+    "fleet": {
+     "bike": 6,
+     "truck": 2,
+     "van": 19
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   71.76,
+   72.4,
+   73.07,
+   72.69
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {
+   "skew": [
+    300,
+    0.35
+   ]
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "skew|300|north 35%|SINGLE_GIESSHUEBEL",
+  "EUP_d": 300.5,
+  "n_cust": 235,
+  "hub_chf_eup": 16.95,
+  "last_mile_chf_eup": 58.19,
+  "chain_chf_eup": 75.14,
+  "road_chf_eup": 105.05,
+  "max_MH_chf_eup": 29.91,
+  "LT_chain_h": 3.12,
+  "LT_chain_max_h": 4.52,
+  "LT_road_h": 3.25,
+  "bike_share_eup": 0.053,
+  "km_day": 929.3,
+  "km_per_eup": 3.09,
+  "co2_lm_kg_eup": 0.67,
+  "co2_road_kg_eup": 13.93,
+  "vehicles": {
+   "bike": 6,
+   "truck": 8,
+   "van": 22
+  },
+  "hub_workers": 5,
+  "drivers_riders": 36,
+  "driver_paid_h": 166.3,
+  "hub_paid_h": 39.7,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 300.5,
+    "n": 235,
+    "workers": 5,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.12,
+    "fleet": {
+     "bike": 6,
+     "truck": 8,
+     "van": 22
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   80.7,
+   80.54,
+   76.08,
+   75.14
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {
+   "skew": [
+    300,
+    0.35
+   ]
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "skew|300|north 50%|P3",
+  "EUP_d": 302.5,
+  "n_cust": 243,
+  "hub_chf_eup": 17.28,
+  "last_mile_chf_eup": 55.6,
+  "chain_chf_eup": 72.88,
+  "road_chf_eup": 105.5,
+  "max_MH_chf_eup": 32.61,
+  "LT_chain_h": 2.88,
+  "LT_chain_max_h": 4.37,
+  "LT_road_h": 3.3,
+  "bike_share_eup": 0.164,
+  "km_day": 907.2,
+  "km_per_eup": 3.0,
+  "co2_lm_kg_eup": 0.429,
+  "co2_road_kg_eup": 13.88,
+  "vehicles": {
+   "bike": 14,
+   "truck": 5,
+   "van": 24
+  },
+  "hub_workers": 5.0,
+  "drivers_riders": 43,
+  "driver_paid_h": 195.6,
+  "hub_paid_h": 40.9,
+  "per_hub": [
+   {
+    "hub": "Zurich-Leutschenbach/H",
+    "EUP": 149.0,
+    "n": 132,
+    "workers": 3,
+    "funicular_km": 57.3,
+    "LT_avg_h": 2.92,
+    "fleet": {
+     "bike": 9,
+     "truck": 3,
+     "van": 9
+    }
+   },
+   {
+    "hub": "Zurich-Giesshuebel/Bin",
+    "EUP": 153.5,
+    "n": 111,
+    "workers": 2.0,
+    "funicular_km": 54.9,
+    "LT_avg_h": 2.85,
+    "fleet": {
+     "bike": 5,
+     "truck": 2,
+     "van": 15
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   73.87,
+   73.87,
+   72.88,
+   73.76
+  ],
+  "mode": "osrmm",
+  "hubs": "P3",
+  "cspec": {
+   "skew": [
+    300,
+    0.5
+   ]
+  },
+  "overrides": {},
+  "extra": {}
+ },
+ {
+  "case": "skew|300|north 50%|SINGLE_GIESSHUEBEL",
+  "EUP_d": 302.5,
+  "n_cust": 243,
+  "hub_chf_eup": 17.65,
+  "last_mile_chf_eup": 62.76,
+  "chain_chf_eup": 80.41,
+  "road_chf_eup": 105.5,
+  "max_MH_chf_eup": 25.09,
+  "LT_chain_h": 3.12,
+  "LT_chain_max_h": 4.42,
+  "LT_road_h": 3.3,
+  "bike_share_eup": 0.069,
+  "km_day": 1087.1,
+  "km_per_eup": 3.59,
+  "co2_lm_kg_eup": 0.754,
+  "co2_road_kg_eup": 13.88,
+  "vehicles": {
+   "bike": 6,
+   "truck": 10,
+   "van": 22
+  },
+  "hub_workers": 5,
+  "drivers_riders": 38,
+  "driver_paid_h": 176.9,
+  "hub_paid_h": 43.8,
+  "per_hub": [
+   {
+    "hub": "S1-like",
+    "EUP": 302.5,
+    "n": 243,
+    "workers": 5,
+    "funicular_km": 54.9,
+    "LT_avg_h": 3.12,
+    "fleet": {
+     "bike": 6,
+     "truck": 10,
+     "van": 22
+    }
+   }
+  ],
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "chain_all_reps": [
+   81.24,
+   80.41,
+   80.43,
+   80.48
+  ],
+  "mode": "osrmm",
+  "hubs": "SINGLE_GIESSHUEBEL",
+  "cspec": {
+   "skew": [
+    300,
+    0.5
+   ]
+  },
+  "overrides": {},
+  "extra": {}
+ }
+]

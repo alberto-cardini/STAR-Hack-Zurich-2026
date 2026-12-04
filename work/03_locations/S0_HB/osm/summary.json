@@ -1,0 +1,6467 @@
+{
+ "counts": {
+  "amenity_arts_centre": 1,
+  "amenity_atm": 1,
+  "amenity_bar": 2,
+  "amenity_bench": 52,
+  "amenity_bicycle_parking": 28,
+  "amenity_bicycle_rental": 3,
+  "amenity_bicycle_repair_station": 2,
+  "amenity_cafe": 4,
+  "amenity_car_rental": 1,
+  "amenity_car_wash": 1,
+  "amenity_charging_station": 4,
+  "amenity_clock": 1,
+  "amenity_college": 4,
+  "amenity_community_centre": 1,
+  "amenity_doctors": 3,
+  "amenity_drinking_water": 6,
+  "amenity_fast_food": 9,
+  "amenity_fuel": 1,
+  "amenity_grit_bin": 2,
+  "amenity_language_school": 1,
+  "amenity_money_transfer": 2,
+  "amenity_motorcycle_parking": 1,
+  "amenity_nightclub": 3,
+  "amenity_parcel_locker": 1,
+  "amenity_parking": 89,
+  "amenity_parking_entrance": 2,
+  "amenity_place_of_worship": 1,
+  "amenity_post_box": 2,
+  "amenity_recycling": 10,
+  "amenity_restaurant": 17,
+  "amenity_shelter": 1,
+  "amenity_social_facility": 3,
+  "amenity_toilets": 1,
+  "amenity_university": 1,
+  "amenity_vending_machine": 11,
+  "amenity_waste_basket": 36,
+  "amenity_waste_disposal": 2,
+  "building_apartments": 100,
+  "building_commercial": 3,
+  "building_government": 1,
+  "building_hotel": 4,
+  "building_house": 1,
+  "building_industrial": 1,
+  "building_kiosk": 1,
+  "building_office": 18,
+  "building_parking": 1,
+  "building_residential": 6,
+  "building_retail": 2,
+  "building_roof": 18,
+  "building_school": 7,
+  "building_service": 2,
+  "building_shed": 4,
+  "building_warehouse": 3,
+  "building_yes": 41,
+  "highway_cycleway": 15,
+  "highway_elevator": 9,
+  "highway_footway": 246,
+  "highway_living_street": 7,
+  "highway_path": 3,
+  "highway_platform": 15,
+  "highway_residential": 29,
+  "highway_service": 44,
+  "highway_steps": 32,
+  "highway_tertiary": 16,
+  "landuse": 8,
+  "railway": 99
+ },
+ "items": {
+  "amenity_restaurant": [
+   {
+    "id": "node/6872075030",
+    "d_m": 25,
+    "name": "Heisswein",
+    "amenity": "restaurant"
+   },
+   {
+    "id": "node/312592661",
+    "d_m": 77,
+    "name": "Saravanaa Bhavan",
+    "amenity": "restaurant",
+    "addr:street": "Limmatstrasse",
+    "addr:housenumber": "50"
+   },
+   {
+    "id": "node/725764771",
+    "d_m": 108,
+    "name": "Chifa Izakaya",
+    "amenity": "restaurant",
+    "addr:street": "Baumgasse",
+    "addr:housenumber": "10"
+   },
+   {
+    "id": "node/6765644326",
+    "d_m": 128,
+    "name": "Stadtkäserei",
+    "amenity": "restaurant",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "37"
+   },
+   {
+    "id": "node/11999562546",
+    "d_m": 132,
+    "name": "Namaste Himalaya Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "66"
+   },
+   {
+    "id": "node/360330661",
+    "d_m": 148,
+    "name": "Shilla",
+    "amenity": "restaurant",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "68"
+   },
+   {
+    "id": "node/1888545640",
+    "d_m": 152,
+    "name": "El Luchador",
+    "amenity": "restaurant",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "69"
+   },
+   {
+    "id": "node/3932278823",
+    "d_m": 152,
+    "name": "Chiang Mai",
+    "amenity": "restaurant",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "56"
+   },
+   {
+    "id": "node/360330662",
+    "d_m": 166,
+    "name": "Vulkan",
+    "amenity": "restaurant",
+    "addr:street": "Klingenstrasse",
+    "addr:housenumber": "33"
+   },
+   {
+    "id": "node/7204648136",
+    "d_m": 170,
+    "name": "NA081",
+    "amenity": "restaurant",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "71"
+   },
+   {
+    "id": "node/1374903993",
+    "d_m": 173,
+    "name": "Sham",
+    "amenity": "restaurant",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "6"
+   },
+   {
+    "id": "node/10831702421",
+    "d_m": 175,
+    "name": "DaPizi",
+    "amenity": "restaurant",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "27"
+   },
+   {
+    "id": "node/10158245332",
+    "d_m": 181,
+    "name": "Museumscafé",
+    "amenity": "restaurant",
+    "addr:street": "Ausstellungsstrasse",
+    "addr:housenumber": "60"
+   },
+   {
+    "id": "node/1253932506",
+    "d_m": 190,
+    "name": "Tant Pis",
+    "amenity": "restaurant"
+   },
+   {
+    "id": "node/1374903992",
+    "d_m": 195,
+    "name": "St. Gallerhof",
+    "amenity": "restaurant"
+   },
+   {
+    "id": "node/1346146716",
+    "d_m": 208,
+    "name": "Brasserie zum Vorbahnhof",
+    "amenity": "restaurant",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "2"
+   },
+   {
+    "id": "node/4406891594",
+    "d_m": 223,
+    "name": "Wesley's Kitchen",
+    "amenity": "restaurant"
+   }
+  ],
+  "amenity_nightclub": [
+   {
+    "id": "node/338639750",
+    "d_m": 118,
+    "name": "Kauz",
+    "amenity": "nightclub",
+    "addr:street": "Ausstellungsstrasse",
+    "addr:housenumber": "21"
+   },
+   {
+    "id": "node/10861648025",
+    "d_m": 129,
+    "name": "Flamingo Club",
+    "amenity": "nightclub"
+   },
+   {
+    "id": "node/5246161331",
+    "d_m": 137,
+    "name": "Attica",
+    "amenity": "nightclub"
+   }
+  ],
+  "amenity_fuel": [
+   {
+    "id": "node/338639819",
+    "d_m": 172,
+    "name": "Avia Service HB",
+    "amenity": "fuel"
+   }
+  ],
+  "amenity_college": [
+   {
+    "id": "node/9717454172",
+    "d_m": 132,
+    "name": "Schule für Sozialbegleitung",
+    "amenity": "college"
+   },
+   {
+    "id": "node/5370210516",
+    "d_m": 209,
+    "name": "BBZ - Schulhaus Reishauerstrasse 2",
+    "amenity": "college"
+   },
+   {
+    "id": "node/364545032",
+    "d_m": 219,
+    "name": "ABZ - Allgemeine Berufsschule Zürich",
+    "amenity": "college"
+   },
+   {
+    "id": "node/9713146437",
+    "d_m": 246,
+    "name": "STS Schweizerische Treuhänder Schule AG",
+    "amenity": "college"
+   }
+  ],
+  "amenity_drinking_water": [
+   {
+    "id": "node/13758969413",
+    "d_m": 71,
+    "amenity": "drinking_water"
+   },
+   {
+    "id": "node/364545158",
+    "d_m": 127,
+    "amenity": "drinking_water"
+   },
+   {
+    "id": "node/6769845251",
+    "d_m": 135,
+    "name": "Klangbrunnen",
+    "amenity": "drinking_water"
+   },
+   {
+    "id": "node/4581580691",
+    "d_m": 187,
+    "name": "Brunnen mit \"Schwan\"",
+    "amenity": "drinking_water"
+   },
+   {
+    "id": "node/5801623895",
+    "d_m": 218,
+    "amenity": "drinking_water"
+   },
+   {
+    "id": "node/5326951359",
+    "d_m": 225,
+    "amenity": "drinking_water"
+   }
+  ],
+  "amenity_bench": [
+   {
+    "id": "node/12985204563",
+    "d_m": 13,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/12985160792",
+    "d_m": 19,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/12985208398",
+    "d_m": 28,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/12985208711",
+    "d_m": 50,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/11941596400",
+    "d_m": 108,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/11941596401",
+    "d_m": 110,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/11941596409",
+    "d_m": 117,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/11941596402",
+    "d_m": 118,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/9956993210",
+    "d_m": 121,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/9956993209",
+    "d_m": 122,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/9956993211",
+    "d_m": 124,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/11039359196",
+    "d_m": 130,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/11941596408",
+    "d_m": 131,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/11941596411",
+    "d_m": 133,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/9956993212",
+    "d_m": 137,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/9956993215",
+    "d_m": 138,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/9957049617",
+    "d_m": 144,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/9956993216",
+    "d_m": 145,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/9956993208",
+    "d_m": 150,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/9957049618",
+    "d_m": 150,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/12604057595",
+    "d_m": 150,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/12604057593",
+    "d_m": 154,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/9956993207",
+    "d_m": 155,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/9956993214",
+    "d_m": 156,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/11455079061",
+    "d_m": 157,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/9956993213",
+    "d_m": 158,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/11039359197",
+    "d_m": 158,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/12604057585",
+    "d_m": 158,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/10698890358",
+    "d_m": 165,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/11067152549",
+    "d_m": 167,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/10698890359",
+    "d_m": 178,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/11455079057",
+    "d_m": 183,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/9956993205",
+    "d_m": 185,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/9956993206",
+    "d_m": 186,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/13328494014",
+    "d_m": 186,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/10698890360",
+    "d_m": 188,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/10698890361",
+    "d_m": 193,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/10698890363",
+    "d_m": 195,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/10698890362",
+    "d_m": 198,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/10698890364",
+    "d_m": 204,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/10698890365",
+    "d_m": 209,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/10698890367",
+    "d_m": 215,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/13206582082",
+    "d_m": 215,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/13206582081",
+    "d_m": 216,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/13206582080",
+    "d_m": 217,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/10698890366",
+    "d_m": 223,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/13206582079",
+    "d_m": 224,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/425847573",
+    "d_m": 226,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/10698890368",
+    "d_m": 232,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/10698890369",
+    "d_m": 242,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/10698890370",
+    "d_m": 246,
+    "amenity": "bench"
+   },
+   {
+    "id": "node/10698890371",
+    "d_m": 249,
+    "amenity": "bench"
+   }
+  ],
+  "amenity_atm": [
+   {
+    "id": "node/567132764",
+    "d_m": 201,
+    "name": "Zürcher Kantonalbank",
+    "amenity": "atm"
+   }
+  ],
+  "amenity_cafe": [
+   {
+    "id": "node/988652775",
+    "d_m": 41,
+    "name": "Hotel Montana",
+    "amenity": "cafe",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "39"
+   },
+   {
+    "id": "node/3103337030",
+    "d_m": 78,
+    "name": "miyo cafebar",
+    "amenity": "cafe",
+    "addr:street": "Hafnerstrasse",
+    "addr:housenumber": "11"
+   },
+   {
+    "id": "node/6989685409",
+    "d_m": 127,
+    "name": "Il Baretto",
+    "amenity": "cafe",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "13"
+   },
+   {
+    "id": "node/567132770",
+    "d_m": 189,
+    "name": "Starbucks",
+    "amenity": "cafe",
+    "addr:street": "Limmatstrasse",
+    "addr:housenumber": "5"
+   }
+  ],
+  "amenity_parking": [
+   {
+    "id": "way/1158919891",
+    "d_m": 5,
+    "amenity": "parking",
+    "access": "yes",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158919890",
+    "d_m": 17,
+    "amenity": "parking",
+    "access": "yes",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158808451",
+    "d_m": 38,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158919938",
+    "d_m": 40,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1317229232",
+    "d_m": 46,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158808449",
+    "d_m": 50,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158919942",
+    "d_m": 52,
+    "amenity": "parking",
+    "access": "yes",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158919937",
+    "d_m": 56,
+    "amenity": "parking",
+    "access": "yes",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158919939",
+    "d_m": 58,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158919943",
+    "d_m": 58,
+    "amenity": "parking",
+    "access": "yes",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158808452",
+    "d_m": 60,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158947338",
+    "d_m": 64,
+    "amenity": "parking",
+    "access": "yes",
+    "parking": "street_side"
+   },
+   {
+    "id": "way/1158947337",
+    "d_m": 67,
+    "amenity": "parking",
+    "access": "yes",
+    "parking": "half_on_kerb"
+   },
+   {
+    "id": "way/1158919944",
+    "d_m": 68,
+    "amenity": "parking",
+    "access": "yes",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1317229992",
+    "d_m": 69,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1317229990",
+    "d_m": 71,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1536797306",
+    "d_m": 76,
+    "amenity": "parking",
+    "access": "private"
+   },
+   {
+    "id": "way/1536807031",
+    "d_m": 83,
+    "amenity": "parking",
+    "access": "private"
+   },
+   {
+    "id": "way/1158947339",
+    "d_m": 85,
+    "amenity": "parking",
+    "access": "yes",
+    "parking": "street_side"
+   },
+   {
+    "id": "way/1317229991",
+    "d_m": 87,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158808447",
+    "d_m": 89,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1536806032",
+    "d_m": 93,
+    "amenity": "parking",
+    "access": "private",
+    "parking": "surface"
+   },
+   {
+    "id": "way/1442698520",
+    "d_m": 95,
+    "amenity": "parking",
+    "access": "private"
+   },
+   {
+    "id": "way/1158919941",
+    "d_m": 96,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158947341",
+    "d_m": 98,
+    "amenity": "parking",
+    "access": "yes",
+    "parking": "half_on_kerb"
+   },
+   {
+    "id": "way/1158947340",
+    "d_m": 104,
+    "amenity": "parking",
+    "parking": "street_side"
+   },
+   {
+    "id": "way/1442698521",
+    "d_m": 107,
+    "amenity": "parking",
+    "access": "private"
+   },
+   {
+    "id": "node/8387042153",
+    "d_m": 113,
+    "amenity": "parking",
+    "access": "private",
+    "parking": "underground"
+   },
+   {
+    "id": "way/1158808446",
+    "d_m": 113,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158808478",
+    "d_m": 113,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158920811",
+    "d_m": 118,
+    "amenity": "parking",
+    "parking": "street_side"
+   },
+   {
+    "id": "way/1158808477",
+    "d_m": 119,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1328418124",
+    "d_m": 122,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/833944326",
+    "d_m": 124,
+    "amenity": "parking",
+    "access": "yes",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158920814",
+    "d_m": 124,
+    "amenity": "parking",
+    "parking": "street_side"
+   },
+   {
+    "id": "way/1158919940",
+    "d_m": 126,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158920812",
+    "d_m": 126,
+    "amenity": "parking",
+    "parking": "street_side"
+   },
+   {
+    "id": "way/1214451822",
+    "d_m": 128,
+    "amenity": "parking",
+    "access": "private",
+    "parking": "surface"
+   },
+   {
+    "id": "way/1158920813",
+    "d_m": 130,
+    "amenity": "parking",
+    "parking": "street_side"
+   },
+   {
+    "id": "way/1158808445",
+    "d_m": 131,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158808443",
+    "d_m": 133,
+    "amenity": "parking",
+    "access": "yes",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1442698517",
+    "d_m": 134,
+    "amenity": "parking",
+    "access": "private"
+   },
+   {
+    "id": "way/1158920815",
+    "d_m": 135,
+    "amenity": "parking",
+    "parking": "street_side"
+   },
+   {
+    "id": "way/1158947343",
+    "d_m": 135,
+    "amenity": "parking",
+    "access": "yes",
+    "parking": "on_kerb"
+   },
+   {
+    "id": "way/1214451820",
+    "d_m": 137,
+    "amenity": "parking",
+    "access": "private",
+    "parking": "surface"
+   },
+   {
+    "id": "way/1214451821",
+    "d_m": 144,
+    "amenity": "parking",
+    "access": "private",
+    "parking": "surface"
+   },
+   {
+    "id": "way/1158919900",
+    "d_m": 147,
+    "amenity": "parking",
+    "parking": "street_side"
+   },
+   {
+    "id": "way/1158919901",
+    "d_m": 147,
+    "amenity": "parking",
+    "parking": "street_side"
+   },
+   {
+    "id": "way/919394884",
+    "d_m": 148,
+    "amenity": "parking",
+    "access": "yes",
+    "parking": "surface"
+   },
+   {
+    "id": "way/1158919899",
+    "d_m": 148,
+    "amenity": "parking",
+    "parking": "street_side"
+   },
+   {
+    "id": "way/1074137572",
+    "d_m": 150,
+    "amenity": "parking",
+    "access": "private",
+    "parking": "street_side"
+   },
+   {
+    "id": "way/1158919898",
+    "d_m": 150,
+    "amenity": "parking",
+    "parking": "street_side"
+   },
+   {
+    "id": "way/1158920810",
+    "d_m": 151,
+    "amenity": "parking",
+    "access": "yes",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158947342",
+    "d_m": 153,
+    "amenity": "parking",
+    "parking": "street_side"
+   },
+   {
+    "id": "way/1158919893",
+    "d_m": 155,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158947344",
+    "d_m": 158,
+    "amenity": "parking",
+    "access": "yes",
+    "parking": "on_kerb"
+   },
+   {
+    "id": "way/1158808476",
+    "d_m": 161,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1442698523",
+    "d_m": 161,
+    "amenity": "parking",
+    "access": "private",
+    "parking": "surface"
+   },
+   {
+    "id": "node/568018605",
+    "d_m": 162,
+    "name": "Parkhaus Hauptbahnhof",
+    "amenity": "parking",
+    "access": "yes",
+    "parking": "multi-storey",
+    "addr:street": "Sihlquai",
+    "addr:housenumber": "41"
+   },
+   {
+    "id": "way/1262713912",
+    "d_m": 164,
+    "amenity": "parking",
+    "parking": "street_side"
+   },
+   {
+    "id": "node/6769845245",
+    "d_m": 165,
+    "name": "Zollstrasse 53",
+    "amenity": "parking",
+    "access": "yes",
+    "maxheight": "3",
+    "parking": "underground"
+   },
+   {
+    "id": "way/1158919897",
+    "d_m": 167,
+    "amenity": "parking",
+    "parking": "street_side"
+   },
+   {
+    "id": "way/1158919936",
+    "d_m": 175,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158919894",
+    "d_m": 176,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158947345",
+    "d_m": 180,
+    "amenity": "parking",
+    "parking": "on_kerb"
+   },
+   {
+    "id": "way/1158808441",
+    "d_m": 186,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158947347",
+    "d_m": 187,
+    "amenity": "parking",
+    "parking": "street_side"
+   },
+   {
+    "id": "way/1158947346",
+    "d_m": 190,
+    "amenity": "parking",
+    "parking": "on_kerb"
+   },
+   {
+    "id": "way/1234302215",
+    "d_m": 190,
+    "amenity": "parking",
+    "access": "customers",
+    "parking": "surface"
+   },
+   {
+    "id": "way/1158920809",
+    "d_m": 196,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158919945",
+    "d_m": 203,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158808475",
+    "d_m": 209,
+    "amenity": "parking",
+    "access": "yes",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158919896",
+    "d_m": 212,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1436853394",
+    "d_m": 216,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158919946",
+    "d_m": 220,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158808456",
+    "d_m": 222,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158919935",
+    "d_m": 223,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158919895",
+    "d_m": 226,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158808474",
+    "d_m": 235,
+    "amenity": "parking",
+    "parking": "street_side"
+   },
+   {
+    "id": "way/1217894593",
+    "d_m": 237,
+    "amenity": "parking",
+    "parking": "street_side"
+   },
+   {
+    "id": "way/1158919947",
+    "d_m": 238,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158808473",
+    "d_m": 249,
+    "amenity": "parking",
+    "parking": "street_side"
+   },
+   {
+    "id": "way/1217894594",
+    "d_m": 250,
+    "amenity": "parking",
+    "parking": "street_side"
+   },
+   {
+    "id": "way/1442698525",
+    "d_m": 250,
+    "amenity": "parking",
+    "access": "unknown",
+    "parking": "surface"
+   },
+   {
+    "id": "way/1442698528",
+    "d_m": 250,
+    "amenity": "parking",
+    "access": "private",
+    "parking": "street_side"
+   },
+   {
+    "id": "way/1158920808",
+    "d_m": 251,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158919948",
+    "d_m": 255,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1158808457",
+    "d_m": 268,
+    "amenity": "parking",
+    "parking": "lane"
+   },
+   {
+    "id": "way/1442698524",
+    "d_m": 271,
+    "amenity": "parking",
+    "access": "unknown",
+    "parking": "surface"
+   }
+  ],
+  "amenity_waste_basket": [
+   {
+    "id": "node/12964231403",
+    "d_m": 24,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/12964231404",
+    "d_m": 35,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/12964231405",
+    "d_m": 46,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/12964231406",
+    "d_m": 51,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/10560466925",
+    "d_m": 104,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/12604057576",
+    "d_m": 105,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/12604057589",
+    "d_m": 105,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/11941596399",
+    "d_m": 113,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/12604057578",
+    "d_m": 115,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/9870190034",
+    "d_m": 118,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/725764911",
+    "d_m": 119,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/11039359200",
+    "d_m": 120,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/11039359199",
+    "d_m": 123,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/725764722",
+    "d_m": 126,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/725764856",
+    "d_m": 126,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/11941596407",
+    "d_m": 128,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/11941596410",
+    "d_m": 138,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/12604057588",
+    "d_m": 139,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/12604057592",
+    "d_m": 144,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/12604057590",
+    "d_m": 151,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/725765030",
+    "d_m": 154,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/725764987",
+    "d_m": 155,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/12964206441",
+    "d_m": 160,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/12604057598",
+    "d_m": 161,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/12604057594",
+    "d_m": 164,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/11039359198",
+    "d_m": 166,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/12604057583",
+    "d_m": 174,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/13328433680",
+    "d_m": 186,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/725764747",
+    "d_m": 187,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/6769845232",
+    "d_m": 187,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/5897604386",
+    "d_m": 203,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/5897598081",
+    "d_m": 205,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/5897598080",
+    "d_m": 216,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/13959859379",
+    "d_m": 218,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/12604057596",
+    "d_m": 233,
+    "amenity": "waste_basket"
+   },
+   {
+    "id": "node/12604057597",
+    "d_m": 246,
+    "amenity": "waste_basket"
+   }
+  ],
+  "amenity_post_box": [
+   {
+    "id": "node/937026895",
+    "d_m": 163,
+    "amenity": "post_box"
+   },
+   {
+    "id": "node/936994233",
+    "d_m": 182,
+    "amenity": "post_box"
+   }
+  ],
+  "amenity_recycling": [
+   {
+    "id": "node/6872113572",
+    "d_m": 108,
+    "amenity": "recycling"
+   },
+   {
+    "id": "node/7196042300",
+    "d_m": 118,
+    "amenity": "recycling"
+   },
+   {
+    "id": "node/11455079060",
+    "d_m": 180,
+    "amenity": "recycling"
+   },
+   {
+    "id": "node/11656165659",
+    "d_m": 194,
+    "amenity": "recycling"
+   },
+   {
+    "id": "node/11455079059",
+    "d_m": 196,
+    "amenity": "recycling"
+   },
+   {
+    "id": "node/11656165668",
+    "d_m": 197,
+    "amenity": "recycling"
+   },
+   {
+    "id": "node/11656165658",
+    "d_m": 211,
+    "amenity": "recycling"
+   },
+   {
+    "id": "node/11656165666",
+    "d_m": 211,
+    "amenity": "recycling"
+   },
+   {
+    "id": "node/11656165667",
+    "d_m": 227,
+    "amenity": "recycling"
+   },
+   {
+    "id": "node/988648847",
+    "d_m": 242,
+    "amenity": "recycling"
+   }
+  ],
+  "amenity_fast_food": [
+   {
+    "id": "node/10967872990",
+    "d_m": 48,
+    "name": "Frida",
+    "amenity": "fast_food"
+   },
+   {
+    "id": "node/988651681",
+    "d_m": 68,
+    "name": "Libanon il-Achdar",
+    "amenity": "fast_food"
+   },
+   {
+    "id": "node/988655652",
+    "d_m": 137,
+    "name": "Il Pentagramma",
+    "amenity": "fast_food",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "28"
+   },
+   {
+    "id": "node/9277633394",
+    "d_m": 174,
+    "name": "Oh My Greek!",
+    "amenity": "fast_food"
+   },
+   {
+    "id": "node/1253929883",
+    "d_m": 191,
+    "name": "PHƠ-NA, ASIA take away",
+    "amenity": "fast_food"
+   },
+   {
+    "id": "node/4496761389",
+    "d_m": 215,
+    "name": "Burger King",
+    "amenity": "fast_food",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "1"
+   },
+   {
+    "id": "node/4496730804",
+    "d_m": 230,
+    "name": "Backwerk",
+    "amenity": "fast_food"
+   },
+   {
+    "id": "node/4843837964",
+    "d_m": 232,
+    "name": "Wesley's Kitchen",
+    "amenity": "fast_food"
+   },
+   {
+    "id": "node/5119622513",
+    "d_m": 243,
+    "name": "The Barn",
+    "amenity": "fast_food"
+   }
+  ],
+  "amenity_bar": [
+   {
+    "id": "node/6872101830",
+    "d_m": 54,
+    "name": "Hidmona",
+    "amenity": "bar"
+   },
+   {
+    "id": "node/1377247222",
+    "d_m": 181,
+    "name": "Dune Shisha Club",
+    "amenity": "bar",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "29"
+   }
+  ],
+  "amenity_language_school": [
+   {
+    "id": "node/1769042120",
+    "d_m": 129,
+    "name": "Das Russische Sprachstudio",
+    "amenity": "language_school",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "26"
+   }
+  ],
+  "amenity_bicycle_parking": [
+   {
+    "id": "node/12801888462",
+    "d_m": 26,
+    "amenity": "bicycle_parking",
+    "access": "yes"
+   },
+   {
+    "id": "node/7119837821",
+    "d_m": 64,
+    "amenity": "bicycle_parking"
+   },
+   {
+    "id": "node/7119837822",
+    "d_m": 75,
+    "amenity": "bicycle_parking"
+   },
+   {
+    "id": "node/7119837820",
+    "d_m": 96,
+    "amenity": "bicycle_parking"
+   },
+   {
+    "id": "node/12985185525",
+    "d_m": 99,
+    "amenity": "bicycle_parking",
+    "access": "yes"
+   },
+   {
+    "id": "node/13206238170",
+    "d_m": 112,
+    "amenity": "bicycle_parking"
+   },
+   {
+    "id": "node/13206238171",
+    "d_m": 118,
+    "amenity": "bicycle_parking"
+   },
+   {
+    "id": "node/10556929542",
+    "d_m": 119,
+    "amenity": "bicycle_parking",
+    "access": "yes"
+   },
+   {
+    "id": "node/11764659290",
+    "d_m": 125,
+    "amenity": "bicycle_parking",
+    "access": "yes"
+   },
+   {
+    "id": "node/10556929223",
+    "d_m": 131,
+    "amenity": "bicycle_parking",
+    "access": "yes"
+   },
+   {
+    "id": "node/9264745776",
+    "d_m": 135,
+    "amenity": "bicycle_parking",
+    "access": "yes"
+   },
+   {
+    "id": "node/6769845246",
+    "d_m": 138,
+    "amenity": "bicycle_parking"
+   },
+   {
+    "id": "node/9393257936",
+    "d_m": 140,
+    "amenity": "bicycle_parking",
+    "access": "yes"
+   },
+   {
+    "id": "node/9264766576",
+    "d_m": 151,
+    "amenity": "bicycle_parking",
+    "access": "yes"
+   },
+   {
+    "id": "node/9264766577",
+    "d_m": 160,
+    "amenity": "bicycle_parking",
+    "access": "yes"
+   },
+   {
+    "id": "node/9393230097",
+    "d_m": 175,
+    "amenity": "bicycle_parking",
+    "access": "yes"
+   },
+   {
+    "id": "node/10556850185",
+    "d_m": 179,
+    "amenity": "bicycle_parking",
+    "access": "yes"
+   },
+   {
+    "id": "node/9393278182",
+    "d_m": 180,
+    "amenity": "bicycle_parking",
+    "access": "yes"
+   },
+   {
+    "id": "node/6769845231",
+    "d_m": 181,
+    "amenity": "bicycle_parking"
+   },
+   {
+    "id": "node/9829309716",
+    "d_m": 181,
+    "amenity": "bicycle_parking"
+   },
+   {
+    "id": "node/9392833941",
+    "d_m": 196,
+    "amenity": "bicycle_parking",
+    "access": "yes"
+   },
+   {
+    "id": "node/9398764189",
+    "d_m": 199,
+    "amenity": "bicycle_parking",
+    "access": "yes"
+   },
+   {
+    "id": "node/9415054424",
+    "d_m": 201,
+    "amenity": "bicycle_parking",
+    "access": "yes"
+   },
+   {
+    "id": "node/9393230096",
+    "d_m": 209,
+    "amenity": "bicycle_parking",
+    "access": "yes"
+   },
+   {
+    "id": "node/3483825601",
+    "d_m": 211,
+    "amenity": "bicycle_parking",
+    "access": "yes"
+   },
+   {
+    "id": "node/11933511405",
+    "d_m": 221,
+    "amenity": "bicycle_parking"
+   },
+   {
+    "id": "node/11933510574",
+    "d_m": 225,
+    "amenity": "bicycle_parking"
+   },
+   {
+    "id": "node/6769845242",
+    "d_m": 232,
+    "amenity": "bicycle_parking"
+   }
+  ],
+  "amenity_bicycle_repair_station": [
+   {
+    "id": "node/3748979374",
+    "d_m": 113,
+    "name": "Kundenwerkstatt Veloplus",
+    "amenity": "bicycle_repair_station",
+    "access": "customers"
+   },
+   {
+    "id": "node/3735141257",
+    "d_m": 242,
+    "amenity": "bicycle_repair_station",
+    "access": "yes"
+   }
+  ],
+  "amenity_car_wash": [
+   {
+    "id": "node/4839569966",
+    "d_m": 185,
+    "name": "Autop",
+    "amenity": "car_wash",
+    "addr:street": "Sihlquai",
+    "addr:housenumber": "41"
+   }
+  ],
+  "amenity_university": [
+   {
+    "id": "node/5002825178",
+    "d_m": 137,
+    "name": "Fachhochschule Graubünden University of Applied Sciences",
+    "amenity": "university"
+   }
+  ],
+  "amenity_arts_centre": [
+   {
+    "id": "node/5168794062",
+    "d_m": 83,
+    "name": "iac Integratives Ausbildungszentrum",
+    "amenity": "arts_centre",
+    "addr:street": "Limmatstrasse",
+    "addr:housenumber": "28"
+   }
+  ],
+  "amenity_social_facility": [
+   {
+    "id": "node/13593546516",
+    "d_m": 117,
+    "name": "Gassencafé Sunestube",
+    "amenity": "social_facility",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "62"
+   },
+   {
+    "id": "node/5274657032",
+    "d_m": 127,
+    "name": "SAW-Siedlung Konradstrasse",
+    "amenity": "social_facility",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "65"
+   },
+   {
+    "id": "node/13299029101",
+    "d_m": 134,
+    "name": "sbv Beratung Zürich",
+    "amenity": "social_facility",
+    "addr:street": "Ausstellungsstrasse",
+    "addr:housenumber": "36"
+   }
+  ],
+  "amenity_clock": [
+   {
+    "id": "node/5318671889",
+    "d_m": 166,
+    "amenity": "clock"
+   }
+  ],
+  "amenity_vending_machine": [
+   {
+    "id": "node/12888020530",
+    "d_m": 99,
+    "amenity": "vending_machine"
+   },
+   {
+    "id": "node/7732425369",
+    "d_m": 120,
+    "amenity": "vending_machine"
+   },
+   {
+    "id": "node/7732400026",
+    "d_m": 131,
+    "amenity": "vending_machine"
+   },
+   {
+    "id": "node/13758903037",
+    "d_m": 168,
+    "amenity": "vending_machine"
+   },
+   {
+    "id": "node/12735855014",
+    "d_m": 181,
+    "amenity": "vending_machine"
+   },
+   {
+    "id": "node/5897598082",
+    "d_m": 205,
+    "amenity": "vending_machine"
+   },
+   {
+    "id": "node/12888037716",
+    "d_m": 211,
+    "amenity": "vending_machine"
+   },
+   {
+    "id": "node/5897598084",
+    "d_m": 213,
+    "amenity": "vending_machine"
+   },
+   {
+    "id": "node/12888047121",
+    "d_m": 216,
+    "amenity": "vending_machine"
+   },
+   {
+    "id": "node/12888036771",
+    "d_m": 247,
+    "amenity": "vending_machine"
+   },
+   {
+    "id": "node/12888032854",
+    "d_m": 249,
+    "amenity": "vending_machine"
+   }
+  ],
+  "amenity_parcel_locker": [
+   {
+    "id": "node/6581798816",
+    "d_m": 214,
+    "name": "My Post 24",
+    "amenity": "parcel_locker"
+   }
+  ],
+  "amenity_waste_disposal": [
+   {
+    "id": "node/10601216300",
+    "d_m": 238,
+    "amenity": "waste_disposal"
+   },
+   {
+    "id": "node/6769845243",
+    "d_m": 240,
+    "amenity": "waste_disposal"
+   }
+  ],
+  "amenity_community_centre": [
+   {
+    "id": "node/6872114785",
+    "d_m": 187,
+    "name": "Offenes Drucklabor",
+    "amenity": "community_centre"
+   }
+  ],
+  "amenity_bicycle_rental": [
+   {
+    "id": "node/11002386388",
+    "d_m": 176,
+    "name": "Museum für Gestaltung",
+    "amenity": "bicycle_rental"
+   },
+   {
+    "id": "node/6926734738",
+    "d_m": 197,
+    "name": "Sihlquai",
+    "amenity": "bicycle_rental"
+   },
+   {
+    "id": "node/7048666932",
+    "d_m": 237,
+    "name": "Zollstrasse",
+    "amenity": "bicycle_rental"
+   }
+  ],
+  "amenity_parking_entrance": [
+   {
+    "id": "node/11524634435",
+    "d_m": 168,
+    "amenity": "parking_entrance",
+    "parking": "multi-storey"
+   },
+   {
+    "id": "node/7207137437",
+    "d_m": 180,
+    "amenity": "parking_entrance",
+    "maxheight": "2",
+    "parking": "multi-storey"
+   }
+  ],
+  "amenity_doctors": [
+   {
+    "id": "node/7640325737",
+    "d_m": 82,
+    "name": "Checkpoint Zürich",
+    "amenity": "doctors",
+    "addr:street": "Limmatstrasse",
+    "addr:housenumber": "25"
+   },
+   {
+    "id": "node/10961078974",
+    "d_m": 103,
+    "name": "Permanence Medical Center",
+    "amenity": "doctors"
+   },
+   {
+    "id": "node/13207121336",
+    "d_m": 125,
+    "name": "Praxis am Klingenpark",
+    "amenity": "doctors",
+    "addr:street": "Ausstellungsstrasse",
+    "addr:housenumber": "41"
+   }
+  ],
+  "amenity_motorcycle_parking": [
+   {
+    "id": "node/9264607835",
+    "d_m": 201,
+    "amenity": "motorcycle_parking"
+   }
+  ],
+  "amenity_grit_bin": [
+   {
+    "id": "node/11455079058",
+    "d_m": 170,
+    "amenity": "grit_bin"
+   },
+   {
+    "id": "node/12260986598",
+    "d_m": 202,
+    "amenity": "grit_bin"
+   }
+  ],
+  "amenity_money_transfer": [
+   {
+    "id": "node/11828945686",
+    "d_m": 198,
+    "name": "Hidmona",
+    "amenity": "money_transfer"
+   },
+   {
+    "id": "node/11828895329",
+    "d_m": 204,
+    "name": "six seasons",
+    "amenity": "money_transfer",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "75"
+   }
+  ],
+  "amenity_car_rental": [
+   {
+    "id": "node/12056105102",
+    "d_m": 96,
+    "name": "Hertz",
+    "amenity": "car_rental"
+   }
+  ],
+  "amenity_charging_station": [
+   {
+    "id": "node/12218300403",
+    "d_m": 130,
+    "amenity": "charging_station",
+    "access": "yes"
+   },
+   {
+    "id": "node/12218300402",
+    "d_m": 131,
+    "amenity": "charging_station",
+    "access": "yes"
+   },
+   {
+    "id": "node/14206170586",
+    "d_m": 214,
+    "amenity": "charging_station"
+   },
+   {
+    "id": "node/14206183488",
+    "d_m": 217,
+    "amenity": "charging_station"
+   }
+  ],
+  "amenity_toilets": [
+   {
+    "id": "node/12310319226",
+    "d_m": 180,
+    "amenity": "toilets",
+    "access": "yes"
+   }
+  ],
+  "amenity_shelter": [
+   {
+    "id": "node/12735850227",
+    "d_m": 181,
+    "amenity": "shelter"
+   }
+  ],
+  "amenity_place_of_worship": [
+   {
+    "id": "node/13084185191",
+    "d_m": 70,
+    "name": "Forum des Orients",
+    "amenity": "place_of_worship",
+    "addr:street": "Hafnerstrasse",
+    "addr:housenumber": "41"
+   }
+  ],
+  "highway_tertiary": [
+   {
+    "id": "way/1055784503",
+    "d_m": 196,
+    "name": "Sihlquai",
+    "highway": "tertiary",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/1055784510",
+    "d_m": 197,
+    "name": "Sihlquai",
+    "highway": "tertiary",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/429114139",
+    "d_m": 198,
+    "name": "Sihlquai",
+    "highway": "tertiary",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/1388973300",
+    "d_m": 200,
+    "name": "Sihlquai",
+    "highway": "tertiary",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/1388973301",
+    "d_m": 201,
+    "name": "Sihlquai",
+    "highway": "tertiary",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/1389154855",
+    "d_m": 201,
+    "name": "Sihlquai",
+    "highway": "tertiary",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/1391317309",
+    "d_m": 201,
+    "name": "Sihlquai",
+    "highway": "tertiary",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/1055784500",
+    "d_m": 202,
+    "name": "Sihlquai",
+    "highway": "tertiary",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/109067917",
+    "d_m": 203,
+    "name": "Sihlquai",
+    "highway": "tertiary",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/1055784511",
+    "d_m": 206,
+    "name": "Sihlquai",
+    "highway": "tertiary",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/95474067",
+    "d_m": 214,
+    "name": "Sihlquai",
+    "highway": "tertiary",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/4310928",
+    "d_m": 233,
+    "name": "Sihlquai",
+    "highway": "tertiary",
+    "maxspeed": "50"
+   },
+   {
+    "id": "way/34696829",
+    "d_m": 238,
+    "name": "Zollbrücke",
+    "highway": "tertiary",
+    "maxspeed": "50"
+   },
+   {
+    "id": "way/34696827",
+    "d_m": 244,
+    "name": "Zollbrücke",
+    "highway": "tertiary",
+    "maxspeed": "50"
+   },
+   {
+    "id": "way/1055784507",
+    "d_m": 254,
+    "name": "Sihlquai",
+    "highway": "tertiary",
+    "maxspeed": "50"
+   },
+   {
+    "id": "way/145060857",
+    "d_m": 273,
+    "name": "Zollbrücke",
+    "highway": "tertiary",
+    "maxspeed": "50"
+   }
+  ],
+  "highway_residential": [
+   {
+    "id": "way/44354800",
+    "d_m": 4,
+    "name": "Hafnerstrasse",
+    "highway": "residential",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/227216172",
+    "d_m": 52,
+    "name": "Limmatstrasse",
+    "highway": "residential",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/44354802",
+    "d_m": 66,
+    "name": "Hafnerstrasse",
+    "highway": "residential",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/429114140",
+    "d_m": 80,
+    "name": "Hafnerstrasse",
+    "highway": "residential",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/656591304",
+    "d_m": 86,
+    "name": "Konradstrasse",
+    "highway": "residential",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/4803414",
+    "d_m": 110,
+    "name": "Baumgasse",
+    "highway": "residential",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/374523198",
+    "d_m": 111,
+    "name": "Limmatstrasse",
+    "highway": "residential"
+   },
+   {
+    "id": "way/84083637",
+    "d_m": 123,
+    "name": "Ausstellungsstrasse",
+    "highway": "residential",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/25149048",
+    "d_m": 128,
+    "name": "Zollstrasse",
+    "highway": "residential",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/28225747",
+    "d_m": 128,
+    "name": "Konradstrasse",
+    "highway": "residential",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/429114137",
+    "d_m": 140,
+    "name": "Ausstellungsstrasse",
+    "highway": "residential",
+    "maxspeed": "50"
+   },
+   {
+    "id": "way/1340502191",
+    "d_m": 154,
+    "name": "Limmatstrasse",
+    "highway": "residential"
+   },
+   {
+    "id": "way/1340502190",
+    "d_m": 155,
+    "name": "Limmatstrasse",
+    "highway": "residential"
+   },
+   {
+    "id": "way/429114138",
+    "d_m": 160,
+    "name": "Ausstellungsstrasse",
+    "highway": "residential",
+    "maxspeed": "50"
+   },
+   {
+    "id": "way/1340502189",
+    "d_m": 161,
+    "name": "Radgasse",
+    "highway": "residential",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/9388981",
+    "d_m": 163,
+    "name": "Radgasse",
+    "highway": "residential",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/550676065",
+    "d_m": 164,
+    "name": "Limmatstrasse",
+    "highway": "residential",
+    "maxspeed": "50"
+   },
+   {
+    "id": "way/44794885",
+    "d_m": 168,
+    "name": "Hafnerstrasse",
+    "highway": "residential",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/30612445",
+    "d_m": 169,
+    "name": "Klingenstrasse",
+    "highway": "residential",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/503583248",
+    "d_m": 184,
+    "name": "Zollstrasse",
+    "highway": "residential",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/37786117",
+    "d_m": 187,
+    "name": "Reishauerstrasse",
+    "highway": "residential",
+    "access": "no",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/4799502",
+    "d_m": 189,
+    "name": "Ausstellungsstrasse",
+    "highway": "residential",
+    "maxspeed": "50"
+   },
+   {
+    "id": "way/172055264",
+    "d_m": 190,
+    "name": "Josefstrasse",
+    "highway": "residential",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/429114141",
+    "d_m": 191,
+    "name": "Limmatstrasse",
+    "highway": "residential",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/30612458",
+    "d_m": 246,
+    "highway": "residential",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/84083633",
+    "d_m": 246,
+    "name": "Ausstellungsstrasse",
+    "highway": "residential",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/683609956",
+    "d_m": 254,
+    "name": "Neugasse",
+    "highway": "residential",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/1427934057",
+    "d_m": 273,
+    "name": "Konradstrasse",
+    "highway": "residential",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/341167192",
+    "d_m": 302,
+    "name": "Zollstrasse",
+    "highway": "residential",
+    "maxspeed": "30"
+   }
+  ],
+  "highway_living_street": [
+   {
+    "id": "way/1126514904",
+    "d_m": 103,
+    "name": "Hafnerstrasse",
+    "highway": "living_street",
+    "maxspeed": "20"
+   },
+   {
+    "id": "way/1126514906",
+    "d_m": 106,
+    "name": "Josefstrasse",
+    "highway": "living_street",
+    "maxspeed": "20"
+   },
+   {
+    "id": "way/4799504",
+    "d_m": 116,
+    "name": "Hafnerstrasse",
+    "highway": "living_street",
+    "maxspeed": "20"
+   },
+   {
+    "id": "way/1063652639",
+    "d_m": 123,
+    "name": "Zollstrasse",
+    "highway": "living_street",
+    "maxspeed": "20"
+   },
+   {
+    "id": "way/25149054",
+    "d_m": 178,
+    "name": "Radgasse",
+    "highway": "living_street",
+    "maxspeed": "20"
+   },
+   {
+    "id": "way/1063652638",
+    "d_m": 179,
+    "name": "Zollstrasse",
+    "highway": "living_street",
+    "maxspeed": "20"
+   },
+   {
+    "id": "way/434987932",
+    "d_m": 208,
+    "name": "Zollstrasse",
+    "highway": "living_street",
+    "maxspeed": "20"
+   }
+  ],
+  "highway_footway": [
+   {
+    "id": "way/903005854",
+    "d_m": 24,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369370206",
+    "d_m": 24,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369370207",
+    "d_m": 25,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369370205",
+    "d_m": 28,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658371782",
+    "d_m": 29,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369370211",
+    "d_m": 31,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658379728",
+    "d_m": 32,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1072576594",
+    "d_m": 34,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369370204",
+    "d_m": 36,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369370210",
+    "d_m": 38,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1072576592",
+    "d_m": 40,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1072576593",
+    "d_m": 40,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369370209",
+    "d_m": 40,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369370208",
+    "d_m": 41,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658371776",
+    "d_m": 42,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658371780",
+    "d_m": 42,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1226753174",
+    "d_m": 51,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658371778",
+    "d_m": 52,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1430037005",
+    "d_m": 53,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1430037006",
+    "d_m": 53,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658371774",
+    "d_m": 62,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658371786",
+    "d_m": 64,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658371784",
+    "d_m": 72,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1072577120",
+    "d_m": 72,
+    "highway": "footway"
+   },
+   {
+    "id": "way/762037749",
+    "d_m": 82,
+    "highway": "footway"
+   },
+   {
+    "id": "way/903005865",
+    "d_m": 83,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1073808955",
+    "d_m": 84,
+    "highway": "footway"
+   },
+   {
+    "id": "way/762037748",
+    "d_m": 85,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1071123183",
+    "d_m": 85,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1073016805",
+    "d_m": 87,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1073016797",
+    "d_m": 90,
+    "highway": "footway"
+   },
+   {
+    "id": "way/762037750",
+    "d_m": 91,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1071123181",
+    "d_m": 93,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1222614828",
+    "d_m": 94,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1375242341",
+    "d_m": 95,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1222614829",
+    "d_m": 96,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1226753173",
+    "d_m": 98,
+    "highway": "footway"
+   },
+   {
+    "id": "way/58573474",
+    "d_m": 100,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1126514905",
+    "d_m": 100,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1375242340",
+    "d_m": 106,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1126514903",
+    "d_m": 107,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1072577121",
+    "d_m": 108,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1073808956",
+    "d_m": 108,
+    "highway": "footway"
+   },
+   {
+    "id": "way/903005858",
+    "d_m": 109,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1436853395",
+    "d_m": 110,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658371787",
+    "d_m": 113,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658379718",
+    "d_m": 113,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658379726",
+    "d_m": 114,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1375242339",
+    "d_m": 116,
+    "highway": "footway"
+   },
+   {
+    "id": "way/903005857",
+    "d_m": 118,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658379716",
+    "d_m": 120,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658379717",
+    "d_m": 120,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1072577122",
+    "d_m": 120,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1226753172",
+    "d_m": 120,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1126514902",
+    "d_m": 121,
+    "highway": "footway"
+   },
+   {
+    "id": "way/122857853",
+    "d_m": 123,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1287605333",
+    "d_m": 123,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1072645217",
+    "d_m": 125,
+    "highway": "footway"
+   },
+   {
+    "id": "way/922453026",
+    "d_m": 126,
+    "highway": "footway"
+   },
+   {
+    "id": "way/58573510",
+    "d_m": 128,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658379715",
+    "d_m": 128,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1375242338",
+    "d_m": 128,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1072645231",
+    "d_m": 130,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1074138519",
+    "d_m": 131,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1226753171",
+    "d_m": 133,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1072645216",
+    "d_m": 135,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1126514901",
+    "d_m": 135,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1226753170",
+    "d_m": 136,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1072645212",
+    "d_m": 139,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1074138518",
+    "d_m": 139,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1214451818",
+    "d_m": 139,
+    "highway": "footway"
+   },
+   {
+    "id": "way/58573507",
+    "d_m": 140,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1375242345",
+    "d_m": 141,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1093989115",
+    "d_m": 142,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1072645225",
+    "d_m": 143,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1072645224",
+    "d_m": 144,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1287605334",
+    "d_m": 144,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1222614830",
+    "d_m": 145,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1073808952",
+    "d_m": 146,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1375242337",
+    "d_m": 146,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658371791",
+    "d_m": 149,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1072645222",
+    "d_m": 152,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369360504",
+    "d_m": 152,
+    "highway": "footway"
+   },
+   {
+    "id": "way/721665649",
+    "d_m": 153,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1073016798",
+    "d_m": 153,
+    "highway": "footway"
+   },
+   {
+    "id": "way/122857854",
+    "d_m": 154,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369360507",
+    "d_m": 154,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369360505",
+    "d_m": 155,
+    "highway": "footway"
+   },
+   {
+    "id": "way/586469259",
+    "d_m": 156,
+    "highway": "footway"
+   },
+   {
+    "id": "way/721665648",
+    "d_m": 157,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1073016799",
+    "d_m": 157,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1073016803",
+    "d_m": 157,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1093985640",
+    "d_m": 157,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1363115222",
+    "d_m": 157,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1073016804",
+    "d_m": 158,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369360511",
+    "d_m": 158,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658379710",
+    "d_m": 160,
+    "highway": "footway"
+   },
+   {
+    "id": "way/903005859",
+    "d_m": 160,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1363115339",
+    "d_m": 160,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369360506",
+    "d_m": 161,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658371810",
+    "d_m": 162,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1073016800",
+    "d_m": 162,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1363115223",
+    "d_m": 164,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1375242336",
+    "d_m": 164,
+    "highway": "footway"
+   },
+   {
+    "id": "way/903005852",
+    "d_m": 165,
+    "highway": "footway"
+   },
+   {
+    "id": "way/953685741",
+    "d_m": 165,
+    "highway": "footway"
+   },
+   {
+    "id": "way/903005846",
+    "d_m": 166,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1093985641",
+    "d_m": 166,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369360508",
+    "d_m": 166,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369360510",
+    "d_m": 166,
+    "highway": "footway"
+   },
+   {
+    "id": "way/721665647",
+    "d_m": 167,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1063652637",
+    "d_m": 167,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1073016802",
+    "d_m": 167,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1074137274",
+    "d_m": 168,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369370437",
+    "d_m": 168,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369370535",
+    "d_m": 168,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1363115340",
+    "d_m": 169,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369360509",
+    "d_m": 169,
+    "highway": "footway"
+   },
+   {
+    "id": "way/122857855",
+    "d_m": 170,
+    "highway": "footway"
+   },
+   {
+    "id": "way/721665650",
+    "d_m": 170,
+    "highway": "footway"
+   },
+   {
+    "id": "way/903005853",
+    "d_m": 170,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1071123185",
+    "d_m": 170,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369370438",
+    "d_m": 173,
+    "highway": "footway"
+   },
+   {
+    "id": "way/953685740",
+    "d_m": 175,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1375242344",
+    "d_m": 176,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1375242320",
+    "d_m": 177,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1073917900",
+    "d_m": 178,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1073016801",
+    "d_m": 179,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369360006",
+    "d_m": 180,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1363115376",
+    "d_m": 182,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1375242343",
+    "d_m": 182,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1074137275",
+    "d_m": 183,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369360009",
+    "d_m": 183,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658379708",
+    "d_m": 184,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1363115375",
+    "d_m": 184,
+    "highway": "footway"
+   },
+   {
+    "id": "way/58898483",
+    "d_m": 185,
+    "highway": "footway"
+   },
+   {
+    "id": "way/903005863",
+    "d_m": 185,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369360007",
+    "d_m": 185,
+    "highway": "footway"
+   },
+   {
+    "id": "way/257570068",
+    "d_m": 186,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658379712",
+    "d_m": 186,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1072645214",
+    "d_m": 186,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1363115373",
+    "d_m": 186,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1363115374",
+    "d_m": 186,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1074137273",
+    "d_m": 187,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1074137276",
+    "d_m": 188,
+    "highway": "footway"
+   },
+   {
+    "id": "way/28454110",
+    "d_m": 189,
+    "highway": "footway"
+   },
+   {
+    "id": "way/447671640",
+    "d_m": 189,
+    "highway": "footway"
+   },
+   {
+    "id": "way/721665652",
+    "d_m": 189,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1559376300",
+    "d_m": 189,
+    "highway": "footway"
+   },
+   {
+    "id": "way/447671637",
+    "d_m": 190,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369360008",
+    "d_m": 190,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1346646482",
+    "d_m": 191,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1375242342",
+    "d_m": 191,
+    "highway": "footway"
+   },
+   {
+    "id": "way/44693436",
+    "d_m": 192,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1073917899",
+    "d_m": 192,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1363115483",
+    "d_m": 192,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658371793",
+    "d_m": 193,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1074137277",
+    "d_m": 195,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1363115482",
+    "d_m": 195,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369360011",
+    "d_m": 195,
+    "highway": "footway"
+   },
+   {
+    "id": "way/58573464",
+    "d_m": 197,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1074137279",
+    "d_m": 197,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658379713",
+    "d_m": 198,
+    "highway": "footway"
+   },
+   {
+    "id": "way/107629684",
+    "d_m": 199,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1074137278",
+    "d_m": 199,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1346646483",
+    "d_m": 199,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1388973293",
+    "d_m": 199,
+    "highway": "footway"
+   },
+   {
+    "id": "way/903005862",
+    "d_m": 200,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1369360010",
+    "d_m": 200,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1442698527",
+    "d_m": 200,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1363115484",
+    "d_m": 201,
+    "highway": "footway"
+   },
+   {
+    "id": "way/721668462",
+    "d_m": 202,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1072645229",
+    "d_m": 202,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1388973294",
+    "d_m": 202,
+    "highway": "footway"
+   },
+   {
+    "id": "way/492788296",
+    "d_m": 203,
+    "highway": "footway"
+   },
+   {
+    "id": "way/903005866",
+    "d_m": 203,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1072645226",
+    "d_m": 203,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1173155451",
+    "d_m": 203,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1280868015",
+    "d_m": 203,
+    "highway": "footway"
+   },
+   {
+    "id": "way/228097170",
+    "d_m": 204,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1363115485",
+    "d_m": 204,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1363115798",
+    "d_m": 204,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1388973295",
+    "d_m": 204,
+    "highway": "footway"
+   },
+   {
+    "id": "way/586469256",
+    "d_m": 205,
+    "highway": "footway"
+   },
+   {
+    "id": "way/927212322",
+    "d_m": 205,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1072645230",
+    "d_m": 205,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1363115797",
+    "d_m": 205,
+    "highway": "footway"
+   },
+   {
+    "id": "way/44693435",
+    "d_m": 206,
+    "highway": "footway"
+   },
+   {
+    "id": "way/721665653",
+    "d_m": 207,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1347779238",
+    "d_m": 207,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1388973296",
+    "d_m": 207,
+    "highway": "footway"
+   },
+   {
+    "id": "way/107612399",
+    "d_m": 208,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658379701",
+    "d_m": 208,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1072645228",
+    "d_m": 208,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1389154858",
+    "d_m": 208,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1346149877",
+    "d_m": 209,
+    "highway": "footway",
+    "access": "no",
+    "motor_vehicle": "no"
+   },
+   {
+    "id": "way/1388973298",
+    "d_m": 209,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1274028450",
+    "d_m": 210,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1347779237",
+    "d_m": 210,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1388973297",
+    "d_m": 212,
+    "highway": "footway"
+   },
+   {
+    "id": "way/550676063",
+    "d_m": 213,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1280868472",
+    "d_m": 214,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1280868473",
+    "d_m": 214,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1363115793",
+    "d_m": 215,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1347779239",
+    "d_m": 216,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658379704",
+    "d_m": 217,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658371772",
+    "d_m": 218,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1363115794",
+    "d_m": 218,
+    "highway": "footway"
+   },
+   {
+    "id": "way/586469257",
+    "d_m": 221,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1420212548",
+    "d_m": 221,
+    "highway": "footway"
+   },
+   {
+    "id": "way/721665656",
+    "d_m": 222,
+    "highway": "footway"
+   },
+   {
+    "id": "way/586469258",
+    "d_m": 223,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1363115795",
+    "d_m": 224,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1076053252",
+    "d_m": 225,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1271783288",
+    "d_m": 225,
+    "highway": "footway"
+   },
+   {
+    "id": "way/4803413",
+    "d_m": 227,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1363115796",
+    "d_m": 227,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1370821213",
+    "d_m": 228,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1370821214",
+    "d_m": 228,
+    "highway": "footway"
+   },
+   {
+    "id": "way/88438871",
+    "d_m": 230,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1073917890",
+    "d_m": 230,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1341800546",
+    "d_m": 237,
+    "name": "Mattensteg",
+    "highway": "footway",
+    "motor_vehicle": "no"
+   },
+   {
+    "id": "way/1346149876",
+    "d_m": 237,
+    "name": "Platzspitzbrücke",
+    "highway": "footway",
+    "motor_vehicle": "no"
+   },
+   {
+    "id": "way/1123930082",
+    "d_m": 238,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1271783287",
+    "d_m": 238,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1370821215",
+    "d_m": 238,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1370821216",
+    "d_m": 238,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1375662761",
+    "d_m": 238,
+    "highway": "footway"
+   },
+   {
+    "id": "way/551027530",
+    "d_m": 239,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1123930083",
+    "d_m": 239,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1271783302",
+    "d_m": 240,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1221979466",
+    "d_m": 241,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1375662760",
+    "d_m": 241,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1073917898",
+    "d_m": 244,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1123930081",
+    "d_m": 245,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1072645232",
+    "d_m": 246,
+    "highway": "footway"
+   },
+   {
+    "id": "way/658371808",
+    "d_m": 248,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1123930085",
+    "d_m": 248,
+    "highway": "footway"
+   },
+   {
+    "id": "way/922453027",
+    "d_m": 249,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1076053244",
+    "d_m": 255,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1123930094",
+    "d_m": 264,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1565147944",
+    "d_m": 265,
+    "highway": "footway"
+   },
+   {
+    "id": "way/91095294",
+    "d_m": 275,
+    "highway": "footway"
+   },
+   {
+    "id": "way/1138944705",
+    "d_m": 295,
+    "highway": "footway",
+    "access": "private"
+   },
+   {
+    "id": "way/39429386",
+    "d_m": 299,
+    "name": "Negrellisteg",
+    "highway": "footway"
+   },
+   {
+    "id": "way/228097171",
+    "d_m": 368,
+    "highway": "footway"
+   }
+  ],
+  "railway": [
+   {
+    "id": "way/503589423",
+    "d_m": 120,
+    "name": "Museum für Gestaltung",
+    "railway": "platform"
+   },
+   {
+    "id": "way/503589424",
+    "d_m": 122,
+    "name": "Museum für Gestaltung",
+    "railway": "platform"
+   },
+   {
+    "id": "way/107423457",
+    "d_m": 140,
+    "railway": "rail",
+    "maxspeed": "80"
+   },
+   {
+    "id": "way/107382908",
+    "d_m": 145,
+    "railway": "rail",
+    "maxspeed": "80"
+   },
+   {
+    "id": "way/31822887",
+    "d_m": 152,
+    "railway": "rail",
+    "maxspeed": "80"
+   },
+   {
+    "id": "way/91315244",
+    "d_m": 157,
+    "railway": "rail",
+    "maxspeed": "80"
+   },
+   {
+    "id": "way/107423442",
+    "d_m": 160,
+    "railway": "rail",
+    "maxspeed": "80"
+   },
+   {
+    "id": "way/107423444",
+    "d_m": 161,
+    "railway": "rail",
+    "service": "crossover"
+   },
+   {
+    "id": "way/107423441",
+    "d_m": 162,
+    "railway": "rail",
+    "service": "crossover"
+   },
+   {
+    "id": "way/107423456",
+    "d_m": 163,
+    "railway": "rail",
+    "maxspeed": "80"
+   },
+   {
+    "id": "way/107363837",
+    "d_m": 173,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107382906",
+    "d_m": 174,
+    "railway": "rail",
+    "service": "yard"
+   },
+   {
+    "id": "way/107329320",
+    "d_m": 175,
+    "railway": "rail",
+    "service": "yard"
+   },
+   {
+    "id": "way/107382884",
+    "d_m": 175,
+    "railway": "rail",
+    "service": "yard",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107363801",
+    "d_m": 178,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107382931",
+    "d_m": 178,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/375809136",
+    "d_m": 179,
+    "railway": "rail",
+    "maxspeed": "80"
+   },
+   {
+    "id": "way/375809152",
+    "d_m": 181,
+    "railway": "rail",
+    "service": "siding"
+   },
+   {
+    "id": "way/375809153",
+    "d_m": 181,
+    "railway": "rail",
+    "service": "siding"
+   },
+   {
+    "id": "way/375809134",
+    "d_m": 183,
+    "railway": "rail",
+    "maxspeed": "80"
+   },
+   {
+    "id": "way/107382873",
+    "d_m": 186,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107382889",
+    "d_m": 186,
+    "railway": "rail",
+    "service": "yard"
+   },
+   {
+    "id": "way/107382887",
+    "d_m": 188,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107382866",
+    "d_m": 190,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107382894",
+    "d_m": 191,
+    "railway": "rail",
+    "service": "yard",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107382929",
+    "d_m": 201,
+    "railway": "rail",
+    "service": "yard"
+   },
+   {
+    "id": "way/107382934",
+    "d_m": 203,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/1279973152",
+    "d_m": 203,
+    "railway": "tram",
+    "maxspeed": "12"
+   },
+   {
+    "id": "way/107382892",
+    "d_m": 204,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107382898",
+    "d_m": 205,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107382885",
+    "d_m": 206,
+    "railway": "rail",
+    "service": "yard",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/217574333",
+    "d_m": 208,
+    "name": "Sihlquai/HB",
+    "railway": "platform"
+   },
+   {
+    "id": "way/107370222",
+    "d_m": 209,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107382888",
+    "d_m": 209,
+    "railway": "rail",
+    "service": "yard",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/9384239",
+    "d_m": 210,
+    "railway": "rail",
+    "maxspeed": "80"
+   },
+   {
+    "id": "way/1279973150",
+    "d_m": 211,
+    "railway": "tram",
+    "maxspeed": "12"
+   },
+   {
+    "id": "way/107423447",
+    "d_m": 212,
+    "railway": "rail",
+    "maxspeed": "80"
+   },
+   {
+    "id": "way/107382907",
+    "d_m": 214,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/217574332",
+    "d_m": 214,
+    "name": "Sihlquai/HB",
+    "railway": "platform"
+   },
+   {
+    "id": "way/107370169",
+    "d_m": 215,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107329347",
+    "d_m": 216,
+    "railway": "rail",
+    "service": "yard"
+   },
+   {
+    "id": "way/107363856",
+    "d_m": 216,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107382880",
+    "d_m": 217,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107370225",
+    "d_m": 218,
+    "railway": "rail",
+    "service": "yard",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107382869",
+    "d_m": 218,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107370184",
+    "d_m": 221,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107382928",
+    "d_m": 221,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107370209",
+    "d_m": 222,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107382922",
+    "d_m": 222,
+    "railway": "rail",
+    "service": "yard",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107370147",
+    "d_m": 228,
+    "railway": "rail",
+    "service": "yard",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107370143",
+    "d_m": 230,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107370207",
+    "d_m": 230,
+    "railway": "rail",
+    "service": "yard"
+   },
+   {
+    "id": "way/107382882",
+    "d_m": 231,
+    "railway": "rail",
+    "service": "yard",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107370193",
+    "d_m": 232,
+    "railway": "rail",
+    "service": "yard",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107382917",
+    "d_m": 235,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107382933",
+    "d_m": 235,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107363805",
+    "d_m": 236,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107382913",
+    "d_m": 237,
+    "railway": "rail",
+    "service": "yard",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107370190",
+    "d_m": 238,
+    "railway": "rail",
+    "service": "yard",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107370233",
+    "d_m": 238,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107363809",
+    "d_m": 240,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107363848",
+    "d_m": 242,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107370230",
+    "d_m": 245,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107382871",
+    "d_m": 248,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/1568611130",
+    "d_m": 248,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/1568613881",
+    "d_m": 248,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107382916",
+    "d_m": 249,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/318723540",
+    "d_m": 249,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/1568611129",
+    "d_m": 250,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/1568613880",
+    "d_m": 250,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107363832",
+    "d_m": 251,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107363830",
+    "d_m": 252,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107382935",
+    "d_m": 253,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107363840",
+    "d_m": 257,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107382904",
+    "d_m": 259,
+    "railway": "rail",
+    "service": "yard",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107370133",
+    "d_m": 260,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107370116",
+    "d_m": 265,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107363841",
+    "d_m": 269,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107382875",
+    "d_m": 270,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107363804",
+    "d_m": 271,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/11054305",
+    "d_m": 272,
+    "railway": "tram",
+    "maxspeed": "12"
+   },
+   {
+    "id": "way/107370180",
+    "d_m": 277,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107370194",
+    "d_m": 277,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/217436836",
+    "d_m": 280,
+    "railway": "tram"
+   },
+   {
+    "id": "way/107363842",
+    "d_m": 290,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107363816",
+    "d_m": 301,
+    "railway": "rail",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/107382915",
+    "d_m": 305,
+    "railway": "rail",
+    "service": "yard"
+   },
+   {
+    "id": "way/107382867",
+    "d_m": 311,
+    "railway": "rail",
+    "maxspeed": "80"
+   },
+   {
+    "id": "way/211264979",
+    "d_m": 325,
+    "railway": "rail",
+    "maxspeed": "80"
+   },
+   {
+    "id": "way/354946072",
+    "d_m": 326,
+    "railway": "rail",
+    "maxspeed": "80"
+   },
+   {
+    "id": "way/211264977",
+    "d_m": 329,
+    "railway": "rail",
+    "maxspeed": "80"
+   },
+   {
+    "id": "way/107329342",
+    "d_m": 335,
+    "railway": "rail",
+    "service": "yard"
+   },
+   {
+    "id": "way/107423453",
+    "d_m": 347,
+    "railway": "rail",
+    "maxspeed": "80"
+   },
+   {
+    "id": "way/107423448",
+    "d_m": 348,
+    "railway": "rail",
+    "maxspeed": "80"
+   },
+   {
+    "id": "way/107329291",
+    "d_m": 350,
+    "railway": "rail",
+    "service": "yard"
+   },
+   {
+    "id": "way/375809135",
+    "d_m": 394,
+    "railway": "rail",
+    "maxspeed": "80"
+   },
+   {
+    "id": "way/375809137",
+    "d_m": 394,
+    "railway": "rail",
+    "maxspeed": "80"
+   },
+   {
+    "id": "way/27429404",
+    "d_m": 530,
+    "railway": "tram",
+    "maxspeed": "48"
+   },
+   {
+    "id": "way/217436838",
+    "d_m": 613,
+    "railway": "tram",
+    "maxspeed": "48"
+   }
+  ],
+  "building_school": [
+   {
+    "id": "way/1410885715",
+    "d_m": 58,
+    "name": "Baugewerbliche Berufsschule Zürich",
+    "building": "school",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/377103437",
+    "d_m": 206,
+    "building": "school",
+    "addr:street": "Limmatstrasse",
+    "addr:housenumber": "80",
+    "building:levels": "3"
+   },
+   {
+    "id": "way/10696344",
+    "d_m": 219,
+    "building": "school"
+   },
+   {
+    "id": "way/377103438",
+    "d_m": 219,
+    "building": "school",
+    "addr:street": "Ausstellungsstrasse",
+    "addr:housenumber": "77",
+    "building:levels": "3"
+   },
+   {
+    "id": "way/377103436",
+    "d_m": 229,
+    "building": "school",
+    "addr:street": "Limmatstrasse",
+    "addr:housenumber": "84",
+    "building:levels": "2"
+   },
+   {
+    "id": "way/70730687",
+    "d_m": 246,
+    "building": "school",
+    "addr:street": "Ausstellungsstrasse",
+    "addr:housenumber": "79",
+    "building:levels": "2"
+   },
+   {
+    "id": "way/1001703753",
+    "d_m": 253,
+    "building": "school",
+    "addr:street": "Limmatstrasse",
+    "addr:housenumber": "90",
+    "building:levels": "5"
+   }
+  ],
+  "highway_steps": [
+   {
+    "id": "way/1072645218",
+    "d_m": 133,
+    "highway": "steps"
+   },
+   {
+    "id": "way/1072645219",
+    "d_m": 137,
+    "highway": "steps"
+   },
+   {
+    "id": "way/1072645220",
+    "d_m": 146,
+    "highway": "steps"
+   },
+   {
+    "id": "way/1072645223",
+    "d_m": 146,
+    "highway": "steps"
+   },
+   {
+    "id": "way/1072645221",
+    "d_m": 147,
+    "highway": "steps"
+   },
+   {
+    "id": "way/1093985639",
+    "d_m": 160,
+    "highway": "steps"
+   },
+   {
+    "id": "way/721665651",
+    "d_m": 177,
+    "highway": "steps"
+   },
+   {
+    "id": "way/1419591414",
+    "d_m": 179,
+    "highway": "steps"
+   },
+   {
+    "id": "way/88523689",
+    "d_m": 196,
+    "highway": "steps"
+   },
+   {
+    "id": "way/721665654",
+    "d_m": 203,
+    "highway": "steps"
+   },
+   {
+    "id": "way/31823281",
+    "d_m": 204,
+    "highway": "steps"
+   },
+   {
+    "id": "way/107612429",
+    "d_m": 206,
+    "highway": "steps"
+   },
+   {
+    "id": "way/1072645227",
+    "d_m": 207,
+    "highway": "steps"
+   },
+   {
+    "id": "way/1560088007",
+    "d_m": 208,
+    "highway": "steps"
+   },
+   {
+    "id": "way/1274028455",
+    "d_m": 213,
+    "highway": "steps"
+   },
+   {
+    "id": "way/1271724648",
+    "d_m": 216,
+    "highway": "steps"
+   },
+   {
+    "id": "way/107612418",
+    "d_m": 218,
+    "highway": "steps"
+   },
+   {
+    "id": "way/721665657",
+    "d_m": 218,
+    "highway": "steps"
+   },
+   {
+    "id": "way/1280857382",
+    "d_m": 227,
+    "highway": "steps"
+   },
+   {
+    "id": "way/1271745149",
+    "d_m": 228,
+    "highway": "steps"
+   },
+   {
+    "id": "way/107629688",
+    "d_m": 229,
+    "highway": "steps"
+   },
+   {
+    "id": "way/1271783301",
+    "d_m": 230,
+    "highway": "steps"
+   },
+   {
+    "id": "way/107612402",
+    "d_m": 232,
+    "highway": "steps"
+   },
+   {
+    "id": "way/1271783289",
+    "d_m": 232,
+    "highway": "steps"
+   },
+   {
+    "id": "way/1271783300",
+    "d_m": 232,
+    "highway": "steps"
+   },
+   {
+    "id": "way/107629658",
+    "d_m": 238,
+    "highway": "steps"
+   },
+   {
+    "id": "way/107612439",
+    "d_m": 240,
+    "highway": "steps"
+   },
+   {
+    "id": "way/1280857383",
+    "d_m": 240,
+    "highway": "steps"
+   },
+   {
+    "id": "way/1271959071",
+    "d_m": 241,
+    "highway": "steps"
+   },
+   {
+    "id": "way/107612388",
+    "d_m": 246,
+    "highway": "steps"
+   },
+   {
+    "id": "way/107612428",
+    "d_m": 250,
+    "highway": "steps"
+   },
+   {
+    "id": "way/922453024",
+    "d_m": 250,
+    "highway": "steps"
+   }
+  ],
+  "landuse": [
+   {
+    "id": "way/1375246465",
+    "d_m": 100,
+    "landuse": "grass"
+   },
+   {
+    "id": "way/1071123195",
+    "d_m": 103,
+    "landuse": "grass"
+   },
+   {
+    "id": "way/1375246464",
+    "d_m": 111,
+    "landuse": "grass"
+   },
+   {
+    "id": "way/1375246463",
+    "d_m": 122,
+    "landuse": "grass"
+   },
+   {
+    "id": "way/1375246462",
+    "d_m": 136,
+    "landuse": "grass"
+   },
+   {
+    "id": "way/1375246461",
+    "d_m": 154,
+    "landuse": "grass"
+   },
+   {
+    "id": "way/282672813",
+    "d_m": 467,
+    "landuse": "residential"
+   },
+   {
+    "id": "way/32858296",
+    "d_m": 1520,
+    "landuse": "railway"
+   }
+  ],
+  "building_office": [
+   {
+    "id": "way/70730599",
+    "d_m": 43,
+    "building": "office",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "32",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123415515",
+    "d_m": 71,
+    "building": "office",
+    "addr:street": "Hafnerstrasse",
+    "addr:housenumber": "10",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/58573498",
+    "d_m": 85,
+    "building": "office",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "58",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/378985515",
+    "d_m": 85,
+    "building": "office",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/58573467",
+    "d_m": 90,
+    "name": "Laufbahnzentrum",
+    "building": "office",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "60",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/123392325",
+    "d_m": 90,
+    "building": "office",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "20",
+    "building:levels": "3"
+   },
+   {
+    "id": "way/123392309",
+    "d_m": 92,
+    "building": "office",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "42",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/70730832",
+    "d_m": 99,
+    "building": "office",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "20",
+    "building:levels": "3"
+   },
+   {
+    "id": "way/70730838",
+    "d_m": 110,
+    "building": "office",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "30a",
+    "building:levels": "2"
+   },
+   {
+    "id": "way/123452386",
+    "d_m": 114,
+    "building": "office",
+    "addr:street": "Limmatstrasse",
+    "addr:housenumber": "63",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123452385",
+    "d_m": 116,
+    "building": "office",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "62",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/637954774",
+    "d_m": 143,
+    "building": "office",
+    "building:levels": "7"
+   },
+   {
+    "id": "way/70730593",
+    "d_m": 170,
+    "building": "office",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "6",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/637954773",
+    "d_m": 174,
+    "building": "office",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "11",
+    "building:levels": "7"
+   },
+   {
+    "id": "way/58573470",
+    "d_m": 182,
+    "building": "office",
+    "addr:street": "Reishauerstrasse",
+    "addr:housenumber": "9",
+    "building:levels": "2"
+   },
+   {
+    "id": "way/54176372",
+    "d_m": 191,
+    "building": "office"
+   },
+   {
+    "id": "way/378985493",
+    "d_m": 195,
+    "building": "office",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/378985451",
+    "d_m": 264,
+    "building": "office",
+    "addr:street": "Neugasse",
+    "addr:housenumber": "10",
+    "building:levels": "8"
+   }
+  ],
+  "highway_service": [
+   {
+    "id": "way/762037747",
+    "d_m": 65,
+    "highway": "service",
+    "service": "driveway"
+   },
+   {
+    "id": "way/762037751",
+    "d_m": 91,
+    "highway": "service",
+    "service": "driveway"
+   },
+   {
+    "id": "way/841704805",
+    "d_m": 94,
+    "highway": "service",
+    "maxheight": "2.85",
+    "service": "driveway"
+   },
+   {
+    "id": "way/841704807",
+    "d_m": 94,
+    "highway": "service",
+    "service": "driveway"
+   },
+   {
+    "id": "way/841704804",
+    "d_m": 102,
+    "highway": "service",
+    "service": "driveway"
+   },
+   {
+    "id": "way/1073808953",
+    "d_m": 102,
+    "highway": "service"
+   },
+   {
+    "id": "way/1073808954",
+    "d_m": 102,
+    "highway": "service"
+   },
+   {
+    "id": "way/762037746",
+    "d_m": 103,
+    "highway": "service",
+    "service": "driveway"
+   },
+   {
+    "id": "way/1442698519",
+    "d_m": 108,
+    "highway": "service"
+   },
+   {
+    "id": "way/1436853396",
+    "d_m": 115,
+    "highway": "service",
+    "service": "driveway"
+   },
+   {
+    "id": "way/1442698518",
+    "d_m": 117,
+    "highway": "service"
+   },
+   {
+    "id": "way/903005847",
+    "d_m": 122,
+    "highway": "service"
+   },
+   {
+    "id": "way/1071123198",
+    "d_m": 122,
+    "highway": "service",
+    "motor_vehicle": "no"
+   },
+   {
+    "id": "way/1442698515",
+    "d_m": 124,
+    "highway": "service"
+   },
+   {
+    "id": "way/123042006",
+    "d_m": 126,
+    "highway": "service",
+    "service": "driveway",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/1442698516",
+    "d_m": 130,
+    "highway": "service"
+   },
+   {
+    "id": "way/903005848",
+    "d_m": 132,
+    "highway": "service",
+    "service": "parking_aisle"
+   },
+   {
+    "id": "way/631381262",
+    "d_m": 135,
+    "highway": "service",
+    "motor_vehicle": "no"
+   },
+   {
+    "id": "way/123415529",
+    "d_m": 138,
+    "highway": "service",
+    "service": "driveway",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/631381261",
+    "d_m": 140,
+    "highway": "service",
+    "motor_vehicle": "no"
+   },
+   {
+    "id": "way/1442698522",
+    "d_m": 145,
+    "highway": "service"
+   },
+   {
+    "id": "way/123042005",
+    "d_m": 146,
+    "highway": "service",
+    "maxweight": "28",
+    "service": "driveway",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/1214451819",
+    "d_m": 155,
+    "highway": "service",
+    "service": "driveway"
+   },
+   {
+    "id": "way/123448150",
+    "d_m": 158,
+    "highway": "service",
+    "service": "driveway",
+    "maxspeed": "30"
+   },
+   {
+    "id": "way/329040239",
+    "d_m": 158,
+    "highway": "service",
+    "motor_vehicle": "no"
+   },
+   {
+    "id": "way/721665655",
+    "d_m": 162,
+    "highway": "service",
+    "maxheight": "3"
+   },
+   {
+    "id": "way/1071123199",
+    "d_m": 167,
+    "highway": "service",
+    "motor_vehicle": "no"
+   },
+   {
+    "id": "way/772017844",
+    "d_m": 173,
+    "highway": "service"
+   },
+   {
+    "id": "way/329040241",
+    "d_m": 174,
+    "highway": "service",
+    "motor_vehicle": "no"
+   },
+   {
+    "id": "way/772017843",
+    "d_m": 181,
+    "highway": "service"
+   },
+   {
+    "id": "way/54176375",
+    "d_m": 189,
+    "highway": "service"
+   },
+   {
+    "id": "way/1055784509",
+    "d_m": 189,
+    "highway": "service",
+    "access": "customers",
+    "maxheight": "2.4",
+    "service": "drive-through"
+   },
+   {
+    "id": "way/1055784505",
+    "d_m": 193,
+    "highway": "service",
+    "access": "customers",
+    "service": "drive-through"
+   },
+   {
+    "id": "way/374528541",
+    "d_m": 197,
+    "highway": "service",
+    "access": "no",
+    "maxspeed": "50"
+   },
+   {
+    "id": "way/1055784501",
+    "d_m": 197,
+    "highway": "service",
+    "access": "customers",
+    "service": "drive-through"
+   },
+   {
+    "id": "way/374523195",
+    "d_m": 225,
+    "highway": "service",
+    "access": "no",
+    "maxspeed": "50"
+   },
+   {
+    "id": "way/539455021",
+    "d_m": 226,
+    "highway": "service",
+    "access": "no",
+    "maxspeed": "50"
+   },
+   {
+    "id": "way/387648671",
+    "d_m": 232,
+    "name": "Zollstrasse",
+    "highway": "service"
+   },
+   {
+    "id": "way/447671638",
+    "d_m": 234,
+    "highway": "service"
+   },
+   {
+    "id": "way/1089995307",
+    "d_m": 242,
+    "highway": "service",
+    "access": "no",
+    "maxspeed": "50"
+   },
+   {
+    "id": "way/1212508359",
+    "d_m": 250,
+    "highway": "service",
+    "service": "parking_aisle"
+   },
+   {
+    "id": "way/228097172",
+    "d_m": 254,
+    "highway": "service"
+   },
+   {
+    "id": "way/375256322",
+    "d_m": 260,
+    "highway": "service",
+    "service": "driveway"
+   },
+   {
+    "id": "way/539455020",
+    "d_m": 281,
+    "name": "Zollbrücke",
+    "highway": "service",
+    "access": "no",
+    "maxspeed": "50"
+   }
+  ],
+  "building_apartments": [
+   {
+    "id": "way/123415520",
+    "d_m": 14,
+    "building": "apartments",
+    "addr:street": "Hafnerstrasse",
+    "addr:housenumber": "24",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/123392328",
+    "d_m": 23,
+    "building": "apartments",
+    "addr:street": "Hafnerstrasse",
+    "addr:housenumber": "23",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123415527",
+    "d_m": 23,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "40",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123273726",
+    "d_m": 30,
+    "building": "apartments",
+    "addr:street": "Limmatstrasse",
+    "addr:housenumber": "35",
+    "building:levels": "3"
+   },
+   {
+    "id": "way/123392306",
+    "d_m": 30,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "36",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123452381",
+    "d_m": 35,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "48",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123273724",
+    "d_m": 44,
+    "building": "apartments",
+    "addr:street": "Limmatstrasse",
+    "addr:housenumber": "31",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/123452382",
+    "d_m": 44,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "50",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/70730573",
+    "d_m": 50,
+    "building": "apartments",
+    "addr:street": "Hafnerstrasse",
+    "addr:housenumber": "17",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/123452383",
+    "d_m": 54,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "52",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123415528",
+    "d_m": 56,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "49",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/123415524",
+    "d_m": 59,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "30",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/70730768",
+    "d_m": 60,
+    "building": "apartments",
+    "addr:street": "Limmatstrasse",
+    "addr:housenumber": "27",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/70730617",
+    "d_m": 62,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "33",
+    "building:levels": "7"
+   },
+   {
+    "id": "way/123452384",
+    "d_m": 65,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "54",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123415531",
+    "d_m": 67,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "51",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/123415532",
+    "d_m": 68,
+    "building": "apartments",
+    "addr:street": "Hafnerstrasse",
+    "addr:housenumber": "13",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123415522",
+    "d_m": 70,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "28",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/378985486",
+    "d_m": 72,
+    "building": "apartments",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/123273722",
+    "d_m": 79,
+    "building": "apartments",
+    "addr:street": "Limmatstrasse",
+    "addr:housenumber": "25",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/70730641",
+    "d_m": 80,
+    "building": "apartments",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "18",
+    "building:levels": "3"
+   },
+   {
+    "id": "way/123415533",
+    "d_m": 83,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "55",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/123415521",
+    "d_m": 88,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "25",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123415534",
+    "d_m": 96,
+    "building": "apartments",
+    "addr:street": "Hafnerstrasse",
+    "addr:housenumber": "7",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/123415519",
+    "d_m": 97,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "23",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123273721",
+    "d_m": 100,
+    "building": "apartments",
+    "addr:street": "Limmatstrasse",
+    "addr:housenumber": "23",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/70730668",
+    "d_m": 103,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "61",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123448108",
+    "d_m": 103,
+    "building": "apartments",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "10",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/123392304",
+    "d_m": 107,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "21",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/123448110",
+    "d_m": 107,
+    "building": "apartments",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "12",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/378985496",
+    "d_m": 107,
+    "building": "apartments",
+    "building:levels": "3"
+   },
+   {
+    "id": "way/378985507",
+    "d_m": 109,
+    "building": "apartments",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/70730653",
+    "d_m": 115,
+    "building": "apartments",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "22",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123392319",
+    "d_m": 115,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "18",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/378985511",
+    "d_m": 115,
+    "building": "apartments",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/123452391",
+    "d_m": 119,
+    "building": "apartments",
+    "addr:street": "Klingenstrasse",
+    "addr:housenumber": "40",
+    "building:levels": "3"
+   },
+   {
+    "id": "way/378985513",
+    "d_m": 121,
+    "building": "apartments",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/70730734",
+    "d_m": 123,
+    "building": "apartments",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "30",
+    "building:levels": "3"
+   },
+   {
+    "id": "way/122943298",
+    "d_m": 127,
+    "building": "apartments",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "26",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123041985",
+    "d_m": 127,
+    "building": "apartments",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/122943301",
+    "d_m": 128,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "65",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/123392315",
+    "d_m": 129,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "17",
+    "building:levels": "3"
+   },
+   {
+    "id": "way/637954775",
+    "d_m": 130,
+    "building": "apartments",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "37",
+    "building:levels": "8"
+   },
+   {
+    "id": "way/123392312",
+    "d_m": 131,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "14",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/70730639",
+    "d_m": 132,
+    "building": "apartments",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/58573473",
+    "d_m": 133,
+    "building": "apartments",
+    "addr:street": "Limmatstrasse",
+    "addr:housenumber": "65",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/122943299",
+    "d_m": 133,
+    "building": "apartments",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "28",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123452387",
+    "d_m": 133,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "66",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123452390",
+    "d_m": 134,
+    "building": "apartments",
+    "addr:street": "Klingenstrasse",
+    "addr:housenumber": "38",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123041997",
+    "d_m": 137,
+    "building": "apartments",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "54",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/70730580",
+    "d_m": 143,
+    "building": "apartments",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "32",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123041987",
+    "d_m": 145,
+    "building": "apartments",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "56",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/378985521",
+    "d_m": 147,
+    "building": "apartments",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/123415516",
+    "d_m": 148,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "12",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/378985504",
+    "d_m": 150,
+    "building": "apartments",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/70730612",
+    "d_m": 153,
+    "building": "apartments",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "14",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/637954776",
+    "d_m": 153,
+    "building": "apartments",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "51",
+    "building:levels": "8"
+   },
+   {
+    "id": "way/70730696",
+    "d_m": 155,
+    "building": "apartments",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "36",
+    "building:levels": "3"
+   },
+   {
+    "id": "way/122943297",
+    "d_m": 159,
+    "building": "apartments",
+    "addr:street": "Klingenstrasse",
+    "addr:housenumber": "24",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/70730782",
+    "d_m": 162,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "9",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/58573495",
+    "d_m": 163,
+    "building": "apartments",
+    "addr:street": "Klingenstrasse",
+    "addr:housenumber": "37",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/58573500",
+    "d_m": 164,
+    "building": "apartments",
+    "addr:street": "Klingenstrasse",
+    "addr:housenumber": "35",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/1069926443",
+    "d_m": 164,
+    "building": "apartments",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/123229410",
+    "d_m": 165,
+    "building": "apartments",
+    "addr:street": "Radgasse",
+    "addr:housenumber": "3",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/58573499",
+    "d_m": 169,
+    "building": "apartments",
+    "addr:street": "Klingenstrasse",
+    "addr:housenumber": "33",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/123273720",
+    "d_m": 169,
+    "building": "apartments",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "12",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/378985520",
+    "d_m": 169,
+    "building": "apartments"
+   },
+   {
+    "id": "way/637954777",
+    "d_m": 169,
+    "building": "apartments",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "53",
+    "building:levels": "8"
+   },
+   {
+    "id": "way/58573481",
+    "d_m": 170,
+    "building": "apartments",
+    "addr:street": "Klingenstrasse",
+    "addr:housenumber": "39"
+   },
+   {
+    "id": "way/70730621",
+    "d_m": 172,
+    "building": "apartments",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "40",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/123448133",
+    "d_m": 177,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "71",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/378985477",
+    "d_m": 178,
+    "building": "apartments",
+    "addr:street": "Hafnerstrasse",
+    "addr:housenumber": "60b"
+   },
+   {
+    "id": "way/123458760",
+    "d_m": 180,
+    "building": "apartments",
+    "addr:street": "Reishauerstrasse",
+    "addr:housenumber": "7",
+    "building:levels": "2"
+   },
+   {
+    "id": "way/58573493",
+    "d_m": 181,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "72",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123448114",
+    "d_m": 181,
+    "building": "apartments",
+    "addr:street": "Klingenstrasse",
+    "addr:housenumber": "23",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123229409",
+    "d_m": 184,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "3",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/123041992",
+    "d_m": 187,
+    "building": "apartments",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/637954778",
+    "d_m": 187,
+    "building": "apartments",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "57",
+    "building:levels": "8"
+   },
+   {
+    "id": "way/123448111",
+    "d_m": 188,
+    "building": "apartments",
+    "addr:street": "Klingenstrasse",
+    "addr:housenumber": "21",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/123229408",
+    "d_m": 190,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "2",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/123229411",
+    "d_m": 190,
+    "building": "apartments",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "6",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/123448136",
+    "d_m": 190,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "73",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/378985519",
+    "d_m": 190,
+    "building": "apartments",
+    "addr:street": "Sihlquai",
+    "addr:housenumber": "67"
+   },
+   {
+    "id": "way/378985480",
+    "d_m": 191,
+    "building": "apartments",
+    "addr:street": "Sihlquai",
+    "addr:housenumber": "65"
+   },
+   {
+    "id": "way/123458766",
+    "d_m": 197,
+    "building": "apartments",
+    "addr:street": "Limmatstrasse",
+    "addr:housenumber": "85",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123458762",
+    "d_m": 199,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "76",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123229407",
+    "d_m": 200,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "1",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/123448138",
+    "d_m": 202,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "75",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/637954779",
+    "d_m": 203,
+    "building": "apartments",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "59",
+    "building:levels": "8"
+   },
+   {
+    "id": "way/123448119",
+    "d_m": 209,
+    "building": "apartments",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "46",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123041994",
+    "d_m": 210,
+    "building": "apartments",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "45",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/123042003",
+    "d_m": 216,
+    "building": "apartments",
+    "addr:street": "Klingenstrasse",
+    "addr:housenumber": "9",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/123448123",
+    "d_m": 221,
+    "building": "apartments",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "48",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/637954780",
+    "d_m": 221,
+    "building": "apartments",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "61",
+    "building:levels": "8"
+   },
+   {
+    "id": "way/123041995",
+    "d_m": 222,
+    "building": "apartments",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "47",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/123448124",
+    "d_m": 231,
+    "building": "apartments",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "50",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123448146",
+    "d_m": 231,
+    "building": "apartments",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "81",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123448131",
+    "d_m": 233,
+    "building": "apartments",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "54",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123448128",
+    "d_m": 239,
+    "building": "apartments",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "52",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/378985473",
+    "d_m": 240,
+    "building": "apartments",
+    "addr:street": "Neugasse",
+    "addr:housenumber": "6",
+    "building:levels": "8"
+   }
+  ],
+  "building_yes": [
+   {
+    "id": "way/1412996002",
+    "d_m": 53,
+    "building": "yes",
+    "amenity": "shelter"
+   },
+   {
+    "id": "way/123415525",
+    "d_m": 56,
+    "building": "yes",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "30a"
+   },
+   {
+    "id": "way/362886705",
+    "d_m": 60,
+    "building": "yes",
+    "addr:street": "Hafnerstrasse",
+    "addr:housenumber": "39"
+   },
+   {
+    "id": "way/1412996588",
+    "d_m": 63,
+    "building": "yes",
+    "addr:street": "Limmatstrasse",
+    "addr:housenumber": "53a",
+    "building:levels": "1"
+   },
+   {
+    "id": "way/378985481",
+    "d_m": 64,
+    "building": "yes"
+   },
+   {
+    "id": "way/123415523",
+    "d_m": 68,
+    "building": "yes",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "28a"
+   },
+   {
+    "id": "way/378985512",
+    "d_m": 74,
+    "building": "yes",
+    "addr:street": "Hafnerstrasse",
+    "addr:housenumber": "41"
+   },
+   {
+    "id": "way/70730568",
+    "d_m": 76,
+    "building": "yes",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "29"
+   },
+   {
+    "id": "way/378985523",
+    "d_m": 83,
+    "building": "yes"
+   },
+   {
+    "id": "way/70730716",
+    "d_m": 85,
+    "building": "yes"
+   },
+   {
+    "id": "way/378985465",
+    "d_m": 93,
+    "building": "yes",
+    "addr:street": "Hafnerstrasse",
+    "addr:housenumber": "43"
+   },
+   {
+    "id": "way/378985460",
+    "d_m": 94,
+    "building": "yes",
+    "addr:street": "Ausstellungsstrasse",
+    "addr:housenumber": "25a"
+   },
+   {
+    "id": "way/378985463",
+    "d_m": 96,
+    "building": "yes",
+    "addr:street": "Ausstellungsstrasse",
+    "addr:housenumber": "39a"
+   },
+   {
+    "id": "way/123448144",
+    "d_m": 100,
+    "building": "yes",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "8",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/378985522",
+    "d_m": 108,
+    "building": "yes"
+   },
+   {
+    "id": "way/58573484",
+    "d_m": 109,
+    "building": "yes",
+    "addr:street": "Klingenstrasse",
+    "addr:housenumber": "42"
+   },
+   {
+    "id": "way/123415518",
+    "d_m": 115,
+    "building": "yes",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "20",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/123448116",
+    "d_m": 116,
+    "building": "yes",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "24"
+   },
+   {
+    "id": "way/123392321",
+    "d_m": 118,
+    "building": "yes",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "19"
+   },
+   {
+    "id": "way/378985514",
+    "d_m": 135,
+    "building": "yes"
+   },
+   {
+    "id": "way/70730803",
+    "d_m": 138,
+    "building": "yes"
+   },
+   {
+    "id": "way/122943300",
+    "d_m": 150,
+    "building": "yes",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "69"
+   },
+   {
+    "id": "way/378985479",
+    "d_m": 151,
+    "building": "yes",
+    "addr:street": "Sihlquai",
+    "addr:housenumber": "63"
+   },
+   {
+    "id": "way/378985470",
+    "d_m": 153,
+    "building": "yes",
+    "addr:street": "Hafnerstrasse",
+    "addr:housenumber": "56"
+   },
+   {
+    "id": "way/378985468",
+    "d_m": 160,
+    "building": "yes",
+    "addr:street": "Sihlquai",
+    "addr:housenumber": "55a"
+   },
+   {
+    "id": "way/378985476",
+    "d_m": 162,
+    "building": "yes",
+    "addr:street": "Hafnerstrasse",
+    "addr:housenumber": "60a"
+   },
+   {
+    "id": "way/378985478",
+    "d_m": 164,
+    "building": "yes",
+    "addr:street": "Sihlquai",
+    "addr:housenumber": "61"
+   },
+   {
+    "id": "way/378985455",
+    "d_m": 165,
+    "building": "yes",
+    "addr:street": "Ausstellungsstrasse",
+    "addr:housenumber": "12"
+   },
+   {
+    "id": "way/378985472",
+    "d_m": 173,
+    "building": "yes",
+    "addr:street": "Sihlquai",
+    "addr:housenumber": "59"
+   },
+   {
+    "id": "way/378985474",
+    "d_m": 183,
+    "building": "yes",
+    "addr:street": "Ausstellungsstrasse",
+    "addr:housenumber": "60",
+    "building:levels": "3"
+   },
+   {
+    "id": "way/362886704",
+    "d_m": 184,
+    "building": "yes"
+   },
+   {
+    "id": "way/1359843126",
+    "d_m": 184,
+    "building": "yes",
+    "building:levels": "1"
+   },
+   {
+    "id": "way/1139292235",
+    "d_m": 199,
+    "building": "yes"
+   },
+   {
+    "id": "way/1359843125",
+    "d_m": 199,
+    "building": "yes",
+    "building:levels": "1"
+   },
+   {
+    "id": "way/123458758",
+    "d_m": 200,
+    "building": "yes",
+    "addr:street": "Reishauerstrasse",
+    "addr:housenumber": "2"
+   },
+   {
+    "id": "way/123448140",
+    "d_m": 214,
+    "building": "yes",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "77"
+   },
+   {
+    "id": "way/1253938325",
+    "d_m": 215,
+    "building": "yes",
+    "building:levels": "1"
+   },
+   {
+    "id": "way/123448142",
+    "d_m": 226,
+    "name": "Caritas-Hospiz Obdachlosenheim",
+    "building": "yes",
+    "amenity": "social_facility",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "79"
+   },
+   {
+    "id": "way/123458765",
+    "d_m": 228,
+    "building": "yes",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "78"
+   },
+   {
+    "id": "way/1253938326",
+    "d_m": 230,
+    "building": "yes",
+    "building:levels": "1"
+   },
+   {
+    "id": "way/152030930",
+    "d_m": 242,
+    "building": "yes"
+   }
+  ],
+  "building_hotel": [
+   {
+    "id": "way/123392326",
+    "d_m": 50,
+    "building": "hotel",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "39",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/123041984",
+    "d_m": 122,
+    "building": "hotel",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "13",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/70730616",
+    "d_m": 147,
+    "building": "hotel",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "13",
+    "building:levels": "3"
+   },
+   {
+    "id": "way/70730742",
+    "d_m": 177,
+    "building": "hotel",
+    "addr:street": "Limmatstrasse",
+    "addr:housenumber": "5",
+    "building:levels": "5"
+   }
+  ],
+  "building_parking": [
+   {
+    "id": "way/70730627",
+    "d_m": 163,
+    "building": "parking",
+    "building:levels": "4"
+   }
+  ],
+  "building_commercial": [
+   {
+    "id": "way/70730775",
+    "d_m": 129,
+    "building": "commercial",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "34",
+    "building:levels": "2"
+   },
+   {
+    "id": "way/70730667",
+    "d_m": 132,
+    "building": "commercial",
+    "addr:street": "Limmatstrasse",
+    "addr:housenumber": "21",
+    "building:levels": "6"
+   },
+   {
+    "id": "way/123041996",
+    "d_m": 253,
+    "building": "commercial",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "53",
+    "building:levels": "7"
+   }
+  ],
+  "building_warehouse": [
+   {
+    "id": "way/378985483",
+    "d_m": 105,
+    "building": "warehouse"
+   },
+   {
+    "id": "way/70730759",
+    "d_m": 109,
+    "building": "warehouse"
+   },
+   {
+    "id": "way/152030931",
+    "d_m": 226,
+    "building": "warehouse"
+   }
+  ],
+  "building_roof": [
+   {
+    "id": "way/378985488",
+    "d_m": 74,
+    "building": "roof"
+   },
+   {
+    "id": "way/378985500",
+    "d_m": 75,
+    "building": "roof"
+   },
+   {
+    "id": "way/378985490",
+    "d_m": 83,
+    "building": "roof"
+   },
+   {
+    "id": "way/378985497",
+    "d_m": 85,
+    "building": "roof"
+   },
+   {
+    "id": "way/378985524",
+    "d_m": 116,
+    "building": "roof"
+   },
+   {
+    "id": "way/378985487",
+    "d_m": 121,
+    "building": "roof"
+   },
+   {
+    "id": "way/378985506",
+    "d_m": 121,
+    "building": "roof"
+   },
+   {
+    "id": "way/378985505",
+    "d_m": 125,
+    "building": "roof"
+   },
+   {
+    "id": "way/378985516",
+    "d_m": 160,
+    "building": "roof"
+   },
+   {
+    "id": "way/378985499",
+    "d_m": 167,
+    "building": "roof"
+   },
+   {
+    "id": "way/80280172",
+    "d_m": 170,
+    "building": "roof"
+   },
+   {
+    "id": "way/378985503",
+    "d_m": 170,
+    "building": "roof"
+   },
+   {
+    "id": "way/378985471",
+    "d_m": 173,
+    "building": "roof",
+    "addr:street": "Hafnerstrasse",
+    "addr:housenumber": "59"
+   },
+   {
+    "id": "way/378985501",
+    "d_m": 182,
+    "building": "roof"
+   },
+   {
+    "id": "way/378985509",
+    "d_m": 248,
+    "building": "roof"
+   },
+   {
+    "id": "way/378985485",
+    "d_m": 255,
+    "building": "roof"
+   },
+   {
+    "id": "way/444982544",
+    "d_m": 260,
+    "building": "roof",
+    "addr:street": "Neugasse",
+    "addr:housenumber": "6"
+   },
+   {
+    "id": "way/107635528",
+    "d_m": 338,
+    "building": "roof"
+   }
+  ],
+  "building_retail": [
+   {
+    "id": "way/122943296",
+    "d_m": 144,
+    "building": "retail",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "38",
+    "building:levels": "2"
+   },
+   {
+    "id": "way/200570421",
+    "d_m": 179,
+    "name": "Spar Express",
+    "building": "retail",
+    "addr:street": "Ausstellungsstrasse",
+    "addr:housenumber": "10"
+   }
+  ],
+  "building_house": [
+   {
+    "id": "way/123415517",
+    "d_m": 134,
+    "building": "house",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "16",
+    "building:levels": "2"
+   }
+  ],
+  "building_government": [
+   {
+    "id": "way/123415526",
+    "d_m": 95,
+    "building": "government",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "36",
+    "building:levels": "6"
+   }
+  ],
+  "building_residential": [
+   {
+    "id": "way/305732618",
+    "d_m": 77,
+    "building": "residential",
+    "addr:street": "Hafnerstrasse",
+    "addr:housenumber": "11",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/305732617",
+    "d_m": 86,
+    "building": "residential",
+    "addr:street": "Hafnerstrasse",
+    "addr:housenumber": "9",
+    "building:levels": "5"
+   },
+   {
+    "id": "way/123452392",
+    "d_m": 137,
+    "building": "residential",
+    "addr:street": "Klingenstrasse",
+    "addr:housenumber": "34",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123452389",
+    "d_m": 138,
+    "building": "residential",
+    "addr:street": "Klingenstrasse",
+    "addr:housenumber": "36",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123452388",
+    "d_m": 143,
+    "building": "residential",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "68",
+    "building:levels": "4"
+   },
+   {
+    "id": "way/123448117",
+    "d_m": 196,
+    "building": "residential",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "42",
+    "building:levels": "5"
+   }
+  ],
+  "building_shed": [
+   {
+    "id": "way/378985510",
+    "d_m": 186,
+    "building": "shed"
+   },
+   {
+    "id": "way/378985467",
+    "d_m": 227,
+    "building": "shed",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "54a"
+   },
+   {
+    "id": "way/378985452",
+    "d_m": 229,
+    "building": "shed",
+    "addr:street": "Klingenstrasse",
+    "addr:housenumber": "11"
+   },
+   {
+    "id": "way/378985466",
+    "d_m": 234,
+    "building": "shed",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "49"
+   }
+  ],
+  "building_service": [
+   {
+    "id": "way/378985462",
+    "d_m": 136,
+    "building": "service",
+    "addr:street": "Ausstellungsstrasse",
+    "addr:housenumber": "38"
+   },
+   {
+    "id": "way/378985464",
+    "d_m": 145,
+    "building": "service",
+    "addr:street": "Ausstellungsstrasse",
+    "addr:housenumber": "40"
+   }
+  ],
+  "building_industrial": [
+   {
+    "id": "way/378985502",
+    "d_m": 180,
+    "building": "industrial"
+   }
+  ],
+  "highway_elevator": [
+   {
+    "id": "way/1280868016",
+    "d_m": 203,
+    "highway": "elevator"
+   },
+   {
+    "id": "way/392631176",
+    "d_m": 213,
+    "highway": "elevator"
+   },
+   {
+    "id": "way/392631179",
+    "d_m": 213,
+    "highway": "elevator"
+   },
+   {
+    "id": "way/392631168",
+    "d_m": 228,
+    "highway": "elevator"
+   },
+   {
+    "id": "way/392631190",
+    "d_m": 228,
+    "highway": "elevator"
+   },
+   {
+    "id": "way/392631178",
+    "d_m": 238,
+    "highway": "elevator"
+   },
+   {
+    "id": "way/392631182",
+    "d_m": 238,
+    "highway": "elevator"
+   },
+   {
+    "id": "way/392631196",
+    "d_m": 251,
+    "highway": "elevator"
+   },
+   {
+    "id": "way/392631181",
+    "d_m": 252,
+    "highway": "elevator"
+   }
+  ],
+  "highway_path": [
+   {
+    "id": "way/1391317308",
+    "d_m": 204,
+    "highway": "path"
+   },
+   {
+    "id": "way/550676064",
+    "d_m": 214,
+    "highway": "path"
+   },
+   {
+    "id": "way/1347779240",
+    "d_m": 220,
+    "highway": "path"
+   }
+  ],
+  "highway_cycleway": [
+   {
+    "id": "way/1389154856",
+    "d_m": 165,
+    "highway": "cycleway"
+   },
+   {
+    "id": "way/1388851608",
+    "d_m": 170,
+    "highway": "cycleway",
+    "maxspeed": "20"
+   },
+   {
+    "id": "way/1186316665",
+    "d_m": 185,
+    "name": "Stadttunnel",
+    "highway": "cycleway",
+    "maxspeed": "20"
+   },
+   {
+    "id": "way/1389154857",
+    "d_m": 202,
+    "highway": "cycleway"
+   },
+   {
+    "id": "way/1388973302",
+    "d_m": 204,
+    "highway": "cycleway"
+   },
+   {
+    "id": "way/1388973304",
+    "d_m": 205,
+    "highway": "cycleway"
+   },
+   {
+    "id": "way/1391317310",
+    "d_m": 206,
+    "highway": "cycleway"
+   },
+   {
+    "id": "way/1453927129",
+    "d_m": 206,
+    "highway": "cycleway"
+   },
+   {
+    "id": "way/1388973303",
+    "d_m": 208,
+    "highway": "cycleway"
+   },
+   {
+    "id": "way/1388973299",
+    "d_m": 209,
+    "highway": "cycleway"
+   },
+   {
+    "id": "way/1388973305",
+    "d_m": 210,
+    "highway": "cycleway"
+   },
+   {
+    "id": "way/1186316664",
+    "d_m": 213,
+    "name": "Stadttunnel",
+    "highway": "cycleway",
+    "maxspeed": "20"
+   },
+   {
+    "id": "way/975988420",
+    "d_m": 215,
+    "name": "Stadttunnel",
+    "highway": "cycleway",
+    "maxspeed": "20"
+   },
+   {
+    "id": "way/1186316663",
+    "d_m": 224,
+    "name": "Stadttunnel",
+    "highway": "cycleway",
+    "maxspeed": "20"
+   },
+   {
+    "id": "way/975988419",
+    "d_m": 296,
+    "name": "Stadttunnel",
+    "highway": "cycleway",
+    "maxspeed": "20"
+   }
+  ],
+  "highway_platform": [
+   {
+    "id": "way/1375242335",
+    "d_m": 97,
+    "name": "Standplatz 12",
+    "highway": "platform"
+   },
+   {
+    "id": "way/1375242334",
+    "d_m": 102,
+    "name": "Standplatz 11",
+    "highway": "platform"
+   },
+   {
+    "id": "way/1375242333",
+    "d_m": 108,
+    "name": "Standplatz 10",
+    "highway": "platform"
+   },
+   {
+    "id": "way/1375242332",
+    "d_m": 113,
+    "name": "Standplatz 9",
+    "highway": "platform"
+   },
+   {
+    "id": "way/1375242331",
+    "d_m": 120,
+    "name": "Standplatz 8",
+    "highway": "platform"
+   },
+   {
+    "id": "way/1375242330",
+    "d_m": 126,
+    "name": "Standplatz 7",
+    "highway": "platform"
+   },
+   {
+    "id": "way/1375242329",
+    "d_m": 132,
+    "name": "Standplatz 6",
+    "highway": "platform"
+   },
+   {
+    "id": "way/1375242328",
+    "d_m": 138,
+    "name": "Standplatz 5",
+    "highway": "platform"
+   },
+   {
+    "id": "way/1375242327",
+    "d_m": 144,
+    "name": "Standplatz 4",
+    "highway": "platform"
+   },
+   {
+    "id": "way/1375242326",
+    "d_m": 151,
+    "name": "Standplatz 3",
+    "highway": "platform"
+   },
+   {
+    "id": "way/1375242325",
+    "d_m": 157,
+    "name": "Standplatz 2",
+    "highway": "platform"
+   },
+   {
+    "id": "way/1375242324",
+    "d_m": 164,
+    "name": "Standplatz 1",
+    "highway": "platform"
+   },
+   {
+    "id": "way/1375242323",
+    "d_m": 173,
+    "name": "Standplatz 15",
+    "highway": "platform"
+   },
+   {
+    "id": "way/1375242322",
+    "d_m": 177,
+    "name": "Standplatz 14",
+    "highway": "platform"
+   },
+   {
+    "id": "way/1375242321",
+    "d_m": 182,
+    "name": "Standplatz 13",
+    "highway": "platform"
+   }
+  ],
+  "building_kiosk": [
+   {
+    "id": "way/1375242374",
+    "d_m": 180,
+    "building": "kiosk",
+    "addr:street": "Sihlquai",
+    "addr:housenumber": "15"
+   }
+  ]
+ }
+}

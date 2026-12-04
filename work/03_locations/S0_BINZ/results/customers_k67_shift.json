@@ -1,0 +1,2722 @@
+{
+ "1_shipper_20eup": {
+  "share_records_moved": 0.3,
+  "share_eup_moved": 0.3,
+  "customers": [
+   {
+    "osm_ref": "node/2923916073",
+    "lat": 47.364695,
+    "lon": 8.531126,
+    "kreis": 1,
+    "address": "Tessinerplatz 10",
+    "id": "A01",
+    "name": "Cafe-bakery shop 01 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/4827130153",
+    "lat": 47.366405,
+    "lon": 8.548772,
+    "kreis": 1,
+    "address": "Stadelhoferstrasse 8",
+    "id": "A02",
+    "name": "Cafe-bakery shop 02 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/270796495",
+    "lat": 47.3615601,
+    "lon": 8.5603652,
+    "kreis": 7,
+    "address": "Neum\u00fcnsterstrasse",
+    "id": "A03",
+    "name": "Cafe-bakery shop 03 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 2
+   },
+   {
+    "osm_ref": "node/3210925374",
+    "lat": 47.370402,
+    "lon": 8.513499,
+    "kreis": 3,
+    "address": "Kalkbreitestrasse 138",
+    "id": "A04",
+    "name": "Cafe-bakery shop 04 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/13479374901",
+    "lat": 47.378267,
+    "lon": 8.52082,
+    "kreis": 4,
+    "address": "Stauffacherstrasse 178",
+    "id": "A05",
+    "name": "Cafe-bakery shop 05 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/309921040",
+    "lat": 47.376411,
+    "lon": 8.526337,
+    "kreis": 4,
+    "address": "Molkenstrasse 15",
+    "id": "A06",
+    "name": "Cafe-bakery shop 06 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/365838929",
+    "lat": 47.3861132,
+    "lon": 8.5452851,
+    "kreis": 6,
+    "address": "Scheuchzerstrasse",
+    "id": "A07",
+    "name": "Cafe-bakery shop 07 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 5
+   },
+   {
+    "osm_ref": "node/866538630",
+    "lat": 47.392057,
+    "lon": 8.539101,
+    "kreis": 6,
+    "address": "Hotzestrasse 65",
+    "id": "A08",
+    "name": "Cafe-bakery shop 08 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/4892315255",
+    "lat": 47.376514,
+    "lon": 8.559259,
+    "kreis": 7,
+    "address": "Vorderberg 5",
+    "id": "A09",
+    "name": "Cafe-bakery shop 09 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/1867263239",
+    "lat": 47.381545,
+    "lon": 8.5483263,
+    "kreis": 6,
+    "address": "Universit\u00e4tstrasse",
+    "id": "A10",
+    "name": "Cafe-bakery shop 10 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 8
+   }
+  ]
+ },
+ "2_shippers": {
+  "share_records_moved": 0.3,
+  "share_eup_moved": 0.225,
+  "customers": [
+   {
+    "osm_ref": "node/2923916073",
+    "lat": 47.364695,
+    "lon": 8.531126,
+    "kreis": 1,
+    "address": "Tessinerplatz 10",
+    "id": "A01",
+    "name": "Cafe-bakery shop 01 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/4827130153",
+    "lat": 47.366405,
+    "lon": 8.548772,
+    "kreis": 1,
+    "address": "Stadelhoferstrasse 8",
+    "id": "A02",
+    "name": "Cafe-bakery shop 02 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/6051529302",
+    "lat": 47.354544,
+    "lon": 8.526665,
+    "kreis": 2,
+    "address": "Brunaustrasse 61",
+    "id": "A03",
+    "name": "Cafe-bakery shop 03 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/3210925374",
+    "lat": 47.370402,
+    "lon": 8.513499,
+    "kreis": 3,
+    "address": "Kalkbreitestrasse 138",
+    "id": "A04",
+    "name": "Cafe-bakery shop 04 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/6299502089",
+    "lat": 47.3666017,
+    "lon": 8.5575853,
+    "kreis": 7,
+    "address": null,
+    "id": "A05",
+    "name": "Cafe-bakery shop 05 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 4
+   },
+   {
+    "osm_ref": "node/309921040",
+    "lat": 47.376411,
+    "lon": 8.526337,
+    "kreis": 4,
+    "address": "Molkenstrasse 15",
+    "id": "A06",
+    "name": "Cafe-bakery shop 06 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/5968299470",
+    "lat": 47.387357,
+    "lon": 8.524454,
+    "kreis": 5,
+    "address": "Viaduktstrasse 20",
+    "id": "A07",
+    "name": "Cafe-bakery shop 07 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/866538630",
+    "lat": 47.392057,
+    "lon": 8.539101,
+    "kreis": 6,
+    "address": "Hotzestrasse 65",
+    "id": "A08",
+    "name": "Cafe-bakery shop 08 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/4892315255",
+    "lat": 47.376514,
+    "lon": 8.559259,
+    "kreis": 7,
+    "address": "Vorderberg 5",
+    "id": "A09",
+    "name": "Cafe-bakery shop 09 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/4935627391",
+    "lat": 47.355396,
+    "lon": 8.556897,
+    "kreis": 8,
+    "address": "Seefeldstrasse 169",
+    "id": "A10",
+    "name": "Cafe-bakery shop 10 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/2923916073",
+    "lat": 47.364695,
+    "lon": 8.531126,
+    "kreis": 1,
+    "address": "Tessinerplatz 10",
+    "name": "F&V drop at Cafe-bakery shop 01 (hypothetical chain)",
+    "segment": "cafe_bakery",
+    "eup_per_day": 0.5,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "id": "B01",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/6051529302",
+    "lat": 47.354544,
+    "lon": 8.526665,
+    "kreis": 2,
+    "address": "Brunaustrasse 61",
+    "name": "F&V drop at Cafe-bakery shop 03 (hypothetical chain)",
+    "segment": "cafe_bakery",
+    "eup_per_day": 0.5,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "id": "B02",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/6299502089",
+    "lat": 47.3666017,
+    "lon": 8.5575853,
+    "kreis": 7,
+    "address": null,
+    "name": "F&V drop at Cafe-bakery shop 05 (hypothetical chain)",
+    "segment": "cafe_bakery",
+    "eup_per_day": 0.5,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "id": "B03",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 4
+   },
+   {
+    "osm_ref": "node/5968299470",
+    "lat": 47.387357,
+    "lon": 8.524454,
+    "kreis": 5,
+    "address": "Viaduktstrasse 20",
+    "name": "F&V drop at Cafe-bakery shop 07 (hypothetical chain)",
+    "segment": "cafe_bakery",
+    "eup_per_day": 0.5,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "id": "B04",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/5341084405",
+    "lat": 47.387847,
+    "lon": 8.526264,
+    "kreis": 5,
+    "address": null,
+    "name": "Food shop / deli (hypothetical F&V client)",
+    "segment": "food_retail",
+    "eup_per_day": 1.5,
+    "window": [
+     5.0,
+     8.0
+    ],
+    "id": "B05",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/4909054322",
+    "lat": 47.372789,
+    "lon": 8.543675,
+    "kreis": 1,
+    "address": null,
+    "name": "Food shop / deli (hypothetical F&V client)",
+    "segment": "food_retail",
+    "eup_per_day": 2.0,
+    "window": [
+     5.0,
+     8.0
+    ],
+    "id": "B06",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/7248149644",
+    "lat": 47.363225,
+    "lon": 8.557369,
+    "kreis": 7,
+    "address": "Signaustrasse 14",
+    "name": "Food shop / deli (hypothetical F&V client)",
+    "segment": "food_retail",
+    "eup_per_day": 1.5,
+    "window": [
+     5.0,
+     8.0
+    ],
+    "id": "B07",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/1356701386",
+    "lat": 47.3645079,
+    "lon": 8.5546433,
+    "kreis": 7,
+    "address": "Forchstrasse",
+    "name": "Food shop / deli (hypothetical F&V client)",
+    "segment": "food_retail",
+    "eup_per_day": 1.0,
+    "window": [
+     5.0,
+     8.0
+    ],
+    "id": "B08",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 1
+   },
+   {
+    "osm_ref": "node/365892432",
+    "lat": 47.3830272,
+    "lon": 8.5396636,
+    "kreis": 6,
+    "address": null,
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B09",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 1
+   },
+   {
+    "osm_ref": "node/4836599821",
+    "lat": 47.396621,
+    "lon": 8.540511,
+    "kreis": 6,
+    "address": "Schaffhauserstrasse 127",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.5,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B10",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/10949082348",
+    "lat": 47.3881157,
+    "lon": 8.5390656,
+    "kreis": 6,
+    "address": null,
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 0.5,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B11",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 5
+   },
+   {
+    "osm_ref": "node/13048114528",
+    "lat": 47.362094,
+    "lon": 8.513432,
+    "kreis": 3,
+    "address": null,
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.5,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B12",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/2697748612",
+    "lat": 47.388626,
+    "lon": 8.525369,
+    "kreis": 5,
+    "address": "Limmatstrasse 273",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B13",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/849582952",
+    "lat": 47.373701,
+    "lon": 8.521825,
+    "kreis": 4,
+    "address": "Elisabethenstrasse 28",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 0.5,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B14",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/12612392633",
+    "lat": 47.372748,
+    "lon": 8.572901,
+    "kreis": 7,
+    "address": "Kurhausstrasse 65",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B15",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/12612384334",
+    "lat": 47.3728228,
+    "lon": 8.5733976,
+    "kreis": 7,
+    "address": "Kurhausstrasse",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B16",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 4
+   },
+   {
+    "osm_ref": "node/4053473354",
+    "lat": 47.3902274,
+    "lon": 8.538794,
+    "kreis": 6,
+    "address": null,
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B17",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 1
+   },
+   {
+    "osm_ref": "node/2140368471",
+    "lat": 47.3804786,
+    "lon": 8.5472423,
+    "kreis": 6,
+    "address": null,
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B18",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 4
+   },
+   {
+    "osm_ref": "node/5390216988",
+    "lat": 47.352653,
+    "lon": 8.50529,
+    "kreis": 3,
+    "address": null,
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B19",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/1244572246",
+    "lat": 47.3861863,
+    "lon": 8.5456751,
+    "kreis": 6,
+    "address": "Ottikerstrasse",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 0.5,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B20",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 1
+   },
+   {
+    "osm_ref": "node/11673717382",
+    "lat": 47.3825112,
+    "lon": 8.5414846,
+    "kreis": 6,
+    "address": null,
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.5,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B21",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 4
+   },
+   {
+    "osm_ref": "node/271148578",
+    "lat": 47.367151,
+    "lon": 8.547428,
+    "kreis": 1,
+    "address": "Stadelhoferstrasse 22",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.5,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B22",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/1920641564",
+    "lat": 47.370305,
+    "lon": 8.520797,
+    "kreis": 3,
+    "address": "Birmensdorferstrasse 126",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.5,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B23",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/313212546",
+    "lat": 47.374422,
+    "lon": 8.523973,
+    "kreis": 4,
+    "address": "Badenerstrasse 120",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B24",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/266630369",
+    "lat": 47.376158,
+    "lon": 8.514767,
+    "kreis": 4,
+    "address": null,
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B25",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/271224408",
+    "lat": 47.3583262,
+    "lon": 8.5707217,
+    "kreis": 7,
+    "address": null,
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 0.5,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B26",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 1
+   },
+   {
+    "osm_ref": "node/2904476134",
+    "lat": 47.384638,
+    "lon": 8.52979,
+    "kreis": 5,
+    "address": null,
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.5,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B27",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/8085179543",
+    "lat": 47.372563,
+    "lon": 8.547721,
+    "kreis": 1,
+    "address": "Hirschengraben 36",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B28",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/4958439555",
+    "lat": 47.3637686,
+    "lon": 8.5545452,
+    "kreis": 7,
+    "address": "Zollikerstrasse",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B29",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 4
+   },
+   {
+    "osm_ref": "node/6549508262",
+    "lat": 47.370579,
+    "lon": 8.54067,
+    "kreis": 1,
+    "address": "In Gassen 5",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B30",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   }
+  ]
+ },
+ "3_shippers_100eup": {
+  "share_records_moved": 0.3,
+  "share_eup_moved": 0.31,
+  "customers": [
+   {
+    "osm_ref": "node/2923916073",
+    "lat": 47.364695,
+    "lon": 8.531126,
+    "kreis": 1,
+    "address": "Tessinerplatz 10",
+    "id": "A01",
+    "name": "Cafe-bakery shop 01 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/1358287200",
+    "lat": 47.3649445,
+    "lon": 8.5541533,
+    "kreis": 7,
+    "address": null,
+    "id": "A02",
+    "name": "Cafe-bakery shop 02 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 1
+   },
+   {
+    "osm_ref": "node/6051529302",
+    "lat": 47.354544,
+    "lon": 8.526665,
+    "kreis": 2,
+    "address": "Brunaustrasse 61",
+    "id": "A03",
+    "name": "Cafe-bakery shop 03 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/792593919",
+    "lat": 47.3901801,
+    "lon": 8.5400652,
+    "kreis": 6,
+    "address": "Riedtlistrasse",
+    "id": "A04",
+    "name": "Cafe-bakery shop 04 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 3
+   },
+   {
+    "osm_ref": "node/1244572246",
+    "lat": 47.3861863,
+    "lon": 8.5456751,
+    "kreis": 6,
+    "address": "Ottikerstrasse",
+    "id": "A05",
+    "name": "Cafe-bakery shop 05 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 4
+   },
+   {
+    "osm_ref": "node/270794699",
+    "lat": 47.364925,
+    "lon": 8.5664519,
+    "kreis": 7,
+    "address": "Bergstrasse",
+    "id": "A06",
+    "name": "Cafe-bakery shop 06 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 4
+   },
+   {
+    "osm_ref": "node/5968299470",
+    "lat": 47.387357,
+    "lon": 8.524454,
+    "kreis": 5,
+    "address": "Viaduktstrasse 20",
+    "id": "A07",
+    "name": "Cafe-bakery shop 07 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/866538630",
+    "lat": 47.392057,
+    "lon": 8.539101,
+    "kreis": 6,
+    "address": "Hotzestrasse 65",
+    "id": "A08",
+    "name": "Cafe-bakery shop 08 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/4892315255",
+    "lat": 47.376514,
+    "lon": 8.559259,
+    "kreis": 7,
+    "address": "Vorderberg 5",
+    "id": "A09",
+    "name": "Cafe-bakery shop 09 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/4935627391",
+    "lat": 47.355396,
+    "lon": 8.556897,
+    "kreis": 8,
+    "address": "Seefeldstrasse 169",
+    "id": "A10",
+    "name": "Cafe-bakery shop 10 (hypothetical chain)",
+    "shipper": "A_cafe_bakery_chain",
+    "segment": "cafe_bakery",
+    "eup_per_day": 2.0,
+    "chilled_share": 0.3,
+    "kg_per_eup": 200,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/2923916073",
+    "lat": 47.364695,
+    "lon": 8.531126,
+    "kreis": 1,
+    "address": "Tessinerplatz 10",
+    "name": "F&V drop at Cafe-bakery shop 01 (hypothetical chain)",
+    "segment": "cafe_bakery",
+    "eup_per_day": 0.5,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "id": "B01",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/6051529302",
+    "lat": 47.354544,
+    "lon": 8.526665,
+    "kreis": 2,
+    "address": "Brunaustrasse 61",
+    "name": "F&V drop at Cafe-bakery shop 03 (hypothetical chain)",
+    "segment": "cafe_bakery",
+    "eup_per_day": 0.5,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "id": "B02",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/1244572246",
+    "lat": 47.3861863,
+    "lon": 8.5456751,
+    "kreis": 6,
+    "address": "Ottikerstrasse",
+    "name": "F&V drop at Cafe-bakery shop 05 (hypothetical chain)",
+    "segment": "cafe_bakery",
+    "eup_per_day": 0.5,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "id": "B03",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 4
+   },
+   {
+    "osm_ref": "node/5968299470",
+    "lat": 47.387357,
+    "lon": 8.524454,
+    "kreis": 5,
+    "address": "Viaduktstrasse 20",
+    "name": "F&V drop at Cafe-bakery shop 07 (hypothetical chain)",
+    "segment": "cafe_bakery",
+    "eup_per_day": 0.5,
+    "window": [
+     4.5,
+     7.0
+    ],
+    "id": "B04",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/1867263239",
+    "lat": 47.381545,
+    "lon": 8.5483263,
+    "kreis": 6,
+    "address": "Universit\u00e4tstrasse",
+    "name": "Food shop / deli (hypothetical F&V client)",
+    "segment": "food_retail",
+    "eup_per_day": 1.5,
+    "window": [
+     5.0,
+     8.0
+    ],
+    "id": "B05",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 5
+   },
+   {
+    "osm_ref": "node/4909054322",
+    "lat": 47.372789,
+    "lon": 8.543675,
+    "kreis": 1,
+    "address": null,
+    "name": "Food shop / deli (hypothetical F&V client)",
+    "segment": "food_retail",
+    "eup_per_day": 2.0,
+    "window": [
+     5.0,
+     8.0
+    ],
+    "id": "B06",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/7248149644",
+    "lat": 47.363225,
+    "lon": 8.557369,
+    "kreis": 7,
+    "address": "Signaustrasse 14",
+    "name": "Food shop / deli (hypothetical F&V client)",
+    "segment": "food_retail",
+    "eup_per_day": 1.5,
+    "window": [
+     5.0,
+     8.0
+    ],
+    "id": "B07",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/94580314",
+    "lat": 47.368409,
+    "lon": 8.546125,
+    "kreis": 1,
+    "address": "R\u00e4mistrasse 15",
+    "name": "Food shop / deli (hypothetical F&V client)",
+    "segment": "food_retail",
+    "eup_per_day": 1.0,
+    "window": [
+     5.0,
+     8.0
+    ],
+    "id": "B08",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/10152362370",
+    "lat": 47.368409,
+    "lon": 8.547802,
+    "kreis": 1,
+    "address": "R\u00e4mistrasse 24",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B09",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/4836599821",
+    "lat": 47.396621,
+    "lon": 8.540511,
+    "kreis": 6,
+    "address": "Schaffhauserstrasse 127",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.5,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B10",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/11003086863",
+    "lat": 47.3882641,
+    "lon": 8.5394161,
+    "kreis": 6,
+    "address": null,
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 0.5,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B11",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 5
+   },
+   {
+    "osm_ref": "node/13048114528",
+    "lat": 47.362094,
+    "lon": 8.513432,
+    "kreis": 3,
+    "address": null,
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.5,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B12",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/2697748612",
+    "lat": 47.388626,
+    "lon": 8.525369,
+    "kreis": 5,
+    "address": "Limmatstrasse 273",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B13",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/849582952",
+    "lat": 47.373701,
+    "lon": 8.521825,
+    "kreis": 4,
+    "address": "Elisabethenstrasse 28",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 0.5,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B14",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/12612392633",
+    "lat": 47.372748,
+    "lon": 8.572901,
+    "kreis": 7,
+    "address": "Kurhausstrasse 65",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B15",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/3472768901",
+    "lat": 47.377641,
+    "lon": 8.533411,
+    "kreis": 4,
+    "address": "Lagerstrasse 16b",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B16",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/105459350",
+    "lat": 47.370373,
+    "lon": 8.539923,
+    "kreis": 1,
+    "address": "Bahnhofstrasse 28a",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B17",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/848938990",
+    "lat": 47.375242,
+    "lon": 8.525034,
+    "kreis": 4,
+    "address": "Langstrasse 20",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B18",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/5390216988",
+    "lat": 47.352653,
+    "lon": 8.50529,
+    "kreis": 3,
+    "address": null,
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B19",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/370834132",
+    "lat": 47.376013,
+    "lon": 8.544109,
+    "kreis": 1,
+    "address": "Niederdorfstrasse 80",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 0.5,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B20",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/6872075030",
+    "lat": 47.3810005,
+    "lon": 8.5353465,
+    "kreis": 6,
+    "address": null,
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.5,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B21",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 4
+   },
+   {
+    "osm_ref": "node/271148578",
+    "lat": 47.367151,
+    "lon": 8.547428,
+    "kreis": 1,
+    "address": "Stadelhoferstrasse 22",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.5,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B22",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/1920641564",
+    "lat": 47.370305,
+    "lon": 8.520797,
+    "kreis": 3,
+    "address": "Birmensdorferstrasse 126",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.5,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B23",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/313212546",
+    "lat": 47.374422,
+    "lon": 8.523973,
+    "kreis": 4,
+    "address": "Badenerstrasse 120",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B24",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/266630369",
+    "lat": 47.376158,
+    "lon": 8.514767,
+    "kreis": 4,
+    "address": null,
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B25",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/2888142446",
+    "lat": 47.377785,
+    "lon": 8.54385,
+    "kreis": 1,
+    "address": "Stampfenbachstrasse 8",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 0.5,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B26",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/2904476134",
+    "lat": 47.384638,
+    "lon": 8.52979,
+    "kreis": 5,
+    "address": null,
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.5,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B27",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/8085179543",
+    "lat": 47.372563,
+    "lon": 8.547721,
+    "kreis": 1,
+    "address": "Hirschengraben 36",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B28",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/3024205605",
+    "lat": 47.374465,
+    "lon": 8.520753,
+    "kreis": 4,
+    "address": "Badenerstrasse 171",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B29",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/1449018507",
+    "lat": 47.3790162,
+    "lon": 8.5539359,
+    "kreis": 7,
+    "address": "Voltastrasse",
+    "name": "Restaurant (hypothetical F&V client)",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "window": [
+     7.0,
+     11.0
+    ],
+    "id": "B30",
+    "shipper": "B_fruit_veg_wholesaler",
+    "chilled_share": 0.8,
+    "kg_per_eup": 350,
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 1
+   },
+   {
+    "osm_ref": "node/271148578",
+    "lat": 47.367151,
+    "lon": 8.547428,
+    "kreis": 1,
+    "address": "Stadelhoferstrasse 22",
+    "id": "C01",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/11003086863",
+    "lat": 47.3882641,
+    "lon": 8.5394161,
+    "kreis": 6,
+    "address": null,
+    "id": "C02",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.5,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 5
+   },
+   {
+    "osm_ref": "node/6872075030",
+    "lat": 47.3810005,
+    "lon": 8.5353465,
+    "kreis": 6,
+    "address": null,
+    "id": "C03",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.5,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 4
+   },
+   {
+    "osm_ref": "node/2904476134",
+    "lat": 47.384638,
+    "lon": 8.52979,
+    "kreis": 5,
+    "address": null,
+    "id": "C04",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/2888142446",
+    "lat": 47.377785,
+    "lon": 8.54385,
+    "kreis": 1,
+    "address": "Stampfenbachstrasse 8",
+    "id": "C05",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/313212546",
+    "lat": 47.374422,
+    "lon": 8.523973,
+    "kreis": 4,
+    "address": "Badenerstrasse 120",
+    "id": "C06",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/13048114528",
+    "lat": 47.362094,
+    "lon": 8.513432,
+    "kreis": 3,
+    "address": null,
+    "id": "C07",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/12612392633",
+    "lat": 47.372748,
+    "lon": 8.572901,
+    "kreis": 7,
+    "address": "Kurhausstrasse 65",
+    "id": "C08",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/105459350",
+    "lat": 47.370373,
+    "lon": 8.539923,
+    "kreis": 1,
+    "address": "Bahnhofstrasse 28a",
+    "id": "C09",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/8085179543",
+    "lat": 47.372563,
+    "lon": 8.547721,
+    "kreis": 1,
+    "address": "Hirschengraben 36",
+    "id": "C10",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 0.5,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/848938990",
+    "lat": 47.375242,
+    "lon": 8.525034,
+    "kreis": 4,
+    "address": "Langstrasse 20",
+    "id": "C11",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 0.5,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/3472768901",
+    "lat": 47.377641,
+    "lon": 8.533411,
+    "kreis": 4,
+    "address": "Lagerstrasse 16b",
+    "id": "C12",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/1920641564",
+    "lat": 47.370305,
+    "lon": 8.520797,
+    "kreis": 3,
+    "address": "Birmensdorferstrasse 126",
+    "id": "C13",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.5,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/1449018507",
+    "lat": 47.3790162,
+    "lon": 8.5539359,
+    "kreis": 7,
+    "address": "Voltastrasse",
+    "id": "C14",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 1
+   },
+   {
+    "osm_ref": "node/2697748612",
+    "lat": 47.388626,
+    "lon": 8.525369,
+    "kreis": 5,
+    "address": "Limmatstrasse 273",
+    "id": "C15",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.5,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/331183852",
+    "lat": 47.371451,
+    "lon": 8.540148,
+    "kreis": 1,
+    "address": null,
+    "id": "C16",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/4889986286",
+    "lat": 47.3883565,
+    "lon": 8.5532985,
+    "kreis": 6,
+    "address": "Germaniastrasse",
+    "id": "C17",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 5
+   },
+   {
+    "osm_ref": "node/370836433",
+    "lat": 47.374898,
+    "lon": 8.543734,
+    "kreis": 1,
+    "address": "Niederdorfstrasse 37",
+    "id": "C18",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/1374416102",
+    "lat": 47.3696004,
+    "lon": 8.5539449,
+    "kreis": 7,
+    "address": "Hottingerstrasse",
+    "id": "C19",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 4
+   },
+   {
+    "osm_ref": "node/365892432",
+    "lat": 47.3830272,
+    "lon": 8.5396636,
+    "kreis": 6,
+    "address": null,
+    "id": "C20",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 4
+   },
+   {
+    "osm_ref": "node/9032550849",
+    "lat": 47.365622,
+    "lon": 8.538314,
+    "kreis": 1,
+    "address": null,
+    "id": "C21",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/10793793070",
+    "lat": 47.38892,
+    "lon": 8.526489,
+    "kreis": 5,
+    "address": null,
+    "id": "C22",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.5,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/465612622",
+    "lat": 47.384599,
+    "lon": 8.527578,
+    "kreis": 5,
+    "address": "Josefstrasse 151",
+    "id": "C23",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/2301713646",
+    "lat": 47.380866,
+    "lon": 8.518009,
+    "kreis": 4,
+    "address": "Zypressenstrasse 146",
+    "id": "C24",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/721046235",
+    "lat": 47.386305,
+    "lon": 8.528949,
+    "kreis": 5,
+    "address": "Limmatstrasse 189",
+    "id": "C25",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.5,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/13665204352",
+    "lat": 47.3673,
+    "lon": 8.541075,
+    "kreis": 1,
+    "address": "B\u00fcrkliplatz 1",
+    "id": "C26",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 0.5,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/914812583",
+    "lat": 47.374345,
+    "lon": 8.530609,
+    "kreis": 4,
+    "address": "M\u00fcllerstrasse 23",
+    "id": "C27",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/11227199276",
+    "lat": 47.387536,
+    "lon": 8.539842,
+    "kreis": 6,
+    "address": null,
+    "id": "C28",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/792593930",
+    "lat": 47.3847859,
+    "lon": 8.5431484,
+    "kreis": 6,
+    "address": null,
+    "id": "C29",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 4
+   },
+   {
+    "osm_ref": "node/1359733099",
+    "lat": 47.3648824,
+    "lon": 8.5671511,
+    "kreis": 7,
+    "address": null,
+    "id": "C30",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 0.5,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 1
+   },
+   {
+    "osm_ref": "node/5429035465",
+    "lat": 47.388917,
+    "lon": 8.522292,
+    "kreis": 5,
+    "address": "Heinrichstrasse 239",
+    "id": "C31",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/1895863272",
+    "lat": 47.3886467,
+    "lon": 8.5361093,
+    "kreis": 6,
+    "address": "Nordstrasse",
+    "id": "C32",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.5,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 5
+   },
+   {
+    "osm_ref": "node/2468882558",
+    "lat": 47.3673012,
+    "lon": 8.56085,
+    "kreis": 7,
+    "address": "Asylstrasse",
+    "id": "C33",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 1
+   },
+   {
+    "osm_ref": "node/4909109712",
+    "lat": 47.373706,
+    "lon": 8.545921,
+    "kreis": 1,
+    "address": null,
+    "id": "C34",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/3389538257",
+    "lat": 47.362709,
+    "lon": 8.547372,
+    "kreis": 8,
+    "address": "Utoquai 45",
+    "id": "C35",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/370529921",
+    "lat": 47.371928,
+    "lon": 8.54042,
+    "kreis": 1,
+    "address": "Glockengasse 7",
+    "id": "C36",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/10158245332",
+    "lat": 47.3828255,
+    "lon": 8.5357026,
+    "kreis": 6,
+    "address": "Ausstellungsstrasse",
+    "id": "C37",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 4
+   },
+   {
+    "osm_ref": "node/312592661",
+    "lat": 47.3818876,
+    "lon": 8.535575,
+    "kreis": 6,
+    "address": "Limmatstrasse",
+    "id": "C38",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 0.5,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 1
+   },
+   {
+    "osm_ref": "node/5625021790",
+    "lat": 47.3584127,
+    "lon": 8.5811066,
+    "kreis": 7,
+    "address": "Waserstrasse",
+    "id": "C39",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 1
+   },
+   {
+    "osm_ref": "node/14133934914",
+    "lat": 47.3791896,
+    "lon": 8.5598588,
+    "kreis": 7,
+    "address": "Toblerplatz",
+    "id": "C40",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 5
+   },
+   {
+    "osm_ref": "node/4935627373",
+    "lat": 47.358292,
+    "lon": 8.553736,
+    "kreis": 8,
+    "address": "Seefeldstrasse 120",
+    "id": "C41",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/271224408",
+    "lat": 47.3583262,
+    "lon": 8.5707217,
+    "kreis": 7,
+    "address": null,
+    "id": "C42",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 0.5,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 1
+   },
+   {
+    "osm_ref": "node/1701214523",
+    "lat": 47.3695942,
+    "lon": 8.5554113,
+    "kreis": 7,
+    "address": "Freiestrasse",
+    "id": "C43",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 1
+   },
+   {
+    "osm_ref": "node/5497101350",
+    "lat": 47.37385,
+    "lon": 8.54825,
+    "kreis": 1,
+    "address": "K\u00fcnstlergasse 10",
+    "id": "C44",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/387909747",
+    "lat": 47.3912249,
+    "lon": 8.5359972,
+    "kreis": 6,
+    "address": "Kornhausstrasse",
+    "id": "C45",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 1
+   },
+   {
+    "osm_ref": "node/270797381",
+    "lat": 47.3596206,
+    "lon": 8.5585046,
+    "kreis": 7,
+    "address": "Hammerstrasse",
+    "id": "C46",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] moved to Kreis 6/7 (S0-BINZ sensitivity)",
+    "moved_from_kreis": 1
+   },
+   {
+    "osm_ref": "node/4370124989",
+    "lat": 47.375125,
+    "lon": 8.517412,
+    "kreis": 4,
+    "address": "Meinrad-Lienert-Strasse 27",
+    "id": "C47",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 0.5,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/267879347",
+    "lat": 47.364186,
+    "lon": 8.520423,
+    "kreis": 3,
+    "address": null,
+    "id": "C48",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 0.5,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/448855246",
+    "lat": 47.373457,
+    "lon": 8.544905,
+    "kreis": 1,
+    "address": "Brunngasse 17",
+    "id": "C49",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 0.5,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   },
+   {
+    "osm_ref": "node/317769175",
+    "lat": 47.375908,
+    "lon": 8.544156,
+    "kreis": 1,
+    "address": "Niederdorfstrasse 76",
+    "id": "C50",
+    "name": "Restaurant (hypothetical gastro-supplies client)",
+    "shipper": "C_gastro_supplies",
+    "segment": "restaurant",
+    "eup_per_day": 1.0,
+    "chilled_share": 0.0,
+    "kg_per_eup": 400,
+    "window": [
+     8.0,
+     12.0
+    ],
+    "tag": "[ASSUMPTION] hypothetical customer on a real OSM POI location"
+   }
+  ]
+ }
+}

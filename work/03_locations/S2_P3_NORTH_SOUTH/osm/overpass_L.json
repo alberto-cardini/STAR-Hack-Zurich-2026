@@ -1,0 +1,3379 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-04T20:40:46Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 91207187,
+  "lat": 47.4284554,
+  "lon": 8.5542327,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Seebach",
+    "ref": "62"
+  }
+},
+{
+  "type": "node",
+  "id": 92998313,
+  "lat": 47.4016215,
+  "lon": 8.5513307,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Unterstrass",
+    "ref": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 93004156,
+  "lat": 47.3977534,
+  "lon": 8.5461136,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Unterstrass",
+    "ref": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 107119006,
+  "lat": 47.4089658,
+  "lon": 8.5682306,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Aubrugg",
+    "ref": "4"
+  }
+},
+{
+  "type": "node",
+  "id": 256031821,
+  "lat": 47.4082300,
+  "lon": 8.6080348,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Wallisellen",
+    "ref": "65"
+  }
+},
+{
+  "type": "node",
+  "id": 256057334,
+  "lat": 47.4099464,
+  "lon": 8.5695491,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Verzweigung Zürich Ost",
+    "ref": "5"
+  }
+},
+{
+  "type": "node",
+  "id": 256063159,
+  "lat": 47.4243334,
+  "lon": 8.5693961,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Verzweigung Zürich Nord",
+    "ref": "63"
+  }
+},
+{
+  "type": "node",
+  "id": 256065875,
+  "lat": 47.4204248,
+  "lon": 8.5745533,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Verzweigung Zürich Nord",
+    "ref": "63"
+  }
+},
+{
+  "type": "node",
+  "id": 256066746,
+  "lat": 47.4074342,
+  "lon": 8.5924123,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Wallisellen",
+    "ref": "65"
+  }
+},
+{
+  "type": "node",
+  "id": 256069700,
+  "lat": 47.4079866,
+  "lon": 8.6053561,
+  "tags": {
+    "connectivity": "1:1,2",
+    "highway": "motorway_junction"
+  }
+},
+{
+  "type": "node",
+  "id": 256103371,
+  "lat": 47.4245798,
+  "lon": 8.5673251,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Verzweigung Zürich Nord",
+    "ref": "63"
+  }
+},
+{
+  "type": "node",
+  "id": 256107797,
+  "lat": 47.4319971,
+  "lon": 8.5451241,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Seebach",
+    "ref": "62"
+  }
+},
+{
+  "type": "node",
+  "id": 257810190,
+  "lat": 47.4356438,
+  "lon": 8.5709114,
+  "tags": {
+    "destination": "Glattbrugg",
+    "highway": "motorway_junction",
+    "name": "Glattbrugg",
+    "ref": "8",
+    "source:name": "traffic_sign"
+  }
+},
+{
+  "type": "node",
+  "id": 366131470,
+  "lat": 47.3855520,
+  "lon": 8.5367878,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Letten",
+    "ref": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 540882490,
+  "lat": 47.4298715,
+  "lon": 8.5718184,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Opfikon",
+    "ref": "9"
+  }
+},
+{
+  "type": "node",
+  "id": 1043342322,
+  "lat": 47.3853127,
+  "lon": 8.5371441,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Letten",
+    "ref": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 1507925104,
+  "lat": 47.4388088,
+  "lon": 8.5696653,
+  "tags": {
+    "destination": "Glattbrugg",
+    "highway": "motorway_junction",
+    "name": "Glattbrugg",
+    "ref": "8"
+  }
+},
+{
+  "type": "node",
+  "id": 2627626791,
+  "lat": 47.4489415,
+  "lon": 8.5697976,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Flughafen",
+    "ref": "6",
+    "source:name": "traffic_sign"
+  }
+},
+{
+  "type": "node",
+  "id": 6497588875,
+  "lat": 47.4052972,
+  "lon": 8.5620712,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Schwamendingen",
+    "ref": "3"
+  }
+},
+{
+  "type": "node",
+  "id": 10770576426,
+  "lat": 47.4496133,
+  "lon": 8.5696935,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Werft",
+    "ref": "7",
+    "source:name": "traffic_sign"
+  }
+},
+{
+  "type": "node",
+  "id": 11249172671,
+  "lat": 47.4074797,
+  "lon": 8.6004754,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Verzweigung Zürich Ost",
+    "ref": "64"
+  }
+},
+{
+  "type": "way",
+  "id": 10595580,
+  "center": {
+    "lat": 47.4145347,
+    "lon": 8.5588375
+  },
+  "tags": {
+    "cycleway:left": "lane",
+    "cycleway:left:lane": "advisory",
+    "cycleway:right": "share_busway",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxspeed:type": "sign",
+    "name": "Hagenholzstrasse",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q27329940"
+  }
+},
+{
+  "type": "way",
+  "id": 10596298,
+  "center": {
+    "lat": 47.4145201,
+    "lon": 8.5582364
+  },
+  "tags": {
+    "bus:lanes:forward": "|designated",
+    "cycleway:left": "lane",
+    "cycleway:right": "share_busway",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "3",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "motor_vehicle:lanes:forward": "yes|no",
+    "name": "Hagenholzstrasse",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q27329940"
+  }
+},
+{
+  "type": "way",
+  "id": 12162771,
+  "center": {
+    "lat": 47.4128055,
+    "lon": 8.5515801
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "embankment": "yes",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "maxspeed": "125",
+    "operator": "SBB",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:etcs": "1",
+    "railway:preferred_direction": "forward",
+    "ref": "751",
+    "tracks": "1",
+    "usage": "main",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 12162864,
+  "center": {
+    "lat": 47.4128211,
+    "lon": 8.5525357
+  },
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "layer": "2",
+    "maxspeed": "125",
+    "operator": "SBB",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:etcs": "1",
+    "railway:preferred_direction": "forward",
+    "ref": "751",
+    "tracks": "1",
+    "usage": "main",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 12162873,
+  "center": {
+    "lat": 47.4129439,
+    "lon": 8.5598155
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "embankment": "yes",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "maxspeed": "125",
+    "operator": "SBB",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:etcs": "1",
+    "railway:preferred_direction": "forward",
+    "ref": "751",
+    "tracks": "1",
+    "usage": "main",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 21632035,
+  "center": {
+    "lat": 47.4164519,
+    "lon": 8.5617097
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 38806842,
+  "center": {
+    "lat": 47.4150855,
+    "lon": 8.5592350
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lane_markings": "no",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxspeed:type": "sign",
+    "name": "Heidi-Abel-Weg",
+    "name:etymology:wikidata": "Q121534",
+    "sidewalk": "right",
+    "surface": "asphalt",
+    "wikidata": "Q27321086"
+  }
+},
+{
+  "type": "way",
+  "id": 41085092,
+  "center": {
+    "lat": 47.4139253,
+    "lon": 8.5579576
+  },
+  "tags": {
+    "highway": "service",
+    "lane_markings": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 41085095,
+  "center": {
+    "lat": 47.4135528,
+    "lon": 8.5574717
+  },
+  "tags": {
+    "highway": "footway",
+    "surface": "gravel"
+  }
+},
+{
+  "type": "way",
+  "id": 41087897,
+  "center": {
+    "lat": 47.4154794,
+    "lon": 8.5575317
+  },
+  "tags": {
+    "building": "industrial",
+    "height": "15",
+    "source": "Stadt Zürich OGD WMS",
+    "start_date": "1957"
+  }
+},
+{
+  "type": "way",
+  "id": 41087898,
+  "center": {
+    "lat": 47.4152263,
+    "lon": 8.5563515
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "62",
+    "addr:postcode": "8050",
+    "addr:street": "Leutschenbachstrasse",
+    "building": "warehouse",
+    "building:levels": "4",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 41087899,
+  "center": {
+    "lat": 47.4147817,
+    "lon": 8.5564203
+  },
+  "tags": {
+    "addr:housenumber": "71",
+    "addr:street": "Hagenholzstrasse",
+    "building": "yes",
+    "building:levels": "3",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 42164532,
+  "center": {
+    "lat": 47.4137141,
+    "lon": 8.5588097
+  },
+  "tags": {
+    "access": "yes",
+    "bicycle": "yes",
+    "dog": "yes",
+    "emergency": "yes",
+    "foot": "yes",
+    "highway": "path",
+    "horse": "yes",
+    "lit": "yes",
+    "name": "Riedgrabenweg",
+    "segregated": "no",
+    "ski": "yes",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "vehicle": "permit",
+    "wheelchair": "yes",
+    "wikidata": "Q27331983"
+  }
+},
+{
+  "type": "way",
+  "id": 42869515,
+  "center": {
+    "lat": 47.4156268,
+    "lon": 8.5588504
+  },
+  "tags": {
+    "highway": "footway",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 42869517,
+  "center": {
+    "lat": 47.4160159,
+    "lon": 8.5587752
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "5",
+    "addr:postcode": "8050",
+    "addr:street": "Heidi-Abel-Weg",
+    "brand": "Ibis",
+    "building": "yes",
+    "building:levels": "8",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "operator": "Accor Hotels",
+    "phone": "+41 44 307 47 00",
+    "roof:shape": "flat",
+    "stars": "2",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 42869520,
+  "center": {
+    "lat": 47.4160516,
+    "lon": 8.5589218
+  },
+  "tags": {
+    "highway": "service",
+    "service": "parking_aisle",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 42869522,
+  "center": {
+    "lat": 47.4157658,
+    "lon": 8.5591253
+  },
+  "tags": {
+    "highway": "service",
+    "service": "driveway"
+  }
+},
+{
+  "type": "way",
+  "id": 42869524,
+  "center": {
+    "lat": 47.4150694,
+    "lon": 8.5589548
+  },
+  "tags": {
+    "building": "office",
+    "building:levels": "5",
+    "name": "BlueWhite Business Center",
+    "roof:shape": "flat",
+    "start_date": "1963"
+  }
+},
+{
+  "type": "way",
+  "id": 42922232,
+  "center": {
+    "lat": 47.4156086,
+    "lon": 8.5593937
+  },
+  "tags": {
+    "highway": "service",
+    "incline": "down",
+    "maxheight": "2.25",
+    "service": "driveway",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 42922238,
+  "center": {
+    "lat": 47.4152998,
+    "lon": 8.5604626
+  },
+  "tags": {
+    "access": "private",
+    "check_date": "2026-09-02",
+    "construction": "residential",
+    "landuse": "construction",
+    "opening_date": "2027-04-01"
+  }
+},
+{
+  "type": "way",
+  "id": 42922245,
+  "center": {
+    "lat": 47.4149337,
+    "lon": 8.5607651
+  },
+  "tags": {
+    "cycleway:left": "share_busway",
+    "cycleway:right": "lane",
+    "cycleway:right:lane": "advisory",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hagenholzstrasse",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q27329940"
+  }
+},
+{
+  "type": "way",
+  "id": 98512083,
+  "center": {
+    "lat": 47.4145443,
+    "lon": 8.5589244
+  },
+  "tags": {
+    "bicycle": "designated",
+    "crossing": "marked",
+    "crossing:island": "yes",
+    "crossing:markings": "zebra",
+    "foot": "designated",
+    "footway": "crossing",
+    "highway": "path",
+    "lit": "yes",
+    "segregated": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 108015483,
+  "center": {
+    "lat": 47.4127716,
+    "lon": 8.5515764
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "embankment": "yes",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "maxspeed": "125",
+    "operator": "SBB",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:etcs": "1",
+    "railway:preferred_direction": "forward",
+    "ref": "751",
+    "tracks": "1",
+    "usage": "main",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 108015489,
+  "center": {
+    "lat": 47.4129097,
+    "lon": 8.5598145
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "embankment": "yes",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "maxspeed": "125",
+    "operator": "SBB",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:etcs": "1",
+    "railway:preferred_direction": "forward",
+    "ref": "751",
+    "tracks": "1",
+    "usage": "main",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 108015513,
+  "center": {
+    "lat": 47.4127874,
+    "lon": 8.5525365
+  },
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "layer": "2",
+    "maxspeed": "125",
+    "operator": "SBB",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:etcs": "1",
+    "railway:preferred_direction": "forward",
+    "ref": "751",
+    "tracks": "1",
+    "usage": "main",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 116838180,
+  "center": {
+    "lat": 47.4137659,
+    "lon": 8.5577619
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "86 - 102",
+    "addr:postcode": "8050",
+    "addr:street": "Hagenholzstrasse",
+    "building": "apartments",
+    "building:levels": "8",
+    "description": "Überbauung Andreaspark 1",
+    "owner": "Credit Suisse",
+    "roof:shape": "flat",
+    "start_date": "2003..2005"
+  }
+},
+{
+  "type": "way",
+  "id": 116838182,
+  "center": {
+    "lat": 47.4143168,
+    "lon": 8.5571851
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "10",
+    "description": "Überbauung Andreaspark 2",
+    "owner": "Swisscanto Anlagestiftung (50%);Publica (50%)",
+    "roof:shape": "flat",
+    "start_date": "2006"
+  }
+},
+{
+  "type": "way",
+  "id": 116838185,
+  "center": {
+    "lat": 47.4137645,
+    "lon": 8.5585918
+  },
+  "tags": {
+    "highway": "footway",
+    "lit": "no",
+    "surface": "ground"
+  }
+},
+{
+  "type": "way",
+  "id": 116838188,
+  "center": {
+    "lat": 47.4136716,
+    "lon": 8.5565001
+  },
+  "tags": {
+    "building": "apartments",
+    "building:colour": "#ddd",
+    "building:levels": "8",
+    "description": "Überbauung Andreaspark 2",
+    "owner": "Swisscanto Anlagestiftung (50%);Publica (50%)",
+    "roof:colour": "#aaa",
+    "roof:shape": "flat",
+    "start_date": "2006"
+  }
+},
+{
+  "type": "way",
+  "id": 116838189,
+  "center": {
+    "lat": 47.4139288,
+    "lon": 8.5581555
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "8",
+    "description": "Überbauung Andreaspark 1",
+    "owner": "Credit Suisse",
+    "roof:shape": "flat",
+    "start_date": "2003..2005"
+  }
+},
+{
+  "type": "way",
+  "id": 116841354,
+  "center": {
+    "lat": 47.4141597,
+    "lon": 8.5575862
+  },
+  "tags": {
+    "highway": "footway",
+    "surface": "fine_gravel"
+  }
+},
+{
+  "type": "way",
+  "id": 116841355,
+  "center": {
+    "lat": 47.4141180,
+    "lon": 8.5573286
+  },
+  "tags": {
+    "highway": "footway",
+    "surface": "gravel"
+  }
+},
+{
+  "type": "way",
+  "id": 116841761,
+  "center": {
+    "lat": 47.4150694,
+    "lon": 8.5595413
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 116841767,
+  "center": {
+    "lat": 47.4151317,
+    "lon": 8.5599444
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 183425511,
+  "center": {
+    "lat": 47.4148848,
+    "lon": 8.5562476
+  },
+  "tags": {
+    "building": "roof"
+  }
+},
+{
+  "type": "way",
+  "id": 185315779,
+  "center": {
+    "lat": 47.4147128,
+    "lon": 8.5584896
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "79",
+    "addr:postcode": "8050",
+    "addr:street": "Hagenholzstrasse",
+    "building": "retail",
+    "roof:shape": "flat",
+    "source": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 185316531,
+  "center": {
+    "lat": 47.4162936,
+    "lon": 8.5558407
+  },
+  "tags": {
+    "building": "apartments",
+    "height": "80",
+    "name": "Leutschentower",
+    "owner": "Swiss Life"
+  }
+},
+{
+  "type": "way",
+  "id": 200464588,
+  "center": {
+    "lat": 47.4148116,
+    "lon": 8.5580554
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "77",
+    "addr:postcode": "8050",
+    "addr:street": "Hagenholzstrasse",
+    "building": "office",
+    "building:colour": "#dcb",
+    "building:levels": "2",
+    "description": "Bürogebäude VBZ Garage Hagenholz",
+    "roof:colour": "#777",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 219027969,
+  "center": {
+    "lat": 47.4175168,
+    "lon": 8.5538721
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "oneway": "yes",
+    "operator": "VBG",
+    "railway": "tram",
+    "start_date": "2006-12-10",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 219027972,
+  "center": {
+    "lat": 47.4146972,
+    "lon": 8.5512549
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "check_date:shelter": "2026-02-06",
+    "lit": "yes",
+    "name": "Leutschenbach",
+    "passenger_information_display": "yes",
+    "passenger_information_display:speech_output": "no",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "start_date": "2006-12-10",
+    "surface": "paved",
+    "tactile_paving": "yes",
+    "tram": "yes",
+    "wheelchair": "yes",
+    "wheelchair:description": "Durchgehend erhöhte Kante"
+  }
+},
+{
+  "type": "way",
+  "id": 219027975,
+  "center": {
+    "lat": 47.4146658,
+    "lon": 8.5513274
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "oneway": "yes",
+    "operator": "VBG",
+    "railway": "tram",
+    "start_date": "2006-12-10",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 219191453,
+  "center": {
+    "lat": 47.4055779,
+    "lon": 8.5504340
+  },
+  "tags": {
+    "info": "please don't edit with potlatch!!! area too big -> mess!!",
+    "landuse": "residential"
+  }
+},
+{
+  "type": "way",
+  "id": 219191968,
+  "center": {
+    "lat": 47.4085724,
+    "lon": 8.5509012
+  },
+  "tags": {
+    "embankment": "yes",
+    "landuse": "railway"
+  }
+},
+{
+  "type": "way",
+  "id": 219800686,
+  "center": {
+    "lat": 47.4173249,
+    "lon": 8.5536927
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "oneway": "yes",
+    "operator": "VBG",
+    "railway": "tram",
+    "start_date": "2006-12-10",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 219802652,
+  "center": {
+    "lat": 47.4184774,
+    "lon": 8.5617419
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "oneway": "yes",
+    "operator": "VBG",
+    "railway": "tram",
+    "start_date": "2006-12-10",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 219802653,
+  "center": {
+    "lat": 47.4185048,
+    "lon": 8.5617672
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "oneway": "yes",
+    "operator": "VBG",
+    "railway": "tram",
+    "start_date": "2006-12-10",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 219804294,
+  "center": {
+    "lat": 47.4181956,
+    "lon": 8.5616154
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "check_date:shelter": "2026-11-21",
+    "lit": "yes",
+    "name": "Fernsehstudio",
+    "operator": "VBG",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "start_date": "2006-12-10",
+    "tactile_paving": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 219804295,
+  "center": {
+    "lat": 47.4182663,
+    "lon": 8.5616763
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "check_date:shelter": "2026-11-21",
+    "lit": "yes",
+    "name": "Fernsehstudio",
+    "operator": "VBG",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "start_date": "2006-12-10",
+    "tactile_paving": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 219811413,
+  "center": {
+    "lat": 47.4176425,
+    "lon": 8.5539678
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "check_date:shelter": "2026-11-14",
+    "lit": "yes",
+    "name": "Oerlikerhus",
+    "passenger_information_display": "yes",
+    "passenger_information_display:speech_output": "no",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "start_date": "2006-12-10",
+    "surface": "paved",
+    "tactile_paving": "yes",
+    "tram": "yes",
+    "wheelchair": "yes",
+    "wheelchair:description": "Durchgehend erhöhte Kante"
+  }
+},
+{
+  "type": "way",
+  "id": 219811414,
+  "center": {
+    "lat": 47.4176845,
+    "lon": 8.5538681
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "check_date:shelter": "2026-11-14",
+    "lit": "yes",
+    "name": "Oerlikerhus",
+    "passenger_information_display": "yes",
+    "passenger_information_display:speech_output": "no",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "start_date": "2006-12-10",
+    "surface": "paved",
+    "tactile_paving": "yes",
+    "tram": "yes",
+    "wheelchair": "yes",
+    "wheelchair:description": "Durchgehend erhöhte Kante"
+  }
+},
+{
+  "type": "way",
+  "id": 249330978,
+  "center": {
+    "lat": 47.4142001,
+    "lon": 8.5574557
+  },
+  "tags": {
+    "highway": "footway",
+    "surface": "fine_gravel"
+  }
+},
+{
+  "type": "way",
+  "id": 249330979,
+  "center": {
+    "lat": 47.4141336,
+    "lon": 8.5571170
+  },
+  "tags": {
+    "highway": "footway",
+    "surface": "fine_gravel"
+  }
+},
+{
+  "type": "way",
+  "id": 249330980,
+  "center": {
+    "lat": 47.4142157,
+    "lon": 8.5571963
+  },
+  "tags": {
+    "highway": "footway",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 282044760,
+  "center": {
+    "lat": 47.4143245,
+    "lon": 8.5600653
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "104b",
+    "addr:postcode": "8050",
+    "addr:street": "Hagenholzstrasse",
+    "building": "residential",
+    "building:levels": "7",
+    "height": "21.88",
+    "name": "H104b",
+    "official_name": "Der Pförtner",
+    "owner": "Baugenossenschaft mehr als wohnen",
+    "short_name": "Haus E",
+    "start_date": "2015",
+    "website": "https://www.mehralswohnen.ch/hunziker-areal/das-areal/hagenholzstrasse-104"
+  }
+},
+{
+  "type": "way",
+  "id": 282044762,
+  "center": {
+    "lat": 47.4141585,
+    "lon": 8.5593305
+  },
+  "tags": {
+    "addr:housenumber": "11",
+    "addr:postcode": "8050",
+    "addr:street": "Dialogweg",
+    "building": "residential",
+    "building:levels": "12",
+    "height": "22.58",
+    "name": "D11",
+    "official_name": "Der Akrobat",
+    "owner": "Baugenossenschaft mehr als wohnen",
+    "roof:shape": "flat",
+    "short_name": "Haus D",
+    "start_date": "2015",
+    "website": "https://www.mehralswohnen.ch/hunziker-areal/das-areal/dialogweg-11"
+  }
+},
+{
+  "type": "way",
+  "id": 282044764,
+  "center": {
+    "lat": 47.4137635,
+    "lon": 8.5594553
+  },
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:postcode": "8050",
+    "addr:street": "Dialogweg",
+    "building": "residential",
+    "building:levels": "6",
+    "height": "18.5",
+    "name": "D7",
+    "official_name": "Das Stadthaus",
+    "owner": "Baugenossenschaft mehr als wohnen",
+    "roof:shape": "flat",
+    "short_name": "Haus C",
+    "start_date": "2015",
+    "website": "https://www.mehralswohnen.ch/hunziker-areal/das-areal/dialogweg-7"
+  }
+},
+{
+  "type": "way",
+  "id": 282044765,
+  "center": {
+    "lat": 47.4133944,
+    "lon": 8.5593069
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "3",
+    "addr:postcode": "8050",
+    "addr:street": "Dialogweg",
+    "building": "residential",
+    "building:levels": "5",
+    "height": "15.51",
+    "name": "D3",
+    "official_name": "Die Zwiebel",
+    "owner": "Baugenossenschaft mehr als wohnen",
+    "roof:shape": "flat",
+    "short_name": "Haus B",
+    "start_date": "2015",
+    "website": "https://www.mehralswohnen.ch/hunziker-areal/das-areal/dialogweg-3"
+  }
+},
+{
+  "type": "way",
+  "id": 282044766,
+  "center": {
+    "lat": 47.4135513,
+    "lon": 8.5599890
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "6",
+    "addr:postcode": "8050",
+    "addr:street": "Dialogweg",
+    "building": "residential",
+    "building:levels": "6",
+    "height": "19.36",
+    "name": "D6",
+    "official_name": "Die Innenstadt",
+    "owner": "Baugenossenschaft mehr als wohnen",
+    "short_name": "Haus A",
+    "start_date": "2015",
+    "website": "https://www.mehralswohnen.ch/hunziker-areal/das-areal/dialogweg-6"
+  }
+},
+{
+  "type": "way",
+  "id": 282044770,
+  "center": {
+    "lat": 47.4144482,
+    "lon": 8.5604796
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "106a",
+    "addr:postcode": "8050",
+    "addr:street": "Hagenholzstrasse",
+    "building": "residential",
+    "building:levels": "7",
+    "height": "21.73",
+    "name": "H106a",
+    "official_name": "Der Schrebergarten",
+    "owner": "Baugenossenschaft mehr als wohnen",
+    "short_name": "Haus F",
+    "start_date": "2015",
+    "website": "https://www.mehralswohnen.ch/hunziker-areal/das-areal/hagenholzstrasse-106"
+  }
+},
+{
+  "type": "way",
+  "id": 282044771,
+  "center": {
+    "lat": 47.4139849,
+    "lon": 8.5603033
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "13",
+    "addr:postcode": "8050",
+    "addr:street": "Genossenschaftsstrasse",
+    "building": "residential",
+    "building:levels": "7",
+    "height": "21.49",
+    "name": "G13",
+    "official_name": "Der Berg",
+    "owner": "Baugenossenschaft mehr als wohnen",
+    "short_name": "Haus G",
+    "start_date": "2015",
+    "website": "https://www.mehralswohnen.ch/hunziker-areal/das-areal/genossenschaftsstrasse-13"
+  }
+},
+{
+  "type": "way",
+  "id": 286555296,
+  "center": {
+    "lat": 47.4141143,
+    "lon": 8.5556011
+  },
+  "tags": {
+    "building": "commercial",
+    "height": "75",
+    "name": "SkyKey",
+    "owner": "Swiss Prime Site (SPS)",
+    "start_date": "2014"
+  }
+},
+{
+  "type": "way",
+  "id": 291874494,
+  "center": {
+    "lat": 47.4146851,
+    "lon": 8.5567508
+  },
+  "tags": {
+    "access": "private",
+    "bicycle": "yes",
+    "foot": "yes",
+    "highway": "service",
+    "motor_vehicle": "private",
+    "oneway": "yes",
+    "psv": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 338132432,
+  "center": {
+    "lat": 47.4160489,
+    "lon": 8.5573489
+  },
+  "tags": {
+    "access": "permit",
+    "highway": "service",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 345875051,
+  "center": {
+    "lat": 47.4136412,
+    "lon": 8.5561392
+  },
+  "tags": {
+    "addr:housenumber": "66a",
+    "addr:street": "Hagenholzstrasse",
+    "building": "yes",
+    "building:levels": "1",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 387071103,
+  "center": {
+    "lat": 47.4141419,
+    "lon": 8.5608815
+  },
+  "tags": {
+    "email": "reception@mehralswohnen.ch",
+    "emergency:phone": "+41 44 325 40 45",
+    "landuse": "residential",
+    "loc_name": "mehr als wohnen",
+    "name": "Hunziker Areal",
+    "old_name": "Betonfabrik Hunziker",
+    "owner": "Baugenossenschaft mehr als wohnen",
+    "phone": "+41 44 325 40 40",
+    "residential": "apartments",
+    "short_name": "maw",
+    "start_date": "2015",
+    "website": "https://hunzikerareal.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 405311006,
+  "center": {
+    "lat": 47.4148862,
+    "lon": 8.5573105
+  },
+  "tags": {
+    "access": "private",
+    "bicycle": "yes",
+    "foot": "yes",
+    "highway": "service",
+    "motor_vehicle": "private",
+    "oneway": "yes",
+    "psv": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 405311008,
+  "center": {
+    "lat": 47.4147480,
+    "lon": 8.5578041
+  },
+  "tags": {
+    "access": "private",
+    "bicycle": "yes",
+    "foot": "yes",
+    "highway": "service",
+    "motor_vehicle": "private",
+    "psv": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 443266722,
+  "center": {
+    "lat": 47.4149161,
+    "lon": 8.5585271
+  },
+  "tags": {
+    "highway": "service",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 443266723,
+  "center": {
+    "lat": 47.4147971,
+    "lon": 8.5550857
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Tower55",
+    "owner": "Hagenholz Immobilien",
+    "website": "https://tower55.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 445248763,
+  "center": {
+    "lat": 47.4137397,
+    "lon": 8.5569267
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Andreaspark"
+  }
+},
+{
+  "type": "way",
+  "id": 445594294,
+  "center": {
+    "lat": 47.4149482,
+    "lon": 8.5601597
+  },
+  "tags": {
+    "foot": "designated",
+    "footway": "sidewalk",
+    "highway": "footway",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 448509237,
+  "center": {
+    "lat": 47.4150410,
+    "lon": 8.5590858
+  },
+  "tags": {
+    "building": "roof"
+  }
+},
+{
+  "type": "way",
+  "id": 448509239,
+  "center": {
+    "lat": 47.4154725,
+    "lon": 8.5588552
+  },
+  "tags": {
+    "building": "office",
+    "building:levels": "6",
+    "name": "BlueWhite Business Center",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 448553390,
+  "center": {
+    "lat": 47.4139955,
+    "lon": 8.5562559
+  },
+  "tags": {
+    "addr:housenumber": "60b",
+    "addr:street": "Hagenholzstrasse",
+    "building": "roof"
+  }
+},
+{
+  "type": "way",
+  "id": 448553391,
+  "center": {
+    "lat": 47.4147880,
+    "lon": 8.5559362
+  },
+  "tags": {
+    "addr:housenumber": "65",
+    "addr:street": "Hagenholzstrasse",
+    "building": "yes",
+    "building:levels": "5",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 448553393,
+  "center": {
+    "lat": 47.4135692,
+    "lon": 8.5565578
+  },
+  "tags": {
+    "addr:housenumber": "66c",
+    "addr:street": "Hagenholzstrasse",
+    "building": "roof"
+  }
+},
+{
+  "type": "way",
+  "id": 448553394,
+  "center": {
+    "lat": 47.4138398,
+    "lon": 8.5563084
+  },
+  "tags": {
+    "addr:housenumber": "66d",
+    "addr:street": "Hagenholzstrasse",
+    "building": "roof"
+  }
+},
+{
+  "type": "way",
+  "id": 448553395,
+  "center": {
+    "lat": 47.4148855,
+    "lon": 8.5565387
+  },
+  "tags": {
+    "addr:housenumber": "71a",
+    "addr:street": "Hagenholzstrasse",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 448553396,
+  "center": {
+    "lat": 47.4155006,
+    "lon": 8.5563375
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "62a",
+    "addr:postcode": "8050",
+    "addr:street": "Leutschenbachstrasse",
+    "building": "warehouse",
+    "building:levels": "1",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 448553397,
+  "center": {
+    "lat": 47.4150787,
+    "lon": 8.5559230
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "60",
+    "addr:postcode": "8050",
+    "addr:street": "Leutschenbachstrasse",
+    "building": "warehouse",
+    "building:levels": "3",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 448553403,
+  "center": {
+    "lat": 47.4152902,
+    "lon": 8.5560199
+  },
+  "tags": {
+    "building": "roof"
+  }
+},
+{
+  "type": "way",
+  "id": 477702400,
+  "center": {
+    "lat": 47.4154558,
+    "lon": 8.5547363
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "WolkenWerk",
+    "website": "https://www.wolkenwerk.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 491642328,
+  "center": {
+    "lat": 47.4153156,
+    "lon": 8.5566296
+  },
+  "tags": {
+    "highway": "footway",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 496458240,
+  "center": {
+    "lat": 47.4146839,
+    "lon": 8.5513785
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "check_date:shelter": "2026-02-06",
+    "lit": "yes",
+    "name": "Leutschenbach",
+    "passenger_information_display": "yes",
+    "passenger_information_display:speech_output": "no",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "start_date": "2006-12-10",
+    "surface": "paved",
+    "tactile_paving": "yes",
+    "tram": "yes",
+    "wheelchair": "yes",
+    "wheelchair:description": "Durchgehend erhöhte Kante"
+  }
+},
+{
+  "type": "way",
+  "id": 586801101,
+  "center": {
+    "lat": 47.4154750,
+    "lon": 8.5573041
+  },
+  "tags": {
+    "access": "no",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "service"
+  }
+},
+{
+  "type": "way",
+  "id": 586801104,
+  "center": {
+    "lat": 47.4154630,
+    "lon": 8.5568164
+  },
+  "tags": {
+    "access": "no",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "service"
+  }
+},
+{
+  "type": "way",
+  "id": 586801107,
+  "center": {
+    "lat": 47.4149550,
+    "lon": 8.5568223
+  },
+  "tags": {
+    "access": "private",
+    "bicycle": "yes",
+    "foot": "yes",
+    "highway": "service",
+    "motor_vehicle": "private",
+    "psv": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 586801110,
+  "center": {
+    "lat": 47.4150157,
+    "lon": 8.5578024
+  },
+  "tags": {
+    "access": "private",
+    "bicycle": "yes",
+    "foot": "yes",
+    "highway": "service",
+    "motor_vehicle": "private",
+    "psv": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 586801113,
+  "center": {
+    "lat": 47.4148557,
+    "lon": 8.5579926
+  },
+  "tags": {
+    "access": "private",
+    "bicycle": "yes",
+    "foot": "yes",
+    "highway": "service",
+    "motor_vehicle": "private",
+    "psv": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 634562678,
+  "center": {
+    "lat": 47.4161652,
+    "lon": 8.5603554
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "14",
+    "addr:postcode": "8052",
+    "addr:street": "Fernsehstrasse",
+    "building": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 639682578,
+  "center": {
+    "lat": 47.4141035,
+    "lon": 8.5591263
+  },
+  "tags": {
+    "bicycle": "yes",
+    "highway": "footway",
+    "lit": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 643522227,
+  "center": {
+    "lat": 47.4166367,
+    "lon": 8.5585294
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "200",
+    "addr:postcode": "8050",
+    "addr:street": "Riedgrabenweg",
+    "building": "apartments",
+    "building:levels": "7",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 643522229,
+  "center": {
+    "lat": 47.4166395,
+    "lon": 8.5587496
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "202",
+    "addr:postcode": "8050",
+    "addr:street": "Riedgrabenweg",
+    "building": "apartments",
+    "building:levels": "7",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 643522232,
+  "center": {
+    "lat": 47.4166435,
+    "lon": 8.5589568
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "204",
+    "addr:postcode": "8050",
+    "addr:street": "Riedgrabenweg",
+    "building": "apartments",
+    "building:levels": "7",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 643522234,
+  "center": {
+    "lat": 47.4167546,
+    "lon": 8.5591766
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "206",
+    "addr:postcode": "8050",
+    "addr:street": "Riedgrabenweg",
+    "building": "apartments",
+    "building:levels": "7",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 698706125,
+  "center": {
+    "lat": 47.4154590,
+    "lon": 8.5593624
+  },
+  "tags": {
+    "highway": "service",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 698706126,
+  "center": {
+    "lat": 47.4156638,
+    "lon": 8.5582959
+  },
+  "tags": {
+    "access": "permit",
+    "highway": "track",
+    "surface": "fine_gravel",
+    "tracktype": "grade1"
+  }
+},
+{
+  "type": "way",
+  "id": 701270895,
+  "center": {
+    "lat": 47.4159067,
+    "lon": 8.5585024
+  },
+  "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "path",
+    "lit": "yes",
+    "motor_vehicle": "no",
+    "name": "Riedgrabenweg",
+    "segregated": "no",
+    "surface": "asphalt",
+    "wikidata": "Q27331983"
+  }
+},
+{
+  "type": "way",
+  "id": 708742010,
+  "center": {
+    "lat": 47.4156540,
+    "lon": 8.5551985
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "4",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 709824867,
+  "center": {
+    "lat": 47.4145198,
+    "lon": 8.5580343
+  },
+  "tags": {
+    "crossing": "marked",
+    "crossing:island": "yes",
+    "footway": "crossing",
+    "highway": "footway",
+    "lit": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 709825785,
+  "center": {
+    "lat": 47.4145003,
+    "lon": 8.5568982
+  },
+  "tags": {
+    "crossing": "marked",
+    "footway": "crossing",
+    "highway": "footway",
+    "lit": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 709825786,
+  "center": {
+    "lat": 47.4150562,
+    "lon": 8.5570170
+  },
+  "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "lit": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 930337650,
+  "center": {
+    "lat": 47.4149060,
+    "lon": 8.5618295
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 930338515,
+  "center": {
+    "lat": 47.4146118,
+    "lon": 8.5619597
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 930341459,
+  "center": {
+    "lat": 47.4144989,
+    "lon": 8.5610869
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 988952005,
+  "center": {
+    "lat": 47.4147790,
+    "lon": 8.5561065
+  },
+  "tags": {
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1068897273,
+  "center": {
+    "lat": 47.4143835,
+    "lon": 8.5566308
+  },
+  "tags": {
+    "crossing": "marked",
+    "foot": "designated",
+    "footway": "crossing",
+    "highway": "footway",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1069938561,
+  "center": {
+    "lat": 47.4135611,
+    "lon": 8.5607314
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1084682514,
+  "center": {
+    "lat": 47.4160285,
+    "lon": 8.5587746
+  },
+  "tags": {
+    "building": "roof",
+    "building:levels": "1",
+    "layer": "1",
+    "roof:colour": "#6A696C",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1084682520,
+  "center": {
+    "lat": 47.4157378,
+    "lon": 8.5586185
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1084682527,
+  "center": {
+    "lat": 47.4151617,
+    "lon": 8.5587952
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1084682528,
+  "center": {
+    "lat": 47.4152722,
+    "lon": 8.5590858
+  },
+  "tags": {
+    "highway": "service",
+    "service": "driveway"
+  }
+},
+{
+  "type": "way",
+  "id": 1087573111,
+  "center": {
+    "lat": 47.4125843,
+    "lon": 8.5592468
+  },
+  "tags": {
+    "description": "Abteilung Stadtreinigung",
+    "industrial": "forest",
+    "landuse": "industrial",
+    "name": "Werkhof Riedgrabenweg",
+    "operator": "ERZ"
+  }
+},
+{
+  "type": "way",
+  "id": 1087573123,
+  "center": {
+    "lat": 47.4127268,
+    "lon": 8.5585636
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1087573124,
+  "center": {
+    "lat": 47.4123962,
+    "lon": 8.5585556
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1088000547,
+  "center": {
+    "lat": 47.4132879,
+    "lon": 8.5592678
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1088744771,
+  "center": {
+    "lat": 47.4131747,
+    "lon": 8.5605939
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1088750423,
+  "center": {
+    "lat": 47.4135098,
+    "lon": 8.5589125
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "shed",
+    "building": "yes",
+    "capacity": "8",
+    "covered": "yes",
+    "fee": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1088750424,
+  "center": {
+    "lat": 47.4135172,
+    "lon": 8.5589931
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "shed",
+    "building": "yes",
+    "capacity": "8",
+    "covered": "yes",
+    "fee": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1088750425,
+  "center": {
+    "lat": 47.4135234,
+    "lon": 8.5590602
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "shed",
+    "building": "yes",
+    "capacity": "8",
+    "covered": "yes",
+    "fee": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1088750919,
+  "center": {
+    "lat": 47.4139649,
+    "lon": 8.5593461
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1088750921,
+  "center": {
+    "lat": 47.4135533,
+    "lon": 8.5594161
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1088751295,
+  "center": {
+    "lat": 47.4134448,
+    "lon": 8.5597213
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1095689863,
+  "center": {
+    "lat": 47.4137033,
+    "lon": 8.5576391
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1095689864,
+  "center": {
+    "lat": 47.4132424,
+    "lon": 8.5568616
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1095689865,
+  "center": {
+    "lat": 47.4138428,
+    "lon": 8.5583976
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1095689867,
+  "center": {
+    "lat": 47.4132156,
+    "lon": 8.5579538
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1095689868,
+  "center": {
+    "lat": 47.4133000,
+    "lon": 8.5583067
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1123875922,
+  "center": {
+    "lat": 47.4147670,
+    "lon": 8.5552927
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "5",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1136219382,
+  "center": {
+    "lat": 47.4162598,
+    "lon": 8.5569631
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "86",
+    "addr:postcode": "8050",
+    "addr:street": "Leutschenbachstrasse",
+    "building": "apartments",
+    "building:levels": "7",
+    "check_date": "2023-11-20",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1136219383,
+  "center": {
+    "lat": 47.4162556,
+    "lon": 8.5566999
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "84",
+    "addr:postcode": "8050",
+    "addr:street": "Leutschenbachstrasse",
+    "building": "apartments",
+    "building:levels": "7",
+    "check_date": "2023-11-20",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1163251225,
+  "center": {
+    "lat": 47.4144759,
+    "lon": 8.5556404
+  },
+  "tags": {
+    "bus:lanes:forward": "|designated",
+    "cycleway:left": "lane",
+    "cycleway:right": "share_busway",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "motor_vehicle:lanes:forward": "yes|no",
+    "name": "Hagenholzstrasse",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q27329940"
+  }
+},
+{
+  "type": "way",
+  "id": 1163818787,
+  "center": {
+    "lat": 47.4144979,
+    "lon": 8.5571855
+  },
+  "tags": {
+    "bus:lanes:forward": "||designated",
+    "cycleway:left": "lane",
+    "cycleway:right": "share_busway",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "4",
+    "lanes:backward": "1",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "motor_vehicle:lanes:forward": "yes|yes|no",
+    "name": "Hagenholzstrasse",
+    "placement:forward": "left_of:1",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q27329940"
+  }
+},
+{
+  "type": "way",
+  "id": 1163818788,
+  "center": {
+    "lat": 47.4142343,
+    "lon": 8.5578400
+  },
+  "tags": {
+    "highway": "service",
+    "lane_markings": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1163818789,
+  "center": {
+    "lat": 47.4141658,
+    "lon": 8.5577398
+  },
+  "tags": {
+    "highway": "service",
+    "lane_markings": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1163818791,
+  "center": {
+    "lat": 47.4143445,
+    "lon": 8.5566495
+  },
+  "tags": {
+    "highway": "service",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "surface": "asphalt",
+    "turn:lanes:backward": "left|right"
+  }
+},
+{
+  "type": "way",
+  "id": 1177834219,
+  "center": {
+    "lat": 47.4143567,
+    "lon": 8.5589252
+  },
+  "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "path",
+    "segregated": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1177834220,
+  "center": {
+    "lat": 47.4143604,
+    "lon": 8.5592308
+  },
+  "tags": {
+    "access": "yes",
+    "bicycle": "yes",
+    "dog": "no",
+    "foot": "yes",
+    "highway": "service",
+    "horse": "no",
+    "lit": "yes",
+    "maxspeed": "20",
+    "service": "parking_aisle",
+    "ski": "no",
+    "surface": "asphalt",
+    "vehicle": "delivery",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1180018089,
+  "center": {
+    "lat": 47.4132431,
+    "lon": 8.5597793
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1180018090,
+  "center": {
+    "lat": 47.4131281,
+    "lon": 8.5599032
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1180018091,
+  "center": {
+    "lat": 47.4131634,
+    "lon": 8.5597898
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1180018093,
+  "center": {
+    "lat": 47.4131496,
+    "lon": 8.5599892
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1180018094,
+  "center": {
+    "lat": 47.4131413,
+    "lon": 8.5602550
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1180018095,
+  "center": {
+    "lat": 47.4132542,
+    "lon": 8.5602734
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1180020870,
+  "center": {
+    "lat": 47.4134395,
+    "lon": 8.5602722
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1204205216,
+  "center": {
+    "lat": 47.4154414,
+    "lon": 8.5576231
+  },
+  "tags": {
+    "alt_name": "VBZ Garage 9",
+    "depot": "bus",
+    "industrial": "depot",
+    "landuse": "industrial",
+    "name": "Busgarage Hagenholz",
+    "operator": "VBZ"
+  }
+},
+{
+  "type": "way",
+  "id": 1204205810,
+  "center": {
+    "lat": 47.4155928,
+    "lon": 8.5582884
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1204205811,
+  "center": {
+    "lat": 47.4160577,
+    "lon": 8.5578736
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1204205812,
+  "center": {
+    "lat": 47.4146757,
+    "lon": 8.5572364
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1268607692,
+  "center": {
+    "lat": 47.4138128,
+    "lon": 8.5567041
+  },
+  "tags": {
+    "check_date": "2024-03-20",
+    "emergency": "ladder_site",
+    "landuse": "emergency",
+    "operator:emergency": "SRZ",
+    "survey:date": "2024-03-20"
+  }
+},
+{
+  "type": "way",
+  "id": 1271783456,
+  "center": {
+    "lat": 47.4165067,
+    "lon": 8.5573187
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "110",
+    "addr:postcode": "8050",
+    "addr:street": "Leutschenbachstrasse",
+    "building": "apartments",
+    "building:levels": "1",
+    "roof:levels": "0",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 1271783457,
+  "center": {
+    "lat": 47.4166051,
+    "lon": 8.5577283
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "112",
+    "addr:postcode": "8050",
+    "addr:street": "Leutschenbachstrasse",
+    "building": "apartments",
+    "building:levels": "1",
+    "roof:levels": "0",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 1271783458,
+  "center": {
+    "lat": 47.4164386,
+    "lon": 8.5570330
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "108",
+    "addr:postcode": "8050",
+    "addr:street": "Leutschenbachstrasse",
+    "building": "apartments",
+    "building:levels": "1",
+    "roof:levels": "0",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 1271783459,
+  "center": {
+    "lat": 47.4164906,
+    "lon": 8.5565586
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "82",
+    "addr:postcode": "8050",
+    "addr:street": "Leutschenbachstrasse",
+    "building": "apartments",
+    "building:levels": "7",
+    "check_date": "2023-11-20",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1271783460,
+  "center": {
+    "lat": 47.4164512,
+    "lon": 8.5577622
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "92",
+    "addr:postcode": "8050",
+    "addr:street": "Leutschenbachstrasse",
+    "building": "apartments",
+    "building:levels": "7",
+    "check_date": "2023-11-20",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1271783461,
+  "center": {
+    "lat": 47.4163813,
+    "lon": 8.5574703
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "90",
+    "addr:postcode": "8050",
+    "addr:street": "Leutschenbachstrasse",
+    "building": "apartments",
+    "building:levels": "7",
+    "check_date": "2023-11-20",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1271783462,
+  "center": {
+    "lat": 47.4163205,
+    "lon": 8.5572167
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "88",
+    "addr:postcode": "8050",
+    "addr:street": "Leutschenbachstrasse",
+    "building": "apartments",
+    "building:levels": "7",
+    "check_date": "2023-11-20",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1271783466,
+  "center": {
+    "lat": 47.4167508,
+    "lon": 8.5575846
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "106",
+    "addr:postcode": "8050",
+    "addr:street": "Leutschenbachstrasse",
+    "building": "apartments",
+    "building:levels": "2",
+    "roof:levels": "0",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 1271783467,
+  "center": {
+    "lat": 47.4167104,
+    "lon": 8.5574172
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "104",
+    "addr:postcode": "8050",
+    "addr:street": "Leutschenbachstrasse",
+    "building": "apartments",
+    "building:levels": "2",
+    "roof:levels": "0",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 1271783468,
+  "center": {
+    "lat": 47.4165718,
+    "lon": 8.5568461
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "100",
+    "addr:postcode": "8050",
+    "addr:street": "Leutschenbachstrasse",
+    "building": "apartments",
+    "building:levels": "2",
+    "roof:levels": "0",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 1271783469,
+  "center": {
+    "lat": 47.4166123,
+    "lon": 8.5570135
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "102",
+    "addr:postcode": "8050",
+    "addr:street": "Leutschenbachstrasse",
+    "building": "apartments",
+    "building:levels": "2",
+    "roof:levels": "0",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 1330298119,
+  "center": {
+    "lat": 47.4180191,
+    "lon": 8.5587616
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 1330298120,
+  "center": {
+    "lat": 47.4176755,
+    "lon": 8.5576858
+  },
+  "tags": {
+    "landuse": "residential"
+  }
+},
+{
+  "type": "way",
+  "id": 1331875038,
+  "center": {
+    "lat": 47.4162470,
+    "lon": 8.5536531
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 1381830088,
+  "center": {
+    "lat": 47.4140754,
+    "lon": 8.5542017
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1381830090,
+  "center": {
+    "lat": 47.4143107,
+    "lon": 8.5538726
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1427531607,
+  "center": {
+    "lat": 47.4146550,
+    "lon": 8.5591586
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1427531608,
+  "center": {
+    "lat": 47.4146740,
+    "lon": 8.5589608
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1427531609,
+  "center": {
+    "lat": 47.4148386,
+    "lon": 8.5589027
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1427531610,
+  "center": {
+    "lat": 47.4147162,
+    "lon": 8.5589308
+  },
+  "tags": {
+    "highway": "footway",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1427531611,
+  "center": {
+    "lat": 47.4147615,
+    "lon": 8.5593050
+  },
+  "tags": {
+    "highway": "service",
+    "service": "driveway"
+  }
+},
+{
+  "type": "way",
+  "id": 1427653028,
+  "center": {
+    "lat": 47.4149315,
+    "lon": 8.5584619
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1431505032,
+  "center": {
+    "lat": 47.4151516,
+    "lon": 8.5605481
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "1",
+    "addr:postcode": "8050",
+    "addr:street": "Cordelia-Guggenheim-Weg",
+    "building": "construction",
+    "check_date": "2026-09-02",
+    "construction": "residential",
+    "height": "80",
+    "name": "Riedtower",
+    "opening_date": "2027-04-01",
+    "website": "https://www.riedtower.ch/de/home"
+  }
+},
+{
+  "type": "way",
+  "id": 1435985104,
+  "center": {
+    "lat": 47.4166891,
+    "lon": 8.5577551
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Wohnsiedlung Leutschenbach",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1443214939,
+  "center": {
+    "lat": 47.4154308,
+    "lon": 8.5559447
+  },
+  "tags": {
+    "area": "yes",
+    "industrial": "warehouse",
+    "landuse": "industrial",
+    "name": "Logistikzentrum Schutz & Rettung Zürich"
+  }
+},
+{
+  "type": "way",
+  "id": 1510968303,
+  "center": {
+    "lat": 47.4167705,
+    "lon": 8.5542019
+  },
+  "tags": {
+    "check_date": "2026-05-09",
+    "construction": "residential",
+    "landuse": "construction",
+    "name": "55/66 Leutschenbach",
+    "opening_date": "2029-06-01",
+    "operator": "Pensionskasse Coop",
+    "website": "https://www.5566.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 1529674125,
+  "center": {
+    "lat": 47.4144324,
+    "lon": 8.5591719
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1529674129,
+  "center": {
+    "lat": 47.4141800,
+    "lon": 8.5590798
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1529674130,
+  "center": {
+    "lat": 47.4141226,
+    "lon": 8.5590416
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1529674131,
+  "center": {
+    "lat": 47.4141448,
+    "lon": 8.5589932
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1529674132,
+  "center": {
+    "lat": 47.4142244,
+    "lon": 8.5589807
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1529674133,
+  "center": {
+    "lat": 47.4141905,
+    "lon": 8.5589708
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1529674134,
+  "center": {
+    "lat": 47.4142133,
+    "lon": 8.5590800
+  },
+  "tags": {
+    "access": "permissive",
+    "check_date:surface": "2026-09-13",
+    "highway": "path",
+    "smoothness": "impassable",
+    "surface": "unpaved",
+    "vehicle": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1529674135,
+  "center": {
+    "lat": 47.4141702,
+    "lon": 8.5589640
+  },
+  "tags": {
+    "access": "permissive",
+    "check_date:surface": "2026-09-13",
+    "highway": "path",
+    "smoothness": "impassable",
+    "surface": "unpaved",
+    "vehicle": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1529674136,
+  "center": {
+    "lat": 47.4142108,
+    "lon": 8.5589751
+  },
+  "tags": {
+    "access": "permissive",
+    "check_date:surface": "2026-09-13",
+    "highway": "path",
+    "smoothness": "impassable",
+    "surface": "unpaved",
+    "vehicle": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1529674137,
+  "center": {
+    "lat": 47.4141010,
+    "lon": 8.5590004
+  },
+  "tags": {
+    "access": "permissive",
+    "check_date:surface": "2026-09-13",
+    "highway": "path",
+    "smoothness": "impassable",
+    "surface": "unpaved",
+    "vehicle": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1529674138,
+  "center": {
+    "lat": 47.4141208,
+    "lon": 8.5589767
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1529680320,
+  "center": {
+    "lat": 47.4142880,
+    "lon": 8.5591279
+  },
+  "tags": {
+    "access": "permissive",
+    "bicycle": "designated",
+    "dog": "no",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "highway": "path",
+    "horse": "no",
+    "lit": "yes",
+    "segregated": "no",
+    "ski": "no",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "vehicle": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1529718213,
+  "center": {
+    "lat": 47.4143207,
+    "lon": 8.5597938
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "104a",
+    "addr:postcode": "8050",
+    "addr:street": "Hagenholzstrasse",
+    "building": "residential",
+    "building:levels": "7",
+    "height": "21.88",
+    "name": "H104a",
+    "official_name": "Der Pförtner",
+    "owner": "Baugenossenschaft mehr als wohnen",
+    "short_name": "Haus E",
+    "start_date": "2015",
+    "website": "https://www.mehralswohnen.ch/hunziker-areal/das-areal/hagenholzstrasse-104"
+  }
+},
+{
+  "type": "way",
+  "id": 1530755278,
+  "center": {
+    "lat": 47.4142992,
+    "lon": 8.5595911
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1530787703,
+  "center": {
+    "lat": 47.4139185,
+    "lon": 8.5608308
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1530821172,
+  "center": {
+    "lat": 47.4143323,
+    "lon": 8.5613789
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1530821173,
+  "center": {
+    "lat": 47.4143305,
+    "lon": 8.5612777
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1530821174,
+  "center": {
+    "lat": 47.4142749,
+    "lon": 8.5612910
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1530821175,
+  "center": {
+    "lat": 47.4143142,
+    "lon": 8.5616662
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1530821176,
+  "center": {
+    "lat": 47.4143399,
+    "lon": 8.5615803
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1530821177,
+  "center": {
+    "lat": 47.4143318,
+    "lon": 8.5614966
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1530821178,
+  "center": {
+    "lat": 47.4142840,
+    "lon": 8.5614580
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1530821179,
+  "center": {
+    "lat": 47.4142883,
+    "lon": 8.5613832
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1530825668,
+  "center": {
+    "lat": 47.4143736,
+    "lon": 8.5609575
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1530825669,
+  "center": {
+    "lat": 47.4145429,
+    "lon": 8.5609443
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1530831837,
+  "center": {
+    "lat": 47.4146078,
+    "lon": 8.5606119
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1530831838,
+  "center": {
+    "lat": 47.4144974,
+    "lon": 8.5599257
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1564543084,
+  "center": {
+    "lat": 47.4161442,
+    "lon": 8.5594057
+  },
+  "tags": {
+    "check_date": "2026-10-02",
+    "landuse": "construction"
+  }
+},
+{
+  "type": "way",
+  "id": 1565257314,
+  "center": {
+    "lat": 47.4155564,
+    "lon": 8.5593016
+  },
+  "tags": {
+    "highway": "footway",
+    "surface": "asphalt"
+  }
+}
+
+  ]
+}

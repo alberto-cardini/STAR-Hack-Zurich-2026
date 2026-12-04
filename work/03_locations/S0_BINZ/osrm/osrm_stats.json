@@ -1,0 +1,45 @@
+{
+ "portal_to_from_customers": {
+  "pairs": 142,
+  "detour_weighted": 1.482,
+  "detour_median": 1.439,
+  "freeflow_kmh": 30.1,
+  "mean_road_km": 3.27,
+  "mean_min": 6.5
+ },
+ "customer_to_customer": {
+  "pairs": 4742,
+  "detour_weighted": 1.522,
+  "detour_median": 1.489,
+  "freeflow_kmh": 29.2,
+  "mean_road_km": 2.71,
+  "mean_min": 5.6
+ },
+ "all": {
+  "pairs": 4884,
+  "detour_weighted": 1.52,
+  "detour_median": 1.487,
+  "freeflow_kmh": 29.2,
+  "mean_road_km": 2.73,
+  "mean_min": 5.6
+ },
+ "portal_out": {
+  "pairs": 71,
+  "detour_weighted": 1.446,
+  "detour_median": 1.383,
+  "freeflow_kmh": 30.8,
+  "mean_road_km": 3.19,
+  "mean_min": 6.2
+ },
+ "portal_back": {
+  "pairs": 71,
+  "detour_weighted": 1.517,
+  "detour_median": 1.47,
+  "freeflow_kmh": 29.4,
+  "mean_road_km": 3.35,
+  "mean_min": 6.8
+ },
+ "model_detour_factor": 1.3,
+ "model_urban_speed_kmh": 18.0,
+ "note": "OSRM demo = free-flow (no congestion, no turn/traffic-light delays beyond profile); model speeds are loaded urban speeds, so speed is NOT overridden, only the detour factor."
+}

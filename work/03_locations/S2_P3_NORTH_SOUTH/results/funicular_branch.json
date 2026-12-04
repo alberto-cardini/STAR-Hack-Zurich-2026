@@ -1,0 +1,212 @@
+{
+ "annuity_plus_om": 0.0566,
+ "spur_km": {
+  "north_L": 7.28,
+  "south_G": 4.95
+ },
+ "note": "P3 vs single Giesshuebel: extra = north spur + switching station. P3 vs single Altstetten: both spurs + switch.",
+ "infra_per_eup": [
+  {
+   "level": "low",
+   "EUP_day_total": 62.5,
+   "inc_vs_single_G_MCHF": 160.5,
+   "chf_per_eup_vs_single_G": 484.12,
+   "chf_per_eup_vs_single_A": 782.7
+  },
+  {
+   "level": "low",
+   "EUP_day_total": 100,
+   "inc_vs_single_G_MCHF": 160.5,
+   "chf_per_eup_vs_single_G": 302.58,
+   "chf_per_eup_vs_single_A": 489.19
+  },
+  {
+   "level": "low",
+   "EUP_day_total": 300,
+   "inc_vs_single_G_MCHF": 160.5,
+   "chf_per_eup_vs_single_G": 100.86,
+   "chf_per_eup_vs_single_A": 163.06
+  },
+  {
+   "level": "low",
+   "EUP_day_total": 1000,
+   "inc_vs_single_G_MCHF": 160.5,
+   "chf_per_eup_vs_single_G": 30.26,
+   "chf_per_eup_vs_single_A": 48.92
+  },
+  {
+   "level": "low",
+   "EUP_day_total": 3000,
+   "inc_vs_single_G_MCHF": 160.5,
+   "chf_per_eup_vs_single_G": 10.09,
+   "chf_per_eup_vs_single_A": 16.31
+  },
+  {
+   "level": "low",
+   "EUP_day_total": 10000,
+   "inc_vs_single_G_MCHF": 160.5,
+   "chf_per_eup_vs_single_G": 3.03,
+   "chf_per_eup_vs_single_A": 4.89
+  },
+  {
+   "level": "low",
+   "EUP_day_total": 60000,
+   "inc_vs_single_G_MCHF": 160.5,
+   "chf_per_eup_vs_single_G": 0.5,
+   "chf_per_eup_vs_single_A": 0.82
+  },
+  {
+   "level": "mid",
+   "EUP_day_total": 62.5,
+   "inc_vs_single_G_MCHF": 284.7,
+   "chf_per_eup_vs_single_G": 858.52,
+   "chf_per_eup_vs_single_A": 1381.04
+  },
+  {
+   "level": "mid",
+   "EUP_day_total": 100,
+   "inc_vs_single_G_MCHF": 284.7,
+   "chf_per_eup_vs_single_G": 536.58,
+   "chf_per_eup_vs_single_A": 863.15
+  },
+  {
+   "level": "mid",
+   "EUP_day_total": 300,
+   "inc_vs_single_G_MCHF": 284.7,
+   "chf_per_eup_vs_single_G": 178.86,
+   "chf_per_eup_vs_single_A": 287.72
+  },
+  {
+   "level": "mid",
+   "EUP_day_total": 1000,
+   "inc_vs_single_G_MCHF": 284.7,
+   "chf_per_eup_vs_single_G": 53.66,
+   "chf_per_eup_vs_single_A": 86.31
+  },
+  {
+   "level": "mid",
+   "EUP_day_total": 3000,
+   "inc_vs_single_G_MCHF": 284.7,
+   "chf_per_eup_vs_single_G": 17.89,
+   "chf_per_eup_vs_single_A": 28.77
+  },
+  {
+   "level": "mid",
+   "EUP_day_total": 10000,
+   "inc_vs_single_G_MCHF": 284.7,
+   "chf_per_eup_vs_single_G": 5.37,
+   "chf_per_eup_vs_single_A": 8.63
+  },
+  {
+   "level": "mid",
+   "EUP_day_total": 60000,
+   "inc_vs_single_G_MCHF": 284.7,
+   "chf_per_eup_vs_single_G": 0.89,
+   "chf_per_eup_vs_single_A": 1.44
+  },
+  {
+   "level": "high",
+   "EUP_day_total": 62.5,
+   "inc_vs_single_G_MCHF": 413.8,
+   "chf_per_eup_vs_single_G": 1248.0,
+   "chf_per_eup_vs_single_A": 1994.45
+  },
+  {
+   "level": "high",
+   "EUP_day_total": 100,
+   "inc_vs_single_G_MCHF": 413.8,
+   "chf_per_eup_vs_single_G": 780.0,
+   "chf_per_eup_vs_single_A": 1246.53
+  },
+  {
+   "level": "high",
+   "EUP_day_total": 300,
+   "inc_vs_single_G_MCHF": 413.8,
+   "chf_per_eup_vs_single_G": 260.0,
+   "chf_per_eup_vs_single_A": 415.51
+  },
+  {
+   "level": "high",
+   "EUP_day_total": 1000,
+   "inc_vs_single_G_MCHF": 413.8,
+   "chf_per_eup_vs_single_G": 78.0,
+   "chf_per_eup_vs_single_A": 124.65
+  },
+  {
+   "level": "high",
+   "EUP_day_total": 3000,
+   "inc_vs_single_G_MCHF": 413.8,
+   "chf_per_eup_vs_single_G": 26.0,
+   "chf_per_eup_vs_single_A": 41.55
+  },
+  {
+   "level": "high",
+   "EUP_day_total": 10000,
+   "inc_vs_single_G_MCHF": 413.8,
+   "chf_per_eup_vs_single_G": 7.8,
+   "chf_per_eup_vs_single_A": 12.47
+  },
+  {
+   "level": "high",
+   "EUP_day_total": 60000,
+   "inc_vs_single_G_MCHF": 413.8,
+   "chf_per_eup_vs_single_G": 1.3,
+   "chf_per_eup_vs_single_A": 2.08
+  }
+ ],
+ "p3_advantage_vs_single_G_chf_eup": {
+  "100": -13.33,
+  "150": 1.6,
+  "200": 5.73,
+  "250": 7.21,
+  "300": 3.39,
+  "1000": 2.5
+ },
+ "break_even_total_eup_day_for_spur": {
+  "low": {
+   "adv_2.0": 15129,
+   "adv_5.0": 6052
+  },
+  "mid": {
+   "adv_2.0": 26829,
+   "adv_5.0": 10732
+  },
+  "high": {
+   "adv_2.0": 39000,
+   "adv_5.0": 15600
+  }
+ },
+ "allowance_per_eup_km": {
+  "base|osrmm|P3": {
+   "max_MH": 15.58,
+   "avg_funicular_km": 55.42,
+   "chf_per_eup_km": 0.281
+  },
+  "base|osrmm|SINGLE_GIESSHUEBEL": {
+   "max_MH": 32.2,
+   "avg_funicular_km": 54.9,
+   "chf_per_eup_km": 0.587
+  },
+  "volume|300|osrmm|P3": {
+   "max_MH": 32.16,
+   "avg_funicular_km": 55.41,
+   "chf_per_eup_km": 0.58
+  },
+  "volume|300|osrmm|SINGLE_GIESSHUEBEL": {
+   "max_MH": 28.76,
+   "avg_funicular_km": 54.9,
+   "chf_per_eup_km": 0.524
+  },
+  "volume|1000|osrmm|P3": {
+   "max_MH": 31.73,
+   "avg_funicular_km": 55.49,
+   "chf_per_eup_km": 0.572
+  },
+  "volume|1000|osrmm|SINGLE_GIESSHUEBEL": {
+   "max_MH": 29.24,
+   "avg_funicular_km": 54.9,
+   "chf_per_eup_km": 0.533
+  }
+ },
+ "transit_min_per_extra_km": 1.67
+}

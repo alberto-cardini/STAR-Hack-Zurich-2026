@@ -1,0 +1,753 @@
+{
+  "_meta": {
+    "scope": "Hub side of CST data pack: 3_Hub_Space, 4_Handling, 5_System, 6_Hub_and_Area, 7_Volumes, 8_Staff_Emissions A",
+    "currency": "CHF excl. VAT",
+    "unit_ref": "EUP 1200x800",
+    "en_de_check": "All numbers, formulas and notes in DE are identical to EN (cell-by-cell comparison, no hidden rows/cols/comments). Only label difference: DE names the rural reference hub just 'Land'.",
+    "generated_by": "hub_model.py"
+  },
+  "hub_space": {
+    "rent_periphery": {
+      "value": [
+        70,
+        110
+      ],
+      "unit": "CHF/m2/yr low-high",
+      "tag": "[CST]",
+      "source": "3_Hub_Space B5:C5 (JLL 2026)",
+      "note": ""
+    },
+    "rent_city_edge": {
+      "value": [
+        110,
+        150
+      ],
+      "unit": "CHF/m2/yr low-high",
+      "tag": "[CST]",
+      "source": "3_Hub_Space B6:C6",
+      "note": ""
+    },
+    "rent_inner_city": {
+      "value": [
+        150,
+        260
+      ],
+      "unit": "CHF/m2/yr low-high",
+      "tag": "[CST]",
+      "source": "3_Hub_Space B7:C7",
+      "note": ""
+    },
+    "rent_cold_storage_min": {
+      "value": 200,
+      "unit": "CHF/m2/yr (minimum, any location)",
+      "tag": "[CST]",
+      "source": "3_Hub_Space B8",
+      "note": "upper bound n/a"
+    },
+    "rent_mid": {
+      "value": {
+        "periphery": 90,
+        "city_edge": 130,
+        "inner_city": 205
+      },
+      "unit": "CHF/m2/yr",
+      "tag": "[CALC]",
+      "source": "midpoints",
+      "note": ""
+    },
+    "rent_recommended_zurich": {
+      "value": {
+        "city_edge": 140,
+        "inner_city": 230
+      },
+      "unit": "CHF/m2/yr",
+      "tag": "[ASSUMPTION]",
+      "source": "",
+      "note": "Zurich is among Europe's most expensive logistics markets (3_Hub_Space D7) -> upper half of ranges"
+    },
+    "note_double_counting": {
+      "value": null,
+      "unit": "",
+      "tag": "[CST]",
+      "source": "3_Hub_Space A18 / 4_Handling A20",
+      "note": "Handling rates include equipment, energy, IT, building. If space is counted here use 'full cost excl. building'."
+    }
+  },
+  "newbuild": {
+    "rural": {
+      "investment": {
+        "value": 89500000,
+        "unit": "CHF",
+        "tag": "[CST]",
+        "source": "3_Hub_Space row 23",
+        "note": "+-25 %, excl. land, logistics equipment, VAT"
+      },
+      "gf_m2": {
+        "value": 30281,
+        "unit": "m2 GF",
+        "tag": "[CST]",
+        "source": "row 24",
+        "note": ""
+      },
+      "complementary_invest": {
+        "value": 20450000,
+        "unit": "CHF",
+        "tag": "[CST]",
+        "source": "row 26",
+        "note": ""
+      },
+      "complementary_nfa_m2": {
+        "value": 5890,
+        "unit": "m2 NFA",
+        "tag": "[CST]",
+        "source": "row 27",
+        "note": ""
+      },
+      "investment_per_m2_gf": {
+        "value": 2955.65,
+        "unit": "CHF/m2 GF",
+        "tag": "[CALC]",
+        "source": "=Investment/GF (row 25)",
+        "note": ""
+      },
+      "share_complementary": {
+        "value": 0.2285,
+        "unit": "share of investment",
+        "tag": "[CALC]",
+        "source": "row 28",
+        "note": ""
+      },
+      "capital_cost_per_m2_gf_year": {
+        "value": 149.33,
+        "unit": "CHF/m2 GF/yr",
+        "tag": "[CALC]",
+        "source": "row 33",
+        "note": ""
+      },
+      "capital_cost_range_pm25pct": {
+        "value": [
+          112.0,
+          186.7
+        ],
+        "unit": "CHF/m2 GF/yr",
+        "tag": "[CALC]",
+        "source": "",
+        "note": ""
+      },
+      "complementary_invest_per_m2_nfa": {
+        "value": 3472.0,
+        "unit": "CHF/m2 NFA",
+        "tag": "[CALC]",
+        "source": "",
+        "note": ""
+      },
+      "complementary_break_even_rent": {
+        "value": 175.4,
+        "unit": "CHF/m2 NFA/yr",
+        "tag": "[CALC]",
+        "source": "",
+        "note": "rent needed to cover capital cost of the complementary part"
+      }
+    },
+    "city": {
+      "investment": {
+        "value": 80280000,
+        "unit": "CHF",
+        "tag": "[CST]",
+        "source": "3_Hub_Space row 23",
+        "note": "+-25 %, excl. land, logistics equipment, VAT"
+      },
+      "gf_m2": {
+        "value": 25940,
+        "unit": "m2 GF",
+        "tag": "[CST]",
+        "source": "row 24",
+        "note": ""
+      },
+      "complementary_invest": {
+        "value": 35760000,
+        "unit": "CHF",
+        "tag": "[CST]",
+        "source": "row 26",
+        "note": ""
+      },
+      "complementary_nfa_m2": {
+        "value": 10300,
+        "unit": "m2 NFA",
+        "tag": "[CST]",
+        "source": "row 27",
+        "note": ""
+      },
+      "investment_per_m2_gf": {
+        "value": 3094.83,
+        "unit": "CHF/m2 GF",
+        "tag": "[CALC]",
+        "source": "=Investment/GF (row 25)",
+        "note": ""
+      },
+      "share_complementary": {
+        "value": 0.4454,
+        "unit": "share of investment",
+        "tag": "[CALC]",
+        "source": "row 28",
+        "note": ""
+      },
+      "capital_cost_per_m2_gf_year": {
+        "value": 156.36,
+        "unit": "CHF/m2 GF/yr",
+        "tag": "[CALC]",
+        "source": "row 33",
+        "note": ""
+      },
+      "capital_cost_range_pm25pct": {
+        "value": [
+          117.3,
+          195.5
+        ],
+        "unit": "CHF/m2 GF/yr",
+        "tag": "[CALC]",
+        "source": "",
+        "note": ""
+      },
+      "complementary_invest_per_m2_nfa": {
+        "value": 3471.8,
+        "unit": "CHF/m2 NFA",
+        "tag": "[CALC]",
+        "source": "",
+        "note": ""
+      },
+      "complementary_break_even_rent": {
+        "value": 175.4,
+        "unit": "CHF/m2 NFA/yr",
+        "tag": "[CALC]",
+        "source": "",
+        "note": "rent needed to cover capital cost of the complementary part"
+      }
+    }
+  },
+  "newbuild_common": {
+    "life_years": {
+      "value": 40,
+      "unit": "years",
+      "tag": "[CST]",
+      "source": "3_Hub_Space B30 (CST assumption)",
+      "note": ""
+    },
+    "interest": {
+      "value": 0.04,
+      "unit": "per year",
+      "tag": "[CST]",
+      "source": "3_Hub_Space B31 (CST assumption)",
+      "note": ""
+    },
+    "annuity_factor": {
+      "value": 0.050523,
+      "unit": "per year",
+      "tag": "[CALC]",
+      "source": "=i/(1-(1+i)^-n)",
+      "note": ""
+    }
+  },
+  "handling_full_cost_components": {
+    "personnel": {
+      "value": [
+        1.5,
+        2.5
+      ],
+      "unit": "CHF/EUP low-high",
+      "tag": "[CST]",
+      "source": "4_Handling A6:C14",
+      "note": "group=direct"
+    },
+    "equipment": {
+      "value": [
+        0.3,
+        0.8
+      ],
+      "unit": "CHF/EUP low-high",
+      "tag": "[CST]",
+      "source": "4_Handling A6:C14",
+      "note": "group=direct"
+    },
+    "energy": {
+      "value": [
+        0.1,
+        0.3
+      ],
+      "unit": "CHF/EUP low-high",
+      "tag": "[CST]",
+      "source": "4_Handling A6:C14",
+      "note": "group=direct"
+    },
+    "consumables": {
+      "value": [
+        0.05,
+        0.2
+      ],
+      "unit": "CHF/EUP low-high",
+      "tag": "[CST]",
+      "source": "4_Handling A6:C14",
+      "note": "group=direct"
+    },
+    "building_rent": {
+      "value": [
+        0.8,
+        2.0
+      ],
+      "unit": "CHF/EUP low-high",
+      "tag": "[CST]",
+      "source": "4_Handling A6:C14",
+      "note": "group=indirect"
+    },
+    "it": {
+      "value": [
+        0.5,
+        1.5
+      ],
+      "unit": "CHF/EUP low-high",
+      "tag": "[CST]",
+      "source": "4_Handling A6:C14",
+      "note": "group=indirect"
+    },
+    "administration": {
+      "value": [
+        0.4,
+        1.0
+      ],
+      "unit": "CHF/EUP low-high",
+      "tag": "[CST]",
+      "source": "4_Handling A6:C14",
+      "note": "group=indirect"
+    },
+    "safety_insurance": {
+      "value": [
+        0.2,
+        0.5
+      ],
+      "unit": "CHF/EUP low-high",
+      "tag": "[CST]",
+      "source": "4_Handling A6:C14",
+      "note": "group=indirect"
+    },
+    "disruption_reserve": {
+      "value": [
+        0.2,
+        0.5
+      ],
+      "unit": "CHF/EUP low-high",
+      "tag": "[CST]",
+      "source": "4_Handling A6:C14",
+      "note": "group=indirect"
+    }
+  },
+  "handling_full_cost_sums": {
+    "value": {
+      "low": {
+        "direct": 1.95,
+        "indirect": 2.1,
+        "full": 4.05,
+        "full_excl_building": 3.25
+      },
+      "high": {
+        "direct": 3.8,
+        "indirect": 5.5,
+        "full": 9.3,
+        "full_excl_building": 7.3
+      },
+      "mid": {
+        "direct": 2.875,
+        "indirect": 3.8,
+        "full": 6.675,
+        "full_excl_building": 5.275
+      }
+    },
+    "unit": "CHF per EUP handled (interpreted: per movement)",
+    "tag": "[CALC]",
+    "source": "4_Handling rows 15-18; mid = average",
+    "note": ""
+  },
+  "handling_market": {
+    "pallet_movement": {
+      "value": 7.0,
+      "unit": "CHF/EUP/movement",
+      "tag": "[CST]",
+      "source": "4_Handling B24 Citytrans 04/2025",
+      "note": "market price incl. margin"
+    },
+    "crossdock": {
+      "value": 14.0,
+      "unit": "CHF/EUP (in+out)",
+      "tag": "[CALC]",
+      "source": "4_Handling B25 = 2*B24",
+      "note": ""
+    },
+    "goods_receipt": {
+      "value": [
+        1.5,
+        2.5
+      ],
+      "unit": "CHF/order line",
+      "tag": "[CST]",
+      "source": "4_Handling B26 Fulfillment Service",
+      "note": "text cell '1.50-2.50'"
+    },
+    "piece_picking": {
+      "value": {
+        "first": 1.5,
+        "each_additional": 0.5
+      },
+      "unit": "CHF/item",
+      "tag": "[CST]",
+      "source": "4_Handling B27",
+      "note": "text cell '1.50 + 0.50'"
+    },
+    "unload_cst_container": {
+      "value": null,
+      "unit": "CHF/container",
+      "tag": "[CST: not available]",
+      "source": "4_Handling B28",
+      "note": "own assumption required"
+    },
+    "chilled_handling": {
+      "value": null,
+      "unit": "CHF/EUP",
+      "tag": "[CST: not available]",
+      "source": "4_Handling B29",
+      "note": "reference chilled vehicles +20 %"
+    },
+    "pallet_movement_excl_building": {
+      "value": 5.532,
+      "unit": "CHF/EUP/movement",
+      "tag": "[CALC]",
+      "source": "",
+      "note": "7 minus mid building share 1.40 scaled by implied markup"
+    },
+    "time_reference": {
+      "value": 5,
+      "unit": "min per 1000 kg loading or unloading",
+      "tag": "[CST]",
+      "source": "4_Handling A30 Swiss Post Cargo 07/2026",
+      "note": ""
+    }
+  },
+  "system": {
+    "eup_per_container": {
+      "value": 1,
+      "unit": "EUP",
+      "tag": "[CST]",
+      "source": "5_System B5",
+      "note": ""
+    },
+    "roll_per_container": {
+      "value": 2,
+      "unit": "roll containers",
+      "tag": "[CST]",
+      "source": "B9/B12",
+      "note": ""
+    },
+    "cycle_s": {
+      "value": 2,
+      "unit": "s",
+      "tag": "[CST]",
+      "source": "B6",
+      "note": ""
+    },
+    "containers_per_h_dir": {
+      "value": 1800,
+      "unit": "containers/h/direction",
+      "tag": "[CST]",
+      "source": "B7",
+      "note": ""
+    },
+    "containers_per_day_system": {
+      "value": 60000,
+      "unit": "containers/day whole system",
+      "tag": "[CST]",
+      "source": "B8",
+      "note": ""
+    },
+    "eup_per_h_dir": {
+      "value": 1800,
+      "unit": "EUP/h/direction",
+      "tag": "[CALC]",
+      "source": "B10",
+      "note": ""
+    },
+    "eup_per_day_system": {
+      "value": 60000,
+      "unit": "EUP/day",
+      "tag": "[CALC]",
+      "source": "B11",
+      "note": ""
+    },
+    "speed_m_s": {
+      "value": 10,
+      "unit": "m/s",
+      "tag": "[CST]",
+      "source": "B13",
+      "note": ""
+    },
+    "speed_km_h": {
+      "value": 36.0,
+      "unit": "km/h",
+      "tag": "[CALC]",
+      "source": "B14",
+      "note": ""
+    },
+    "transit_min_per_km": {
+      "value": 1.6667,
+      "unit": "min/km",
+      "tag": "[CALC]",
+      "source": "B15",
+      "note": ""
+    },
+    "ref_distance_km": {
+      "value": 50,
+      "unit": "km",
+      "tag": "[CST]",
+      "source": "B16",
+      "note": ""
+    },
+    "transit_50km_min": {
+      "value": 83.33,
+      "unit": "min",
+      "tag": "[CALC]",
+      "source": "",
+      "note": ""
+    },
+    "single_line_24h_eup": {
+      "value": 43200,
+      "unit": "EUP/day/direction",
+      "tag": "[CALC]",
+      "source": "",
+      "note": "60,000/day is system-wide (several lines/directions)"
+    }
+  },
+  "staff": {
+    "gross_wage": {
+      "value": 58300,
+      "unit": "CHF/yr (13 salaries)",
+      "tag": "[CST]",
+      "source": "8_Staff_Emissions B6 lohncheck Q1 2026",
+      "note": ""
+    },
+    "social": {
+      "value": 0.19,
+      "unit": "share of gross",
+      "tag": "[CST]",
+      "source": "B7",
+      "note": ""
+    },
+    "paid_hours": {
+      "value": 1900,
+      "unit": "h/yr",
+      "tag": "[CST]",
+      "source": "B8 planning assumption",
+      "note": ""
+    },
+    "staff_cost_per_h": {
+      "value": 36.514,
+      "unit": "CHF/h",
+      "tag": "[CALC]",
+      "source": "B9 = B6*(1+B7)/B8",
+      "note": ""
+    },
+    "staff_cost_per_productive_h": {
+      "value": 42.05,
+      "unit": "CHF/h",
+      "tag": "[ASSUMPTION]",
+      "source": "",
+      "note": "if only ~1650 h/yr are productive (holidays, sickness, training)"
+    },
+    "market_rate": {
+      "value": 94,
+      "unit": "CHF/h incl. margin",
+      "tag": "[CST]",
+      "source": "B10 Citytrans 04/2025",
+      "note": ""
+    },
+    "market_off_hours_surcharge": {
+      "value": 0.5,
+      "unit": "% of hourly rate",
+      "tag": "[CST]",
+      "source": "1_Road_Baseline B28",
+      "note": "relevant before 07:00"
+    }
+  },
+  "user_sheets_empty": {
+    "6_Hub_and_Area": {
+      "value": null,
+      "unit": "",
+      "tag": "[CST: not provided]",
+      "source": "",
+      "note": "City, location, location type, catchment, floor space: all 'Your assumption'"
+    },
+    "7_Volumes": {
+      "value": null,
+      "unit": "",
+      "tag": "[CST: not provided]",
+      "source": "",
+      "note": "Product group, EUP/day, chilled share, drop size, window, segment: all 'Your assumption'"
+    }
+  },
+  "assumptions": {
+    "unload_container_min": {
+      "low": 1.0,
+      "base": 2.0,
+      "high": 4.0,
+      "unit": "min per CST container",
+      "tag": "[ASSUMPTION]",
+      "reasoning": "Low: automated discharge onto roller conveyor/lift, worker only checks. Base: electric pallet truck pulls EUP out of container at terminal level ~ Swiss Post 5 min/1000 kg x ~400 kg avg EUP = 2 min. High: manual, goods lift, 2 roll containers handled separately."
+    },
+    "unload_container_cost_factor": {
+      "low": 0.5,
+      "base": 1.0,
+      "high": 1.25,
+      "unit": "x one pallet movement rate",
+      "tag": "[ASSUMPTION]",
+      "reasoning": "Unloading the CST container is its own handling step (handbook rule 5). Base: priced like one pallet movement (same work content). Low: automated terminal discharge. High: lift + roll containers."
+    },
+    "chilled_handling_surcharge": {
+      "low": 0.1,
+      "base": 0.2,
+      "high": 0.35,
+      "unit": "% on handling of chilled EUP",
+      "tag": "[ASSUMPTION]",
+      "reasoning": "Analogy with Citytrans chilled vehicles +20 % [CST ref]. Covers cold-zone PPE, faster handling, temperature logging. Cold FLOOR space is priced separately at >= CHF 200/m2 [CST]."
+    },
+    "handling_min_per_movement": {
+      "low": 1.0,
+      "base": 2.0,
+      "high": 3.0,
+      "unit": "min per EUP movement (productive)",
+      "tag": "[ASSUMPTION]",
+      "reasoning": "Swiss Post Cargo 5 min/1000 kg [CST] at 200-600 kg/EUP; section A personnel 1.5-2.5 CHF at 36.5 CHF/h = 2.5-4.1 paid min, i.e. 2 productive min at ~70 % utilisation."
+    },
+    "staff_utilisation": {
+      "low": 0.85,
+      "base": 0.7,
+      "high": 0.55,
+      "unit": "productive share of paid time",
+      "tag": "[ASSUMPTION]",
+      "reasoning": "Waves before 07:00 cause idle time; low=best case."
+    },
+    "m2_per_daily_eup": {
+      "low": 1.0,
+      "base": 2.0,
+      "high": 3.5,
+      "unit": "m2 per EUP of daily throughput",
+      "tag": "[ASSUMPTION]",
+      "reasoning": "EUP footprint 0.96 m2 x aisle/lane factor ~2 for single-wave staging (all pallets of the morning wave on the floor at once) incl. empties/returns. Low: several waves or double-stacked roll cages. High: chilled zoning + 1 day buffer."
+    },
+    "fixed_m2": {
+      "low": 80,
+      "base": 150,
+      "high": 300,
+      "unit": "m2 per hub",
+      "tag": "[ASSUMPTION]",
+      "reasoning": "Office/dispatch, social room, pallet-truck charging, waste. Fleet parking/charging NOT included (see fleet_m2)."
+    },
+    "fleet_m2_per_evan": {
+      "low": 20,
+      "base": 30,
+      "high": 40,
+      "unit": "m2 per e-van parked + charging",
+      "tag": "[ASSUMPTION]",
+      "reasoning": "Van 6 x 2.2 m + manoeuvring; can sit outside at yard rate."
+    },
+    "fleet_m2_per_cargobike": {
+      "low": 3,
+      "base": 4,
+      "high": 6,
+      "unit": "m2 per e-cargo bike",
+      "tag": "[ASSUMPTION]",
+      "reasoning": "Bike + container + charger."
+    },
+    "dock_eup_per_h": {
+      "low": 40,
+      "base": 30,
+      "high": 20,
+      "unit": "EUP per hour per loading point",
+      "tag": "[ASSUMPTION]",
+      "reasoning": "One worker with electric pallet truck, 2 min/EUP productive, minus vehicle changeover. Docks needed = ceil(peak EUP/h / this)."
+    },
+    "dock_invest_chf": {
+      "low": 15000,
+      "base": 30000,
+      "high": 50000,
+      "unit": "CHF per dock (leveller + door + bumper) or ground-level bay",
+      "tag": "[ASSUMPTION]",
+      "reasoning": "Swiss industry price range; ground-level bays for vans/bikes at low end. 15 y, 4 %."
+    },
+    "pallet_truck_invest_chf": {
+      "low": 6000,
+      "base": 10000,
+      "high": 15000,
+      "unit": "CHF per electric pallet truck",
+      "tag": "[ASSUMPTION]",
+      "reasoning": "1 per 1-2 workers; 8 y, 4 %. Already in section A 'equipment'!"
+    },
+    "charger_invest_chf_evan": {
+      "low": 3000,
+      "base": 6000,
+      "high": 40000,
+      "unit": "CHF per charge point",
+      "tag": "[ASSUMPTION]",
+      "reasoning": "AC 11-22 kW wallbox (base) up to shared DC 50 kW (high); 10 y, 4 %."
+    },
+    "charger_invest_chf_bike": {
+      "low": 300,
+      "base": 600,
+      "high": 1000,
+      "unit": "CHF per cargo-bike charge slot",
+      "tag": "[ASSUMPTION]",
+      "reasoning": "Battery charging lockers; 10 y, 4 %."
+    },
+    "operating_days": {
+      "low": 250,
+      "base": 300,
+      "high": 360,
+      "unit": "days per year",
+      "tag": "[ASSUMPTION]",
+      "reasoning": "Base Mon-Sat B2B gastronomy/food; low Mon-Fri; high almost daily."
+    },
+    "hub_operating_hours": {
+      "low": 5,
+      "base": 8,
+      "high": 16,
+      "unit": "h per day",
+      "tag": "[ASSUMPTION]",
+      "reasoning": "Base 03:00-11:00 one shift (inbound 02:30-05:00, tours 04:00-07:00 + mid-morning wave). High = two shifts. Night work 23-06 for staff is legal with permit; drivers >3.5 t not 22-05."
+    },
+    "transfer_funicular_to_hub_min": {
+      "low": 2,
+      "base": 5,
+      "high": 15,
+      "unit": "min per container",
+      "tag": "[ASSUMPTION]",
+      "reasoning": "Terminal at grade with conveyor (2) / goods lift from underground terminal incl. queue (5) / lift bottleneck at peak (15)."
+    },
+    "night_supplement_cost_basis": {
+      "low": 0.1,
+      "base": 0.1,
+      "high": 0.25,
+      "unit": "% on staff hours 23-06",
+      "tag": "[ASSUMPTION]",
+      "reasoning": "Swiss ArG: regular night work 10 % time compensation; temporary night work 25 % wage supplement. Market basis uses Citytrans +50 % off-hours [CST]."
+    }
+  },
+  "bases": {
+    "handling_cost_mid_full": 6.675,
+    "handling_market": 7.0,
+    "implied_markup_handling_vs_mid": 0.0487,
+    "implied_margin_on_price_handling_vs_mid": 0.0464,
+    "implied_markup_vs_low": 0.7284,
+    "implied_markup_vs_high": -0.2473,
+    "staff_cost": 36.514,
+    "staff_market": 94.0,
+    "implied_markup_staff": 1.5743,
+    "implied_margin_on_price_staff": 0.6116,
+    "recommended": "cost",
+    "why": "Road baseline (1_Road_Baseline, 2_Vehicle_Costs) is an ASTAG own-fleet full-cost calculation without margin; comparing like with like needs full cost on the hub side as well."
+  }
+}

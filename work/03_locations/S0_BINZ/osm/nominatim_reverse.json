@@ -1,0 +1,33 @@
+{
+ "place_id": 72175694,
+ "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+ "osm_type": "way",
+ "osm_id": 26524625,
+ "lat": "47.3608037",
+ "lon": "8.5205506",
+ "category": "highway",
+ "type": "residential",
+ "place_rank": 26,
+ "importance": 0.053411847867551654,
+ "addresstype": "residential",
+ "name": "Staffelstrasse",
+ "display_name": "Staffelstrasse, Alt-Wiedikon, Kreis 3, Z\u00fcrich, Bezirk Z\u00fcrich, Z\u00fcrich, 8045, Schweiz / Suisse / Svizzera / Svizra",
+ "address": {
+  "road": "Staffelstrasse",
+  "quarter": "Alt-Wiedikon",
+  "suburb": "Kreis 3",
+  "city": "Z\u00fcrich",
+  "county": "Bezirk Z\u00fcrich",
+  "state": "Z\u00fcrich",
+  "ISO3166-2-lvl4": "CH-ZH",
+  "postcode": "8045",
+  "country": "Schweiz / Suisse / Svizzera / Svizra",
+  "country_code": "ch"
+ },
+ "boundingbox": [
+  "47.3604515",
+  "47.3612625",
+  "8.5203635",
+  "8.5216901"
+ ]
+}

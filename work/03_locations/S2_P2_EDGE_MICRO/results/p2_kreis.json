@@ -1,0 +1,42 @@
+{
+ "base|OSRM|a1": {
+  "core_eup": 27.0,
+  "core_eup_bike": 2.5,
+  "core_km_motor": 55.3,
+  "core_km_bike": 12.3,
+  "all_km_motor": 183.2,
+  "core_eup_from_satellite": 16.0,
+  "core_bike_share": 0.093,
+  "shuttle_km": 0.0
+ },
+ "base|OSRM|a2": {
+  "core_eup": 27.0,
+  "core_eup_bike": 2.5,
+  "core_km_motor": 55.3,
+  "core_km_bike": 12.3,
+  "all_km_motor": 183.2,
+  "core_eup_from_satellite": 16.0,
+  "core_bike_share": 0.093,
+  "shuttle_km": 51.2
+ },
+ "base|OSRM|SINGLE_0": {
+  "core_eup": 27.0,
+  "core_eup_bike": 0.5,
+  "core_km_motor": 74.6,
+  "core_km_bike": 8.9,
+  "all_km_motor": 183.4,
+  "core_eup_from_satellite": 0.0,
+  "core_bike_share": 0.019,
+  "shuttle_km": 0.0
+ },
+ "base|OSRM|SINGLE_1": {
+  "core_eup": 27.0,
+  "core_eup_bike": 1.0,
+  "core_km_motor": 53.9,
+  "core_km_bike": 6.5,
+  "all_km_motor": 166.9,
+  "core_eup_from_satellite": 0.0,
+  "core_bike_share": 0.037,
+  "shuttle_km": 0.0
+ }
+}

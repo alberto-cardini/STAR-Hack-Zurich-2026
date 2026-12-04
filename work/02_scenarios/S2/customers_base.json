@@ -1,0 +1,964 @@
+{
+ "_meta": {
+  "source": "OpenStreetMap via Overpass API (ODbL), one query 2026-12-04; Kreis anchors from map reading",
+  "tag": "[ASSUMPTION] all volumes, windows, chilled shares, shipper memberships",
+  "shippers": {
+   "cafe_chain": "Shipper 1: bakery-cafe chain, 10 shops, 2 EUP/shop/day (handbook example), 30 % chilled, delivered before 07:00",
+   "fv_wholesaler": "Shipper 2: fruit & veg wholesaler, 30 restaurants/shops + 4 cafe shops (same address), 0.5-1.5 EUP (1-3 roll containers), 100 % chilled, 06:00-10:00",
+   "gastro_supplier": "Shipper 3 (growth flow): gastronomy dry goods/beverages, 15 of the F&V restaurants + 8 more, 0.5-1 EUP, ambient, 08:00-11:30 (06-10 where bundled with F&V)"
+  },
+  "windows": {
+   "pre07": "04:30-07:00 (key/night drop allowed from 04:30)",
+   "early": "06:00-10:00",
+   "morning": "08:00-11:30"
+  },
+  "weights": "300 kg/EUP default (road model); a roll container = 0.5 EUP",
+  "totals_eup_per_day": {
+   "cafe_chain": 20.0,
+   "fv_wholesaler": 25.0,
+   "gastro_supplier": 17.5
+  }
+ },
+ "customers": [
+  {
+   "name": "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)",
+   "lat": 47.372341,
+   "lon": 8.539018,
+   "kreis": 1,
+   "segment": "cafe_bakery_shop",
+   "osm_node": 6845207024,
+   "window": "pre07",
+   "flows": {
+    "cafe_chain": {
+     "eup": 2.0,
+     "chilled_share": 0.3
+    },
+    "fv_wholesaler": {
+     "eup": 0.5,
+     "chilled_share": 1.0
+    }
+   },
+   "eup_per_day": 2.5,
+   "chilled_share": 0.44,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "CAFE-02 bakery-cafe shop (K1 Niederdorf)",
+   "lat": 47.373391,
+   "lon": 8.544051,
+   "kreis": 1,
+   "segment": "cafe_bakery_shop",
+   "osm_node": 638966087,
+   "window": "pre07",
+   "flows": {
+    "cafe_chain": {
+     "eup": 2.0,
+     "chilled_share": 0.3
+    }
+   },
+   "eup_per_day": 2.0,
+   "chilled_share": 0.3,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "CAFE-03 bakery-cafe shop (K4 Langstrasse)",
+   "lat": 47.3786,
+   "lon": 8.52572,
+   "kreis": 4,
+   "segment": "cafe_bakery_shop",
+   "osm_node": 7531078063,
+   "window": "pre07",
+   "flows": {
+    "cafe_chain": {
+     "eup": 2.0,
+     "chilled_share": 0.3
+    },
+    "fv_wholesaler": {
+     "eup": 0.5,
+     "chilled_share": 1.0
+    }
+   },
+   "eup_per_day": 2.5,
+   "chilled_share": 0.44,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "CAFE-04 bakery-cafe shop (K5 Industriequartier)",
+   "lat": 47.385614,
+   "lon": 8.519732,
+   "kreis": 5,
+   "segment": "cafe_bakery_shop",
+   "osm_node": 4838594380,
+   "window": "pre07",
+   "flows": {
+    "cafe_chain": {
+     "eup": 2.0,
+     "chilled_share": 0.3
+    }
+   },
+   "eup_per_day": 2.0,
+   "chilled_share": 0.3,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "CAFE-05 bakery-cafe shop (K6 Unterstrass)",
+   "lat": 47.388264,
+   "lon": 8.539416,
+   "kreis": 6,
+   "segment": "cafe_bakery_shop",
+   "osm_node": 11003086863,
+   "window": "pre07",
+   "flows": {
+    "cafe_chain": {
+     "eup": 2.0,
+     "chilled_share": 0.3
+    }
+   },
+   "eup_per_day": 2.0,
+   "chilled_share": 0.3,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "CAFE-06 bakery-cafe shop (K8 Seefeld)",
+   "lat": 47.357273,
+   "lon": 8.552623,
+   "kreis": 8,
+   "segment": "cafe_bakery_shop",
+   "osm_node": 11579521243,
+   "window": "pre07",
+   "flows": {
+    "cafe_chain": {
+     "eup": 2.0,
+     "chilled_share": 0.3
+    },
+    "fv_wholesaler": {
+     "eup": 0.5,
+     "chilled_share": 1.0
+    }
+   },
+   "eup_per_day": 2.5,
+   "chilled_share": 0.44,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "CAFE-07 bakery-cafe shop (K2 Enge)",
+   "lat": 47.364211,
+   "lon": 8.530948,
+   "kreis": 2,
+   "segment": "cafe_bakery_shop",
+   "osm_node": 2923916074,
+   "window": "pre07",
+   "flows": {
+    "cafe_chain": {
+     "eup": 2.0,
+     "chilled_share": 0.3
+    }
+   },
+   "eup_per_day": 2.0,
+   "chilled_share": 0.3,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "CAFE-08 bakery-cafe shop (K3 Wiedikon)",
+   "lat": 47.371335,
+   "lon": 8.516336,
+   "kreis": 3,
+   "segment": "cafe_bakery_shop",
+   "osm_node": 364410129,
+   "window": "pre07",
+   "flows": {
+    "cafe_chain": {
+     "eup": 2.0,
+     "chilled_share": 0.3
+    }
+   },
+   "eup_per_day": 2.0,
+   "chilled_share": 0.3,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "CAFE-09 bakery-cafe shop (K11 Oerlikon)",
+   "lat": 47.410907,
+   "lon": 8.543729,
+   "kreis": 11,
+   "segment": "cafe_bakery_shop",
+   "osm_node": 13017689456,
+   "window": "pre07",
+   "flows": {
+    "cafe_chain": {
+     "eup": 2.0,
+     "chilled_share": 0.3
+    },
+    "fv_wholesaler": {
+     "eup": 0.5,
+     "chilled_share": 1.0
+    }
+   },
+   "eup_per_day": 2.5,
+   "chilled_share": 0.44,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "CAFE-10 bakery-cafe shop (K7 Hottingen)",
+   "lat": 47.369619,
+   "lon": 8.555499,
+   "kreis": 7,
+   "segment": "cafe_bakery_shop",
+   "osm_node": 1701214527,
+   "window": "pre07",
+   "flows": {
+    "cafe_chain": {
+     "eup": 2.0,
+     "chilled_share": 0.3
+    }
+   },
+   "eup_per_day": 2.0,
+   "chilled_share": 0.3,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)",
+   "lat": 47.371451,
+   "lon": 8.540148,
+   "kreis": 1,
+   "segment": "restaurant",
+   "osm_node": 331183852,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 1.0,
+     "chilled_share": 1.0
+    },
+    "gastro_supplier": {
+     "eup": 1.0,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 2.0,
+   "chilled_share": 0.5,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)",
+   "lat": 47.372249,
+   "lon": 8.539349,
+   "kreis": 1,
+   "segment": "restaurant",
+   "osm_node": 2920747284,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 0.5,
+     "chilled_share": 1.0
+    }
+   },
+   "eup_per_day": 0.5,
+   "chilled_share": 1.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)",
+   "lat": 47.371932,
+   "lon": 8.540277,
+   "kreis": 1,
+   "segment": "restaurant",
+   "osm_node": 2711625369,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 0.5,
+     "chilled_share": 1.0
+    },
+    "gastro_supplier": {
+     "eup": 0.5,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 1.0,
+   "chilled_share": 0.5,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-04 restaurant (K1 Niederdorf)",
+   "lat": 47.373533,
+   "lon": 8.544012,
+   "kreis": 1,
+   "segment": "restaurant",
+   "osm_node": 9726692784,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 1.0,
+     "chilled_share": 1.0
+    }
+   },
+   "eup_per_day": 1.0,
+   "chilled_share": 1.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-05 restaurant (K1 Niederdorf)",
+   "lat": 47.37359,
+   "lon": 8.544135,
+   "kreis": 1,
+   "segment": "restaurant",
+   "osm_node": 12536647918,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 0.5,
+     "chilled_share": 1.0
+    },
+    "gastro_supplier": {
+     "eup": 1.0,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 1.5,
+   "chilled_share": 0.333,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-06 restaurant (K2 Enge)",
+   "lat": 47.363861,
+   "lon": 8.531182,
+   "kreis": 2,
+   "segment": "restaurant",
+   "osm_node": 268963180,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 0.5,
+     "chilled_share": 1.0
+    }
+   },
+   "eup_per_day": 0.5,
+   "chilled_share": 1.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-07 food_shop (K2 Wollishofen)",
+   "lat": 47.338422,
+   "lon": 8.53239,
+   "kreis": 2,
+   "segment": "food_shop",
+   "osm_node": 12142944143,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 1.5,
+     "chilled_share": 1.0
+    },
+    "gastro_supplier": {
+     "eup": 0.5,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 2.0,
+   "chilled_share": 0.75,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-08 restaurant (K3 Wiedikon)",
+   "lat": 47.37052,
+   "lon": 8.516875,
+   "kreis": 3,
+   "segment": "restaurant",
+   "osm_node": 10818971061,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 0.5,
+     "chilled_share": 1.0
+    }
+   },
+   "eup_per_day": 0.5,
+   "chilled_share": 1.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-09 restaurant (K3 Friesenberg/Binz)",
+   "lat": 47.364128,
+   "lon": 8.510234,
+   "kreis": 3,
+   "segment": "restaurant",
+   "osm_node": 11420083932,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 1.0,
+     "chilled_share": 1.0
+    },
+    "gastro_supplier": {
+     "eup": 1.0,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 2.0,
+   "chilled_share": 0.5,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-10 restaurant (K4 Langstrasse)",
+   "lat": 47.378799,
+   "lon": 8.526566,
+   "kreis": 4,
+   "segment": "restaurant",
+   "osm_node": 1241219769,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 0.5,
+     "chilled_share": 1.0
+    }
+   },
+   "eup_per_day": 0.5,
+   "chilled_share": 1.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-11 restaurant (K4 Langstrasse)",
+   "lat": 47.37894,
+   "lon": 8.526727,
+   "kreis": 4,
+   "segment": "restaurant",
+   "osm_node": 4424003112,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 0.5,
+     "chilled_share": 1.0
+    },
+    "gastro_supplier": {
+     "eup": 0.5,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 1.0,
+   "chilled_share": 0.5,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-12 restaurant (K4 Hard)",
+   "lat": 47.382429,
+   "lon": 8.51412,
+   "kreis": 4,
+   "segment": "restaurant",
+   "osm_node": 2710664809,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 1.0,
+     "chilled_share": 1.0
+    }
+   },
+   "eup_per_day": 1.0,
+   "chilled_share": 1.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-13 restaurant (K5 Industriequartier)",
+   "lat": 47.387015,
+   "lon": 8.520188,
+   "kreis": 5,
+   "segment": "restaurant",
+   "osm_node": 10623709323,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 0.5,
+     "chilled_share": 1.0
+    },
+    "gastro_supplier": {
+     "eup": 1.0,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 1.5,
+   "chilled_share": 0.333,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-14 restaurant (K5 Escher-Wyss)",
+   "lat": 47.390422,
+   "lon": 8.514473,
+   "kreis": 5,
+   "segment": "restaurant",
+   "osm_node": 8445607350,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 0.5,
+     "chilled_share": 1.0
+    }
+   },
+   "eup_per_day": 0.5,
+   "chilled_share": 1.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-15 restaurant (K6 Unterstrass)",
+   "lat": 47.38654,
+   "lon": 8.54146,
+   "kreis": 6,
+   "segment": "restaurant",
+   "osm_node": 365838427,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 1.5,
+     "chilled_share": 1.0
+    },
+    "gastro_supplier": {
+     "eup": 0.5,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 2.0,
+   "chilled_share": 0.75,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-16 restaurant (K6 Oberstrass)",
+   "lat": 47.384855,
+   "lon": 8.548543,
+   "kreis": 6,
+   "segment": "restaurant",
+   "osm_node": 7055101045,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 0.5,
+     "chilled_share": 1.0
+    }
+   },
+   "eup_per_day": 0.5,
+   "chilled_share": 1.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-17 restaurant (K7 Hottingen)",
+   "lat": 47.369788,
+   "lon": 8.556389,
+   "kreis": 7,
+   "segment": "restaurant",
+   "osm_node": 262378050,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 1.0,
+     "chilled_share": 1.0
+    },
+    "gastro_supplier": {
+     "eup": 1.0,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 2.0,
+   "chilled_share": 0.5,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-18 restaurant (K7 Witikon)",
+   "lat": 47.358848,
+   "lon": 8.580172,
+   "kreis": 7,
+   "segment": "restaurant",
+   "osm_node": 10931689568,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 0.5,
+     "chilled_share": 1.0
+    }
+   },
+   "eup_per_day": 0.5,
+   "chilled_share": 1.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-19 restaurant (K8 Seefeld)",
+   "lat": 47.357179,
+   "lon": 8.553118,
+   "kreis": 8,
+   "segment": "restaurant",
+   "osm_node": 12561243401,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 0.5,
+     "chilled_share": 1.0
+    },
+    "gastro_supplier": {
+     "eup": 0.5,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 1.0,
+   "chilled_share": 0.5,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-20 restaurant (K8 Riesbach)",
+   "lat": 47.362328,
+   "lon": 8.547568,
+   "kreis": 8,
+   "segment": "restaurant",
+   "osm_node": 3389526413,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 1.0,
+     "chilled_share": 1.0
+    }
+   },
+   "eup_per_day": 1.0,
+   "chilled_share": 1.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-21 restaurant (K9 Altstetten)",
+   "lat": 47.388219,
+   "lon": 8.487131,
+   "kreis": 9,
+   "segment": "restaurant",
+   "osm_node": 4818335508,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 0.5,
+     "chilled_share": 1.0
+    },
+    "gastro_supplier": {
+     "eup": 1.0,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 1.5,
+   "chilled_share": 0.333,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-22 food_shop (K9 Albisrieden)",
+   "lat": 47.378264,
+   "lon": 8.515973,
+   "kreis": 9,
+   "segment": "food_shop",
+   "osm_node": 4414459490,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 1.5,
+     "chilled_share": 1.0
+    }
+   },
+   "eup_per_day": 1.5,
+   "chilled_share": 1.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-23 restaurant (K10 Wipkingen)",
+   "lat": 47.393624,
+   "lon": 8.528719,
+   "kreis": 10,
+   "segment": "restaurant",
+   "osm_node": 5533971968,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 1.5,
+     "chilled_share": 1.0
+    },
+    "gastro_supplier": {
+     "eup": 0.5,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 2.0,
+   "chilled_share": 0.75,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-24 restaurant (K10 Hoengg)",
+   "lat": 47.402946,
+   "lon": 8.498046,
+   "kreis": 10,
+   "segment": "restaurant",
+   "osm_node": 3075159038,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 0.5,
+     "chilled_share": 1.0
+    }
+   },
+   "eup_per_day": 0.5,
+   "chilled_share": 1.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-25 restaurant (K11 Oerlikon)",
+   "lat": 47.410872,
+   "lon": 8.543992,
+   "kreis": 11,
+   "segment": "restaurant",
+   "osm_node": 13041959578,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 1.0,
+     "chilled_share": 1.0
+    },
+    "gastro_supplier": {
+     "eup": 1.0,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 2.0,
+   "chilled_share": 0.5,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-26 restaurant (K11 Seebach)",
+   "lat": 47.423153,
+   "lon": 8.543082,
+   "kreis": 11,
+   "segment": "restaurant",
+   "osm_node": 4389521661,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 0.5,
+     "chilled_share": 1.0
+    }
+   },
+   "eup_per_day": 0.5,
+   "chilled_share": 1.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-27 restaurant (K11 Affoltern)",
+   "lat": 47.420226,
+   "lon": 8.508576,
+   "kreis": 11,
+   "segment": "restaurant",
+   "osm_node": 317005817,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 0.5,
+     "chilled_share": 1.0
+    },
+    "gastro_supplier": {
+     "eup": 0.5,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 1.0,
+   "chilled_share": 0.5,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-28 restaurant (K12 Schwamendingen)",
+   "lat": 47.405182,
+   "lon": 8.570509,
+   "kreis": 12,
+   "segment": "restaurant",
+   "osm_node": 10015479901,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 1.0,
+     "chilled_share": 1.0
+    }
+   },
+   "eup_per_day": 1.0,
+   "chilled_share": 1.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-29 restaurant (K12 Saatlen)",
+   "lat": 47.409758,
+   "lon": 8.558405,
+   "kreis": 12,
+   "segment": "restaurant",
+   "osm_node": 5390216952,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 0.5,
+     "chilled_share": 1.0
+    },
+    "gastro_supplier": {
+     "eup": 1.0,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 1.5,
+   "chilled_share": 0.333,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "FV-30 restaurant (K11 Oerlikon)",
+   "lat": 47.410869,
+   "lon": 8.543606,
+   "kreis": 11,
+   "segment": "restaurant",
+   "osm_node": 12986493901,
+   "window": "early",
+   "flows": {
+    "fv_wholesaler": {
+     "eup": 0.5,
+     "chilled_share": 1.0
+    }
+   },
+   "eup_per_day": 0.5,
+   "chilled_share": 1.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "GS-01 restaurant (K1 Niederdorf)",
+   "lat": 47.373487,
+   "lon": 8.543635,
+   "kreis": 1,
+   "segment": "restaurant",
+   "osm_node": 370839377,
+   "window": "morning",
+   "flows": {
+    "gastro_supplier": {
+     "eup": 1.0,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 1.0,
+   "chilled_share": 0.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "GS-02 restaurant (K4 Langstrasse)",
+   "lat": 47.378971,
+   "lon": 8.526743,
+   "kreis": 4,
+   "segment": "restaurant",
+   "osm_node": 13052489329,
+   "window": "morning",
+   "flows": {
+    "gastro_supplier": {
+     "eup": 0.5,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 0.5,
+   "chilled_share": 0.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "GS-03 restaurant (K5 Escher-Wyss)",
+   "lat": 47.390115,
+   "lon": 8.515141,
+   "kreis": 5,
+   "segment": "restaurant",
+   "osm_node": 3284823890,
+   "window": "morning",
+   "flows": {
+    "gastro_supplier": {
+     "eup": 1.0,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 1.0,
+   "chilled_share": 0.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "GS-04 restaurant (K8 Seefeld)",
+   "lat": 47.35809,
+   "lon": 8.553849,
+   "kreis": 8,
+   "segment": "restaurant",
+   "osm_node": 4833061567,
+   "window": "morning",
+   "flows": {
+    "gastro_supplier": {
+     "eup": 0.5,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 0.5,
+   "chilled_share": 0.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "GS-05 restaurant (K9 Altstetten)",
+   "lat": 47.388183,
+   "lon": 8.486527,
+   "kreis": 9,
+   "segment": "restaurant",
+   "osm_node": 6569935426,
+   "window": "morning",
+   "flows": {
+    "gastro_supplier": {
+     "eup": 1.0,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 1.0,
+   "chilled_share": 0.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "GS-06 restaurant (K10 Wipkingen)",
+   "lat": 47.393584,
+   "lon": 8.529676,
+   "kreis": 10,
+   "segment": "restaurant",
+   "osm_node": 480274132,
+   "window": "morning",
+   "flows": {
+    "gastro_supplier": {
+     "eup": 0.5,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 0.5,
+   "chilled_share": 0.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "GS-07 restaurant (K11 Oerlikon)",
+   "lat": 47.411547,
+   "lon": 8.544366,
+   "kreis": 11,
+   "segment": "restaurant",
+   "osm_node": 5269563133,
+   "window": "morning",
+   "flows": {
+    "gastro_supplier": {
+     "eup": 1.0,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 1.0,
+   "chilled_share": 0.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  },
+  {
+   "name": "GS-08 restaurant (K12 Schwamendingen)",
+   "lat": 47.404927,
+   "lon": 8.572119,
+   "kreis": 12,
+   "segment": "restaurant",
+   "osm_node": 4893875852,
+   "window": "morning",
+   "flows": {
+    "gastro_supplier": {
+     "eup": 0.5,
+     "chilled_share": 0.0
+    }
+   },
+   "eup_per_day": 0.5,
+   "chilled_share": 0.0,
+   "tag": "[ASSUMPTION] location = real OSM node of that business type; customer role, volume, window invented"
+  }
+ ]
+}

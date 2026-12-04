@@ -1,0 +1,16 @@
+case,site,eup_day,stops,eup_per_stop,hub,lastmile,total,road,max_main_haul,lt_hub_h,lt_road_h,bikes,vans,trucks,trips,hub_paid_h,drivers,km,co2_lm,co2_road,late,solver
+1 shipper CAFE,A_herdern,20.0,10,2.0,35.75,48.11,83.86,131.42,47.57,2.77,1.76,0,1,1,3,4.0,2,37.3,0.51,20.52,0,ortools_multitrip_vrptw
+1 shipper CAFE,B_sihlpost_hb,20.0,10,2.0,39.15,51.76,90.91,131.42,40.52,2.19,1.76,0,3,0,5,4.0,3,39.9,0.36,20.52,0,ortools_multitrip_vrptw
+1 shipper CAFE,C_leutschenbach,20.0,10,2.0,36.07,58.49,94.57,131.42,36.86,3.15,1.76,0,0,2,2,4.0,2,43.7,0.75,20.52,0,ortools_multitrip_vrptw
+2 shippers CAFE+FV,A_herdern,38.0,32,1.19,24.43,52.31,76.73,152.92,76.18,2.33,2.54,0,5,0,12,4.0,5,129.6,0.62,20.17,0,ortools_multitrip_vrptw*
+2 shippers CAFE+FV,B_sihlpost_hb,38.0,32,1.19,26.78,50.48,77.26,152.92,75.65,2.23,2.54,0,5,0,12,4.0,5,95.6,0.46,20.17,0,ortools_multitrip_vrptw*
+2 shippers CAFE+FV,C_leutschenbach,38.0,32,1.19,25.38,60.82,86.2,152.92,66.71,3.39,2.54,0,3,2,5,4.0,5,97.4,0.66,20.17,0,ortools_multitrip_vrptw
+3 shippers +GASTRO,A_herdern,55.0,44,1.25,20.18,43.58,63.76,135.59,71.83,2.64,2.63,0,4,1,15,5.2,5,148.2,0.56,19.17,0,ortools_multitrip_vrptw
+3 shippers +GASTRO,B_sihlpost_hb,55.0,44,1.25,21.59,39.59,61.18,135.59,74.41,2.2,2.63,0,5,0,19,5.2,5,140.4,0.46,19.17,0,ortools_multitrip_vrptw*
+3 shippers +GASTRO,C_leutschenbach,55.0,44,1.25,20.61,55.21,75.81,135.59,59.78,3.32,2.63,0,4,2,11,5.2,6,193.6,0.83,19.17,0,ortools_multitrip_vrptw
+3 shippers scaled to 100 EUP/d [ASSUMPTION synthetic clones],A_herdern,100.0,88,1.14,18.01,47.25,65.25,130.28,65.03,3.03,2.55,1,6,3,23,9.5,10,217.9,0.51,18.04,0,ortools_multitrip_vrptw
+3 shippers scaled to 100 EUP/d [ASSUMPTION synthetic clones],B_sihlpost_hb,100.0,88,1.14,19.32,45.79,65.11,130.28,65.17,2.19,2.55,0,11,0,35,9.5,11,237.6,0.43,18.04,0,ortools_multitrip_vrptw*
+3 shippers scaled to 100 EUP/d [ASSUMPTION synthetic clones],C_leutschenbach,100.0,88,1.14,18.39,57.61,75.99,130.28,54.29,3.44,2.55,0,7,4,16,9.5,11,279.1,0.73,18.04,0,ortools_multitrip_vrptw
+3 shippers scaled to 300 EUP/d [ASSUMPTION synthetic clones],A_herdern,300.0,288,1.04,16.28,62.03,78.31,129.55,51.24,2.46,2.65,13,35,4,134,28.6,52,1188.6,0.57,17.49,0,ortools_multitrip_vrptw
+3 shippers scaled to 300 EUP/d [ASSUMPTION synthetic clones],B_sihlpost_hb,300.0,288,1.04,17.64,58.91,76.55,129.55,52.99,2.16,2.65,13,42,0,160,28.6,55,1027.4,0.41,17.49,0,ortools_multitrip_vrptw
+3 shippers scaled to 300 EUP/d [ASSUMPTION synthetic clones],C_leutschenbach,300.0,288,1.04,16.21,69.83,86.04,129.55,43.51,2.81,2.65,11,35,4,116,28.6,50,1906.7,0.86,17.49,0,ortools_multitrip_vrptw

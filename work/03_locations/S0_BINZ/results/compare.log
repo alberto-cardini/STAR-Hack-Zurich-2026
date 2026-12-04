@@ -1,0 +1,32 @@
+S0-HB                                  2_shippers         base       S0   54.2 LM  37.4 space  4.0 km   75.3 maxMH  63.2 LT 3.44 bike 0.0 {"etruck75": 3}
+S0-HB                                  2_shippers         K6/7 shift S0   54.1 LM  37.2 space  4.0 km   73.2 maxMH  63.7 LT 3.47 bike 0.0 {"etruck75": 3}
+S0-HB                                  3_shippers_100eup  base       S0   48.8 LM  32.2 space  3.2 km  135.9 maxMH  41.0 LT 2.89 bike 0.04 {"etruck75": 5, "bike": 1}
+S0-HB                                  3_shippers_100eup  K6/7 shift S0   51.0 LM  34.1 space  3.3 km  155.8 maxMH  40.2 LT 2.92 bike 0.04 {"etruck75": 5, "bike": 2}
+S0-BINZ                                2_shippers         base       S0   52.4 LM  35.4 space  2.6 km   82.1 maxMH  65.0 LT 3.19 bike 0.0 {"etruck75": 3}
+S0-BINZ                                2_shippers         K6/7 shift S0   52.5 LM  35.5 space  2.6 km   85.6 maxMH  65.4 LT 3.21 bike 0.0 {"etruck75": 3}
+S0-BINZ                                3_shippers_100eup  base       S0   48.9 LM  33.2 space  2.4 km  140.5 maxMH  41.0 LT 3.02 bike 0.0 {"etruck75": 6}
+S0-BINZ                                3_shippers_100eup  K6/7 shift S0   52.6 LM  36.6 space  2.5 km  208.6 maxMH  38.6 LT 2.96 bike 0.04 {"etruck75": 6, "bike": 2}
+S0-MUL                                 2_shippers         base       S0   59.1 LM  44.3 space  2.1 km  133.6 maxMH  58.3 LT 3.64 bike 0.0 {"etruck75": 3}
+S0-MUL                                 2_shippers         K6/7 shift S0   59.7 LM  44.9 space  2.1 km  138.6 maxMH  58.1 LT 3.7 bike 0.0 {"etruck75": 3}
+S0-MUL                                 3_shippers_100eup  base       S0   58.7 LM  43.6 space  1.8 km  168.8 maxMH  31.2 LT 3.98 bike 0.0 {"etruck18": 5}
+S0-MUL                                 3_shippers_100eup  K6/7 shift S0   58.2 LM  44.7 space  1.5 km  188.4 maxMH  33.0 LT 4.05 bike 0.0 {"etruck18": 5}
+S0-BINZ-W (industrial core, [OSM])     2_shippers         base       S0   52.6 LM  35.6 space  2.6 km   86.0 maxMH  64.8 LT 3.2 bike 0.0 {"etruck75": 3}
+S0-BINZ-W (industrial core, [OSM])     2_shippers         K6/7 shift S0   53.0 LM  36.0 space  2.6 km   89.2 maxMH  64.8 LT 3.24 bike 0.0 {"etruck75": 3}
+S0-BINZ-W (industrial core, [OSM])     3_shippers_100eup  base       S0   49.3 LM  35.3 space  2.0 km  156.9 maxMH  40.6 LT 3.05 bike 0.0 {"etruck75": 6}
+S0-BINZ-W (industrial core, [OSM])     3_shippers_100eup  K6/7 shift S0   52.5 LM  37.8 space  2.1 km  201.0 maxMH  38.6 LT 3.05 bike 0.03 {"etruck75": 7, "bike": 1}
+grid BINZ 1 km N                       2_shippers         base       S0   51.5 LM  34.6 space  2.6 km   71.3 maxMH  65.8 LT 3.17 bike 0.0 {"etruck75": 3}
+grid BINZ 1 km N                       2_shippers         K6/7 shift S0   52.9 LM  35.9 space  2.6 km   85.6 maxMH  64.9 LT 3.22 bike 0.0 {"etruck75": 3}
+grid BINZ 1 km N                       3_shippers_100eup  base       S0   50.2 LM  36.4 space  2.7 km  122.6 maxMH  39.6 LT 3.22 bike 0.0 {"etruck75": 7}
+grid BINZ 1 km N                       3_shippers_100eup  K6/7 shift S0   55.6 LM  42.6 space  2.7 km  105.2 maxMH  35.5 LT 4.18 bike 0.0 {"etruck18": 5}
+grid BINZ 1 km S                       2_shippers         base       S0   54.8 LM  39.8 space  2.6 km   96.8 maxMH  62.6 LT 3.47 bike 0.0 {"etruck75": 3}
+grid BINZ 1 km S                       2_shippers         K6/7 shift S0   53.2 LM  36.3 space  2.6 km   95.9 maxMH  64.6 LT 3.26 bike 0.0 {"etruck75": 3}
+grid BINZ 1 km S                       3_shippers_100eup  base       S0   52.5 LM  37.0 space  2.1 km  228.8 maxMH  37.3 LT 3.06 bike 0.04 {"etruck75": 6, "bike": 2}
+grid BINZ 1 km S                       3_shippers_100eup  K6/7 shift S0   57.0 LM  39.2 space  2.8 km  246.8 maxMH  34.2 LT 3.02 bike 0.04 {"etruck75": 7, "bike": 2}
+grid BINZ 1 km E                       2_shippers         base       S0   52.5 LM  37.5 space  2.6 km   76.3 maxMH  64.9 LT 3.41 bike 0.0 {"etruck75": 3}
+grid BINZ 1 km E                       2_shippers         K6/7 shift S0   52.4 LM  37.5 space  2.6 km   76.0 maxMH  65.4 LT 3.45 bike 0.0 {"etruck75": 3}
+grid BINZ 1 km E                       3_shippers_100eup  base       S0   52.0 LM  34.5 space  2.7 km  127.7 maxMH  37.8 LT 3.02 bike 0.0 {"etruck75": 7}
+grid BINZ 1 km E                       3_shippers_100eup  K6/7 shift S0   52.1 LM  36.2 space  2.5 km  181.0 maxMH  39.1 LT 2.94 bike 0.04 {"etruck75": 6, "bike": 2}
+grid BINZ 1 km W                       2_shippers         base       S0   54.3 LM  39.2 space  2.6 km   89.8 maxMH  63.1 LT 3.46 bike 0.0 {"etruck75": 3}
+grid BINZ 1 km W                       2_shippers         K6/7 shift S0   54.9 LM  39.9 space  2.6 km   95.4 maxMH  62.9 LT 3.52 bike 0.0 {"etruck75": 3}
+grid BINZ 1 km W                       3_shippers_100eup  base       S0   50.5 LM  36.2 space  2.0 km  172.0 maxMH  39.3 LT 3.11 bike 0.0 {"etruck75": 7}
+grid BINZ 1 km W                       3_shippers_100eup  K6/7 shift S0   50.5 LM  36.2 space  1.7 km  223.4 maxMH  40.7 LT 3.08 bike 0.03 {"etruck75": 6, "bike": 1}

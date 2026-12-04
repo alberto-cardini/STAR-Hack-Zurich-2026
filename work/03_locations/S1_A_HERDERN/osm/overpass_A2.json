@@ -1,0 +1,3073 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-04T21:55:04Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 14390488,
+  "center": {
+    "lat": 47.3846651,
+    "lon": 8.5056715
+  },
+  "tags": {
+    "landuse": "industrial",
+    "name": "Schlachthofareal"
+  }
+},
+{
+  "type": "way",
+  "id": 26003138,
+  "center": {
+    "lat": 47.3929815,
+    "lon": 8.5092540
+  },
+  "tags": {
+    "building": "commercial",
+    "building:levels": "5",
+    "check_date": "2026-11-29",
+    "name": "SIX Group",
+    "office": "company",
+    "website": "https://www.six-group.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 28074041,
+  "center": {
+    "lat": 47.3907537,
+    "lon": 8.5043251
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "105",
+    "addr:postcode": "8048",
+    "addr:street": "Pfingstweidstrasse",
+    "building": "retail",
+    "name": "Halle 3",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 28503761,
+  "center": {
+    "lat": 47.3909598,
+    "lon": 8.5008656
+  },
+  "tags": {
+    "addr:housenumber": "15",
+    "addr:street": "Aargauerstrasse",
+    "building": "transportation",
+    "layer": "1",
+    "name": "SBB Serviceanlage Herdern I",
+    "operator": "SBB",
+    "railway": "workshop"
+  }
+},
+{
+  "type": "way",
+  "id": 28503901,
+  "center": {
+    "lat": 47.3868547,
+    "lon": 8.5082389
+  },
+  "tags": {
+    "building": "industrial",
+    "layer": "1",
+    "name": "SBB Serviceanlage Herdern",
+    "operator": "SBB",
+    "railway": "workshop"
+  }
+},
+{
+  "type": "way",
+  "id": 28503916,
+  "center": {
+    "lat": 47.3870731,
+    "lon": 8.5101767
+  },
+  "tags": {
+    "addr:housenumber": "356",
+    "addr:street": "Hohlstrasse",
+    "building": "industrial",
+    "layer": "1",
+    "name": "Waschanlage E/Z",
+    "operator": "SBB",
+    "railway": "wash"
+  }
+},
+{
+  "type": "way",
+  "id": 28509169,
+  "center": {
+    "lat": 47.3863013,
+    "lon": 8.5077934
+  },
+  "tags": {
+    "addr:housenumber": "370",
+    "addr:street": "Hohlstrasse",
+    "building": "industrial",
+    "owner": "SBB Immobilien",
+    "roof:orientation": "along",
+    "roof:shape": "sawtooth"
+  }
+},
+{
+  "type": "way",
+  "id": 32858296,
+  "center": {
+    "lat": 47.3843261,
+    "lon": 8.5158523
+  },
+  "tags": {
+    "landuse": "railway"
+  }
+},
+{
+  "type": "way",
+  "id": 37373152,
+  "center": {
+    "lat": 47.3895936,
+    "lon": 8.5005857
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 37373587,
+  "center": {
+    "lat": 47.3925274,
+    "lon": 8.5123881
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 42433915,
+  "center": {
+    "lat": 47.3917009,
+    "lon": 8.5040887
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "107",
+    "addr:postcode": "8048",
+    "addr:street": "Pfingstweidstrasse",
+    "building": "roof",
+    "building:levels": "1",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 54533351,
+  "center": {
+    "lat": 47.3897374,
+    "lon": 8.5052511
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "3",
+    "addr:postcode": "8048",
+    "addr:street": "Aargauerstrasse",
+    "building": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 54533353,
+  "center": {
+    "lat": 47.3905169,
+    "lon": 8.5038883
+  },
+  "tags": {
+    "bridge": "yes",
+    "emergency": "no",
+    "highway": "service",
+    "layer": "2",
+    "service": "driveway",
+    "surface": "asphalt",
+    "vehicle": "delivery"
+  }
+},
+{
+  "type": "way",
+  "id": 54533364,
+  "center": {
+    "lat": 47.3861761,
+    "lon": 8.5037341
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "409",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "apartments",
+    "building:levels": "3",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 54533370,
+  "center": {
+    "lat": 47.3865289,
+    "lon": 8.5024584
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "3",
+    "roof:levels": "1",
+    "source": "yahoo aerial images"
+  }
+},
+{
+  "type": "way",
+  "id": 54533375,
+  "center": {
+    "lat": 47.3870814,
+    "lon": 8.5022690
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "402b",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "roof"
+  }
+},
+{
+  "type": "way",
+  "id": 54533376,
+  "center": {
+    "lat": 47.3898928,
+    "lon": 8.5056262
+  },
+  "tags": {
+    "highway": "service",
+    "service": "driveway"
+  }
+},
+{
+  "type": "way",
+  "id": 54534107,
+  "center": {
+    "lat": 47.3857813,
+    "lon": 8.5074429
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "366",
+    "addr:postcode": "8004",
+    "addr:street": "Hohlstrasse",
+    "building": "shed",
+    "owner": "SBB Immobilien"
+  }
+},
+{
+  "type": "way",
+  "id": 55001871,
+  "center": {
+    "lat": 47.3872204,
+    "lon": 8.5088189
+  },
+  "tags": {
+    "addr:housenumber": "376",
+    "addr:street": "Hohlstrasse",
+    "building": "industrial",
+    "layer": "1",
+    "name": "SBB Serviceanlage Herdern",
+    "operator": "SBB",
+    "railway": "workshop"
+  }
+},
+{
+  "type": "way",
+  "id": 71013910,
+  "center": {
+    "lat": 47.3905921,
+    "lon": 8.5052615
+  },
+  "tags": {
+    "bridge": "yes",
+    "emergency": "no",
+    "highway": "service",
+    "incline": "7%",
+    "surface": "asphalt",
+    "vehicle": "delivery"
+  }
+},
+{
+  "type": "way",
+  "id": 71013913,
+  "center": {
+    "lat": 47.3902229,
+    "lon": 8.5050924
+  },
+  "tags": {
+    "bridge": "yes",
+    "emergency": "no",
+    "highway": "service",
+    "junction": "roundabout",
+    "layer": "1",
+    "surface": "asphalt",
+    "vehicle": "delivery"
+  }
+},
+{
+  "type": "way",
+  "id": 106524242,
+  "center": {
+    "lat": 47.3902820,
+    "lon": 8.4996795
+  },
+  "tags": {
+    "landuse": "railway",
+    "name": "Abstellanlage Zürich Herdern"
+  }
+},
+{
+  "type": "way",
+  "id": 106524326,
+  "center": {
+    "lat": 47.3909867,
+    "lon": 8.5014093
+  },
+  "tags": {
+    "building": "industrial",
+    "name": "Waschanlage Herdern",
+    "operator": "SBB",
+    "railway": "wash"
+  }
+},
+{
+  "type": "way",
+  "id": 106530552,
+  "center": {
+    "lat": 47.3889377,
+    "lon": 8.5041372
+  },
+  "tags": {
+    "access": "private",
+    "bridge": "yes",
+    "highway": "footway",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 106530576,
+  "center": {
+    "lat": 47.3888255,
+    "lon": 8.5040194
+  },
+  "tags": {
+    "access": "private",
+    "bridge": "yes",
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "layer": "1",
+    "ramp": "no",
+    "surface": "metal"
+  }
+},
+{
+  "type": "way",
+  "id": 106530578,
+  "center": {
+    "lat": 47.3887522,
+    "lon": 8.5055430
+  },
+  "tags": {
+    "access": "private",
+    "highway": "footway",
+    "surface": "fine_gravel"
+  }
+},
+{
+  "type": "way",
+  "id": 106596022,
+  "center": {
+    "lat": 47.3873777,
+    "lon": 8.5012608
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "420",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "industrial",
+    "building:levels": "2",
+    "description": "Werkstadt Zürich, Gebäude U",
+    "owner": "SBB Immobilien",
+    "roof:levels": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 106596032,
+  "center": {
+    "lat": 47.3881866,
+    "lon": 8.5002164
+  },
+  "tags": {
+    "addr:housenumber": "426",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "industrial",
+    "owner": "SBB Immobilien",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 106596041,
+  "center": {
+    "lat": 47.3877222,
+    "lon": 8.5020906
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "418",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "industrial",
+    "building:levels": "1",
+    "description": "Werkstadt Zürich, Gebäude Q",
+    "owner": "SBB Immobilien"
+  }
+},
+{
+  "type": "way",
+  "id": 106596042,
+  "center": {
+    "lat": 47.3886310,
+    "lon": 8.5009678
+  },
+  "tags": {
+    "building": "roof",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 106596051,
+  "center": {
+    "lat": 47.3871178,
+    "lon": 8.5028315
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "414",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "yes",
+    "owner": "SBB Immobilien"
+  }
+},
+{
+  "type": "way",
+  "id": 106888020,
+  "center": {
+    "lat": 47.3871963,
+    "lon": 8.5042012
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "394",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "office",
+    "building:levels": "2",
+    "owner": "SBB Immobilien"
+  }
+},
+{
+  "type": "way",
+  "id": 106888030,
+  "center": {
+    "lat": 47.3875254,
+    "lon": 8.5038805
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "410",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "industrial",
+    "owner": "SBB Immobilien",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 106888036,
+  "center": {
+    "lat": 47.3872482,
+    "lon": 8.5035500
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "408",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "industrial",
+    "owner": "SBB Immobilien"
+  }
+},
+{
+  "type": "way",
+  "id": 106888039,
+  "center": {
+    "lat": 47.3862013,
+    "lon": 8.5070062
+  },
+  "tags": {
+    "addr:housenumber": "366a",
+    "addr:street": "Hohlstrasse",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 106888041,
+  "center": {
+    "lat": 47.3866222,
+    "lon": 8.5052377
+  },
+  "tags": {
+    "building": "industrial",
+    "name": "SBB Reparaturcenter Zürich Altstetten",
+    "operator": "SBB",
+    "owner": "SBB Immobilien",
+    "railway": "workshop"
+  }
+},
+{
+  "type": "way",
+  "id": 106888044,
+  "center": {
+    "lat": 47.3873979,
+    "lon": 8.5042983
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "396",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "office",
+    "building:levels": "2",
+    "owner": "SBB Immobilien"
+  }
+},
+{
+  "type": "way",
+  "id": 106919241,
+  "center": {
+    "lat": 47.3879620,
+    "lon": 8.5073691
+  },
+  "tags": {
+    "building": "service",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 106933962,
+  "center": {
+    "lat": 47.3891632,
+    "lon": 8.5110378
+  },
+  "tags": {
+    "addr:housenumber": "95",
+    "addr:street": "Pfingstweidstrasse",
+    "building": "yes",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 106933970,
+  "center": {
+    "lat": 47.3901493,
+    "lon": 8.5044471
+  },
+  "tags": {
+    "addr:housenumber": "3b",
+    "addr:street": "Aargauerstrasse",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 106933981,
+  "center": {
+    "lat": 47.3902445,
+    "lon": 8.5090006
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "101",
+    "addr:postcode": "8005",
+    "addr:street": "Pfingstweidstrasse",
+    "building": "commercial",
+    "height": "55",
+    "operator": "Genossenschaft Migros Zürich",
+    "owner": "Genossenschaft Migros Zürich",
+    "roof:shape": "flat",
+    "source": "Stadt Zürich Open Government Data;Geomatik + Vermessung;Tiefbau- und Entsorgungsdepartement",
+    "start_date": "1963"
+  }
+},
+{
+  "type": "way",
+  "id": 106957247,
+  "center": {
+    "lat": 47.3898202,
+    "lon": 8.5079880
+  },
+  "tags": {
+    "emergency": "no",
+    "highway": "service",
+    "service": "driveway",
+    "surface": "asphalt",
+    "vehicle": "delivery"
+  }
+},
+{
+  "type": "way",
+  "id": 106957255,
+  "center": {
+    "lat": 47.3890703,
+    "lon": 8.5086565
+  },
+  "tags": {
+    "emergency": "no",
+    "highway": "service",
+    "service": "driveway",
+    "vehicle": "delivery"
+  }
+},
+{
+  "type": "way",
+  "id": 192146165,
+  "center": {
+    "lat": 47.3920418,
+    "lon": 8.5091010
+  },
+  "tags": {
+    "building": "house",
+    "owner": "Hardturm Immobilien"
+  }
+},
+{
+  "type": "way",
+  "id": 192146167,
+  "center": {
+    "lat": 47.3917089,
+    "lon": 8.5099244
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "189",
+    "addr:street": "Förrlibuckstrasse",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 192146171,
+  "center": {
+    "lat": 47.3921067,
+    "lon": 8.5087456
+  },
+  "tags": {
+    "building": "house",
+    "owner": "Hardturm Immobilien",
+    "start_date": "1918"
+  }
+},
+{
+  "type": "way",
+  "id": 192146175,
+  "center": {
+    "lat": 47.3918300,
+    "lon": 8.5096286
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "191",
+    "addr:street": "Förrlibuckstrasse",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 192146176,
+  "center": {
+    "lat": 47.3906865,
+    "lon": 8.5102422
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "25",
+    "description": "Überbauung Hardturmpark, Etappe 2 (Hochhaus); Eigentumswohnungen Etage 11-24",
+    "height": "80",
+    "roof:shape": "flat",
+    "start_date": "2013",
+    "website": "http://98.hardturmpark.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 192146202,
+  "center": {
+    "lat": 47.3909795,
+    "lon": 8.5096652
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "8",
+    "check_date": "2024-10-29",
+    "description": "Überbauung Hardturmpark, Etappe 1",
+    "emergency": "fire_detection_system",
+    "extinguishing:medium": "water",
+    "extinguishing_system": "sprinkler_system",
+    "owner": "Hardturm Immobilien",
+    "start_date": "2012",
+    "survey:date": "2024-10-29"
+  }
+},
+{
+  "type": "way",
+  "id": 192147277,
+  "center": {
+    "lat": 47.3925564,
+    "lon": 8.5077805
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "220",
+    "addr:postcode": "8005",
+    "addr:street": "Förrlibuckstrasse",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 217570278,
+  "center": {
+    "lat": 47.3915730,
+    "lon": 8.5058228
+  },
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "check_date:shelter": "2026-10-01",
+    "lit": "yes",
+    "name": "Sportweg",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "surface": "paved",
+    "tactile_paving": "yes",
+    "tram": "yes",
+    "wheelchair": "yes",
+    "wheelchair:description": "Durchgehend erhöhte Kante"
+  }
+},
+{
+  "type": "way",
+  "id": 217570279,
+  "center": {
+    "lat": 47.3901314,
+    "lon": 8.5106043
+  },
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "check_date:shelter": "2026-11-05",
+    "lit": "yes",
+    "name": "Toni-Areal",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "surface": "paved",
+    "tactile_paving": "yes",
+    "tram": "yes",
+    "wheelchair": "yes",
+    "wheelchair:description": "Durchgehend erhöhte Kante"
+  }
+},
+{
+  "type": "way",
+  "id": 217570281,
+  "center": {
+    "lat": 47.3902373,
+    "lon": 8.5106750
+  },
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "check_date:shelter": "2026-11-05",
+    "lit": "yes",
+    "name": "Toni-Areal",
+    "passenger_information_display": "yes",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "surface": "paved",
+    "tactile_paving": "yes",
+    "tram": "yes",
+    "wheelchair": "yes",
+    "wheelchair:description": "Durchgehend erhöhte Kante"
+  }
+},
+{
+  "type": "way",
+  "id": 217570282,
+  "center": {
+    "lat": 47.3916469,
+    "lon": 8.5058710
+  },
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "check_date:shelter": "2026-10-01",
+    "lit": "yes",
+    "name": "Sportweg",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes",
+    "wheelchair": "yes",
+    "wheelchair:description": "Durchgehend erhöhte Kante"
+  }
+},
+{
+  "type": "way",
+  "id": 282637865,
+  "center": {
+    "lat": 47.3906095,
+    "lon": 8.5055193
+  },
+  "tags": {
+    "bridge": "yes",
+    "emergency": "no",
+    "highway": "service",
+    "incline": "10%",
+    "layer": "2",
+    "service": "parking_aisle",
+    "surface": "concrete",
+    "vehicle": "delivery"
+  }
+},
+{
+  "type": "way",
+  "id": 282637866,
+  "center": {
+    "lat": 47.3902510,
+    "lon": 8.5070142
+  },
+  "tags": {
+    "highway": "service",
+    "layer": "2",
+    "oneway": "yes",
+    "service": "parking_aisle",
+    "smoothness": "good",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 282637868,
+  "center": {
+    "lat": 47.3904019,
+    "lon": 8.5071118
+  },
+  "tags": {
+    "highway": "service",
+    "layer": "2",
+    "oneway": "yes",
+    "service": "parking_aisle",
+    "smoothness": "good",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 282637870,
+  "center": {
+    "lat": 47.3911790,
+    "lon": 8.5037037
+  },
+  "tags": {
+    "highway": "service",
+    "service": "driveway",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 282637871,
+  "center": {
+    "lat": 47.3903168,
+    "lon": 8.5070623
+  },
+  "tags": {
+    "highway": "service",
+    "layer": "2",
+    "oneway": "yes",
+    "service": "parking_aisle",
+    "smoothness": "good",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 282637872,
+  "center": {
+    "lat": 47.3913617,
+    "lon": 8.5034729
+  },
+  "tags": {
+    "highway": "service",
+    "service": "driveway",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 282639973,
+  "center": {
+    "lat": 47.3905777,
+    "lon": 8.5010408
+  },
+  "tags": {
+    "building": "transportation",
+    "layer": "1",
+    "name": "SBB Serviceanlage Herdern II",
+    "operator": "SBB",
+    "railway": "workshop"
+  }
+},
+{
+  "type": "way",
+  "id": 282639984,
+  "center": {
+    "lat": 47.3900919,
+    "lon": 8.5027166
+  },
+  "tags": {
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 282640784,
+  "center": {
+    "lat": 47.3903156,
+    "lon": 8.5046157
+  },
+  "tags": {
+    "bridge": "yes",
+    "emergency": "no",
+    "highway": "service",
+    "layer": "2",
+    "surface": "asphalt",
+    "vehicle": "delivery"
+  }
+},
+{
+  "type": "way",
+  "id": 324207054,
+  "center": {
+    "lat": 47.3864360,
+    "lon": 8.5029300
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "415",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "apartments",
+    "building:levels": "4",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 324207056,
+  "center": {
+    "lat": 47.3868721,
+    "lon": 8.5029517
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "402",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "industrial",
+    "building:levels": "2",
+    "description": "Werkstadt Zürich, Gebäude A",
+    "owner": "SBB Immobilien",
+    "roof:levels": "2",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 324207058,
+  "center": {
+    "lat": 47.3864991,
+    "lon": 8.5027161
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "417",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "apartments",
+    "building:levels": "4",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 324207062,
+  "center": {
+    "lat": 47.3863834,
+    "lon": 8.5031431
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "413",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "apartments",
+    "building:levels": "6"
+  }
+},
+{
+  "type": "way",
+  "id": 324207063,
+  "center": {
+    "lat": 47.3863142,
+    "lon": 8.5033342
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "411",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "apartments",
+    "building:levels": "4",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 324236519,
+  "center": {
+    "lat": 47.3866603,
+    "lon": 8.5036659
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "400",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "industrial",
+    "owner": "SBB Immobilien"
+  }
+},
+{
+  "type": "way",
+  "id": 324238143,
+  "center": {
+    "lat": 47.3860622,
+    "lon": 8.5041885
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "405",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "apartments",
+    "building:levels": "3",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 324238144,
+  "center": {
+    "lat": 47.3859549,
+    "lon": 8.5046007
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "401",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 324238148,
+  "center": {
+    "lat": 47.3860437,
+    "lon": 8.5044196
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "403",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "apartments",
+    "building:levels": "3",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 324238150,
+  "center": {
+    "lat": 47.3861239,
+    "lon": 8.5039796
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "407",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "apartments",
+    "building:levels": "3",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 324267609,
+  "center": {
+    "lat": 47.3928416,
+    "lon": 8.5073728
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "224",
+    "addr:postcode": "8005",
+    "addr:street": "Förrlibuckstrasse",
+    "building": "residential"
+  }
+},
+{
+  "type": "way",
+  "id": 331967708,
+  "center": {
+    "lat": 47.3911891,
+    "lon": 8.5079454
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "106",
+    "addr:postcode": "8005",
+    "addr:street": "Pfingstweidstrasse",
+    "building": "residential",
+    "building:levels": "7",
+    "description": "Überbauung Hardturmpark, Etappe 3",
+    "owner": "Hardturm Immobilien",
+    "roof:shape": "flat",
+    "start_date": "2015",
+    "website": "http://106.hardturmpark.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 332014904,
+  "center": {
+    "lat": 47.3919703,
+    "lon": 8.5073810
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "223",
+    "addr:postcode": "8005",
+    "addr:street": "Förrlibuckstrasse",
+    "building": "residential",
+    "building:levels": "7",
+    "description": "Überbauung Hardturmpark, Etappe 4",
+    "owner": "Hardturm Immobilien",
+    "start_date": "2017",
+    "website": "http://223.hardturmpark.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 332014906,
+  "center": {
+    "lat": 47.3920188,
+    "lon": 8.5068541
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "229",
+    "addr:postcode": "8005",
+    "addr:street": "Förrlibuckstrasse",
+    "building": "residential",
+    "building:levels": "7",
+    "description": "Überbauung Hardturmpark, Etappe 4",
+    "owner": "Hardturm Immobilien",
+    "start_date": "2017",
+    "website": "http://227.hardturmpark.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 332014907,
+  "center": {
+    "lat": 47.3922745,
+    "lon": 8.5070346
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "227",
+    "addr:postcode": "8005",
+    "addr:street": "Förrlibuckstrasse",
+    "building": "residential",
+    "building:levels": "7",
+    "description": "Überbauung Hardturmpark, Etappe 4",
+    "owner": "Hardturm Immobilien",
+    "start_date": "2017",
+    "website": "http://227.hardturmpark.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 332014908,
+  "center": {
+    "lat": 47.3921856,
+    "lon": 8.5074541
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "225",
+    "addr:postcode": "8005",
+    "addr:street": "Förrlibuckstrasse",
+    "building": "residential",
+    "building:levels": "7",
+    "description": "Überbauung Hardturmpark, Etappe 4",
+    "owner": "Hardturm Immobilien",
+    "start_date": "2017",
+    "website": "http://223.hardturmpark.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 332014909,
+  "center": {
+    "lat": 47.3914471,
+    "lon": 8.5102851
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "185",
+    "addr:street": "Förrlibuckstrasse",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 357549031,
+  "center": {
+    "lat": 47.3866755,
+    "lon": 8.5085510
+  },
+  "tags": {
+    "addr:housenumber": "370b",
+    "addr:street": "Hohlstrasse",
+    "building": "service"
+  }
+},
+{
+  "type": "way",
+  "id": 357549033,
+  "center": {
+    "lat": 47.3869100,
+    "lon": 8.5031562
+  },
+  "tags": {
+    "addr:housenumber": "402a",
+    "addr:street": "Hohlstrasse",
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 357549034,
+  "center": {
+    "lat": 47.3876503,
+    "lon": 8.5036927
+  },
+  "tags": {
+    "addr:housenumber": "412",
+    "addr:street": "Hohlstrasse",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 363171388,
+  "center": {
+    "lat": 47.3928226,
+    "lon": 8.5048978
+  },
+  "tags": {
+    "alt_name": "Hardturmbrache",
+    "barrier": "fence",
+    "landuse": "brownfield",
+    "name": "Stadionbrache Hardturm",
+    "operator": "Verein Stadionbrache",
+    "website": "https://www.stadionbrache.ch/",
+    "wikimedia_commons": "File:Stadionbrache Hardturm.jpg"
+  }
+},
+{
+  "type": "way",
+  "id": 372570853,
+  "center": {
+    "lat": 47.3886600,
+    "lon": 8.5114255
+  },
+  "tags": {
+    "addr:housenumber": "89",
+    "addr:street": "Pfingstweidstrasse",
+    "building": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 372571113,
+  "center": {
+    "lat": 47.3897295,
+    "lon": 8.5049419
+  },
+  "tags": {
+    "addr:housenumber": "3c",
+    "addr:street": "Aargauerstrasse",
+    "building": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 375610887,
+  "center": {
+    "lat": 47.3892157,
+    "lon": 8.4996384
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 375610888,
+  "center": {
+    "lat": 47.3892709,
+    "lon": 8.5044722
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 375610889,
+  "center": {
+    "lat": 47.3879891,
+    "lon": 8.5073073
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 375610892,
+  "center": {
+    "lat": 47.3876786,
+    "lon": 8.5069541
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 433213775,
+  "center": {
+    "lat": 47.3919060,
+    "lon": 8.5089025
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "199a",
+    "addr:street": "Förrlibuckstrasse",
+    "building": "yes",
+    "owner": "Hardturm Immobilien"
+  }
+},
+{
+  "type": "way",
+  "id": 444104733,
+  "center": {
+    "lat": 47.3904834,
+    "lon": 8.5123336
+  },
+  "tags": {
+    "bridge:structure": "beam",
+    "layer": "3",
+    "man_made": "bridge",
+    "name": "Hardturmviadukt",
+    "wikidata": "Q1585184",
+    "wikimedia_commons": "Category:Hardturm viaducts",
+    "wikipedia": "de:Hardturmviadukt"
+  }
+},
+{
+  "type": "way",
+  "id": 456373618,
+  "center": {
+    "lat": 47.3911585,
+    "lon": 8.5056203
+  },
+  "tags": {
+    "emergency": "no",
+    "highway": "service",
+    "lanes": "4",
+    "lanes:backward": "1",
+    "lanes:forward": "3",
+    "oneway": "no",
+    "sidewalk": "no",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "turn:lanes:forward": "left|left|right",
+    "vehicle": "delivery"
+  }
+},
+{
+  "type": "way",
+  "id": 456373619,
+  "center": {
+    "lat": 47.3907998,
+    "lon": 8.5058685
+  },
+  "tags": {
+    "highway": "service",
+    "layer": "2",
+    "service": "parking_aisle"
+  }
+},
+{
+  "type": "way",
+  "id": 521675310,
+  "center": {
+    "lat": 47.3858905,
+    "lon": 8.5050930
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "1",
+    "addr:postcode": "8004",
+    "addr:street": "Hardgutstrasse",
+    "building": "shed",
+    "description": "Ehemaliger Lok-Schuppen"
+  }
+},
+{
+  "type": "way",
+  "id": 555213004,
+  "center": {
+    "lat": 47.3900776,
+    "lon": 8.5091698
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "101a",
+    "addr:postcode": "8005",
+    "addr:street": "Pfingstweidstrasse",
+    "building": "commercial",
+    "owner": "Genossenschaft Migros Zürich",
+    "start_date": "2009"
+  }
+},
+{
+  "type": "way",
+  "id": 555213005,
+  "center": {
+    "lat": 47.3900646,
+    "lon": 8.5073400
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "103",
+    "addr:postcode": "8005",
+    "addr:street": "Pfingstweidstrasse",
+    "alt_name": "Betriebszentrale Herdern",
+    "building": "commercial",
+    "building:levels": "4",
+    "height": "20",
+    "name": "Betriebszentrale Migros Zürich",
+    "official_name": "Betriebszentrale GMZ",
+    "operator": "Genossenschaft Migros Zürich",
+    "owner": "Genossenschaft Migros Zürich",
+    "roof:shape": "flat",
+    "start_date": "1964"
+  }
+},
+{
+  "type": "way",
+  "id": 555471188,
+  "center": {
+    "lat": 47.3920430,
+    "lon": 8.5091808
+  },
+  "tags": {
+    "building": "house",
+    "owner": "Hardturm Immobilien"
+  }
+},
+{
+  "type": "way",
+  "id": 555471189,
+  "center": {
+    "lat": 47.3920385,
+    "lon": 8.5092533
+  },
+  "tags": {
+    "building": "house",
+    "owner": "Hardturm Immobilien"
+  }
+},
+{
+  "type": "way",
+  "id": 555471190,
+  "center": {
+    "lat": 47.3920265,
+    "lon": 8.5093316
+  },
+  "tags": {
+    "building": "house",
+    "owner": "Hardturm Immobilien"
+  }
+},
+{
+  "type": "way",
+  "id": 555471191,
+  "center": {
+    "lat": 47.3920945,
+    "lon": 8.5088242
+  },
+  "tags": {
+    "building": "house",
+    "owner": "Hardturm Immobilien",
+    "start_date": "1918"
+  }
+},
+{
+  "type": "way",
+  "id": 555471192,
+  "center": {
+    "lat": 47.3921281,
+    "lon": 8.5083020
+  },
+  "tags": {
+    "building": "house",
+    "owner": "Hardturm Immobilien",
+    "start_date": "1918"
+  }
+},
+{
+  "type": "way",
+  "id": 555471193,
+  "center": {
+    "lat": 47.3921295,
+    "lon": 8.5083818
+  },
+  "tags": {
+    "building": "house",
+    "owner": "Hardturm Immobilien",
+    "start_date": "1918"
+  }
+},
+{
+  "type": "way",
+  "id": 555471194,
+  "center": {
+    "lat": 47.3921249,
+    "lon": 8.5084545
+  },
+  "tags": {
+    "building": "house",
+    "owner": "Hardturm Immobilien",
+    "start_date": "1918"
+  }
+},
+{
+  "type": "way",
+  "id": 555471195,
+  "center": {
+    "lat": 47.3921203,
+    "lon": 8.5085272
+  },
+  "tags": {
+    "building": "house",
+    "owner": "Hardturm Immobilien",
+    "start_date": "1918"
+  }
+},
+{
+  "type": "way",
+  "id": 555471196,
+  "center": {
+    "lat": 47.3921158,
+    "lon": 8.5085994
+  },
+  "tags": {
+    "building": "house",
+    "owner": "Hardturm Immobilien",
+    "start_date": "1918"
+  }
+},
+{
+  "type": "way",
+  "id": 555471197,
+  "center": {
+    "lat": 47.3921113,
+    "lon": 8.5086721
+  },
+  "tags": {
+    "building": "house",
+    "owner": "Hardturm Immobilien",
+    "start_date": "1918"
+  }
+},
+{
+  "type": "way",
+  "id": 569952137,
+  "center": {
+    "lat": 47.3871733,
+    "lon": 8.5028468
+  },
+  "tags": {
+    "building": "roof",
+    "owner": "SBB Immobilien"
+  }
+},
+{
+  "type": "way",
+  "id": 577403462,
+  "center": {
+    "lat": 47.3859604,
+    "lon": 8.5067799
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "380",
+    "addr:postcode": "8004",
+    "addr:street": "Hohlstrasse",
+    "building": "roof",
+    "layer": "2",
+    "owner": "SBB Immobilien"
+  }
+},
+{
+  "type": "way",
+  "id": 611605180,
+  "center": {
+    "lat": 47.3914238,
+    "lon": 8.5076494
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "106f",
+    "addr:postcode": "8005",
+    "addr:street": "Pfingstweidstrasse",
+    "building": "residential",
+    "description": "Überbauung Hardturmpark, Etappe 3",
+    "owner": "Hardturm Immobilien",
+    "start_date": "2015",
+    "website": "http://106.hardturmpark.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 611605181,
+  "center": {
+    "lat": 47.3915386,
+    "lon": 8.5080173
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "106d",
+    "addr:postcode": "8005",
+    "addr:street": "Pfingstweidstrasse",
+    "building": "residential",
+    "description": "Überbauung Hardturmpark, Etappe 3",
+    "owner": "Hardturm Immobilien",
+    "start_date": "2015",
+    "website": "http://106.hardturmpark.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 611605182,
+  "center": {
+    "lat": 47.3915791,
+    "lon": 8.5077674
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "106e",
+    "addr:postcode": "8005",
+    "addr:street": "Pfingstweidstrasse",
+    "building": "residential",
+    "description": "Überbauung Hardturmpark, Etappe 3",
+    "owner": "Hardturm Immobilien",
+    "start_date": "2015",
+    "website": "http://106.hardturmpark.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 611605183,
+  "center": {
+    "lat": 47.3914591,
+    "lon": 8.5082845
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "106c",
+    "addr:postcode": "8005",
+    "addr:street": "Pfingstweidstrasse",
+    "building": "residential",
+    "description": "Überbauung Hardturmpark, Etappe 3",
+    "owner": "Hardturm Immobilien",
+    "start_date": "2015",
+    "website": "http://106.hardturmpark.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 611605184,
+  "center": {
+    "lat": 47.3913600,
+    "lon": 8.5085003
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "106b",
+    "addr:postcode": "8005",
+    "addr:street": "Pfingstweidstrasse",
+    "building": "residential",
+    "description": "Überbauung Hardturmpark, Etappe 3",
+    "owner": "Hardturm Immobilien",
+    "start_date": "2015",
+    "website": "http://106.hardturmpark.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 611605185,
+  "center": {
+    "lat": 47.3912016,
+    "lon": 8.5084014
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "106a",
+    "addr:postcode": "8005",
+    "addr:street": "Pfingstweidstrasse",
+    "building": "residential",
+    "description": "Überbauung Hardturmpark, Etappe 3",
+    "owner": "Hardturm Immobilien",
+    "start_date": "2015",
+    "website": "http://106.hardturmpark.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 622318327,
+  "center": {
+    "lat": 47.3904544,
+    "lon": 8.5040764
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 622318329,
+  "center": {
+    "lat": 47.3902296,
+    "lon": 8.5040732
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 622318330,
+  "center": {
+    "lat": 47.3896574,
+    "lon": 8.5055858
+  },
+  "tags": {
+    "building": "roof"
+  }
+},
+{
+  "type": "way",
+  "id": 622318331,
+  "center": {
+    "lat": 47.3901973,
+    "lon": 8.5044740
+  },
+  "tags": {
+    "building": "roof"
+  }
+},
+{
+  "type": "way",
+  "id": 622318332,
+  "center": {
+    "lat": 47.3894566,
+    "lon": 8.5053691
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 684601909,
+  "center": {
+    "lat": 47.3910395,
+    "lon": 8.5055912
+  },
+  "tags": {
+    "emergency": "no",
+    "highway": "service",
+    "service": "driveway",
+    "vehicle": "delivery"
+  }
+},
+{
+  "type": "way",
+  "id": 684601910,
+  "center": {
+    "lat": 47.3906825,
+    "lon": 8.5054283
+  },
+  "tags": {
+    "emergency": "no",
+    "foot": "no",
+    "highway": "service",
+    "oneway": "yes",
+    "service": "driveway",
+    "vehicle": "delivery"
+  }
+},
+{
+  "type": "way",
+  "id": 684601911,
+  "center": {
+    "lat": 47.3906493,
+    "lon": 8.5072423
+  },
+  "tags": {
+    "emergency": "no",
+    "highway": "service",
+    "service": "driveway",
+    "vehicle": "delivery"
+  }
+},
+{
+  "type": "way",
+  "id": 694720072,
+  "center": {
+    "lat": 47.3920150,
+    "lon": 8.5057040
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "The Beast Skatepark",
+    "sport": "skateboard",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 694720073,
+  "center": {
+    "lat": 47.3924062,
+    "lon": 8.5060031
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 720101754,
+  "center": {
+    "lat": 47.3923990,
+    "lon": 8.5058223
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 754878316,
+  "center": {
+    "lat": 47.3882035,
+    "lon": 8.5111209
+  },
+  "tags": {
+    "addr:housenumber": "91b",
+    "addr:street": "Pfingstweidstrasse",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 754878319,
+  "center": {
+    "lat": 47.3885238,
+    "lon": 8.5100432
+  },
+  "tags": {
+    "addr:housenumber": "99a",
+    "addr:street": "Pfingstweidstrasse",
+    "building": "industrial",
+    "building:levels": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 754881299,
+  "center": {
+    "lat": 47.3882512,
+    "lon": 8.5106329
+  },
+  "tags": {
+    "addr:housenumber": "91e",
+    "addr:street": "Pfingstweidstrasse",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 778474438,
+  "center": {
+    "lat": 47.3899471,
+    "lon": 8.5074108
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "4",
+    "fee": "yes",
+    "name": "E-Auto",
+    "operator": "Migros",
+    "operator:type": "public",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 791326470,
+  "center": {
+    "lat": 47.3882553,
+    "lon": 8.5022684
+  },
+  "tags": {
+    "layer": "-1",
+    "name": "Döltschibach",
+    "tunnel": "culvert",
+    "waterway": "stream"
+  }
+},
+{
+  "type": "way",
+  "id": 1069938701,
+  "center": {
+    "lat": 47.3930181,
+    "lon": 8.5086790
+  },
+  "tags": {
+    "emergency": "ladder_site",
+    "landuse": "emergency"
+  }
+},
+{
+  "type": "way",
+  "id": 1122087022,
+  "center": {
+    "lat": 47.3895667,
+    "lon": 8.5101641
+  },
+  "tags": {
+    "addr:housenumber": "95c",
+    "addr:street": "Pfingstweidstrasse",
+    "building": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1122087023,
+  "center": {
+    "lat": 47.3891687,
+    "lon": 8.5098772
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1122087024,
+  "center": {
+    "lat": 47.3889973,
+    "lon": 8.5103707
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1123586534,
+  "center": {
+    "lat": 47.3918629,
+    "lon": 8.5061700
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1123586537,
+  "center": {
+    "lat": 47.3910068,
+    "lon": 8.5106375
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1123586538,
+  "center": {
+    "lat": 47.3913596,
+    "lon": 8.5098884
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1123586539,
+  "center": {
+    "lat": 47.3916632,
+    "lon": 8.5094735
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1123586540,
+  "center": {
+    "lat": 47.3917534,
+    "lon": 8.5091081
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1123586541,
+  "center": {
+    "lat": 47.3919250,
+    "lon": 8.5082982
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1123586542,
+  "center": {
+    "lat": 47.3919032,
+    "lon": 8.5079434
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1135768818,
+  "center": {
+    "lat": 47.3877767,
+    "lon": 8.5087394
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "service": "alley",
+    "surface": "fine_gravel"
+  }
+},
+{
+  "type": "way",
+  "id": 1135768822,
+  "center": {
+    "lat": 47.3870158,
+    "lon": 8.5101553
+  },
+  "tags": {
+    "addr:housenumber": "356",
+    "addr:street": "Hohlstrasse",
+    "building": "industrial",
+    "layer": "1",
+    "name": "Waschanlage E/Z"
+  }
+},
+{
+  "type": "way",
+  "id": 1135772614,
+  "center": {
+    "lat": 47.3882012,
+    "lon": 8.5076937
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "service": "alley",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 1135810782,
+  "center": {
+    "lat": 47.3876816,
+    "lon": 8.5101320
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "97",
+    "addr:postcode": "8005",
+    "addr:street": "Pfingstweidstrasse",
+    "building": "yes",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1135810783,
+  "center": {
+    "lat": 47.3890471,
+    "lon": 8.5042953
+  },
+  "tags": {
+    "access": "private",
+    "bridge": "yes",
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "down",
+    "layer": "1",
+    "ramp": "no",
+    "surface": "metal"
+  }
+},
+{
+  "type": "way",
+  "id": 1135984235,
+  "center": {
+    "lat": 47.3900982,
+    "lon": 8.5014204
+  },
+  "tags": {
+    "access": "private",
+    "highway": "footway",
+    "surface": "fine_gravel"
+  }
+},
+{
+  "type": "way",
+  "id": 1136561217,
+  "center": {
+    "lat": 47.3881808,
+    "lon": 8.5075917
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "service": "alley",
+    "surface": "fine_gravel"
+  }
+},
+{
+  "type": "way",
+  "id": 1136569314,
+  "center": {
+    "lat": 47.3877097,
+    "lon": 8.5075406
+  },
+  "tags": {
+    "access": "private",
+    "highway": "footway",
+    "surface": "fine_gravel"
+  }
+},
+{
+  "type": "way",
+  "id": 1136569315,
+  "center": {
+    "lat": 47.3882553,
+    "lon": 8.5056822
+  },
+  "tags": {
+    "access": "private",
+    "highway": "footway",
+    "surface": "fine_gravel"
+  }
+},
+{
+  "type": "way",
+  "id": 1139057981,
+  "center": {
+    "lat": 47.3881514,
+    "lon": 8.5077479
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "service": "alley",
+    "surface": "fine_gravel"
+  }
+},
+{
+  "type": "way",
+  "id": 1139269807,
+  "center": {
+    "lat": 47.3887570,
+    "lon": 8.5041293
+  },
+  "tags": {
+    "access": "private",
+    "highway": "footway",
+    "surface": "fine_gravel"
+  }
+},
+{
+  "type": "way",
+  "id": 1142104570,
+  "center": {
+    "lat": 47.3866196,
+    "lon": 8.5092642
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "370e",
+    "addr:postcode": "8004",
+    "addr:street": "Hohlstrasse",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1142104571,
+  "center": {
+    "lat": 47.3868063,
+    "lon": 8.5081742
+  },
+  "tags": {
+    "addr:housenumber": "370c",
+    "addr:street": "Hohlstrasse",
+    "building": "industrial",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1147597237,
+  "center": {
+    "lat": 47.3875059,
+    "lon": 8.5085739
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1172017419,
+  "center": {
+    "lat": 47.3918076,
+    "lon": 8.5057642
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1205348352,
+  "center": {
+    "lat": 47.3905583,
+    "lon": 8.5106972
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "floor",
+    "building": "roof",
+    "covered": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1246832259,
+  "center": {
+    "lat": 47.3919293,
+    "lon": 8.5088356
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1246832260,
+  "center": {
+    "lat": 47.3920004,
+    "lon": 8.5089607
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1246832263,
+  "center": {
+    "lat": 47.3920183,
+    "lon": 8.5082365
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1246832264,
+  "center": {
+    "lat": 47.3921634,
+    "lon": 8.5081958
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1247116213,
+  "center": {
+    "lat": 47.3922254,
+    "lon": 8.5067008
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1247116216,
+  "center": {
+    "lat": 47.3915278,
+    "lon": 8.5085001
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1247116217,
+  "center": {
+    "lat": 47.3917038,
+    "lon": 8.5079731
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1280247442,
+  "center": {
+    "lat": 47.3914936,
+    "lon": 8.5099961
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1280247443,
+  "center": {
+    "lat": 47.3915753,
+    "lon": 8.5100647
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1280247444,
+  "center": {
+    "lat": 47.3885698,
+    "lon": 8.5117552
+  },
+  "tags": {
+    "construction": "industrial",
+    "landuse": "construction"
+  }
+},
+{
+  "type": "way",
+  "id": 1280247446,
+  "center": {
+    "lat": 47.3920687,
+    "lon": 8.5065850
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1280247447,
+  "center": {
+    "lat": 47.3913005,
+    "lon": 8.5082504
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1280247448,
+  "center": {
+    "lat": 47.3914017,
+    "lon": 8.5078901
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1280247453,
+  "center": {
+    "lat": 47.3919376,
+    "lon": 8.5089065
+  },
+  "tags": {
+    "building": "roof",
+    "owner": "Hardturm Immobilien"
+  }
+},
+{
+  "type": "way",
+  "id": 1280247454,
+  "center": {
+    "lat": 47.3920690,
+    "lon": 8.5078726
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1280247455,
+  "center": {
+    "lat": 47.3921641,
+    "lon": 8.5078826
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1280247458,
+  "center": {
+    "lat": 47.3923218,
+    "lon": 8.5073430
+  },
+  "tags": {
+    "building": "roof"
+  }
+},
+{
+  "type": "way",
+  "id": 1280247459,
+  "center": {
+    "lat": 47.3920289,
+    "lon": 8.5075697
+  },
+  "tags": {
+    "building": "roof"
+  }
+},
+{
+  "type": "way",
+  "id": 1280247460,
+  "center": {
+    "lat": 47.3922281,
+    "lon": 8.5068528
+  },
+  "tags": {
+    "building": "roof"
+  }
+},
+{
+  "type": "way",
+  "id": 1303856188,
+  "center": {
+    "lat": 47.3868205,
+    "lon": 8.5028347
+  },
+  "tags": {
+    "building": "roof"
+  }
+},
+{
+  "type": "way",
+  "id": 1303856189,
+  "center": {
+    "lat": 47.3857801,
+    "lon": 8.5063438
+  },
+  "tags": {
+    "addr:housenumber": "388a",
+    "addr:street": "Hohlstrasse",
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1303856190,
+  "center": {
+    "lat": 47.3859020,
+    "lon": 8.5065394
+  },
+  "tags": {
+    "addr:housenumber": "380a",
+    "addr:street": "Hohlstrasse",
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1303856191,
+  "center": {
+    "lat": 47.3860459,
+    "lon": 8.5073774
+  },
+  "tags": {
+    "addr:housenumber": "366b",
+    "addr:street": "Hohlstrasse",
+    "building": "roof"
+  }
+},
+{
+  "type": "way",
+  "id": 1304032593,
+  "center": {
+    "lat": 47.3861761,
+    "lon": 8.5085422
+  },
+  "tags": {
+    "building": "service",
+    "building:levels": "1",
+    "building:start_date": "2008..2011",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1308110627,
+  "center": {
+    "lat": 47.3892628,
+    "lon": 8.5061443
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "3d",
+    "addr:postcode": "8048",
+    "addr:street": "Aargauerstrasse",
+    "building": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1308110628,
+  "center": {
+    "lat": 47.3906595,
+    "lon": 8.5027827
+  },
+  "tags": {
+    "contact:city": "Zürich",
+    "contact:email": "zemag@zemag.ch",
+    "contact:housenumber": "1",
+    "contact:phone": "+41 44 444 20 30",
+    "contact:postcode": "8048",
+    "contact:street": "Aargauerstrasse",
+    "contact:website": "https://www.zuercher-engrosmarkt.ch/",
+    "man_made": "works",
+    "name": "Zürcher Engrosmarkt",
+    "product": "food"
+  }
+},
+{
+  "type": "way",
+  "id": 1308110629,
+  "center": {
+    "lat": 47.3912489,
+    "lon": 8.5026040
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "1a",
+    "addr:postcode": "8048",
+    "addr:street": "Aargauerstrasse",
+    "building": "retail",
+    "name": "Halle 1",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1308110630,
+  "center": {
+    "lat": 47.3910013,
+    "lon": 8.5034646
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "1b",
+    "addr:postcode": "8048",
+    "addr:street": "Aargauerstrasse",
+    "building": "retail",
+    "name": "Halle 2",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1343496918,
+  "center": {
+    "lat": 47.3874795,
+    "lon": 8.5099223
+  },
+  "tags": {
+    "bridge:structure": "beam",
+    "layer": "2",
+    "man_made": "bridge",
+    "name": "Duttweilerbrücke"
+  }
+},
+{
+  "type": "way",
+  "id": 1367421873,
+  "center": {
+    "lat": 47.3899226,
+    "lon": 8.5109638
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1367421877,
+  "center": {
+    "lat": 47.3901602,
+    "lon": 8.5100969
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1367421878,
+  "center": {
+    "lat": 47.3904152,
+    "lon": 8.5093127
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1367421879,
+  "center": {
+    "lat": 47.3906632,
+    "lon": 8.5085438
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1367421880,
+  "center": {
+    "lat": 47.3910219,
+    "lon": 8.5072861
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1367421881,
+  "center": {
+    "lat": 47.3913920,
+    "lon": 8.5059986
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1367421882,
+  "center": {
+    "lat": 47.3918875,
+    "lon": 8.5043731
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1367421883,
+  "center": {
+    "lat": 47.3909352,
+    "lon": 8.5072329
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1367421884,
+  "center": {
+    "lat": 47.3903885,
+    "lon": 8.5099308
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1367421885,
+  "center": {
+    "lat": 47.3905740,
+    "lon": 8.5093100
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1367421886,
+  "center": {
+    "lat": 47.3908095,
+    "lon": 8.5084069
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1367421887,
+  "center": {
+    "lat": 47.3919201,
+    "lon": 8.5039940
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1367421894,
+  "center": {
+    "lat": 47.3904781,
+    "lon": 8.5087602
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1367421899,
+  "center": {
+    "lat": 47.3895599,
+    "lon": 8.5113228
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1396585730,
+  "center": {
+    "lat": 47.3918533,
+    "lon": 8.5085435
+  },
+  "tags": {
+    "landuse": "residential"
+  }
+},
+{
+  "type": "way",
+  "id": 1396585731,
+  "center": {
+    "lat": 47.3914167,
+    "lon": 8.5107648
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 1408778650,
+  "center": {
+    "lat": 47.3931772,
+    "lon": 8.5074721
+  },
+  "tags": {
+    "landuse": "residential"
+  }
+},
+{
+  "type": "way",
+  "id": 1416754306,
+  "center": {
+    "lat": 47.3925929,
+    "lon": 8.5062890
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1416754312,
+  "center": {
+    "lat": 47.3919416,
+    "lon": 8.5055557
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1416754314,
+  "center": {
+    "lat": 47.3923937,
+    "lon": 8.5058780
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1432011818,
+  "center": {
+    "lat": 47.3923942,
+    "lon": 8.5059075
+  },
+  "tags": {
+    "building": "roof",
+    "description": "Offener überdachter Bereich. Treffpunkt mit zwei Lehmöfen, einem grossen Tisch, Lager-Container, Feuerstelle mit Grill, Abwaschstation",
+    "layer": "1",
+    "name": "Central Hardturmbrache",
+    "operator": "Verein Stadionbrache",
+    "website": "https://www.stadionbrache.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 1460536015,
+  "center": {
+    "lat": 47.3919430,
+    "lon": 8.5064331
+  },
+  "tags": {
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "shed",
+    "building": "yes",
+    "covered": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1464179189,
+  "center": {
+    "lat": 47.3897057,
+    "lon": 8.5109196
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "95b",
+    "addr:postcode": "8005",
+    "addr:street": "Pfingstweidstrasse",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1563132381,
+  "center": {
+    "lat": 47.3909996,
+    "lon": 8.5056402
+  },
+  "tags": {
+    "emergency": "no",
+    "highway": "service",
+    "service": "driveway",
+    "surface": "asphalt",
+    "vehicle": "delivery"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,42 @@
+{
+ "source": "router.project-osrm.org table/v1/driving, 2026-12-04",
+ "all_pairs_ge_300m": {
+  "n": 2476,
+  "detour_median": 1.359,
+  "detour_km_weighted": 1.377,
+  "detour_p10_p90": [
+   1.194,
+   1.757
+  ],
+  "freeflow_kmh_median": 31.4
+ },
+ "from_leutschenbach": {
+  "n": 48,
+  "detour_median": 1.328,
+  "detour_km_weighted": 1.36,
+  "detour_p10_p90": [
+   1.268,
+   1.819
+  ],
+  "freeflow_kmh_median": 32.8
+ },
+ "from_giesshuebel": {
+  "n": 48,
+  "detour_median": 1.381,
+  "detour_km_weighted": 1.402,
+  "detour_p10_p90": [
+   1.263,
+   1.569
+  ],
+  "freeflow_kmh_median": 31.4
+ },
+ "leutschenbach_to_giesshuebel": {
+  "road_km": 8.53,
+  "min_freeflow": 15.0,
+  "straight_km": 6.59
+ },
+ "portal_to_hubs_road_km": {
+  "L": 8.78,
+  "G": 5.78
+ }
+}

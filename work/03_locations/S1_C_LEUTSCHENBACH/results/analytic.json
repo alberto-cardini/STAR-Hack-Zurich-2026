@@ -1,0 +1,42 @@
+{
+ "transfer_concept": {
+  "km_one_way": 5.6,
+  "shuttles": 4,
+  "truck_h": 4.47,
+  "shuttle_chf_eup": 16.44,
+  "extra_move_chf_eup": 5.0,
+  "bay_rent_chf_eup": 1.64,
+  "lastmile_from_bay": 50.3,
+  "hub_C": 20.42,
+  "total": 93.8,
+  "direct_C_mixed": [
+   72.07,
+   70.14,
+   70.14
+  ],
+  "direct_C_vans_bikes": 81.17,
+  "note": "the extra transfer adds one handling step (rule 5) and needs an inner-city bay with night unloading = the B noise problem"
+ },
+ "funicular": {
+  "tunnel_factor": 1.15,
+  "extra_km_west_approach_to_C": 5.5,
+  "extra_km_from_B_to_C": 5.0,
+  "west_approach": {
+   "A_max_mh": 65.59,
+   "A_main_haul_km": 50.0,
+   "A_allow_chf_per_eup_km": 1.312,
+   "C_max_mh": 65.45,
+   "C_main_haul_km": 55.5,
+   "C_allow_chf_per_eup_km": 1.18,
+   "C_equiv_loss_chf_eup": 7.2,
+   "extra_transit_min": 9.1
+  },
+  "north_approach": {
+   "note": "[ASSUMPTION] line from the north (Glattal/airport corridor): C is the first city station, A would need the extension",
+   "C_main_haul_km": 50.0,
+   "C_allow_chf_per_eup_km": 1.309,
+   "A_main_haul_km": 55.5,
+   "A_allow_chf_per_eup_km": 1.182
+  }
+ }
+}

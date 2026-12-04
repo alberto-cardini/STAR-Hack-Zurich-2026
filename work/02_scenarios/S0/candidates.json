@@ -1,0 +1,43 @@
+{
+ "_meta": {
+  "scenario": "S0 'No hub': CST portal + direct cross-dock onto last-mile vehicles (loading area only, no storage)",
+  "tag": "[ASSUMPTION] site choice and coordinates (approximate, +-200 m, read off public maps/OSM); rents = [CST] 3_Hub_Space ranges unless stated",
+  "space_need": "S0 needs only ~300-700 m2 loading area (2 shippers ~350 m2, 3 shippers ~600 m2) + fleet yard 150-400 m2: small enough to fit on a rail-land strip, an industrial plot corner or a converted car-park level",
+  "how_to_test": "s0_model.evaluate_location(lat, lon, location_type, rent_chf_m2_base, customers)"
+ },
+ "candidates": [
+  {
+   "id": "S0-HB",
+   "name": "Zurich HB north / Sihlquai (Kreis 5, edge of the HB track field)",
+   "lat": 47.3812,
+   "lon": 8.5355,
+   "location_type": "inner_city",
+   "rent_range": [200, 260],
+   "rent_chf_m2_base": 230,
+   "rationale": "The most central option: within 1-3 km of nearly all customers in Kreise 1, 4, 5 and 6, so e-cargo bikes and short e-van shuttles become feasible and the pre-07:00 wave can be served with many short loops. S0 needs only a small footprint, so it can take a strip of SBB track-field edge land, the Sihlquai coach-park area or a level of an existing car park. That is a space a full hub could never get. Rent is high (inner-city 150-260 [CST], we take 230 because the site is rail-adjacent with special access). The portal shaft would be the most expensive civil-engineering piece of the three; that cost is main haul, not S0.",
+   "what_to_test": "Bike share and S0 cost vs. edge sites; sensitivity to rent 260 and to an underground/lift transfer (transfer_min 15); peak discharge capacity in a tight footprint (unloading points <= 3); noise of 04:00 operations next to housing (Kreis 5)."
+  },
+  {
+   "id": "S0-BINZ",
+   "name": "Binz / Giesshuebel industrial zone (Kreis 3, near the SZU Giesshuebel freight area)",
+   "lat": 47.3615,
+   "lon": 8.5200,
+   "location_type": "industrial",
+   "rent_range": [130, 180],
+   "rent_chf_m2_base": 150,
+   "rationale": "An established commercial and industrial zone (workshops, wholesalers, self-storage) with existing rail freight land at Giesshuebel (SZU line). It lies 2-3 km south-west of the centre, close to Kreise 2, 3 and 4, and has direct access to the Uetlibergtunnel/A3 and the Sihlhochstrasse. Industrial-zone use permits 24 h operation with fewer noise conflicts than the centre. The rent sits between city edge and inner city [ASSUMPTION 130-180, from the CST edge 110-150 / inner 150-260 ranges]. This is the 'middle' option: e-vans reach the whole service area in under 15 min, and bikes cover Kreise 2-4.",
+   "what_to_test": "Whether the middle position gives the lowest total cost (vehicle km vs. rent); e-van vs. bike mix; sensitivity to customers in Kreise 6/7 (far side of the centre); night-time access via Sihlhochstrasse."
+  },
+  {
+   "id": "S0-MUL",
+   "name": "Zurich Muelligen rail/logistics land (Kreis 9, Altstetten-Schlieren border, next to SBB tracks and the Post Muelligen logistics area)",
+   "lat": 47.3855,
+   "lon": 8.4735,
+   "location_type": "rail_land",
+   "rent_range": [100, 150],
+   "rent_chf_m2_base": 120,
+   "rationale": "The city-edge option on existing rail and logistics land, where large logistics users and SBB tracks already sit. It is the natural end point for a CST line approaching Zurich from the west (Limmattal / A1 corridor) [ASSUMPTION about the alignment], and it has the cheapest land of the three (city edge 110-150 [CST]; rail land via SBB lease likely at the low end). There are no noise conflicts at 03:00. A1 Altstetten is 1-2 km away. It is 5-7 km from the centre, so bikes are not viable for most customers and e-vans or 7.5 t e-trucks carry the last mile. This tests whether S0 survives at the edge when the vehicles have to cover more distance.",
+   "what_to_test": "Last-mile km and cost penalty vs. central sites; the 7.5 t e-truck share (it may not leave before 05:00, night ban); whether the pre-07:00 wave still fits; lead time; cheapest space and room for fleet charging/parking and later growth to a buffer (S1 upgrade path)."
+  }
+ ]
+}

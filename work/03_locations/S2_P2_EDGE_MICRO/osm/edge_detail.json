@@ -1,0 +1,891 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-04T20:38:38Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 3080372105,
+  "lat": 47.3913167,
+  "lon": 8.4893332,
+  "tags": {
+    "ele": "399",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "internet_access:operator": "SBB",
+    "name": "Zürich Altstetten",
+    "network": "ZVV",
+    "operator": "SBB",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "ZAS",
+    "uic_name": "Zürich Altstetten",
+    "uic_ref": "8503001",
+    "wheelchair": "yes",
+    "wikidata": "Q678652"
+  }
+},
+{
+  "type": "way",
+  "id": 5880384,
+  "center": {
+    "lat": 47.3868615,
+    "lon": 8.4820731
+  },
+  "tags": {
+    "foot": "use_sidepath",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Feldblumenstrasse",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q27328177"
+  }
+},
+{
+  "type": "way",
+  "id": 5880395,
+  "center": {
+    "lat": 47.3908991,
+    "lon": 8.4846886
+  },
+  "tags": {
+    "foot": "use_sidepath",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Bachmattstrasse",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q27322659"
+  }
+},
+{
+  "type": "way",
+  "id": 5880398,
+  "center": {
+    "lat": 47.3893122,
+    "lon": 8.4850763
+  },
+  "tags": {
+    "foot": "use_sidepath",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Herrligstrasse",
+    "sidewalk:both": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "wikidata": "Q27324713"
+  }
+},
+{
+  "type": "way",
+  "id": 5880399,
+  "center": {
+    "lat": 47.3891860,
+    "lon": 8.4859138
+  },
+  "tags": {
+    "cycleway:left": "lane",
+    "cycleway:left:oneway": "-1",
+    "cycleway:right": "no",
+    "foot": "use_sidepath",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Meier-Bosshard-Strasse",
+    "name:etymology:wikidata": "Q27322970",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "wikidata": "Q27322654"
+  }
+},
+{
+  "type": "way",
+  "id": 8406371,
+  "center": {
+    "lat": 47.3909656,
+    "lon": 8.4823271
+  },
+  "tags": {
+    "foot": "use_sidepath",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Robert-Seidel-Hof",
+    "name:etymology:wikidata": "Q120910",
+    "oneway": "yes",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt",
+    "wikidata": "Q27329617"
+  }
+},
+{
+  "type": "way",
+  "id": 8406373,
+  "center": {
+    "lat": 47.3899330,
+    "lon": 8.4847653
+  },
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Herrligweg",
+    "sidewalk:both": "no",
+    "wikidata": "Q27329837"
+  }
+},
+{
+  "type": "way",
+  "id": 8406376,
+  "center": {
+    "lat": 47.3891299,
+    "lon": 8.4823846
+  },
+  "tags": {
+    "cycleway:left": "no",
+    "cycleway:right": "lane",
+    "cycleway:right:lane": "advisory",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "lcn": "yes",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Badenerstrasse",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q27331537"
+  }
+},
+{
+  "type": "way",
+  "id": 8763795,
+  "center": {
+    "lat": 47.3886477,
+    "lon": 8.4821328
+  },
+  "tags": {
+    "bicycle": "destination",
+    "foot": "use_sidepath",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "10",
+    "maxweight": "28",
+    "motor_vehicle": "destination",
+    "name": "Im Struppen",
+    "oneway": "no",
+    "source": "survey",
+    "surface": "asphalt",
+    "vehicle": "destination",
+    "wikidata": "Q27322510"
+  }
+},
+{
+  "type": "way",
+  "id": 8765446,
+  "center": {
+    "lat": 47.3874649,
+    "lon": 8.4832857
+  },
+  "tags": {
+    "bicycle": "yes",
+    "highway": "footway",
+    "lit": "yes",
+    "name": "Dachslernweg",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "wikidata": "Q27324703"
+  }
+},
+{
+  "type": "way",
+  "id": 14358147,
+  "center": {
+    "lat": 47.3909074,
+    "lon": 8.4834367
+  },
+  "tags": {
+    "foot": "use_sidepath",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Robert-Seidel-Hof",
+    "name:etymology:wikidata": "Q120910",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q27329617"
+  }
+},
+{
+  "type": "way",
+  "id": 14358150,
+  "center": {
+    "lat": 47.3905829,
+    "lon": 8.4838583
+  },
+  "tags": {
+    "foot": "use_sidepath",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Robert-Seidel-Hof",
+    "name:etymology:wikidata": "Q120910",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q27329617"
+  }
+},
+{
+  "type": "way",
+  "id": 14358298,
+  "center": {
+    "lat": 47.3911660,
+    "lon": 8.4822681
+  },
+  "tags": {
+    "foot": "use_sidepath",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Robert-Seidel-Hof",
+    "name:etymology:wikidata": "Q120910",
+    "sidewalk:left": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q27329617"
+  }
+},
+{
+  "type": "way",
+  "id": 22944476,
+  "center": {
+    "lat": 47.3928955,
+    "lon": 8.4821251
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "8",
+    "addr:postcode": "8048",
+    "addr:street": "Hermetschloostrasse",
+    "alt_name": "Schnellguthalle",
+    "architect": "Max Vogt",
+    "architect:wikidata": "Q1913571",
+    "building": "commercial",
+    "heritage": "yes",
+    "name": "Cargo Domizil Zentrum Mülligen",
+    "roof:shape": "flat",
+    "wikidata": "Q127872526",
+    "wikimedia_commons": "Category:Zürich-Altstetten Express Cargo Center"
+  }
+},
+{
+  "type": "way",
+  "id": 23173035,
+  "center": {
+    "lat": 47.3895006,
+    "lon": 8.4837558
+  },
+  "tags": {
+    "foot": "use_sidepath",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Bachmattstrasse",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q27322659"
+  }
+},
+{
+  "type": "way",
+  "id": 31568213,
+  "center": {
+    "lat": 47.3907992,
+    "lon": 8.4850191
+  },
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Bachmattweg",
+    "surface": "asphalt",
+    "vehicle": "private",
+    "wikidata": "Q27321303"
+  }
+},
+{
+  "type": "way",
+  "id": 34621559,
+  "center": {
+    "lat": 47.3885172,
+    "lon": 8.4796556
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "35",
+    "addr:postcode": "8048",
+    "addr:street": "Dachslernstrasse",
+    "building": "yes",
+    "leisure": "sports_centre",
+    "length": "25",
+    "name": "Hallenbad Altstetten",
+    "opening_hours": "Mo-Fr 06:00-21:00; Tu,Th 08:00-21:00; Sa-Su 08:00-18:00; PH 08:00-18:00",
+    "operator": "Betriebsgenossenschaft Hallenbad Altstetten",
+    "owner": "Immobilien Stadt Zürich (IMMO)",
+    "sauna": "yes",
+    "source": "Stadt Zürich Open Government Data; Geomatik + Vermessung; Tiefbau- und Entsorgungsdepartement",
+    "sport": "swimming",
+    "start_date": "1973",
+    "swimming_pool": "indoor",
+    "website": "https://www.bad-altstetten.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 34621561,
+  "center": {
+    "lat": 47.3872111,
+    "lon": 8.4859787
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "4",
+    "addr:postcode": "8048",
+    "addr:street": "Lindenplatz",
+    "building": "commercial",
+    "building:levels": "3",
+    "owner": "Initiativ-Genossenschaft Lindenplatz Altstetten (IGLA)",
+    "roof:levels": "4",
+    "roof:shape": "gabled",
+    "start_date": "1957"
+  }
+},
+{
+  "type": "way",
+  "id": 39789154,
+  "center": {
+    "lat": 47.3890016,
+    "lon": 8.4845168
+  },
+  "tags": {
+    "foot": "use_sidepath",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Jakob-Fügli-Strasse",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q27322641"
+  }
+},
+{
+  "type": "way",
+  "id": 41224564,
+  "center": {
+    "lat": 47.3897589,
+    "lon": 8.4860760
+  },
+  "tags": {
+    "building": "commercial",
+    "building:levels": "5",
+    "note": "Eigentümer: PSP Swiss Property bis 2015-09-02",
+    "roof:levels": "0",
+    "start_date": "1975"
+  }
+},
+{
+  "type": "way",
+  "id": 41224606,
+  "center": {
+    "lat": 47.3890814,
+    "lon": 8.4832336
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "66",
+    "addr:postcode": "8048",
+    "addr:street": "Bachmattstrasse",
+    "building": "residential",
+    "building:levels": "5",
+    "name": "repairNstore"
+  }
+},
+{
+  "type": "way",
+  "id": 41676006,
+  "center": {
+    "lat": 47.3914803,
+    "lon": 8.4874597
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "600",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "commercial",
+    "building:levels": "8",
+    "roof:levels": "0",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 41676037,
+  "center": {
+    "lat": 47.3917663,
+    "lon": 8.4868089
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "602",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "commercial",
+    "building:levels": "7",
+    "roof:levels": "1",
+    "roof:shape": "flat",
+    "source": "Stadt Zürich Open Government Data;Geomatik + Vermessung;Tiefbau- und Entsorgungsdepartement"
+  }
+},
+{
+  "type": "way",
+  "id": 46197172,
+  "center": {
+    "lat": 47.3924800,
+    "lon": 8.4813318
+  },
+  "tags": {
+    "architect": "Max Vogt",
+    "architect:wikidata": "Q1913571",
+    "building": "commercial",
+    "building:levels": "3",
+    "heritage": "yes",
+    "roof:shape": "flat",
+    "wikidata": "Q127872332",
+    "wikimedia_commons": "Category:Zürich-Altstetten Express Cargo Yard Office Building"
+  }
+},
+{
+  "type": "way",
+  "id": 46197195,
+  "center": {
+    "lat": 47.3912440,
+    "lon": 8.4793162
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "700",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 46197231,
+  "center": {
+    "lat": 47.3921040,
+    "lon": 8.4844728
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "612",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "commercial",
+    "building:levels": "7",
+    "owner": "Anlagestiftung Pensimo",
+    "roof:shape": "flat",
+    "start_date": "1962"
+  }
+},
+{
+  "type": "way",
+  "id": 46197235,
+  "center": {
+    "lat": 47.3920690,
+    "lon": 8.4848506
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "610",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "commercial",
+    "building:levels": "7",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 46197237,
+  "center": {
+    "lat": 47.3918123,
+    "lon": 8.4859988
+  },
+  "tags": {
+    "building": "commercial",
+    "building:levels": "6",
+    "roof:levels": "1",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 46197238,
+  "center": {
+    "lat": 47.3920396,
+    "lon": 8.4860876
+  },
+  "tags": {
+    "building": "commercial",
+    "building:levels": "7",
+    "roof:levels": "2",
+    "roof:shape": "hipped"
+  }
+},
+{
+  "type": "way",
+  "id": 46197242,
+  "center": {
+    "lat": 47.3920269,
+    "lon": 8.4853399
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "608",
+    "addr:postcode": "8048",
+    "addr:street": "Hohlstrasse",
+    "building": "commercial",
+    "building:levels": "7",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 51391799,
+  "center": {
+    "lat": 47.3887081,
+    "lon": 8.4779529
+  },
+  "tags": {
+    "building": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 51397838,
+  "center": {
+    "lat": 47.3904998,
+    "lon": 8.4800059
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "742",
+    "addr:postcode": "8048",
+    "addr:street": "Badenerstrasse",
+    "building": "commercial",
+    "building:levels": "1",
+    "description": "Wohnsiedlung Farbhof",
+    "owner": "Stadt Zürich, FD, Liegenschaftenverwaltung",
+    "roof:levels": "0",
+    "start_date": "1957"
+  }
+},
+{
+  "type": "way",
+  "id": 62206861,
+  "center": {
+    "lat": 47.3880702,
+    "lon": 8.4847870
+  },
+  "tags": {
+    "cycleway:right": "lane",
+    "cycleway:right:lane": "advisory",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lcn": "yes",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Badenerstrasse",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "wikidata": "Q27331537"
+  }
+},
+{
+  "type": "way",
+  "id": 206574009,
+  "center": {
+    "lat": 47.3894290,
+    "lon": 8.4820411
+  },
+  "tags": {
+    "cycleway:left": "no",
+    "cycleway:right": "lane",
+    "cycleway:right:lane": "advisory",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lcn": "yes",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Badenerstrasse",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q27331537"
+  }
+},
+{
+  "type": "way",
+  "id": 290546191,
+  "center": {
+    "lat": 47.3866785,
+    "lon": 8.4850491
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "17",
+    "addr:postcode": "8048",
+    "addr:street": "Pfarrhausstrasse",
+    "amenity": "place_of_worship",
+    "building": "church",
+    "check_date": "2026-02-22",
+    "name": "Alte Kirche Altstetten",
+    "religion": "christian",
+    "wikidata": "Q20740328",
+    "wikimedia_commons": "Category:Alte Kirche Altstetten (Zürich)"
+  }
+},
+{
+  "type": "way",
+  "id": 317815511,
+  "center": {
+    "lat": 47.3885844,
+    "lon": 8.4812304
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "14",
+    "addr:postcode": "8048",
+    "addr:street": "Dachslernstrasse",
+    "building": "warehouse"
+  }
+},
+{
+  "type": "way",
+  "id": 317827072,
+  "center": {
+    "lat": 47.3866070,
+    "lon": 8.4845561
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "21",
+    "addr:postcode": "8048",
+    "addr:street": "Pfarrhausstrasse",
+    "amenity": "place_of_worship",
+    "building": "church",
+    "check_date": "2026-02-22",
+    "denomination": "methodist",
+    "name": "Kirche Altstetten",
+    "religion": "christian",
+    "wikidata": "Q19297168",
+    "wikimedia_commons": "Category:Grosse Kirche Altstetten (Zürich)",
+    "wikipedia": "de:Neue Kirche Zürich-Altstetten"
+  }
+},
+{
+  "type": "way",
+  "id": 325154802,
+  "center": {
+    "lat": 47.3912423,
+    "lon": 8.4857006
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "13",
+    "addr:postcode": "8048",
+    "addr:street": "Bachmattweg",
+    "building": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 617418353,
+  "center": {
+    "lat": 47.3883289,
+    "lon": 8.4844817
+  },
+  "tags": {
+    "cycleway": "no",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lcn": "yes",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Badenerstrasse",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "wikidata": "Q27331537"
+  }
+},
+{
+  "type": "way",
+  "id": 703414609,
+  "center": {
+    "lat": 47.3881231,
+    "lon": 8.4830555
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "foot": "use_sidepath",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Feldblumenstrasse",
+    "sidewalk:both": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "wikidata": "Q27328177"
+  }
+},
+{
+  "type": "way",
+  "id": 703960323,
+  "center": {
+    "lat": 47.3886481,
+    "lon": 8.4837294
+  },
+  "tags": {
+    "cycleway": "no",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lcn": "yes",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Badenerstrasse",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "wikidata": "Q27331537"
+  }
+},
+{
+  "type": "way",
+  "id": 1160421425,
+  "center": {
+    "lat": 47.3881056,
+    "lon": 8.4813996
+  },
+  "tags": {
+    "access": "destination",
+    "bicycle": "yes",
+    "foot": "use_sidepath",
+    "highway": "residential",
+    "horse": "yes",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Dachslernstrasse",
+    "sidewalk:both": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "wikidata": "Q27323207"
+  }
+},
+{
+  "type": "way",
+  "id": 1303309656,
+  "center": {
+    "lat": 47.3885973,
+    "lon": 8.4861775
+  },
+  "tags": {
+    "addr:housenumber": "140b",
+    "addr:street": "Altstetterstrasse",
+    "building": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 1303734165,
+  "center": {
+    "lat": 47.3895652,
+    "lon": 8.4847883
+  },
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Jakob-Fügli-Strasse",
+    "sidewalk": "no",
+    "surface": "asphalt",
+    "wikidata": "Q27322641"
+  }
+},
+{
+  "type": "way",
+  "id": 1586987134,
+  "center": {
+    "lat": 47.3883702,
+    "lon": 8.4874785
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "145",
+    "addr:postcode": "8048",
+    "addr:street": "Altstetterstrasse",
+    "building": "retail",
+    "building:levels": "2",
+    "check_date": "2025-07-05",
+    "emergency": "fire_detection_system",
+    "extinguishing:medium": "water",
+    "extinguishing_system": "sprinkler_system",
+    "level": "1",
+    "max_level": "2",
+    "min_level": "-2",
+    "name": "Neumarkt Altstetten",
+    "opening_hours": "Mo-Sa 08:00-20:00",
+    "operator": "Genossenschaft Migros Zürich",
+    "owner": "Genossenschaft Migros Zürich",
+    "roof:shape": "flat",
+    "shop": "mall",
+    "sprinkler_system:room:level": "1",
+    "toilets": "yes",
+    "website": "https://www.neumarktaltstetten.ch/",
+    "wheelchair": "yes"
+  }
+}
+
+  ]
+}

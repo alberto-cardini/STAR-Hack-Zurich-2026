@@ -1,0 +1,255 @@
+{
+ "landuse": {
+  "cemetery": [
+   {
+    "name": "Friedhof Eichbühl",
+    "km": 0.178
+   },
+   {
+    "name": "Friedhof Altstetten",
+    "km": 0.358
+   },
+   {
+    "name": "FriedWald",
+    "km": 0.57
+   }
+  ],
+  "allotments": [
+   {
+    "name": "Gartenareal Salzweg",
+    "km": 0.408
+   }
+  ],
+  "residential": [
+   {
+    "name": null,
+    "km": 0.341
+   },
+   {
+    "name": null,
+    "km": 0.452
+   },
+   {
+    "name": "Wohnsiedlung Im Stückler",
+    "km": 0.623
+   }
+  ],
+  "farmland": [
+   {
+    "name": null,
+    "km": 0.324
+   },
+   {
+    "name": "Blumen selbst schneiden",
+    "km": 0.335
+   },
+   {
+    "name": null,
+    "km": 0.43
+   },
+   {
+    "name": null,
+    "km": 0.655
+   },
+   {
+    "name": null,
+    "km": 0.886
+   }
+  ],
+  "orchard": [
+   {
+    "name": null,
+    "km": 0.75
+   }
+  ],
+  "meadow": [
+   {
+    "name": null,
+    "km": 0.332
+   },
+   {
+    "name": null,
+    "km": 0.359
+   },
+   {
+    "name": null,
+    "km": 0.391
+   },
+   {
+    "name": null,
+    "km": 0.472
+   },
+   {
+    "name": null,
+    "km": 0.617
+   },
+   {
+    "name": null,
+    "km": 0.762
+   }
+  ],
+  "grass": [
+   {
+    "name": null,
+    "km": 0.454
+   },
+   {
+    "name": null,
+    "km": 0.484
+   },
+   {
+    "name": null,
+    "km": 0.538
+   },
+   {
+    "name": null,
+    "km": 0.605
+   },
+   {
+    "name": null,
+    "km": 0.663
+   },
+   {
+    "name": null,
+    "km": 0.701
+   },
+   {
+    "name": null,
+    "km": 0.703
+   }
+  ],
+  "greenhouse_horticulture": [
+   {
+    "name": null,
+    "km": 0.433
+   }
+  ],
+  "plant_nursery": [
+   {
+    "name": null,
+    "km": 0.727
+   }
+  ],
+  "construction": [
+   {
+    "name": "Ersatzneubau Wohnsiedlung Salzweg",
+    "km": 0.156
+   },
+   {
+    "name": null,
+    "km": 0.307
+   },
+   {
+    "name": null,
+    "km": 0.487
+   },
+   {
+    "name": null,
+    "km": 0.498
+   },
+   {
+    "name": "Urban Pulse",
+    "km": 0.499
+   },
+   {
+    "name": null,
+    "km": 0.507
+   },
+   {
+    "name": null,
+    "km": 0.527
+   },
+   {
+    "name": "Monolith",
+    "km": 0.555
+   },
+   {
+    "name": null,
+    "km": 0.587
+   },
+   {
+    "name": null,
+    "km": 0.663
+   },
+   {
+    "name": null,
+    "km": 0.699
+   }
+  ],
+  "forest": [
+   {
+    "name": "Altholz",
+    "km": 1.347
+   }
+  ]
+ },
+ "rail": {},
+ "named": [
+  {
+   "name": "Gemeinschaftsgarten Grünhölzli / Stadtrandacker / Ökoservice",
+   "kind": {
+    "building": "greenhouse"
+   },
+   "km": 0.435
+  },
+  {
+   "name": "Christuszentrum",
+   "kind": {
+    "building": "apartments"
+   },
+   "km": 0.528
+  },
+  {
+   "name": "Reservoir Lyren und Pumpwerk",
+   "kind": {
+    "building": "industrial"
+   },
+   "km": 0.621
+  },
+  {
+   "name": "repairNstore",
+   "kind": {
+    "building": "residential"
+   },
+   "km": 0.834
+  }
+ ],
+ "roads": {
+  "Im Struppen": {
+   "type": "residential",
+   "ref": null,
+   "km": 0.738
+  }
+ },
+ "junctions": [
+  {
+   "name": "Zürich Altstetten",
+   "ref": "2",
+   "km": 1.403,
+   "lat": 47.3978671,
+   "lon": 8.4771779
+  },
+  {
+   "name": "Zürich Altstetten",
+   "ref": "2",
+   "km": 1.696,
+   "lat": 47.4007304,
+   "lon": 8.4722825
+  },
+  {
+   "name": "Hardturm",
+   "ref": "3",
+   "km": 2.102,
+   "lat": 47.3933897,
+   "lon": 8.4988731
+  }
+ ],
+ "restrictions": [
+  {
+   "name": "Im Struppen",
+   "maxweight": "28",
+   "hgv": null,
+   "km": 0.738
+  }
+ ]
+}

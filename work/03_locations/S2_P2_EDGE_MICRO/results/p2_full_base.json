@@ -1,0 +1,4432 @@
+{
+ "base|S2_factor1.3|a1": {
+  "volume_eup_day": 62.5,
+  "n_customers": 48,
+  "n_hubs": 2,
+  "cost_per_eup": {
+   "hub_handling": 6.55,
+   "hub_staff": 7.66,
+   "hub_space": 6.88,
+   "hub_infra_site_fixed": 3.99,
+   "hub_chilled_handling": 1.41,
+   "last_mile_vehicles": 72.89,
+   "shuttle": 0.0,
+   "total_excl_main_haul": 99.38
+  },
+  "cost_day": {
+   "hub_handling": 409.4,
+   "hub_staff": 478.9,
+   "hub_space": 430.0,
+   "hub_infra_site_fixed": 249.2,
+   "hub_chilled_handling": 88.2,
+   "last_mile_vehicles": 4555.8,
+   "shuttle": 0.0
+  },
+  "last_mile_components_per_eup": {
+   "time": 49.93,
+   "distance": 2.73,
+   "chilled": 5.05,
+   "off_hours_or_night": 10.61,
+   "congestion": 4.56
+  },
+  "road_benchmark": {
+   "chf_per_eup": 104.52,
+   "lead_avg_h": 3.19,
+   "co2_kg_per_eup": 14.02,
+   "eup": 62.5,
+   "by_shipper": {
+    "cafe_chain": {
+     "eup": 20.0,
+     "chf_per_eup": 101.93032564444445
+    },
+    "fv_wholesaler": {
+     "eup": 25.0,
+     "chf_per_eup": 124.92273159397382
+    },
+    "gastro_supplier": {
+     "eup": 17.5,
+     "chf_per_eup": 78.32902490582013
+    }
+   }
+  },
+  "max_main_haul_per_eup": 5.14,
+  "lead_time": {
+   "chain_avg_h": 2.91,
+   "chain_max_h": 4.4,
+   "road_avg_h": 3.19,
+   "note": "chain: container leaves consolidation hub -> unloaded at customer (funicular transit + transfer + unload + 30 min dispatch buffer + load + tour); road: start of loading -> unloaded (road_model)"
+  },
+  "vehicles": {
+   "bike": 2,
+   "truck": 3,
+   "van": 5
+  },
+  "staff": {
+   "hub_workers": 2.0,
+   "hub_paid_h": 12.4,
+   "drivers_riders": 10,
+   "driver_rider_paid_h": 42.6
+  },
+  "km": {
+   "last_mile_day": 184.3,
+   "shuttle_day": 0.0,
+   "per_eup": 2.95,
+   "road_truck_km_per_eup_est": null
+  },
+  "co2": {
+   "last_mile_kg_per_eup": 0.806,
+   "road_kg_per_eup": 14.02,
+   "note": "life-cycle, mobitool v3.1 (road_model); funicular electricity excluded (main haul unknown)"
+  },
+  "assignment": {
+   "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-02 bakery-cafe shop (K1 Niederdorf)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-03 bakery-cafe shop (K4 Langstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-04 bakery-cafe shop (K5 Industriequartier)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-05 bakery-cafe shop (K6 Unterstrass)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-06 bakery-cafe shop (K8 Seefeld)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "CAFE-07 bakery-cafe shop (K2 Enge)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-08 bakery-cafe shop (K3 Wiedikon)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-09 bakery-cafe shop (K11 Oerlikon)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "CAFE-10 bakery-cafe shop (K7 Hottingen)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-04 restaurant (K1 Niederdorf)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-05 restaurant (K1 Niederdorf)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-06 restaurant (K2 Enge)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-07 food_shop (K2 Wollishofen)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-08 restaurant (K3 Wiedikon)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-09 restaurant (K3 Friesenberg/Binz)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-10 restaurant (K4 Langstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-11 restaurant (K4 Langstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-12 restaurant (K4 Hard)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-13 restaurant (K5 Industriequartier)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-14 restaurant (K5 Escher-Wyss)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-15 restaurant (K6 Unterstrass)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-16 restaurant (K6 Oberstrass)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-17 restaurant (K7 Hottingen)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-18 restaurant (K7 Witikon)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-19 restaurant (K8 Seefeld)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-20 restaurant (K8 Riesbach)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-21 restaurant (K9 Altstetten)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-22 food_shop (K9 Albisrieden)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-23 restaurant (K10 Wipkingen)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-24 restaurant (K10 Hoengg)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-25 restaurant (K11 Oerlikon)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-26 restaurant (K11 Seebach)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-27 restaurant (K11 Affoltern)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-28 restaurant (K12 Schwamendingen)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-29 restaurant (K12 Saatlen)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-30 restaurant (K11 Oerlikon)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "GS-01 restaurant (K1 Niederdorf)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "GS-02 restaurant (K4 Langstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "GS-03 restaurant (K5 Escher-Wyss)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "GS-04 restaurant (K8 Seefeld)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "GS-05 restaurant (K9 Altstetten)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "GS-06 restaurant (K10 Wipkingen)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "GS-07 restaurant (K11 Oerlikon)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "GS-08 restaurant (K12 Schwamendingen)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone"
+  },
+  "handling_steps": {
+   "road": 0,
+   "per_hub": {
+    "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone": [
+     "unload CST container",
+     "load last-mile vehicle"
+    ],
+    "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)": [
+     "unload CST container",
+     "load last-mile vehicle"
+    ]
+   },
+   "eup_weighted_extra_steps_vs_road": 2.0
+  },
+  "shuttle": {
+   "trips": 0,
+   "km": 0.0,
+   "cost": 0.0,
+   "co2_kg": 0.0,
+   "notes": []
+  },
+  "hubs": [
+   {
+    "name": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+    "role": "main",
+    "feed": "funicular",
+    "rent_chf_m2": 140,
+    "funicular_km": 50.0,
+    "funicular_transit_min": 83.33,
+    "customers": [
+     "CAFE-06 bakery-cafe shop (K8 Seefeld)",
+     "CAFE-09 bakery-cafe shop (K11 Oerlikon)",
+     "FV-07 food_shop (K2 Wollishofen)",
+     "FV-09 restaurant (K3 Friesenberg/Binz)",
+     "FV-14 restaurant (K5 Escher-Wyss)",
+     "FV-17 restaurant (K7 Hottingen)",
+     "FV-18 restaurant (K7 Witikon)",
+     "FV-19 restaurant (K8 Seefeld)",
+     "FV-20 restaurant (K8 Riesbach)",
+     "FV-21 restaurant (K9 Altstetten)",
+     "FV-24 restaurant (K10 Hoengg)",
+     "FV-25 restaurant (K11 Oerlikon)",
+     "FV-26 restaurant (K11 Seebach)",
+     "FV-27 restaurant (K11 Affoltern)",
+     "FV-28 restaurant (K12 Schwamendingen)",
+     "FV-29 restaurant (K12 Saatlen)",
+     "FV-30 restaurant (K11 Oerlikon)",
+     "GS-03 restaurant (K5 Escher-Wyss)",
+     "GS-04 restaurant (K8 Seefeld)",
+     "GS-05 restaurant (K9 Altstetten)",
+     "GS-07 restaurant (K11 Oerlikon)",
+     "GS-08 restaurant (K12 Schwamendingen)"
+    ],
+    "n_customers": 22,
+    "volume_eup": 26.5,
+    "volume_by_wave": {
+     "pre07": 5.0,
+     "early": 17.5,
+     "morning": 4.0
+    },
+    "hub": {
+     "volume_eup": 26.5,
+     "workers": 1.0,
+     "shift": [
+      3.08,
+      9.0
+     ],
+     "shift_h": 5.92,
+     "paid_staff_h": 5.916666666666667,
+     "unloading_points": 1,
+     "peak_inbound_eup_h": 8.8,
+     "area_m2": 300,
+     "fleet_m2": 184.0,
+     "night_share": 0.49,
+     "steps": [
+      "unload_container",
+      "movement"
+     ],
+     "infra_chf_yr": 11394.0,
+     "cost_day": {
+      "handling": 173.57,
+      "goods_receipt_picking": 0.0,
+      "staff_bottom_up": 226.68,
+      "chilled_handling": 39.88,
+      "space": 232.41,
+      "fixed_extra": 121.32
+     },
+     "cost_day_total": 793.86
+    },
+    "fleet": {
+     "bike": {
+      "vehicles": 1,
+      "trips": 1,
+      "km": 5.81,
+      "paid_h": 4.0,
+      "eup": 1.0,
+      "cost": 160.78,
+      "co2_kg": 0.07
+     },
+     "truck": {
+      "vehicles": 3,
+      "trips": 5,
+      "km": 116.87,
+      "paid_h": 14.25,
+      "eup": 25.5,
+      "cost": 2171.24,
+      "co2_kg": 40.32
+     }
+    },
+    "trips": [
+     {
+      "vehicle": "truck",
+      "wave": "pre07",
+      "depart": "05:05",
+      "back": "06:48",
+      "km": 22.8,
+      "eup": 5.0,
+      "stops": [
+       "CAFE-09 bakery-cafe shop (K11 Oerlikon)",
+       "CAFE-06 bakery-cafe shop (K8 Seefeld)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "05:20",
+      "back": "07:50",
+      "km": 21.2,
+      "eup": 6.0,
+      "stops": [
+       "FV-28 restaurant (K12 Schwamendingen)",
+       "FV-29 restaurant (K12 Saatlen)",
+       "FV-25 restaurant (K11 Oerlikon)",
+       "FV-30 restaurant (K11 Oerlikon)",
+       "FV-26 restaurant (K11 Seebach)",
+       "FV-24 restaurant (K10 Hoengg)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "05:24",
+      "back": "07:50",
+      "km": 26.4,
+      "eup": 5.5,
+      "stops": [
+       "FV-07 food_shop (K2 Wollishofen)",
+       "FV-09 restaurant (K3 Friesenberg/Binz)",
+       "FV-14 restaurant (K5 Escher-Wyss)",
+       "FV-27 restaurant (K11 Affoltern)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "07:59",
+      "back": "10:20",
+      "km": 21.5,
+      "eup": 6.0,
+      "stops": [
+       "FV-21 restaurant (K9 Altstetten)",
+       "FV-17 restaurant (K7 Hottingen)",
+       "FV-18 restaurant (K7 Witikon)",
+       "FV-19 restaurant (K8 Seefeld)",
+       "FV-20 restaurant (K8 Riesbach)"
+      ]
+     },
+     {
+      "vehicle": "bike",
+      "wave": "morning",
+      "depart": "08:45",
+      "back": "09:26",
+      "km": 5.8,
+      "eup": 1.0,
+      "stops": [
+       "GS-03 restaurant (K5 Escher-Wyss)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "morning",
+      "depart": "07:32",
+      "back": "09:50",
+      "km": 25.0,
+      "eup": 3.0,
+      "stops": [
+       "GS-07 restaurant (K11 Oerlikon)",
+       "GS-08 restaurant (K12 Schwamendingen)",
+       "GS-04 restaurant (K8 Seefeld)",
+       "GS-05 restaurant (K9 Altstetten)"
+      ]
+     }
+    ],
+    "lead_time_avg_h": 3.27,
+    "lead_time_max_h": 4.4
+   },
+   {
+    "name": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+    "role": "satellite",
+    "feed": "funicular",
+    "rent_chf_m2": 230,
+    "funicular_km": 54.6,
+    "funicular_transit_min": 90.97,
+    "customers": [
+     "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)",
+     "CAFE-02 bakery-cafe shop (K1 Niederdorf)",
+     "CAFE-03 bakery-cafe shop (K4 Langstrasse)",
+     "CAFE-04 bakery-cafe shop (K5 Industriequartier)",
+     "CAFE-05 bakery-cafe shop (K6 Unterstrass)",
+     "CAFE-07 bakery-cafe shop (K2 Enge)",
+     "CAFE-08 bakery-cafe shop (K3 Wiedikon)",
+     "CAFE-10 bakery-cafe shop (K7 Hottingen)",
+     "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-04 restaurant (K1 Niederdorf)",
+     "FV-05 restaurant (K1 Niederdorf)",
+     "FV-06 restaurant (K2 Enge)",
+     "FV-08 restaurant (K3 Wiedikon)",
+     "FV-10 restaurant (K4 Langstrasse)",
+     "FV-11 restaurant (K4 Langstrasse)",
+     "FV-12 restaurant (K4 Hard)",
+     "FV-13 restaurant (K5 Industriequartier)",
+     "FV-15 restaurant (K6 Unterstrass)",
+     "FV-16 restaurant (K6 Oberstrass)",
+     "FV-22 food_shop (K9 Albisrieden)",
+     "FV-23 restaurant (K10 Wipkingen)",
+     "GS-01 restaurant (K1 Niederdorf)",
+     "GS-02 restaurant (K4 Langstrasse)",
+     "GS-06 restaurant (K10 Wipkingen)"
+    ],
+    "n_customers": 26,
+    "volume_eup": 36.0,
+    "volume_by_wave": {
+     "pre07": 17.0,
+     "early": 17.0,
+     "morning": 2.0
+    },
+    "hub": {
+     "volume_eup": 36.0,
+     "workers": 1.0,
+     "shift": [
+      2.25,
+      8.78
+     ],
+     "shift_h": 6.53,
+     "paid_staff_h": 6.533333333333333,
+     "unloading_points": 1,
+     "peak_inbound_eup_h": 8.5,
+     "area_m2": 132.0,
+     "fleet_m2": 154.0,
+     "night_share": 0.57,
+     "steps": [
+      "unload_container",
+      "movement"
+     ],
+     "infra_chf_yr": 13353.0,
+     "cost_day": {
+      "handling": 235.8,
+      "goods_receipt_picking": 0.0,
+      "staff_bottom_up": 252.25,
+      "chilled_handling": 48.28,
+      "space": 197.57,
+      "fixed_extra": 127.84
+     },
+     "cost_day_total": 861.73
+    },
+    "fleet": {
+     "bike": {
+      "vehicles": 1,
+      "trips": 2,
+      "km": 7.11,
+      "paid_h": 4.0,
+      "eup": 2.0,
+      "cost": 193.24,
+      "co2_kg": 0.09
+     },
+     "van": {
+      "vehicles": 5,
+      "trips": 15,
+      "km": 54.54,
+      "paid_h": 20.4,
+      "eup": 34.0,
+      "cost": 2030.56,
+      "co2_kg": 9.87
+     }
+    },
+    "trips": [
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "04:15",
+      "back": "04:46",
+      "km": 3.9,
+      "eup": 2.0,
+      "stops": [
+       "CAFE-07 bakery-cafe shop (K2 Enge)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "04:15",
+      "back": "04:46",
+      "km": 3.5,
+      "eup": 2.0,
+      "stops": [
+       "CAFE-04 bakery-cafe shop (K5 Industriequartier)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "04:15",
+      "back": "04:44",
+      "km": 1.5,
+      "eup": 2.5,
+      "stops": [
+       "CAFE-03 bakery-cafe shop (K4 Langstrasse)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "05:15",
+      "back": "05:42",
+      "km": 2.5,
+      "eup": 2.0,
+      "stops": [
+       "CAFE-02 bakery-cafe shop (K1 Niederdorf)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "05:15",
+      "back": "05:41",
+      "km": 1.9,
+      "eup": 2.5,
+      "stops": [
+       "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "06:15",
+      "back": "06:46",
+      "km": 3.7,
+      "eup": 2.0,
+      "stops": [
+       "CAFE-08 bakery-cafe shop (K3 Wiedikon)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "06:15",
+      "back": "06:48",
+      "km": 5.0,
+      "eup": 2.0,
+      "stops": [
+       "CAFE-10 bakery-cafe shop (K7 Hottingen)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "06:15",
+      "back": "06:44",
+      "km": 3.4,
+      "eup": 2.0,
+      "stops": [
+       "CAFE-05 bakery-cafe shop (K6 Unterstrass)"
+      ]
+     },
+     {
+      "vehicle": "bike",
+      "wave": "early",
+      "depart": "05:45",
+      "back": "06:28",
+      "km": 5.1,
+      "eup": 1.0,
+      "stops": [
+       "FV-06 restaurant (K2 Enge)",
+       "FV-08 restaurant (K3 Wiedikon)"
+      ]
+     },
+     {
+      "vehicle": "bike",
+      "wave": "early",
+      "depart": "06:45",
+      "back": "07:10",
+      "km": 2.0,
+      "eup": 1.0,
+      "stops": [
+       "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "05:45",
+      "back": "06:30",
+      "km": 5.2,
+      "eup": 2.5,
+      "stops": [
+       "FV-23 restaurant (K10 Wipkingen)",
+       "FV-10 restaurant (K4 Langstrasse)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "05:45",
+      "back": "06:23",
+      "km": 2.5,
+      "eup": 2.5,
+      "stops": [
+       "FV-05 restaurant (K1 Niederdorf)",
+       "FV-04 restaurant (K1 Niederdorf)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "06:45",
+      "back": "07:21",
+      "km": 2.2,
+      "eup": 2.5,
+      "stops": [
+       "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)",
+       "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "06:45",
+      "back": "07:29",
+      "km": 4.7,
+      "eup": 2.5,
+      "stops": [
+       "FV-12 restaurant (K4 Hard)",
+       "FV-13 restaurant (K5 Industriequartier)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "07:45",
+      "back": "08:24",
+      "km": 3.4,
+      "eup": 2.5,
+      "stops": [
+       "FV-22 food_shop (K9 Albisrieden)",
+       "FV-11 restaurant (K4 Langstrasse)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "07:45",
+      "back": "08:27",
+      "km": 4.1,
+      "eup": 2.5,
+      "stops": [
+       "FV-15 restaurant (K6 Unterstrass)",
+       "FV-16 restaurant (K6 Oberstrass)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "morning",
+      "depart": "08:32",
+      "back": "09:30",
+      "km": 7.2,
+      "eup": 2.0,
+      "stops": [
+       "GS-02 restaurant (K4 Langstrasse)",
+       "GS-06 restaurant (K10 Wipkingen)",
+       "GS-01 restaurant (K1 Niederdorf)"
+      ]
+     }
+    ],
+    "lead_time_avg_h": 2.64,
+    "lead_time_max_h": 3.07
+   }
+  ],
+  "unserved": [],
+  "solver": [
+   "ortools"
+  ],
+  "params_used": {
+   "eup_weight_kg": 300.0,
+   "min_paid_h": 4.0,
+   "off_hours_mode": "citytrans",
+   "level": "mid",
+   "staff_rate": null,
+   "min_staff_per_hub": 1.0,
+   "site_fixed_chf_yr": 25000.0,
+   "bike_max_radius_km": 5.0,
+   "shippers": null
+  }
+ },
+ "base|OSRM|a1": {
+  "volume_eup_day": 62.5,
+  "n_customers": 48,
+  "n_hubs": 2,
+  "cost_per_eup": {
+   "hub_handling": 6.55,
+   "hub_staff": 7.98,
+   "hub_space": 6.42,
+   "hub_infra_site_fixed": 3.95,
+   "hub_chilled_handling": 1.45,
+   "last_mile_vehicles": 70.55,
+   "shuttle": 0.0,
+   "total_excl_main_haul": 96.9
+  },
+  "cost_day": {
+   "hub_handling": 409.4,
+   "hub_staff": 499.0,
+   "hub_space": 401.5,
+   "hub_infra_site_fixed": 246.7,
+   "hub_chilled_handling": 90.3,
+   "last_mile_vehicles": 4409.7,
+   "shuttle": 0.0
+  },
+  "last_mile_components_per_eup": {
+   "time": 49.06,
+   "distance": 3.08,
+   "chilled": 5.63,
+   "off_hours_or_night": 8.35,
+   "congestion": 4.44
+  },
+  "road_benchmark": {
+   "chf_per_eup": 104.52,
+   "lead_avg_h": 3.19,
+   "co2_kg_per_eup": 14.02,
+   "eup": 62.5,
+   "by_shipper": {
+    "cafe_chain": {
+     "eup": 20.0,
+     "chf_per_eup": 101.93032564444445
+    },
+    "fv_wholesaler": {
+     "eup": 25.0,
+     "chf_per_eup": 124.92273159397382
+    },
+    "gastro_supplier": {
+     "eup": 17.5,
+     "chf_per_eup": 78.32902490582013
+    }
+   }
+  },
+  "max_main_haul_per_eup": 7.61,
+  "lead_time": {
+   "chain_avg_h": 3.03,
+   "chain_max_h": 4.41,
+   "road_avg_h": 3.19,
+   "note": "chain: container leaves consolidation hub -> unloaded at customer (funicular transit + transfer + unload + 30 min dispatch buffer + load + tour); road: start of loading -> unloaded (road_model)"
+  },
+  "vehicles": {
+   "bike": 2,
+   "truck": 3,
+   "van": 4
+  },
+  "staff": {
+   "hub_workers": 2.0,
+   "hub_paid_h": 13.0,
+   "drivers_riders": 9,
+   "driver_rider_paid_h": 41.6
+  },
+  "km": {
+   "last_mile_day": 198.2,
+   "shuttle_day": 0.0,
+   "per_eup": 3.17,
+   "road_truck_km_per_eup_est": null
+  },
+  "co2": {
+   "last_mile_kg_per_eup": 0.895,
+   "road_kg_per_eup": 14.02,
+   "note": "life-cycle, mobitool v3.1 (road_model); funicular electricity excluded (main haul unknown)"
+  },
+  "assignment": {
+   "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-02 bakery-cafe shop (K1 Niederdorf)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-03 bakery-cafe shop (K4 Langstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-04 bakery-cafe shop (K5 Industriequartier)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "CAFE-05 bakery-cafe shop (K6 Unterstrass)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-06 bakery-cafe shop (K8 Seefeld)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "CAFE-07 bakery-cafe shop (K2 Enge)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-08 bakery-cafe shop (K3 Wiedikon)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-09 bakery-cafe shop (K11 Oerlikon)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "CAFE-10 bakery-cafe shop (K7 Hottingen)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-04 restaurant (K1 Niederdorf)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-05 restaurant (K1 Niederdorf)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-06 restaurant (K2 Enge)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-07 food_shop (K2 Wollishofen)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-08 restaurant (K3 Wiedikon)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-09 restaurant (K3 Friesenberg/Binz)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-10 restaurant (K4 Langstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-11 restaurant (K4 Langstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-12 restaurant (K4 Hard)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-13 restaurant (K5 Industriequartier)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-14 restaurant (K5 Escher-Wyss)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-15 restaurant (K6 Unterstrass)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-16 restaurant (K6 Oberstrass)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-17 restaurant (K7 Hottingen)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-18 restaurant (K7 Witikon)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-19 restaurant (K8 Seefeld)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-20 restaurant (K8 Riesbach)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-21 restaurant (K9 Altstetten)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-22 food_shop (K9 Albisrieden)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-23 restaurant (K10 Wipkingen)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-24 restaurant (K10 Hoengg)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-25 restaurant (K11 Oerlikon)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-26 restaurant (K11 Seebach)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-27 restaurant (K11 Affoltern)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-28 restaurant (K12 Schwamendingen)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-29 restaurant (K12 Saatlen)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-30 restaurant (K11 Oerlikon)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "GS-01 restaurant (K1 Niederdorf)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "GS-02 restaurant (K4 Langstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "GS-03 restaurant (K5 Escher-Wyss)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "GS-04 restaurant (K8 Seefeld)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "GS-05 restaurant (K9 Altstetten)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "GS-06 restaurant (K10 Wipkingen)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "GS-07 restaurant (K11 Oerlikon)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "GS-08 restaurant (K12 Schwamendingen)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone"
+  },
+  "handling_steps": {
+   "road": 0,
+   "per_hub": {
+    "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone": [
+     "unload CST container",
+     "load last-mile vehicle"
+    ],
+    "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)": [
+     "unload CST container",
+     "load last-mile vehicle"
+    ]
+   },
+   "eup_weighted_extra_steps_vs_road": 2.0
+  },
+  "shuttle": {
+   "trips": 0,
+   "km": 0.0,
+   "cost": 0.0,
+   "co2_kg": 0.0,
+   "notes": []
+  },
+  "hubs": [
+   {
+    "name": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+    "role": "main",
+    "feed": "funicular",
+    "rent_chf_m2": 140,
+    "funicular_km": 50.0,
+    "funicular_transit_min": 83.33,
+    "customers": [
+     "CAFE-04 bakery-cafe shop (K5 Industriequartier)",
+     "CAFE-06 bakery-cafe shop (K8 Seefeld)",
+     "CAFE-09 bakery-cafe shop (K11 Oerlikon)",
+     "CAFE-10 bakery-cafe shop (K7 Hottingen)",
+     "FV-07 food_shop (K2 Wollishofen)",
+     "FV-09 restaurant (K3 Friesenberg/Binz)",
+     "FV-12 restaurant (K4 Hard)",
+     "FV-13 restaurant (K5 Industriequartier)",
+     "FV-14 restaurant (K5 Escher-Wyss)",
+     "FV-16 restaurant (K6 Oberstrass)",
+     "FV-17 restaurant (K7 Hottingen)",
+     "FV-18 restaurant (K7 Witikon)",
+     "FV-19 restaurant (K8 Seefeld)",
+     "FV-20 restaurant (K8 Riesbach)",
+     "FV-21 restaurant (K9 Altstetten)",
+     "FV-24 restaurant (K10 Hoengg)",
+     "FV-25 restaurant (K11 Oerlikon)",
+     "FV-26 restaurant (K11 Seebach)",
+     "FV-27 restaurant (K11 Affoltern)",
+     "FV-28 restaurant (K12 Schwamendingen)",
+     "FV-29 restaurant (K12 Saatlen)",
+     "FV-30 restaurant (K11 Oerlikon)",
+     "GS-03 restaurant (K5 Escher-Wyss)",
+     "GS-04 restaurant (K8 Seefeld)",
+     "GS-05 restaurant (K9 Altstetten)",
+     "GS-07 restaurant (K11 Oerlikon)",
+     "GS-08 restaurant (K12 Schwamendingen)"
+    ],
+    "n_customers": 27,
+    "volume_eup": 33.5,
+    "volume_by_wave": {
+     "pre07": 9.0,
+     "early": 20.5,
+     "morning": 4.0
+    },
+    "hub": {
+     "volume_eup": 33.5,
+     "workers": 1.0,
+     "shift": [
+      3.08,
+      8.33
+     ],
+     "shift_h": 5.25,
+     "paid_staff_h": 5.250000000000001,
+     "unloading_points": 1,
+     "peak_inbound_eup_h": 10.2,
+     "area_m2": 300,
+     "fleet_m2": 184.0,
+     "night_share": 0.56,
+     "steps": [
+      "unload_container",
+      "movement"
+     ],
+     "infra_chf_yr": 11394.0,
+     "cost_day": {
+      "handling": 219.42,
+      "goods_receipt_picking": 0.0,
+      "staff_bottom_up": 202.34,
+      "chilled_handling": 41.31,
+      "space": 231.69,
+      "fixed_extra": 121.3
+     },
+     "cost_day_total": 816.06
+    },
+    "fleet": {
+     "bike": {
+      "vehicles": 1,
+      "trips": 1,
+      "km": 7.0,
+      "paid_h": 4.0,
+      "eup": 1.0,
+      "cost": 160.87,
+      "co2_kg": 0.09
+     },
+     "truck": {
+      "vehicles": 3,
+      "trips": 6,
+      "km": 137.74,
+      "paid_h": 14.97,
+      "eup": 32.5,
+      "cost": 2309.45,
+      "co2_kg": 47.52
+     }
+    },
+    "trips": [
+     {
+      "vehicle": "truck",
+      "wave": "pre07",
+      "depart": "05:05",
+      "back": "07:18",
+      "km": 23.8,
+      "eup": 9.0,
+      "stops": [
+       "CAFE-04 bakery-cafe shop (K5 Industriequartier)",
+       "CAFE-09 bakery-cafe shop (K11 Oerlikon)",
+       "CAFE-10 bakery-cafe shop (K7 Hottingen)",
+       "CAFE-06 bakery-cafe shop (K8 Seefeld)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "05:35",
+      "back": "07:43",
+      "km": 23.7,
+      "eup": 5.5,
+      "stops": [
+       "FV-09 restaurant (K3 Friesenberg/Binz)",
+       "FV-07 food_shop (K2 Wollishofen)",
+       "FV-21 restaurant (K9 Altstetten)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "05:28",
+      "back": "07:50",
+      "km": 22.1,
+      "eup": 5.5,
+      "stops": [
+       "FV-16 restaurant (K6 Oberstrass)",
+       "FV-29 restaurant (K12 Saatlen)",
+       "FV-28 restaurant (K12 Schwamendingen)",
+       "FV-13 restaurant (K5 Industriequartier)",
+       "FV-12 restaurant (K4 Hard)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "07:54",
+      "back": "10:20",
+      "km": 20.7,
+      "eup": 5.0,
+      "stops": [
+       "FV-14 restaurant (K5 Escher-Wyss)",
+       "FV-30 restaurant (K11 Oerlikon)",
+       "FV-25 restaurant (K11 Oerlikon)",
+       "FV-26 restaurant (K11 Seebach)",
+       "FV-27 restaurant (K11 Affoltern)",
+       "FV-24 restaurant (K10 Hoengg)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "08:05",
+      "back": "10:11",
+      "km": 20.6,
+      "eup": 4.5,
+      "stops": [
+       "FV-20 restaurant (K8 Riesbach)",
+       "FV-19 restaurant (K8 Seefeld)",
+       "FV-18 restaurant (K7 Witikon)",
+       "FV-17 restaurant (K7 Hottingen)"
+      ]
+     },
+     {
+      "vehicle": "bike",
+      "wave": "morning",
+      "depart": "07:43",
+      "back": "08:30",
+      "km": 7.0,
+      "eup": 1.0,
+      "stops": [
+       "GS-03 restaurant (K5 Escher-Wyss)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "morning",
+      "depart": "07:26",
+      "back": "09:50",
+      "km": 26.9,
+      "eup": 3.0,
+      "stops": [
+       "GS-07 restaurant (K11 Oerlikon)",
+       "GS-08 restaurant (K12 Schwamendingen)",
+       "GS-04 restaurant (K8 Seefeld)",
+       "GS-05 restaurant (K9 Altstetten)"
+      ]
+     }
+    ],
+    "lead_time_avg_h": 3.38,
+    "lead_time_max_h": 4.41
+   },
+   {
+    "name": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+    "role": "satellite",
+    "feed": "funicular",
+    "rent_chf_m2": 230,
+    "funicular_km": 54.6,
+    "funicular_transit_min": 90.97,
+    "customers": [
+     "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)",
+     "CAFE-02 bakery-cafe shop (K1 Niederdorf)",
+     "CAFE-03 bakery-cafe shop (K4 Langstrasse)",
+     "CAFE-05 bakery-cafe shop (K6 Unterstrass)",
+     "CAFE-07 bakery-cafe shop (K2 Enge)",
+     "CAFE-08 bakery-cafe shop (K3 Wiedikon)",
+     "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-04 restaurant (K1 Niederdorf)",
+     "FV-05 restaurant (K1 Niederdorf)",
+     "FV-06 restaurant (K2 Enge)",
+     "FV-08 restaurant (K3 Wiedikon)",
+     "FV-10 restaurant (K4 Langstrasse)",
+     "FV-11 restaurant (K4 Langstrasse)",
+     "FV-15 restaurant (K6 Unterstrass)",
+     "FV-22 food_shop (K9 Albisrieden)",
+     "FV-23 restaurant (K10 Wipkingen)",
+     "GS-01 restaurant (K1 Niederdorf)",
+     "GS-02 restaurant (K4 Langstrasse)",
+     "GS-06 restaurant (K10 Wipkingen)"
+    ],
+    "n_customers": 21,
+    "volume_eup": 29.0,
+    "volume_by_wave": {
+     "pre07": 13.0,
+     "early": 14.0,
+     "morning": 2.0
+    },
+    "hub": {
+     "volume_eup": 29.0,
+     "workers": 1.0,
+     "shift": [
+      2.25,
+      10.0
+     ],
+     "shift_h": 7.75,
+     "paid_staff_h": 7.75,
+     "unloading_points": 1,
+     "peak_inbound_eup_h": 7.0,
+     "area_m2": 118.0,
+     "fleet_m2": 124.0,
+     "night_share": 0.48,
+     "steps": [
+      "unload_container",
+      "movement"
+     ],
+     "infra_chf_yr": 12613.0,
+     "cost_day": {
+      "handling": 189.95,
+      "goods_receipt_picking": 0.0,
+      "staff_bottom_up": 296.67,
+      "chilled_handling": 49.01,
+      "space": 169.8,
+      "fixed_extra": 125.37
+     },
+     "cost_day_total": 830.79
+    },
+    "fleet": {
+     "bike": {
+      "vehicles": 1,
+      "trips": 2,
+      "km": 8.14,
+      "paid_h": 4.0,
+      "eup": 2.0,
+      "cost": 160.95,
+      "co2_kg": 0.1
+     },
+     "van": {
+      "vehicles": 4,
+      "trips": 12,
+      "km": 45.32,
+      "paid_h": 18.6,
+      "eup": 27.0,
+      "cost": 1778.42,
+      "co2_kg": 8.2
+     }
+    },
+    "trips": [
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "04:15",
+      "back": "04:47",
+      "km": 4.3,
+      "eup": 2.0,
+      "stops": [
+       "CAFE-05 bakery-cafe shop (K6 Unterstrass)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "04:15",
+      "back": "04:45",
+      "km": 2.6,
+      "eup": 2.5,
+      "stops": [
+       "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "05:15",
+      "back": "05:42",
+      "km": 2.0,
+      "eup": 2.5,
+      "stops": [
+       "CAFE-03 bakery-cafe shop (K4 Langstrasse)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "05:15",
+      "back": "05:45",
+      "km": 3.3,
+      "eup": 2.0,
+      "stops": [
+       "CAFE-02 bakery-cafe shop (K1 Niederdorf)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "06:15",
+      "back": "06:46",
+      "km": 3.5,
+      "eup": 2.0,
+      "stops": [
+       "CAFE-08 bakery-cafe shop (K3 Wiedikon)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "06:15",
+      "back": "06:46",
+      "km": 3.8,
+      "eup": 2.0,
+      "stops": [
+       "CAFE-07 bakery-cafe shop (K2 Enge)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "05:45",
+      "back": "06:25",
+      "km": 3.2,
+      "eup": 2.5,
+      "stops": [
+       "FV-05 restaurant (K1 Niederdorf)",
+       "FV-04 restaurant (K1 Niederdorf)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "05:45",
+      "back": "06:24",
+      "km": 2.7,
+      "eup": 2.5,
+      "stops": [
+       "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)",
+       "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "06:32",
+      "back": "07:30",
+      "km": 6.8,
+      "eup": 2.5,
+      "stops": [
+       "FV-22 food_shop (K9 Albisrieden)",
+       "FV-08 restaurant (K3 Wiedikon)",
+       "FV-06 restaurant (K2 Enge)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "07:41",
+      "back": "08:30",
+      "km": 3.8,
+      "eup": 2.5,
+      "stops": [
+       "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)",
+       "FV-10 restaurant (K4 Langstrasse)",
+       "FV-11 restaurant (K4 Langstrasse)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "09:43",
+      "back": "10:17",
+      "km": 4.3,
+      "eup": 2.0,
+      "stops": [
+       "FV-15 restaurant (K6 Unterstrass)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "09:43",
+      "back": "10:19",
+      "km": 5.1,
+      "eup": 2.0,
+      "stops": [
+       "FV-23 restaurant (K10 Wipkingen)"
+      ]
+     },
+     {
+      "vehicle": "bike",
+      "wave": "morning",
+      "depart": "08:45",
+      "back": "09:13",
+      "km": 2.5,
+      "eup": 1.0,
+      "stops": [
+       "GS-01 restaurant (K1 Niederdorf)"
+      ]
+     },
+     {
+      "vehicle": "bike",
+      "wave": "morning",
+      "depart": "09:45",
+      "back": "10:30",
+      "km": 5.6,
+      "eup": 1.0,
+      "stops": [
+       "GS-02 restaurant (K4 Langstrasse)",
+       "GS-06 restaurant (K10 Wipkingen)"
+      ]
+     }
+    ],
+    "lead_time_avg_h": 2.63,
+    "lead_time_max_h": 3.05
+   }
+  ],
+  "unserved": [],
+  "solver": [
+   "ortools"
+  ],
+  "params_used": {
+   "eup_weight_kg": 300.0,
+   "min_paid_h": 4.0,
+   "off_hours_mode": "citytrans",
+   "level": "mid",
+   "staff_rate": null,
+   "min_staff_per_hub": 1.0,
+   "site_fixed_chf_yr": 25000.0,
+   "bike_max_radius_km": 5.0,
+   "shippers": null
+  }
+ },
+ "base|S2_factor1.3|a2": {
+  "volume_eup_day": 62.5,
+  "n_customers": 48,
+  "n_hubs": 2,
+  "cost_per_eup": {
+   "hub_handling": 9.59,
+   "hub_staff": 5.44,
+   "hub_space": 6.45,
+   "hub_infra_site_fixed": 2.69,
+   "hub_chilled_handling": 1.5,
+   "last_mile_vehicles": 72.89,
+   "shuttle": 13.81,
+   "total_excl_main_haul": 112.37
+  },
+  "cost_day": {
+   "hub_handling": 599.3,
+   "hub_staff": 340.1,
+   "hub_space": 403.2,
+   "hub_infra_site_fixed": 167.9,
+   "hub_chilled_handling": 93.5,
+   "last_mile_vehicles": 4555.8,
+   "shuttle": 863.3
+  },
+  "last_mile_components_per_eup": {
+   "time": 49.93,
+   "distance": 2.73,
+   "chilled": 5.05,
+   "off_hours_or_night": 10.61,
+   "congestion": 4.56
+  },
+  "road_benchmark": {
+   "chf_per_eup": 104.52,
+   "lead_avg_h": 3.19,
+   "co2_kg_per_eup": 14.02,
+   "eup": 62.5,
+   "by_shipper": {
+    "cafe_chain": {
+     "eup": 20.0,
+     "chf_per_eup": 101.93032564444445
+    },
+    "fv_wholesaler": {
+     "eup": 25.0,
+     "chf_per_eup": 124.92273159397382
+    },
+    "gastro_supplier": {
+     "eup": 17.5,
+     "chf_per_eup": 78.32902490582013
+    }
+   }
+  },
+  "max_main_haul_per_eup": -7.85,
+  "lead_time": {
+   "chain_avg_h": 3.55,
+   "chain_max_h": 4.4,
+   "road_avg_h": 3.19,
+   "note": "chain: container leaves consolidation hub -> unloaded at customer (funicular transit + transfer + unload + 30 min dispatch buffer + load + tour); road: start of loading -> unloaded (road_model)"
+  },
+  "vehicles": {
+   "bike": 2,
+   "truck": 3,
+   "van": 5
+  },
+  "staff": {
+   "hub_workers": 1.5,
+   "hub_paid_h": 8.9,
+   "drivers_riders": 10,
+   "driver_rider_paid_h": 42.6
+  },
+  "km": {
+   "last_mile_day": 236.1,
+   "shuttle_day": 51.8,
+   "per_eup": 3.78,
+   "road_truck_km_per_eup_est": null
+  },
+  "co2": {
+   "last_mile_kg_per_eup": 1.092,
+   "road_kg_per_eup": 14.02,
+   "note": "life-cycle, mobitool v3.1 (road_model); funicular electricity excluded (main haul unknown)"
+  },
+  "assignment": {
+   "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-02 bakery-cafe shop (K1 Niederdorf)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-03 bakery-cafe shop (K4 Langstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-04 bakery-cafe shop (K5 Industriequartier)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-05 bakery-cafe shop (K6 Unterstrass)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-06 bakery-cafe shop (K8 Seefeld)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "CAFE-07 bakery-cafe shop (K2 Enge)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-08 bakery-cafe shop (K3 Wiedikon)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-09 bakery-cafe shop (K11 Oerlikon)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "CAFE-10 bakery-cafe shop (K7 Hottingen)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-04 restaurant (K1 Niederdorf)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-05 restaurant (K1 Niederdorf)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-06 restaurant (K2 Enge)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-07 food_shop (K2 Wollishofen)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-08 restaurant (K3 Wiedikon)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-09 restaurant (K3 Friesenberg/Binz)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-10 restaurant (K4 Langstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-11 restaurant (K4 Langstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-12 restaurant (K4 Hard)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-13 restaurant (K5 Industriequartier)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-14 restaurant (K5 Escher-Wyss)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-15 restaurant (K6 Unterstrass)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-16 restaurant (K6 Oberstrass)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-17 restaurant (K7 Hottingen)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-18 restaurant (K7 Witikon)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-19 restaurant (K8 Seefeld)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-20 restaurant (K8 Riesbach)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-21 restaurant (K9 Altstetten)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-22 food_shop (K9 Albisrieden)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-23 restaurant (K10 Wipkingen)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-24 restaurant (K10 Hoengg)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-25 restaurant (K11 Oerlikon)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-26 restaurant (K11 Seebach)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-27 restaurant (K11 Affoltern)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-28 restaurant (K12 Schwamendingen)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-29 restaurant (K12 Saatlen)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-30 restaurant (K11 Oerlikon)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "GS-01 restaurant (K1 Niederdorf)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "GS-02 restaurant (K4 Langstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "GS-03 restaurant (K5 Escher-Wyss)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "GS-04 restaurant (K8 Seefeld)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "GS-05 restaurant (K9 Altstetten)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "GS-06 restaurant (K10 Wipkingen)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "GS-07 restaurant (K11 Oerlikon)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "GS-08 restaurant (K12 Schwamendingen)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone"
+  },
+  "handling_steps": {
+   "road": 0,
+   "per_hub": {
+    "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone": [
+     "unload CST container",
+     "load last-mile vehicle"
+    ],
+    "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)": [
+     "unload CST container (main)",
+     "load swap box (main)",
+     "swap box -> last-mile vehicle (satellite)"
+    ]
+   },
+   "eup_weighted_extra_steps_vs_road": 2.58
+  },
+  "shuttle": {
+   "trips": 5,
+   "km": 51.825256853507085,
+   "cost": 863.2823227929099,
+   "co2_kg": 17.879713614459945,
+   "notes": [
+    "pre07: 17.0 EUP pre-positioned at satellite ~21:00 the day before (night ban), reefer box overnight"
+   ]
+  },
+  "hubs": [
+   {
+    "name": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+    "role": "main",
+    "feed": "funicular",
+    "rent_chf_m2": 140,
+    "funicular_km": 50.0,
+    "funicular_transit_min": 83.33,
+    "customers": [
+     "CAFE-06 bakery-cafe shop (K8 Seefeld)",
+     "CAFE-09 bakery-cafe shop (K11 Oerlikon)",
+     "FV-07 food_shop (K2 Wollishofen)",
+     "FV-09 restaurant (K3 Friesenberg/Binz)",
+     "FV-14 restaurant (K5 Escher-Wyss)",
+     "FV-17 restaurant (K7 Hottingen)",
+     "FV-18 restaurant (K7 Witikon)",
+     "FV-19 restaurant (K8 Seefeld)",
+     "FV-20 restaurant (K8 Riesbach)",
+     "FV-21 restaurant (K9 Altstetten)",
+     "FV-24 restaurant (K10 Hoengg)",
+     "FV-25 restaurant (K11 Oerlikon)",
+     "FV-26 restaurant (K11 Seebach)",
+     "FV-27 restaurant (K11 Affoltern)",
+     "FV-28 restaurant (K12 Schwamendingen)",
+     "FV-29 restaurant (K12 Saatlen)",
+     "FV-30 restaurant (K11 Oerlikon)",
+     "GS-03 restaurant (K5 Escher-Wyss)",
+     "GS-04 restaurant (K8 Seefeld)",
+     "GS-05 restaurant (K9 Altstetten)",
+     "GS-07 restaurant (K11 Oerlikon)",
+     "GS-08 restaurant (K12 Schwamendingen)"
+    ],
+    "n_customers": 22,
+    "volume_eup": 26.5,
+    "volume_by_wave": {
+     "pre07": 5.0,
+     "early": 17.5,
+     "morning": 4.0
+    },
+    "hub": {
+     "volume_eup": 62.5,
+     "workers": 1.5,
+     "shift": [
+      3.08,
+      9.0
+     ],
+     "shift_h": 5.92,
+     "paid_staff_h": 8.875,
+     "unloading_points": 1,
+     "peak_inbound_eup_h": 17.2,
+     "area_m2": 300,
+     "fleet_m2": 184.0,
+     "night_share": 0.49,
+     "steps": [
+      "unload_container",
+      "movement"
+     ],
+     "infra_chf_yr": 12879.0,
+     "cost_day": {
+      "handling": 409.38,
+      "goods_receipt_picking": 0.0,
+      "staff_bottom_up": 340.06,
+      "chilled_handling": 74.69,
+      "space": 232.38,
+      "fixed_extra": 126.25
+     },
+     "cost_day_total": 1182.75,
+     "through_to_satellite_eup": 36.0
+    },
+    "fleet": {
+     "bike": {
+      "vehicles": 1,
+      "trips": 1,
+      "km": 5.81,
+      "paid_h": 4.0,
+      "eup": 1.0,
+      "cost": 160.78,
+      "co2_kg": 0.07
+     },
+     "truck": {
+      "vehicles": 3,
+      "trips": 5,
+      "km": 116.87,
+      "paid_h": 14.25,
+      "eup": 25.5,
+      "cost": 2171.24,
+      "co2_kg": 40.32
+     }
+    },
+    "trips": [
+     {
+      "vehicle": "truck",
+      "wave": "pre07",
+      "depart": "05:05",
+      "back": "06:48",
+      "km": 22.8,
+      "eup": 5.0,
+      "stops": [
+       "CAFE-09 bakery-cafe shop (K11 Oerlikon)",
+       "CAFE-06 bakery-cafe shop (K8 Seefeld)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "05:20",
+      "back": "07:50",
+      "km": 21.2,
+      "eup": 6.0,
+      "stops": [
+       "FV-28 restaurant (K12 Schwamendingen)",
+       "FV-29 restaurant (K12 Saatlen)",
+       "FV-25 restaurant (K11 Oerlikon)",
+       "FV-30 restaurant (K11 Oerlikon)",
+       "FV-26 restaurant (K11 Seebach)",
+       "FV-24 restaurant (K10 Hoengg)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "05:24",
+      "back": "07:50",
+      "km": 26.4,
+      "eup": 5.5,
+      "stops": [
+       "FV-07 food_shop (K2 Wollishofen)",
+       "FV-09 restaurant (K3 Friesenberg/Binz)",
+       "FV-14 restaurant (K5 Escher-Wyss)",
+       "FV-27 restaurant (K11 Affoltern)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "07:59",
+      "back": "10:20",
+      "km": 21.5,
+      "eup": 6.0,
+      "stops": [
+       "FV-21 restaurant (K9 Altstetten)",
+       "FV-17 restaurant (K7 Hottingen)",
+       "FV-18 restaurant (K7 Witikon)",
+       "FV-19 restaurant (K8 Seefeld)",
+       "FV-20 restaurant (K8 Riesbach)"
+      ]
+     },
+     {
+      "vehicle": "bike",
+      "wave": "morning",
+      "depart": "08:45",
+      "back": "09:26",
+      "km": 5.8,
+      "eup": 1.0,
+      "stops": [
+       "GS-03 restaurant (K5 Escher-Wyss)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "morning",
+      "depart": "07:32",
+      "back": "09:50",
+      "km": 25.0,
+      "eup": 3.0,
+      "stops": [
+       "GS-07 restaurant (K11 Oerlikon)",
+       "GS-08 restaurant (K12 Schwamendingen)",
+       "GS-04 restaurant (K8 Seefeld)",
+       "GS-05 restaurant (K9 Altstetten)"
+      ]
+     }
+    ],
+    "lead_time_avg_h": 3.27,
+    "lead_time_max_h": 4.4
+   },
+   {
+    "name": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+    "role": "satellite",
+    "feed": "shuttle",
+    "rent_chf_m2": 230,
+    "funicular_km": 54.6,
+    "funicular_transit_min": 83.33,
+    "customers": [
+     "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)",
+     "CAFE-02 bakery-cafe shop (K1 Niederdorf)",
+     "CAFE-03 bakery-cafe shop (K4 Langstrasse)",
+     "CAFE-04 bakery-cafe shop (K5 Industriequartier)",
+     "CAFE-05 bakery-cafe shop (K6 Unterstrass)",
+     "CAFE-07 bakery-cafe shop (K2 Enge)",
+     "CAFE-08 bakery-cafe shop (K3 Wiedikon)",
+     "CAFE-10 bakery-cafe shop (K7 Hottingen)",
+     "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-04 restaurant (K1 Niederdorf)",
+     "FV-05 restaurant (K1 Niederdorf)",
+     "FV-06 restaurant (K2 Enge)",
+     "FV-08 restaurant (K3 Wiedikon)",
+     "FV-10 restaurant (K4 Langstrasse)",
+     "FV-11 restaurant (K4 Langstrasse)",
+     "FV-12 restaurant (K4 Hard)",
+     "FV-13 restaurant (K5 Industriequartier)",
+     "FV-15 restaurant (K6 Unterstrass)",
+     "FV-16 restaurant (K6 Oberstrass)",
+     "FV-22 food_shop (K9 Albisrieden)",
+     "FV-23 restaurant (K10 Wipkingen)",
+     "GS-01 restaurant (K1 Niederdorf)",
+     "GS-02 restaurant (K4 Langstrasse)",
+     "GS-06 restaurant (K10 Wipkingen)"
+    ],
+    "n_customers": 26,
+    "volume_eup": 36.0,
+    "volume_by_wave": {
+     "pre07": 17.0,
+     "early": 17.0,
+     "morning": 2.0
+    },
+    "hub": {
+     "volume_eup": 36.0,
+     "workers": 0,
+     "shift_h": 0,
+     "paid_staff_h": 0,
+     "steps": [
+      "movement (swap box -> vehicle)"
+     ],
+     "cost_day": {
+      "handling": 189.9,
+      "goods_receipt_picking": 0.0,
+      "staff_bottom_up": 0.0,
+      "chilled_handling": 18.79,
+      "space": 170.78,
+      "fixed_extra": 41.65
+     },
+     "note": "micro-depot: swap box on a parking space; no own staff (movement priced at section A incl. personnel)",
+     "cost_day_total": 421.12
+    },
+    "fleet": {
+     "bike": {
+      "vehicles": 1,
+      "trips": 2,
+      "km": 7.11,
+      "paid_h": 4.0,
+      "eup": 2.0,
+      "cost": 193.24,
+      "co2_kg": 0.09
+     },
+     "van": {
+      "vehicles": 5,
+      "trips": 15,
+      "km": 54.54,
+      "paid_h": 20.4,
+      "eup": 34.0,
+      "cost": 2030.56,
+      "co2_kg": 9.87
+     }
+    },
+    "trips": [
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "04:15",
+      "back": "04:46",
+      "km": 3.9,
+      "eup": 2.0,
+      "stops": [
+       "CAFE-07 bakery-cafe shop (K2 Enge)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "04:15",
+      "back": "04:46",
+      "km": 3.5,
+      "eup": 2.0,
+      "stops": [
+       "CAFE-04 bakery-cafe shop (K5 Industriequartier)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "04:15",
+      "back": "04:44",
+      "km": 1.5,
+      "eup": 2.5,
+      "stops": [
+       "CAFE-03 bakery-cafe shop (K4 Langstrasse)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "05:15",
+      "back": "05:42",
+      "km": 2.5,
+      "eup": 2.0,
+      "stops": [
+       "CAFE-02 bakery-cafe shop (K1 Niederdorf)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "05:15",
+      "back": "05:41",
+      "km": 1.9,
+      "eup": 2.5,
+      "stops": [
+       "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "06:15",
+      "back": "06:46",
+      "km": 3.7,
+      "eup": 2.0,
+      "stops": [
+       "CAFE-08 bakery-cafe shop (K3 Wiedikon)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "06:15",
+      "back": "06:48",
+      "km": 5.0,
+      "eup": 2.0,
+      "stops": [
+       "CAFE-10 bakery-cafe shop (K7 Hottingen)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "06:15",
+      "back": "06:44",
+      "km": 3.4,
+      "eup": 2.0,
+      "stops": [
+       "CAFE-05 bakery-cafe shop (K6 Unterstrass)"
+      ]
+     },
+     {
+      "vehicle": "bike",
+      "wave": "early",
+      "depart": "05:45",
+      "back": "06:28",
+      "km": 5.1,
+      "eup": 1.0,
+      "stops": [
+       "FV-06 restaurant (K2 Enge)",
+       "FV-08 restaurant (K3 Wiedikon)"
+      ]
+     },
+     {
+      "vehicle": "bike",
+      "wave": "early",
+      "depart": "06:45",
+      "back": "07:10",
+      "km": 2.0,
+      "eup": 1.0,
+      "stops": [
+       "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "05:45",
+      "back": "06:30",
+      "km": 5.2,
+      "eup": 2.5,
+      "stops": [
+       "FV-23 restaurant (K10 Wipkingen)",
+       "FV-10 restaurant (K4 Langstrasse)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "05:45",
+      "back": "06:23",
+      "km": 2.5,
+      "eup": 2.5,
+      "stops": [
+       "FV-05 restaurant (K1 Niederdorf)",
+       "FV-04 restaurant (K1 Niederdorf)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "06:45",
+      "back": "07:21",
+      "km": 2.2,
+      "eup": 2.5,
+      "stops": [
+       "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)",
+       "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "06:45",
+      "back": "07:29",
+      "km": 4.7,
+      "eup": 2.5,
+      "stops": [
+       "FV-12 restaurant (K4 Hard)",
+       "FV-13 restaurant (K5 Industriequartier)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "07:45",
+      "back": "08:24",
+      "km": 3.4,
+      "eup": 2.5,
+      "stops": [
+       "FV-22 food_shop (K9 Albisrieden)",
+       "FV-11 restaurant (K4 Langstrasse)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "07:45",
+      "back": "08:27",
+      "km": 4.1,
+      "eup": 2.5,
+      "stops": [
+       "FV-15 restaurant (K6 Unterstrass)",
+       "FV-16 restaurant (K6 Oberstrass)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "morning",
+      "depart": "08:32",
+      "back": "09:30",
+      "km": 7.2,
+      "eup": 2.0,
+      "stops": [
+       "GS-02 restaurant (K4 Langstrasse)",
+       "GS-06 restaurant (K10 Wipkingen)",
+       "GS-01 restaurant (K1 Niederdorf)"
+      ]
+     }
+    ],
+    "lead_time_avg_h": 3.75,
+    "lead_time_max_h": 4.19
+   }
+  ],
+  "unserved": [],
+  "solver": [
+   "ortools"
+  ],
+  "params_used": {
+   "eup_weight_kg": 300.0,
+   "min_paid_h": 4.0,
+   "off_hours_mode": "citytrans",
+   "level": "mid",
+   "staff_rate": null,
+   "min_staff_per_hub": 1.0,
+   "site_fixed_chf_yr": 25000.0,
+   "bike_max_radius_km": 5.0,
+   "shippers": null
+  }
+ },
+ "base|OSRM|a2": {
+  "volume_eup_day": 62.5,
+  "n_customers": 48,
+  "n_hubs": 2,
+  "cost_per_eup": {
+   "hub_handling": 9.0,
+   "hub_staff": 4.86,
+   "hub_space": 6.02,
+   "hub_infra_site_fixed": 2.69,
+   "hub_chilled_handling": 1.36,
+   "last_mile_vehicles": 70.55,
+   "shuttle": 13.73,
+   "total_excl_main_haul": 108.21
+  },
+  "cost_day": {
+   "hub_handling": 562.4,
+   "hub_staff": 303.5,
+   "hub_space": 376.4,
+   "hub_infra_site_fixed": 167.9,
+   "hub_chilled_handling": 85.2,
+   "last_mile_vehicles": 4409.7,
+   "shuttle": 858.3
+  },
+  "last_mile_components_per_eup": {
+   "time": 49.06,
+   "distance": 3.08,
+   "chilled": 5.63,
+   "off_hours_or_night": 8.35,
+   "congestion": 4.44
+  },
+  "road_benchmark": {
+   "chf_per_eup": 104.52,
+   "lead_avg_h": 3.19,
+   "co2_kg_per_eup": 14.02,
+   "eup": 62.5,
+   "by_shipper": {
+    "cafe_chain": {
+     "eup": 20.0,
+     "chf_per_eup": 101.93032564444445
+    },
+    "fv_wholesaler": {
+     "eup": 25.0,
+     "chf_per_eup": 124.92273159397382
+    },
+    "gastro_supplier": {
+     "eup": 17.5,
+     "chf_per_eup": 78.32902490582013
+    }
+   }
+  },
+  "max_main_haul_per_eup": -3.7,
+  "lead_time": {
+   "chain_avg_h": 3.55,
+   "chain_max_h": 4.41,
+   "road_avg_h": 3.19,
+   "note": "chain: container leaves consolidation hub -> unloaded at customer (funicular transit + transfer + unload + 30 min dispatch buffer + load + tour); road: start of loading -> unloaded (road_model)"
+  },
+  "vehicles": {
+   "bike": 2,
+   "truck": 3,
+   "van": 4
+  },
+  "staff": {
+   "hub_workers": 1.5,
+   "hub_paid_h": 7.9,
+   "drivers_riders": 9,
+   "driver_rider_paid_h": 41.6
+  },
+  "km": {
+   "last_mile_day": 249.5,
+   "shuttle_day": 51.2,
+   "per_eup": 3.99,
+   "road_truck_km_per_eup_est": null
+  },
+  "co2": {
+   "last_mile_kg_per_eup": 1.177,
+   "road_kg_per_eup": 14.02,
+   "note": "life-cycle, mobitool v3.1 (road_model); funicular electricity excluded (main haul unknown)"
+  },
+  "assignment": {
+   "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-02 bakery-cafe shop (K1 Niederdorf)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-03 bakery-cafe shop (K4 Langstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-04 bakery-cafe shop (K5 Industriequartier)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "CAFE-05 bakery-cafe shop (K6 Unterstrass)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-06 bakery-cafe shop (K8 Seefeld)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "CAFE-07 bakery-cafe shop (K2 Enge)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-08 bakery-cafe shop (K3 Wiedikon)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "CAFE-09 bakery-cafe shop (K11 Oerlikon)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "CAFE-10 bakery-cafe shop (K7 Hottingen)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-04 restaurant (K1 Niederdorf)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-05 restaurant (K1 Niederdorf)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-06 restaurant (K2 Enge)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-07 food_shop (K2 Wollishofen)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-08 restaurant (K3 Wiedikon)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-09 restaurant (K3 Friesenberg/Binz)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-10 restaurant (K4 Langstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-11 restaurant (K4 Langstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-12 restaurant (K4 Hard)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-13 restaurant (K5 Industriequartier)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-14 restaurant (K5 Escher-Wyss)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-15 restaurant (K6 Unterstrass)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-16 restaurant (K6 Oberstrass)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-17 restaurant (K7 Hottingen)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-18 restaurant (K7 Witikon)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-19 restaurant (K8 Seefeld)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-20 restaurant (K8 Riesbach)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-21 restaurant (K9 Altstetten)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-22 food_shop (K9 Albisrieden)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-23 restaurant (K10 Wipkingen)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "FV-24 restaurant (K10 Hoengg)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-25 restaurant (K11 Oerlikon)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-26 restaurant (K11 Seebach)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-27 restaurant (K11 Affoltern)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-28 restaurant (K12 Schwamendingen)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-29 restaurant (K12 Saatlen)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "FV-30 restaurant (K11 Oerlikon)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "GS-01 restaurant (K1 Niederdorf)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "GS-02 restaurant (K4 Langstrasse)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "GS-03 restaurant (K5 Escher-Wyss)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "GS-04 restaurant (K8 Seefeld)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "GS-05 restaurant (K9 Altstetten)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "GS-06 restaurant (K10 Wipkingen)": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+   "GS-07 restaurant (K11 Oerlikon)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+   "GS-08 restaurant (K12 Schwamendingen)": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone"
+  },
+  "handling_steps": {
+   "road": 0,
+   "per_hub": {
+    "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone": [
+     "unload CST container",
+     "load last-mile vehicle"
+    ],
+    "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)": [
+     "unload CST container (main)",
+     "load swap box (main)",
+     "swap box -> last-mile vehicle (satellite)"
+    ]
+   },
+   "eup_weighted_extra_steps_vs_road": 2.46
+  },
+  "shuttle": {
+   "trips": 5,
+   "km": 51.244,
+   "cost": 858.3012268416,
+   "co2_kg": 17.679179999999995,
+   "notes": [
+    "pre07: 13.0 EUP pre-positioned at satellite ~21:00 the day before (night ban), reefer box overnight"
+   ]
+  },
+  "hubs": [
+   {
+    "name": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone",
+    "role": "main",
+    "feed": "funicular",
+    "rent_chf_m2": 140,
+    "funicular_km": 50.0,
+    "funicular_transit_min": 83.33,
+    "customers": [
+     "CAFE-04 bakery-cafe shop (K5 Industriequartier)",
+     "CAFE-06 bakery-cafe shop (K8 Seefeld)",
+     "CAFE-09 bakery-cafe shop (K11 Oerlikon)",
+     "CAFE-10 bakery-cafe shop (K7 Hottingen)",
+     "FV-07 food_shop (K2 Wollishofen)",
+     "FV-09 restaurant (K3 Friesenberg/Binz)",
+     "FV-12 restaurant (K4 Hard)",
+     "FV-13 restaurant (K5 Industriequartier)",
+     "FV-14 restaurant (K5 Escher-Wyss)",
+     "FV-16 restaurant (K6 Oberstrass)",
+     "FV-17 restaurant (K7 Hottingen)",
+     "FV-18 restaurant (K7 Witikon)",
+     "FV-19 restaurant (K8 Seefeld)",
+     "FV-20 restaurant (K8 Riesbach)",
+     "FV-21 restaurant (K9 Altstetten)",
+     "FV-24 restaurant (K10 Hoengg)",
+     "FV-25 restaurant (K11 Oerlikon)",
+     "FV-26 restaurant (K11 Seebach)",
+     "FV-27 restaurant (K11 Affoltern)",
+     "FV-28 restaurant (K12 Schwamendingen)",
+     "FV-29 restaurant (K12 Saatlen)",
+     "FV-30 restaurant (K11 Oerlikon)",
+     "GS-03 restaurant (K5 Escher-Wyss)",
+     "GS-04 restaurant (K8 Seefeld)",
+     "GS-05 restaurant (K9 Altstetten)",
+     "GS-07 restaurant (K11 Oerlikon)",
+     "GS-08 restaurant (K12 Schwamendingen)"
+    ],
+    "n_customers": 27,
+    "volume_eup": 33.5,
+    "volume_by_wave": {
+     "pre07": 9.0,
+     "early": 20.5,
+     "morning": 4.0
+    },
+    "hub": {
+     "volume_eup": 62.5,
+     "workers": 1.5,
+     "shift": [
+      3.08,
+      8.33
+     ],
+     "shift_h": 5.25,
+     "paid_staff_h": 7.875000000000002,
+     "unloading_points": 1,
+     "peak_inbound_eup_h": 17.2,
+     "area_m2": 300,
+     "fleet_m2": 184.0,
+     "night_share": 0.56,
+     "steps": [
+      "unload_container",
+      "movement"
+     ],
+     "infra_chf_yr": 12879.0,
+     "cost_day": {
+      "handling": 409.38,
+      "goods_receipt_picking": 0.0,
+      "staff_bottom_up": 303.5,
+      "chilled_handling": 69.81,
+      "space": 231.69,
+      "fixed_extra": 126.25
+     },
+     "cost_day_total": 1140.62,
+     "through_to_satellite_eup": 29.0
+    },
+    "fleet": {
+     "bike": {
+      "vehicles": 1,
+      "trips": 1,
+      "km": 7.0,
+      "paid_h": 4.0,
+      "eup": 1.0,
+      "cost": 160.87,
+      "co2_kg": 0.09
+     },
+     "truck": {
+      "vehicles": 3,
+      "trips": 6,
+      "km": 137.74,
+      "paid_h": 14.97,
+      "eup": 32.5,
+      "cost": 2309.45,
+      "co2_kg": 47.52
+     }
+    },
+    "trips": [
+     {
+      "vehicle": "truck",
+      "wave": "pre07",
+      "depart": "05:05",
+      "back": "07:18",
+      "km": 23.8,
+      "eup": 9.0,
+      "stops": [
+       "CAFE-04 bakery-cafe shop (K5 Industriequartier)",
+       "CAFE-09 bakery-cafe shop (K11 Oerlikon)",
+       "CAFE-10 bakery-cafe shop (K7 Hottingen)",
+       "CAFE-06 bakery-cafe shop (K8 Seefeld)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "05:35",
+      "back": "07:43",
+      "km": 23.7,
+      "eup": 5.5,
+      "stops": [
+       "FV-09 restaurant (K3 Friesenberg/Binz)",
+       "FV-07 food_shop (K2 Wollishofen)",
+       "FV-21 restaurant (K9 Altstetten)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "05:28",
+      "back": "07:50",
+      "km": 22.1,
+      "eup": 5.5,
+      "stops": [
+       "FV-16 restaurant (K6 Oberstrass)",
+       "FV-29 restaurant (K12 Saatlen)",
+       "FV-28 restaurant (K12 Schwamendingen)",
+       "FV-13 restaurant (K5 Industriequartier)",
+       "FV-12 restaurant (K4 Hard)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "07:54",
+      "back": "10:20",
+      "km": 20.7,
+      "eup": 5.0,
+      "stops": [
+       "FV-14 restaurant (K5 Escher-Wyss)",
+       "FV-30 restaurant (K11 Oerlikon)",
+       "FV-25 restaurant (K11 Oerlikon)",
+       "FV-26 restaurant (K11 Seebach)",
+       "FV-27 restaurant (K11 Affoltern)",
+       "FV-24 restaurant (K10 Hoengg)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "08:05",
+      "back": "10:11",
+      "km": 20.6,
+      "eup": 4.5,
+      "stops": [
+       "FV-20 restaurant (K8 Riesbach)",
+       "FV-19 restaurant (K8 Seefeld)",
+       "FV-18 restaurant (K7 Witikon)",
+       "FV-17 restaurant (K7 Hottingen)"
+      ]
+     },
+     {
+      "vehicle": "bike",
+      "wave": "morning",
+      "depart": "07:43",
+      "back": "08:30",
+      "km": 7.0,
+      "eup": 1.0,
+      "stops": [
+       "GS-03 restaurant (K5 Escher-Wyss)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "morning",
+      "depart": "07:26",
+      "back": "09:50",
+      "km": 26.9,
+      "eup": 3.0,
+      "stops": [
+       "GS-07 restaurant (K11 Oerlikon)",
+       "GS-08 restaurant (K12 Schwamendingen)",
+       "GS-04 restaurant (K8 Seefeld)",
+       "GS-05 restaurant (K9 Altstetten)"
+      ]
+     }
+    ],
+    "lead_time_avg_h": 3.38,
+    "lead_time_max_h": 4.41
+   },
+   {
+    "name": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)",
+    "role": "satellite",
+    "feed": "shuttle",
+    "rent_chf_m2": 230,
+    "funicular_km": 54.6,
+    "funicular_transit_min": 83.33,
+    "customers": [
+     "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)",
+     "CAFE-02 bakery-cafe shop (K1 Niederdorf)",
+     "CAFE-03 bakery-cafe shop (K4 Langstrasse)",
+     "CAFE-05 bakery-cafe shop (K6 Unterstrass)",
+     "CAFE-07 bakery-cafe shop (K2 Enge)",
+     "CAFE-08 bakery-cafe shop (K3 Wiedikon)",
+     "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-04 restaurant (K1 Niederdorf)",
+     "FV-05 restaurant (K1 Niederdorf)",
+     "FV-06 restaurant (K2 Enge)",
+     "FV-08 restaurant (K3 Wiedikon)",
+     "FV-10 restaurant (K4 Langstrasse)",
+     "FV-11 restaurant (K4 Langstrasse)",
+     "FV-15 restaurant (K6 Unterstrass)",
+     "FV-22 food_shop (K9 Albisrieden)",
+     "FV-23 restaurant (K10 Wipkingen)",
+     "GS-01 restaurant (K1 Niederdorf)",
+     "GS-02 restaurant (K4 Langstrasse)",
+     "GS-06 restaurant (K10 Wipkingen)"
+    ],
+    "n_customers": 21,
+    "volume_eup": 29.0,
+    "volume_by_wave": {
+     "pre07": 13.0,
+     "early": 14.0,
+     "morning": 2.0
+    },
+    "hub": {
+     "volume_eup": 29.0,
+     "workers": 0,
+     "shift_h": 0,
+     "paid_staff_h": 0,
+     "steps": [
+      "movement (swap box -> vehicle)"
+     ],
+     "cost_day": {
+      "handling": 152.98,
+      "goods_receipt_picking": 0.0,
+      "staff_bottom_up": 0.0,
+      "chilled_handling": 15.4,
+      "space": 144.71,
+      "fixed_extra": 41.67
+     },
+     "note": "micro-depot: swap box on a parking space; no own staff (movement priced at section A incl. personnel)",
+     "cost_day_total": 354.76
+    },
+    "fleet": {
+     "bike": {
+      "vehicles": 1,
+      "trips": 2,
+      "km": 8.14,
+      "paid_h": 4.0,
+      "eup": 2.0,
+      "cost": 160.95,
+      "co2_kg": 0.1
+     },
+     "van": {
+      "vehicles": 4,
+      "trips": 12,
+      "km": 45.32,
+      "paid_h": 18.6,
+      "eup": 27.0,
+      "cost": 1778.42,
+      "co2_kg": 8.2
+     }
+    },
+    "trips": [
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "04:15",
+      "back": "04:47",
+      "km": 4.3,
+      "eup": 2.0,
+      "stops": [
+       "CAFE-05 bakery-cafe shop (K6 Unterstrass)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "04:15",
+      "back": "04:45",
+      "km": 2.6,
+      "eup": 2.5,
+      "stops": [
+       "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "05:15",
+      "back": "05:42",
+      "km": 2.0,
+      "eup": 2.5,
+      "stops": [
+       "CAFE-03 bakery-cafe shop (K4 Langstrasse)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "05:15",
+      "back": "05:45",
+      "km": 3.3,
+      "eup": 2.0,
+      "stops": [
+       "CAFE-02 bakery-cafe shop (K1 Niederdorf)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "06:15",
+      "back": "06:46",
+      "km": 3.5,
+      "eup": 2.0,
+      "stops": [
+       "CAFE-08 bakery-cafe shop (K3 Wiedikon)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "06:15",
+      "back": "06:46",
+      "km": 3.8,
+      "eup": 2.0,
+      "stops": [
+       "CAFE-07 bakery-cafe shop (K2 Enge)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "05:45",
+      "back": "06:25",
+      "km": 3.2,
+      "eup": 2.5,
+      "stops": [
+       "FV-05 restaurant (K1 Niederdorf)",
+       "FV-04 restaurant (K1 Niederdorf)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "05:45",
+      "back": "06:24",
+      "km": 2.7,
+      "eup": 2.5,
+      "stops": [
+       "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)",
+       "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "06:32",
+      "back": "07:30",
+      "km": 6.8,
+      "eup": 2.5,
+      "stops": [
+       "FV-22 food_shop (K9 Albisrieden)",
+       "FV-08 restaurant (K3 Wiedikon)",
+       "FV-06 restaurant (K2 Enge)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "07:41",
+      "back": "08:30",
+      "km": 3.8,
+      "eup": 2.5,
+      "stops": [
+       "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)",
+       "FV-10 restaurant (K4 Langstrasse)",
+       "FV-11 restaurant (K4 Langstrasse)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "09:43",
+      "back": "10:17",
+      "km": 4.3,
+      "eup": 2.0,
+      "stops": [
+       "FV-15 restaurant (K6 Unterstrass)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "09:43",
+      "back": "10:19",
+      "km": 5.1,
+      "eup": 2.0,
+      "stops": [
+       "FV-23 restaurant (K10 Wipkingen)"
+      ]
+     },
+     {
+      "vehicle": "bike",
+      "wave": "morning",
+      "depart": "08:45",
+      "back": "09:13",
+      "km": 2.5,
+      "eup": 1.0,
+      "stops": [
+       "GS-01 restaurant (K1 Niederdorf)"
+      ]
+     },
+     {
+      "vehicle": "bike",
+      "wave": "morning",
+      "depart": "09:45",
+      "back": "10:30",
+      "km": 5.6,
+      "eup": 1.0,
+      "stops": [
+       "GS-02 restaurant (K4 Langstrasse)",
+       "GS-06 restaurant (K10 Wipkingen)"
+      ]
+     }
+    ],
+    "lead_time_avg_h": 3.74,
+    "lead_time_max_h": 4.15
+   }
+  ],
+  "unserved": [],
+  "solver": [
+   "ortools"
+  ],
+  "params_used": {
+   "eup_weight_kg": 300.0,
+   "min_paid_h": 4.0,
+   "off_hours_mode": "citytrans",
+   "level": "mid",
+   "staff_rate": null,
+   "min_staff_per_hub": 1.0,
+   "site_fixed_chf_yr": 25000.0,
+   "bike_max_radius_km": 5.0,
+   "shippers": null
+  }
+ },
+ "base|S2_factor1.3|SINGLE_1": {
+  "volume_eup_day": 62.5,
+  "n_customers": 48,
+  "n_hubs": 1,
+  "cost_per_eup": {
+   "hub_handling": 6.55,
+   "hub_staff": 3.71,
+   "hub_space": 4.7,
+   "hub_infra_site_fixed": 2.2,
+   "hub_chilled_handling": 1.02,
+   "last_mile_vehicles": 54.46,
+   "shuttle": 0.0,
+   "total_excl_main_haul": 72.63
+  },
+  "cost_day": {
+   "hub_handling": 409.4,
+   "hub_staff": 231.9,
+   "hub_space": 293.4,
+   "hub_infra_site_fixed": 137.7,
+   "hub_chilled_handling": 63.6,
+   "last_mile_vehicles": 3403.7,
+   "shuttle": 0.0
+  },
+  "last_mile_components_per_eup": {
+   "time": 38.61,
+   "distance": 2.22,
+   "chilled": 4.91,
+   "off_hours_or_night": 5.19,
+   "congestion": 3.52
+  },
+  "road_benchmark": {
+   "chf_per_eup": 104.52,
+   "lead_avg_h": 3.19,
+   "co2_kg_per_eup": 14.02,
+   "eup": 62.5,
+   "by_shipper": {
+    "cafe_chain": {
+     "eup": 20.0,
+     "chf_per_eup": 101.93032564444445
+    },
+    "fv_wholesaler": {
+     "eup": 25.0,
+     "chf_per_eup": 124.92273159397382
+    },
+    "gastro_supplier": {
+     "eup": 17.5,
+     "chf_per_eup": 78.32902490582013
+    }
+   }
+  },
+  "max_main_haul_per_eup": 31.88,
+  "lead_time": {
+   "chain_avg_h": 3.28,
+   "chain_max_h": 4.56,
+   "road_avg_h": 3.19,
+   "note": "chain: container leaves consolidation hub -> unloaded at customer (funicular transit + transfer + unload + 30 min dispatch buffer + load + tour); road: start of loading -> unloaded (road_model)"
+  },
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 3
+  },
+  "staff": {
+   "hub_workers": 1.0,
+   "hub_paid_h": 6.0,
+   "drivers_riders": 7,
+   "driver_rider_paid_h": 30.7
+  },
+  "km": {
+   "last_mile_day": 170.9,
+   "shuttle_day": 0.0,
+   "per_eup": 2.73,
+   "road_truck_km_per_eup_est": null
+  },
+  "co2": {
+   "last_mile_kg_per_eup": 0.671,
+   "road_kg_per_eup": 14.02,
+   "note": "life-cycle, mobitool v3.1 (road_model); funicular electricity excluded (main haul unknown)"
+  },
+  "assignment": {
+   "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "CAFE-02 bakery-cafe shop (K1 Niederdorf)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "CAFE-03 bakery-cafe shop (K4 Langstrasse)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "CAFE-04 bakery-cafe shop (K5 Industriequartier)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "CAFE-05 bakery-cafe shop (K6 Unterstrass)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "CAFE-06 bakery-cafe shop (K8 Seefeld)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "CAFE-07 bakery-cafe shop (K2 Enge)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "CAFE-08 bakery-cafe shop (K3 Wiedikon)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "CAFE-09 bakery-cafe shop (K11 Oerlikon)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "CAFE-10 bakery-cafe shop (K7 Hottingen)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-04 restaurant (K1 Niederdorf)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-05 restaurant (K1 Niederdorf)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-06 restaurant (K2 Enge)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-07 food_shop (K2 Wollishofen)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-08 restaurant (K3 Wiedikon)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-09 restaurant (K3 Friesenberg/Binz)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-10 restaurant (K4 Langstrasse)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-11 restaurant (K4 Langstrasse)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-12 restaurant (K4 Hard)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-13 restaurant (K5 Industriequartier)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-14 restaurant (K5 Escher-Wyss)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-15 restaurant (K6 Unterstrass)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-16 restaurant (K6 Oberstrass)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-17 restaurant (K7 Hottingen)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-18 restaurant (K7 Witikon)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-19 restaurant (K8 Seefeld)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-20 restaurant (K8 Riesbach)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-21 restaurant (K9 Altstetten)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-22 food_shop (K9 Albisrieden)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-23 restaurant (K10 Wipkingen)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-24 restaurant (K10 Hoengg)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-25 restaurant (K11 Oerlikon)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-26 restaurant (K11 Seebach)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-27 restaurant (K11 Affoltern)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-28 restaurant (K12 Schwamendingen)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-29 restaurant (K12 Saatlen)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-30 restaurant (K11 Oerlikon)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "GS-01 restaurant (K1 Niederdorf)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "GS-02 restaurant (K4 Langstrasse)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "GS-03 restaurant (K5 Escher-Wyss)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "GS-04 restaurant (K8 Seefeld)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "GS-05 restaurant (K9 Altstetten)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "GS-06 restaurant (K10 Wipkingen)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "GS-07 restaurant (K11 Oerlikon)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "GS-08 restaurant (K12 Schwamendingen)": "S1-like single hub Giesshuebel/Binz (central-south)"
+  },
+  "handling_steps": {
+   "road": 0,
+   "per_hub": {
+    "S1-like single hub Giesshuebel/Binz (central-south)": [
+     "unload CST container",
+     "load last-mile vehicle"
+    ]
+   },
+   "eup_weighted_extra_steps_vs_road": 2.0
+  },
+  "shuttle": {
+   "trips": 0,
+   "km": 0.0,
+   "cost": 0.0,
+   "co2_kg": 0.0,
+   "notes": []
+  },
+  "hubs": [
+   {
+    "name": "S1-like single hub Giesshuebel/Binz (central-south)",
+    "role": "single",
+    "feed": "funicular",
+    "rent_chf_m2": 165,
+    "funicular_km": 54.9,
+    "funicular_transit_min": 91.58,
+    "customers": [
+     "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)",
+     "CAFE-02 bakery-cafe shop (K1 Niederdorf)",
+     "CAFE-03 bakery-cafe shop (K4 Langstrasse)",
+     "CAFE-04 bakery-cafe shop (K5 Industriequartier)",
+     "CAFE-05 bakery-cafe shop (K6 Unterstrass)",
+     "CAFE-06 bakery-cafe shop (K8 Seefeld)",
+     "CAFE-07 bakery-cafe shop (K2 Enge)",
+     "CAFE-08 bakery-cafe shop (K3 Wiedikon)",
+     "CAFE-09 bakery-cafe shop (K11 Oerlikon)",
+     "CAFE-10 bakery-cafe shop (K7 Hottingen)",
+     "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-04 restaurant (K1 Niederdorf)",
+     "FV-05 restaurant (K1 Niederdorf)",
+     "FV-06 restaurant (K2 Enge)",
+     "FV-07 food_shop (K2 Wollishofen)",
+     "FV-08 restaurant (K3 Wiedikon)",
+     "FV-09 restaurant (K3 Friesenberg/Binz)",
+     "FV-10 restaurant (K4 Langstrasse)",
+     "FV-11 restaurant (K4 Langstrasse)",
+     "FV-12 restaurant (K4 Hard)",
+     "FV-13 restaurant (K5 Industriequartier)",
+     "FV-14 restaurant (K5 Escher-Wyss)",
+     "FV-15 restaurant (K6 Unterstrass)",
+     "FV-16 restaurant (K6 Oberstrass)",
+     "FV-17 restaurant (K7 Hottingen)",
+     "FV-18 restaurant (K7 Witikon)",
+     "FV-19 restaurant (K8 Seefeld)",
+     "FV-20 restaurant (K8 Riesbach)",
+     "FV-21 restaurant (K9 Altstetten)",
+     "FV-22 food_shop (K9 Albisrieden)",
+     "FV-23 restaurant (K10 Wipkingen)",
+     "FV-24 restaurant (K10 Hoengg)",
+     "FV-25 restaurant (K11 Oerlikon)",
+     "FV-26 restaurant (K11 Seebach)",
+     "FV-27 restaurant (K11 Affoltern)",
+     "FV-28 restaurant (K12 Schwamendingen)",
+     "FV-29 restaurant (K12 Saatlen)",
+     "FV-30 restaurant (K11 Oerlikon)",
+     "GS-01 restaurant (K1 Niederdorf)",
+     "GS-02 restaurant (K4 Langstrasse)",
+     "GS-03 restaurant (K5 Escher-Wyss)",
+     "GS-04 restaurant (K8 Seefeld)",
+     "GS-05 restaurant (K9 Altstetten)",
+     "GS-06 restaurant (K10 Wipkingen)",
+     "GS-07 restaurant (K11 Oerlikon)",
+     "GS-08 restaurant (K12 Schwamendingen)"
+    ],
+    "n_customers": 48,
+    "volume_eup": 62.5,
+    "volume_by_wave": {
+     "pre07": 22.0,
+     "early": 34.5,
+     "morning": 6.0
+    },
+    "hub": {
+     "volume_eup": 62.5,
+     "workers": 1.0,
+     "shift": [
+      2.83,
+      8.87
+     ],
+     "shift_h": 6.03,
+     "paid_staff_h": 6.033333333333334,
+     "unloading_points": 1,
+     "peak_inbound_eup_h": 17.2,
+     "area_m2": 300,
+     "fleet_m2": 274.0,
+     "night_share": 0.52,
+     "steps": [
+      "unload_container",
+      "movement"
+     ],
+     "infra_chf_yr": 16312.0,
+     "cost_day": {
+      "handling": 409.38,
+      "goods_receipt_picking": 0.0,
+      "staff_bottom_up": 231.88,
+      "chilled_handling": 63.62,
+      "space": 293.44,
+      "fixed_extra": 137.69
+     },
+     "cost_day_total": 1136.0
+    },
+    "fleet": {
+     "bike": {
+      "vehicles": 1,
+      "trips": 2,
+      "km": 18.73,
+      "paid_h": 4.0,
+      "eup": 2.0,
+      "cost": 161.69,
+      "co2_kg": 0.24
+     },
+     "truck": {
+      "vehicles": 3,
+      "trips": 5,
+      "km": 86.21,
+      "paid_h": 14.23,
+      "eup": 42.5,
+      "cost": 2038.33,
+      "co2_kg": 29.74
+     },
+     "van": {
+      "vehicles": 3,
+      "trips": 9,
+      "km": 65.99,
+      "paid_h": 12.5,
+      "eup": 18.0,
+      "cost": 1203.65,
+      "co2_kg": 11.94
+     }
+    },
+    "trips": [
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "05:15",
+      "back": "05:54",
+      "km": 7.0,
+      "eup": 2.0,
+      "stops": [
+       "CAFE-10 bakery-cafe shop (K7 Hottingen)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "06:15",
+      "back": "06:53",
+      "km": 6.1,
+      "eup": 2.5,
+      "stops": [
+       "CAFE-06 bakery-cafe shop (K8 Seefeld)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "pre07",
+      "depart": "06:15",
+      "back": "06:44",
+      "km": 3.2,
+      "eup": 2.0,
+      "stops": [
+       "CAFE-08 bakery-cafe shop (K3 Wiedikon)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "pre07",
+      "depart": "04:50",
+      "back": "07:20",
+      "km": 16.5,
+      "eup": 15.5,
+      "stops": [
+       "CAFE-07 bakery-cafe shop (K2 Enge)",
+       "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)",
+       "CAFE-02 bakery-cafe shop (K1 Niederdorf)",
+       "CAFE-05 bakery-cafe shop (K6 Unterstrass)",
+       "CAFE-09 bakery-cafe shop (K11 Oerlikon)",
+       "CAFE-04 bakery-cafe shop (K5 Industriequartier)",
+       "CAFE-03 bakery-cafe shop (K4 Langstrasse)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "06:45",
+      "back": "07:26",
+      "km": 6.8,
+      "eup": 2.0,
+      "stops": [
+       "FV-07 food_shop (K2 Wollishofen)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "06:38",
+      "back": "07:30",
+      "km": 7.2,
+      "eup": 2.5,
+      "stops": [
+       "FV-17 restaurant (K7 Hottingen)",
+       "FV-06 restaurant (K2 Enge)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "07:42",
+      "back": "08:30",
+      "km": 6.5,
+      "eup": 2.0,
+      "stops": [
+       "FV-19 restaurant (K8 Seefeld)",
+       "FV-20 restaurant (K8 Riesbach)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "07:30",
+      "back": "08:30",
+      "km": 10.5,
+      "eup": 2.0,
+      "stops": [
+       "FV-08 restaurant (K3 Wiedikon)",
+       "FV-21 restaurant (K9 Altstetten)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "07:31",
+      "back": "08:30",
+      "km": 7.2,
+      "eup": 2.5,
+      "stops": [
+       "FV-10 restaurant (K4 Langstrasse)",
+       "FV-11 restaurant (K4 Langstrasse)",
+       "FV-12 restaurant (K4 Hard)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "08:37",
+      "back": "09:30",
+      "km": 11.4,
+      "eup": 0.5,
+      "stops": [
+       "FV-18 restaurant (K7 Witikon)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "05:35",
+      "back": "07:46",
+      "km": 9.2,
+      "eup": 9.5,
+      "stops": [
+       "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)",
+       "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)",
+       "FV-05 restaurant (K1 Niederdorf)",
+       "FV-04 restaurant (K1 Niederdorf)",
+       "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)",
+       "FV-22 food_shop (K9 Albisrieden)",
+       "FV-09 restaurant (K3 Friesenberg/Binz)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "07:53",
+      "back": "10:20",
+      "km": 19.7,
+      "eup": 7.5,
+      "stops": [
+       "FV-15 restaurant (K6 Unterstrass)",
+       "FV-23 restaurant (K10 Wipkingen)",
+       "FV-27 restaurant (K11 Affoltern)",
+       "FV-24 restaurant (K10 Hoengg)",
+       "FV-14 restaurant (K5 Escher-Wyss)",
+       "FV-13 restaurant (K5 Industriequartier)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "07:51",
+      "back": "10:20",
+      "km": 21.1,
+      "eup": 6.0,
+      "stops": [
+       "FV-16 restaurant (K6 Oberstrass)",
+       "FV-28 restaurant (K12 Schwamendingen)",
+       "FV-29 restaurant (K12 Saatlen)",
+       "FV-26 restaurant (K11 Seebach)",
+       "FV-25 restaurant (K11 Oerlikon)",
+       "FV-30 restaurant (K11 Oerlikon)"
+      ]
+     },
+     {
+      "vehicle": "bike",
+      "wave": "morning",
+      "depart": "07:32",
+      "back": "08:30",
+      "km": 9.7,
+      "eup": 1.0,
+      "stops": [
+       "GS-05 restaurant (K9 Altstetten)"
+      ]
+     },
+     {
+      "vehicle": "bike",
+      "wave": "morning",
+      "depart": "08:30",
+      "back": "09:30",
+      "km": 9.1,
+      "eup": 1.0,
+      "stops": [
+       "GS-02 restaurant (K4 Langstrasse)",
+       "GS-04 restaurant (K8 Seefeld)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "morning",
+      "depart": "07:35",
+      "back": "09:49",
+      "km": 19.7,
+      "eup": 4.0,
+      "stops": [
+       "GS-03 restaurant (K5 Escher-Wyss)",
+       "GS-06 restaurant (K10 Wipkingen)",
+       "GS-07 restaurant (K11 Oerlikon)",
+       "GS-08 restaurant (K12 Schwamendingen)",
+       "GS-01 restaurant (K1 Niederdorf)"
+      ]
+     }
+    ],
+    "lead_time_avg_h": 3.28,
+    "lead_time_max_h": 4.56
+   }
+  ],
+  "unserved": [],
+  "solver": [
+   "ortools"
+  ],
+  "params_used": {
+   "eup_weight_kg": 300.0,
+   "min_paid_h": 4.0,
+   "off_hours_mode": "citytrans",
+   "level": "mid",
+   "staff_rate": null,
+   "min_staff_per_hub": 1.0,
+   "site_fixed_chf_yr": 25000.0,
+   "bike_max_radius_km": 5.0,
+   "shippers": null
+  }
+ },
+ "base|OSRM|SINGLE_1": {
+  "volume_eup_day": 62.5,
+  "n_customers": 48,
+  "n_hubs": 1,
+  "cost_per_eup": {
+   "hub_handling": 6.55,
+   "hub_staff": 5.3,
+   "hub_space": 4.72,
+   "hub_infra_site_fixed": 2.29,
+   "hub_chilled_handling": 1.18,
+   "last_mile_vehicles": 60.4,
+   "shuttle": 0.0,
+   "total_excl_main_haul": 80.43
+  },
+  "cost_day": {
+   "hub_handling": 409.4,
+   "hub_staff": 330.9,
+   "hub_space": 294.9,
+   "hub_infra_site_fixed": 142.9,
+   "hub_chilled_handling": 73.4,
+   "last_mile_vehicles": 3775.1,
+   "shuttle": 0.0
+  },
+  "last_mile_components_per_eup": {
+   "time": 43.0,
+   "distance": 2.55,
+   "chilled": 4.94,
+   "off_hours_or_night": 6.21,
+   "congestion": 3.7
+  },
+  "road_benchmark": {
+   "chf_per_eup": 104.52,
+   "lead_avg_h": 3.19,
+   "co2_kg_per_eup": 14.02,
+   "eup": 62.5,
+   "by_shipper": {
+    "cafe_chain": {
+     "eup": 20.0,
+     "chf_per_eup": 101.93032564444445
+    },
+    "fv_wholesaler": {
+     "eup": 25.0,
+     "chf_per_eup": 124.92273159397382
+    },
+    "gastro_supplier": {
+     "eup": 17.5,
+     "chf_per_eup": 78.32902490582013
+    }
+   }
+  },
+  "max_main_haul_per_eup": 24.09,
+  "lead_time": {
+   "chain_avg_h": 3.3,
+   "chain_max_h": 4.55,
+   "road_avg_h": 3.19,
+   "note": "chain: container leaves consolidation hub -> unloaded at customer (funicular transit + transfer + unload + 30 min dispatch buffer + load + tour); road: start of loading -> unloaded (road_model)"
+  },
+  "vehicles": {
+   "bike": 2,
+   "truck": 3,
+   "van": 3
+  },
+  "staff": {
+   "hub_workers": 1.5,
+   "hub_paid_h": 8.6,
+   "drivers_riders": 8,
+   "driver_rider_paid_h": 35.8
+  },
+  "km": {
+   "last_mile_day": 183.5,
+   "shuttle_day": 0.0,
+   "per_eup": 2.94,
+   "road_truck_km_per_eup_est": null
+  },
+  "co2": {
+   "last_mile_kg_per_eup": 0.761,
+   "road_kg_per_eup": 14.02,
+   "note": "life-cycle, mobitool v3.1 (road_model); funicular electricity excluded (main haul unknown)"
+  },
+  "assignment": {
+   "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "CAFE-02 bakery-cafe shop (K1 Niederdorf)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "CAFE-03 bakery-cafe shop (K4 Langstrasse)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "CAFE-04 bakery-cafe shop (K5 Industriequartier)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "CAFE-05 bakery-cafe shop (K6 Unterstrass)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "CAFE-06 bakery-cafe shop (K8 Seefeld)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "CAFE-07 bakery-cafe shop (K2 Enge)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "CAFE-08 bakery-cafe shop (K3 Wiedikon)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "CAFE-09 bakery-cafe shop (K11 Oerlikon)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "CAFE-10 bakery-cafe shop (K7 Hottingen)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-04 restaurant (K1 Niederdorf)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-05 restaurant (K1 Niederdorf)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-06 restaurant (K2 Enge)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-07 food_shop (K2 Wollishofen)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-08 restaurant (K3 Wiedikon)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-09 restaurant (K3 Friesenberg/Binz)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-10 restaurant (K4 Langstrasse)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-11 restaurant (K4 Langstrasse)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-12 restaurant (K4 Hard)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-13 restaurant (K5 Industriequartier)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-14 restaurant (K5 Escher-Wyss)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-15 restaurant (K6 Unterstrass)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-16 restaurant (K6 Oberstrass)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-17 restaurant (K7 Hottingen)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-18 restaurant (K7 Witikon)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-19 restaurant (K8 Seefeld)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-20 restaurant (K8 Riesbach)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-21 restaurant (K9 Altstetten)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-22 food_shop (K9 Albisrieden)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-23 restaurant (K10 Wipkingen)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-24 restaurant (K10 Hoengg)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-25 restaurant (K11 Oerlikon)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-26 restaurant (K11 Seebach)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-27 restaurant (K11 Affoltern)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-28 restaurant (K12 Schwamendingen)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-29 restaurant (K12 Saatlen)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "FV-30 restaurant (K11 Oerlikon)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "GS-01 restaurant (K1 Niederdorf)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "GS-02 restaurant (K4 Langstrasse)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "GS-03 restaurant (K5 Escher-Wyss)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "GS-04 restaurant (K8 Seefeld)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "GS-05 restaurant (K9 Altstetten)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "GS-06 restaurant (K10 Wipkingen)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "GS-07 restaurant (K11 Oerlikon)": "S1-like single hub Giesshuebel/Binz (central-south)",
+   "GS-08 restaurant (K12 Schwamendingen)": "S1-like single hub Giesshuebel/Binz (central-south)"
+  },
+  "handling_steps": {
+   "road": 0,
+   "per_hub": {
+    "S1-like single hub Giesshuebel/Binz (central-south)": [
+     "unload CST container",
+     "load last-mile vehicle"
+    ]
+   },
+   "eup_weighted_extra_steps_vs_road": 2.0
+  },
+  "shuttle": {
+   "trips": 0,
+   "km": 0.0,
+   "cost": 0.0,
+   "co2_kg": 0.0,
+   "notes": []
+  },
+  "hubs": [
+   {
+    "name": "S1-like single hub Giesshuebel/Binz (central-south)",
+    "role": "single",
+    "feed": "funicular",
+    "rent_chf_m2": 165,
+    "funicular_km": 54.9,
+    "funicular_transit_min": 91.58,
+    "customers": [
+     "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)",
+     "CAFE-02 bakery-cafe shop (K1 Niederdorf)",
+     "CAFE-03 bakery-cafe shop (K4 Langstrasse)",
+     "CAFE-04 bakery-cafe shop (K5 Industriequartier)",
+     "CAFE-05 bakery-cafe shop (K6 Unterstrass)",
+     "CAFE-06 bakery-cafe shop (K8 Seefeld)",
+     "CAFE-07 bakery-cafe shop (K2 Enge)",
+     "CAFE-08 bakery-cafe shop (K3 Wiedikon)",
+     "CAFE-09 bakery-cafe shop (K11 Oerlikon)",
+     "CAFE-10 bakery-cafe shop (K7 Hottingen)",
+     "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-04 restaurant (K1 Niederdorf)",
+     "FV-05 restaurant (K1 Niederdorf)",
+     "FV-06 restaurant (K2 Enge)",
+     "FV-07 food_shop (K2 Wollishofen)",
+     "FV-08 restaurant (K3 Wiedikon)",
+     "FV-09 restaurant (K3 Friesenberg/Binz)",
+     "FV-10 restaurant (K4 Langstrasse)",
+     "FV-11 restaurant (K4 Langstrasse)",
+     "FV-12 restaurant (K4 Hard)",
+     "FV-13 restaurant (K5 Industriequartier)",
+     "FV-14 restaurant (K5 Escher-Wyss)",
+     "FV-15 restaurant (K6 Unterstrass)",
+     "FV-16 restaurant (K6 Oberstrass)",
+     "FV-17 restaurant (K7 Hottingen)",
+     "FV-18 restaurant (K7 Witikon)",
+     "FV-19 restaurant (K8 Seefeld)",
+     "FV-20 restaurant (K8 Riesbach)",
+     "FV-21 restaurant (K9 Altstetten)",
+     "FV-22 food_shop (K9 Albisrieden)",
+     "FV-23 restaurant (K10 Wipkingen)",
+     "FV-24 restaurant (K10 Hoengg)",
+     "FV-25 restaurant (K11 Oerlikon)",
+     "FV-26 restaurant (K11 Seebach)",
+     "FV-27 restaurant (K11 Affoltern)",
+     "FV-28 restaurant (K12 Schwamendingen)",
+     "FV-29 restaurant (K12 Saatlen)",
+     "FV-30 restaurant (K11 Oerlikon)",
+     "GS-01 restaurant (K1 Niederdorf)",
+     "GS-02 restaurant (K4 Langstrasse)",
+     "GS-03 restaurant (K5 Escher-Wyss)",
+     "GS-04 restaurant (K8 Seefeld)",
+     "GS-05 restaurant (K9 Altstetten)",
+     "GS-06 restaurant (K10 Wipkingen)",
+     "GS-07 restaurant (K11 Oerlikon)",
+     "GS-08 restaurant (K12 Schwamendingen)"
+    ],
+    "n_customers": 48,
+    "volume_eup": 62.5,
+    "volume_by_wave": {
+     "pre07": 22.0,
+     "early": 34.5,
+     "morning": 6.0
+    },
+    "hub": {
+     "volume_eup": 62.5,
+     "workers": 1.5,
+     "shift": [
+      3.08,
+      8.83
+     ],
+     "shift_h": 5.75,
+     "paid_staff_h": 8.625000000000002,
+     "unloading_points": 1,
+     "peak_inbound_eup_h": 17.2,
+     "area_m2": 300,
+     "fleet_m2": 278.0,
+     "night_share": 0.51,
+     "steps": [
+      "unload_container",
+      "movement"
+     ],
+     "infra_chf_yr": 17871.0,
+     "cost_day": {
+      "handling": 409.38,
+      "goods_receipt_picking": 0.0,
+      "staff_bottom_up": 330.94,
+      "chilled_handling": 73.44,
+      "space": 294.94,
+      "fixed_extra": 142.88
+     },
+     "cost_day_total": 1251.56
+    },
+    "fleet": {
+     "bike": {
+      "vehicles": 2,
+      "trips": 2,
+      "km": 16.38,
+      "paid_h": 8.0,
+      "eup": 1.5,
+      "cost": 369.47,
+      "co2_kg": 0.21
+     },
+     "truck": {
+      "vehicles": 3,
+      "trips": 6,
+      "km": 104.45,
+      "paid_h": 15.75,
+      "eup": 48.5,
+      "cost": 2372.9,
+      "co2_kg": 36.04
+     },
+     "van": {
+      "vehicles": 3,
+      "trips": 7,
+      "km": 62.63,
+      "paid_h": 12.0,
+      "eup": 12.5,
+      "cost": 1032.78,
+      "co2_kg": 11.34
+     }
+    },
+    "trips": [
+     {
+      "vehicle": "truck",
+      "wave": "pre07",
+      "depart": "05:05",
+      "back": "06:53",
+      "km": 10.8,
+      "eup": 11.0,
+      "stops": [
+       "CAFE-07 bakery-cafe shop (K2 Enge)",
+       "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)",
+       "CAFE-02 bakery-cafe shop (K1 Niederdorf)",
+       "CAFE-10 bakery-cafe shop (K7 Hottingen)",
+       "CAFE-06 bakery-cafe shop (K8 Seefeld)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "pre07",
+      "depart": "05:05",
+      "back": "07:08",
+      "km": 15.8,
+      "eup": 11.0,
+      "stops": [
+       "CAFE-03 bakery-cafe shop (K4 Langstrasse)",
+       "CAFE-05 bakery-cafe shop (K6 Unterstrass)",
+       "CAFE-09 bakery-cafe shop (K11 Oerlikon)",
+       "CAFE-04 bakery-cafe shop (K5 Industriequartier)",
+       "CAFE-08 bakery-cafe shop (K3 Wiedikon)"
+      ]
+     },
+     {
+      "vehicle": "bike",
+      "wave": "early",
+      "depart": "05:32",
+      "back": "06:30",
+      "km": 9.9,
+      "eup": 0.5,
+      "stops": [
+       "FV-16 restaurant (K6 Oberstrass)"
+      ]
+     },
+     {
+      "vehicle": "bike",
+      "wave": "early",
+      "depart": "05:45",
+      "back": "06:29",
+      "km": 6.5,
+      "eup": 1.0,
+      "stops": [
+       "FV-12 restaurant (K4 Hard)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "06:38",
+      "back": "07:30",
+      "km": 7.6,
+      "eup": 2.0,
+      "stops": [
+       "FV-20 restaurant (K8 Riesbach)",
+       "FV-19 restaurant (K8 Seefeld)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "06:45",
+      "back": "07:29",
+      "km": 4.8,
+      "eup": 2.5,
+      "stops": [
+       "FV-08 restaurant (K3 Wiedikon)",
+       "FV-09 restaurant (K3 Friesenberg/Binz)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "07:35",
+      "back": "08:30",
+      "km": 8.5,
+      "eup": 2.5,
+      "stops": [
+       "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)",
+       "FV-17 restaurant (K7 Hottingen)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "07:30",
+      "back": "08:30",
+      "km": 10.1,
+      "eup": 2.5,
+      "stops": [
+       "FV-06 restaurant (K2 Enge)",
+       "FV-07 food_shop (K2 Wollishofen)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "08:33",
+      "back": "09:30",
+      "km": 12.7,
+      "eup": 0.5,
+      "stops": [
+       "FV-18 restaurant (K7 Witikon)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "05:20",
+      "back": "07:50",
+      "km": 25.0,
+      "eup": 5.0,
+      "stops": [
+       "FV-26 restaurant (K11 Seebach)",
+       "FV-27 restaurant (K11 Affoltern)",
+       "FV-24 restaurant (K10 Hoengg)",
+       "FV-21 restaurant (K9 Altstetten)",
+       "FV-22 food_shop (K9 Albisrieden)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "07:54",
+      "back": "10:20",
+      "km": 11.8,
+      "eup": 11.0,
+      "stops": [
+       "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)",
+       "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)",
+       "FV-05 restaurant (K1 Niederdorf)",
+       "FV-04 restaurant (K1 Niederdorf)",
+       "FV-15 restaurant (K6 Unterstrass)",
+       "FV-23 restaurant (K10 Wipkingen)",
+       "FV-10 restaurant (K4 Langstrasse)",
+       "FV-11 restaurant (K4 Langstrasse)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "07:54",
+      "back": "10:20",
+      "km": 20.0,
+      "eup": 7.0,
+      "stops": [
+       "FV-13 restaurant (K5 Industriequartier)",
+       "FV-14 restaurant (K5 Escher-Wyss)",
+       "FV-30 restaurant (K11 Oerlikon)",
+       "FV-25 restaurant (K11 Oerlikon)",
+       "FV-29 restaurant (K12 Saatlen)",
+       "FV-28 restaurant (K12 Schwamendingen)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "morning",
+      "depart": "07:41",
+      "back": "08:30",
+      "km": 9.8,
+      "eup": 1.0,
+      "stops": [
+       "GS-05 restaurant (K9 Altstetten)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "morning",
+      "depart": "08:35",
+      "back": "09:30",
+      "km": 9.1,
+      "eup": 1.5,
+      "stops": [
+       "GS-04 restaurant (K8 Seefeld)",
+       "GS-01 restaurant (K1 Niederdorf)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "morning",
+      "depart": "07:35",
+      "back": "09:50",
+      "km": 20.9,
+      "eup": 3.5,
+      "stops": [
+       "GS-03 restaurant (K5 Escher-Wyss)",
+       "GS-06 restaurant (K10 Wipkingen)",
+       "GS-07 restaurant (K11 Oerlikon)",
+       "GS-08 restaurant (K12 Schwamendingen)",
+       "GS-02 restaurant (K4 Langstrasse)"
+      ]
+     }
+    ],
+    "lead_time_avg_h": 3.3,
+    "lead_time_max_h": 4.55
+   }
+  ],
+  "unserved": [],
+  "solver": [
+   "ortools"
+  ],
+  "params_used": {
+   "eup_weight_kg": 300.0,
+   "min_paid_h": 4.0,
+   "off_hours_mode": "citytrans",
+   "level": "mid",
+   "staff_rate": null,
+   "min_staff_per_hub": 1.0,
+   "site_fixed_chf_yr": 25000.0,
+   "bike_max_radius_km": 5.0,
+   "shippers": null
+  }
+ },
+ "base|S2_factor1.3|SINGLE_0": {
+  "volume_eup_day": 62.5,
+  "n_customers": 48,
+  "n_hubs": 1,
+  "cost_per_eup": {
+   "hub_handling": 6.55,
+   "hub_staff": 4.28,
+   "hub_space": 4.53,
+   "hub_infra_site_fixed": 2.43,
+   "hub_chilled_handling": 1.07,
+   "last_mile_vehicles": 65.51,
+   "shuttle": 0.0,
+   "total_excl_main_haul": 84.36
+  },
+  "cost_day": {
+   "hub_handling": 409.4,
+   "hub_staff": 267.2,
+   "hub_space": 283.2,
+   "hub_infra_site_fixed": 151.6,
+   "hub_chilled_handling": 67.1,
+   "last_mile_vehicles": 4094.2,
+   "shuttle": 0.0
+  },
+  "last_mile_components_per_eup": {
+   "time": 46.24,
+   "distance": 2.93,
+   "chilled": 5.32,
+   "off_hours_or_night": 6.8,
+   "congestion": 4.22
+  },
+  "road_benchmark": {
+   "chf_per_eup": 104.52,
+   "lead_avg_h": 3.19,
+   "co2_kg_per_eup": 14.02,
+   "eup": 62.5,
+   "by_shipper": {
+    "cafe_chain": {
+     "eup": 20.0,
+     "chf_per_eup": 101.93032564444445
+    },
+    "fv_wholesaler": {
+     "eup": 25.0,
+     "chf_per_eup": 124.92273159397382
+    },
+    "gastro_supplier": {
+     "eup": 17.5,
+     "chf_per_eup": 78.32902490582013
+    }
+   }
+  },
+  "max_main_haul_per_eup": 20.16,
+  "lead_time": {
+   "chain_avg_h": 3.28,
+   "chain_max_h": 4.31,
+   "road_avg_h": 3.19,
+   "note": "chain: container leaves consolidation hub -> unloaded at customer (funicular transit + transfer + unload + 30 min dispatch buffer + load + tour); road: start of loading -> unloaded (road_model)"
+  },
+  "vehicles": {
+   "bike": 1,
+   "truck": 4,
+   "van": 3
+  },
+  "staff": {
+   "hub_workers": 1.0,
+   "hub_paid_h": 7.0,
+   "drivers_riders": 8,
+   "driver_rider_paid_h": 35.6
+  },
+  "km": {
+   "last_mile_day": 188.8,
+   "shuttle_day": 0.0,
+   "per_eup": 3.02,
+   "road_truck_km_per_eup_est": null
+  },
+  "co2": {
+   "last_mile_kg_per_eup": 0.837,
+   "road_kg_per_eup": 14.02,
+   "note": "life-cycle, mobitool v3.1 (road_model); funicular electricity excluded (main haul unknown)"
+  },
+  "assignment": {
+   "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)": "S1-like single hub Altstetten (west edge)",
+   "CAFE-02 bakery-cafe shop (K1 Niederdorf)": "S1-like single hub Altstetten (west edge)",
+   "CAFE-03 bakery-cafe shop (K4 Langstrasse)": "S1-like single hub Altstetten (west edge)",
+   "CAFE-04 bakery-cafe shop (K5 Industriequartier)": "S1-like single hub Altstetten (west edge)",
+   "CAFE-05 bakery-cafe shop (K6 Unterstrass)": "S1-like single hub Altstetten (west edge)",
+   "CAFE-06 bakery-cafe shop (K8 Seefeld)": "S1-like single hub Altstetten (west edge)",
+   "CAFE-07 bakery-cafe shop (K2 Enge)": "S1-like single hub Altstetten (west edge)",
+   "CAFE-08 bakery-cafe shop (K3 Wiedikon)": "S1-like single hub Altstetten (west edge)",
+   "CAFE-09 bakery-cafe shop (K11 Oerlikon)": "S1-like single hub Altstetten (west edge)",
+   "CAFE-10 bakery-cafe shop (K7 Hottingen)": "S1-like single hub Altstetten (west edge)",
+   "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)": "S1-like single hub Altstetten (west edge)",
+   "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)": "S1-like single hub Altstetten (west edge)",
+   "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)": "S1-like single hub Altstetten (west edge)",
+   "FV-04 restaurant (K1 Niederdorf)": "S1-like single hub Altstetten (west edge)",
+   "FV-05 restaurant (K1 Niederdorf)": "S1-like single hub Altstetten (west edge)",
+   "FV-06 restaurant (K2 Enge)": "S1-like single hub Altstetten (west edge)",
+   "FV-07 food_shop (K2 Wollishofen)": "S1-like single hub Altstetten (west edge)",
+   "FV-08 restaurant (K3 Wiedikon)": "S1-like single hub Altstetten (west edge)",
+   "FV-09 restaurant (K3 Friesenberg/Binz)": "S1-like single hub Altstetten (west edge)",
+   "FV-10 restaurant (K4 Langstrasse)": "S1-like single hub Altstetten (west edge)",
+   "FV-11 restaurant (K4 Langstrasse)": "S1-like single hub Altstetten (west edge)",
+   "FV-12 restaurant (K4 Hard)": "S1-like single hub Altstetten (west edge)",
+   "FV-13 restaurant (K5 Industriequartier)": "S1-like single hub Altstetten (west edge)",
+   "FV-14 restaurant (K5 Escher-Wyss)": "S1-like single hub Altstetten (west edge)",
+   "FV-15 restaurant (K6 Unterstrass)": "S1-like single hub Altstetten (west edge)",
+   "FV-16 restaurant (K6 Oberstrass)": "S1-like single hub Altstetten (west edge)",
+   "FV-17 restaurant (K7 Hottingen)": "S1-like single hub Altstetten (west edge)",
+   "FV-18 restaurant (K7 Witikon)": "S1-like single hub Altstetten (west edge)",
+   "FV-19 restaurant (K8 Seefeld)": "S1-like single hub Altstetten (west edge)",
+   "FV-20 restaurant (K8 Riesbach)": "S1-like single hub Altstetten (west edge)",
+   "FV-21 restaurant (K9 Altstetten)": "S1-like single hub Altstetten (west edge)",
+   "FV-22 food_shop (K9 Albisrieden)": "S1-like single hub Altstetten (west edge)",
+   "FV-23 restaurant (K10 Wipkingen)": "S1-like single hub Altstetten (west edge)",
+   "FV-24 restaurant (K10 Hoengg)": "S1-like single hub Altstetten (west edge)",
+   "FV-25 restaurant (K11 Oerlikon)": "S1-like single hub Altstetten (west edge)",
+   "FV-26 restaurant (K11 Seebach)": "S1-like single hub Altstetten (west edge)",
+   "FV-27 restaurant (K11 Affoltern)": "S1-like single hub Altstetten (west edge)",
+   "FV-28 restaurant (K12 Schwamendingen)": "S1-like single hub Altstetten (west edge)",
+   "FV-29 restaurant (K12 Saatlen)": "S1-like single hub Altstetten (west edge)",
+   "FV-30 restaurant (K11 Oerlikon)": "S1-like single hub Altstetten (west edge)",
+   "GS-01 restaurant (K1 Niederdorf)": "S1-like single hub Altstetten (west edge)",
+   "GS-02 restaurant (K4 Langstrasse)": "S1-like single hub Altstetten (west edge)",
+   "GS-03 restaurant (K5 Escher-Wyss)": "S1-like single hub Altstetten (west edge)",
+   "GS-04 restaurant (K8 Seefeld)": "S1-like single hub Altstetten (west edge)",
+   "GS-05 restaurant (K9 Altstetten)": "S1-like single hub Altstetten (west edge)",
+   "GS-06 restaurant (K10 Wipkingen)": "S1-like single hub Altstetten (west edge)",
+   "GS-07 restaurant (K11 Oerlikon)": "S1-like single hub Altstetten (west edge)",
+   "GS-08 restaurant (K12 Schwamendingen)": "S1-like single hub Altstetten (west edge)"
+  },
+  "handling_steps": {
+   "road": 0,
+   "per_hub": {
+    "S1-like single hub Altstetten (west edge)": [
+     "unload CST container",
+     "load last-mile vehicle"
+    ]
+   },
+   "eup_weighted_extra_steps_vs_road": 2.0
+  },
+  "shuttle": {
+   "trips": 0,
+   "km": 0.0,
+   "cost": 0.0,
+   "co2_kg": 0.0,
+   "notes": []
+  },
+  "hubs": [
+   {
+    "name": "S1-like single hub Altstetten (west edge)",
+    "role": "single",
+    "feed": "funicular",
+    "rent_chf_m2": 140,
+    "funicular_km": 50.0,
+    "funicular_transit_min": 83.33,
+    "customers": [
+     "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)",
+     "CAFE-02 bakery-cafe shop (K1 Niederdorf)",
+     "CAFE-03 bakery-cafe shop (K4 Langstrasse)",
+     "CAFE-04 bakery-cafe shop (K5 Industriequartier)",
+     "CAFE-05 bakery-cafe shop (K6 Unterstrass)",
+     "CAFE-06 bakery-cafe shop (K8 Seefeld)",
+     "CAFE-07 bakery-cafe shop (K2 Enge)",
+     "CAFE-08 bakery-cafe shop (K3 Wiedikon)",
+     "CAFE-09 bakery-cafe shop (K11 Oerlikon)",
+     "CAFE-10 bakery-cafe shop (K7 Hottingen)",
+     "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-04 restaurant (K1 Niederdorf)",
+     "FV-05 restaurant (K1 Niederdorf)",
+     "FV-06 restaurant (K2 Enge)",
+     "FV-07 food_shop (K2 Wollishofen)",
+     "FV-08 restaurant (K3 Wiedikon)",
+     "FV-09 restaurant (K3 Friesenberg/Binz)",
+     "FV-10 restaurant (K4 Langstrasse)",
+     "FV-11 restaurant (K4 Langstrasse)",
+     "FV-12 restaurant (K4 Hard)",
+     "FV-13 restaurant (K5 Industriequartier)",
+     "FV-14 restaurant (K5 Escher-Wyss)",
+     "FV-15 restaurant (K6 Unterstrass)",
+     "FV-16 restaurant (K6 Oberstrass)",
+     "FV-17 restaurant (K7 Hottingen)",
+     "FV-18 restaurant (K7 Witikon)",
+     "FV-19 restaurant (K8 Seefeld)",
+     "FV-20 restaurant (K8 Riesbach)",
+     "FV-21 restaurant (K9 Altstetten)",
+     "FV-22 food_shop (K9 Albisrieden)",
+     "FV-23 restaurant (K10 Wipkingen)",
+     "FV-24 restaurant (K10 Hoengg)",
+     "FV-25 restaurant (K11 Oerlikon)",
+     "FV-26 restaurant (K11 Seebach)",
+     "FV-27 restaurant (K11 Affoltern)",
+     "FV-28 restaurant (K12 Schwamendingen)",
+     "FV-29 restaurant (K12 Saatlen)",
+     "FV-30 restaurant (K11 Oerlikon)",
+     "GS-01 restaurant (K1 Niederdorf)",
+     "GS-02 restaurant (K4 Langstrasse)",
+     "GS-03 restaurant (K5 Escher-Wyss)",
+     "GS-04 restaurant (K8 Seefeld)",
+     "GS-05 restaurant (K9 Altstetten)",
+     "GS-06 restaurant (K10 Wipkingen)",
+     "GS-07 restaurant (K11 Oerlikon)",
+     "GS-08 restaurant (K12 Schwamendingen)"
+    ],
+    "n_customers": 48,
+    "volume_eup": 62.5,
+    "volume_by_wave": {
+     "pre07": 22.0,
+     "early": 34.5,
+     "morning": 6.0
+    },
+    "hub": {
+     "volume_eup": 62.5,
+     "workers": 1.0,
+     "shift": [
+      2.98,
+      10.0
+     ],
+     "shift_h": 7.02,
+     "paid_staff_h": 7.016666666666667,
+     "unloading_points": 1,
+     "peak_inbound_eup_h": 17.2,
+     "area_m2": 300,
+     "fleet_m2": 334.0,
+     "night_share": 0.43,
+     "steps": [
+      "unload_container",
+      "movement"
+     ],
+     "infra_chf_yr": 20489.0,
+     "cost_day": {
+      "handling": 409.38,
+      "goods_receipt_picking": 0.0,
+      "staff_bottom_up": 267.25,
+      "chilled_handling": 67.12,
+      "space": 283.19,
+      "fixed_extra": 151.62
+     },
+     "cost_day_total": 1178.56
+    },
+    "fleet": {
+     "bike": {
+      "vehicles": 1,
+      "trips": 3,
+      "km": 26.34,
+      "paid_h": 4.2,
+      "eup": 2.0,
+      "cost": 206.26,
+      "co2_kg": 0.34
+     },
+     "truck": {
+      "vehicles": 4,
+      "trips": 7,
+      "km": 137.8,
+      "paid_h": 19.38,
+      "eup": 52.5,
+      "cost": 2951.76,
+      "co2_kg": 47.54
+     },
+     "van": {
+      "vehicles": 3,
+      "trips": 4,
+      "km": 24.62,
+      "paid_h": 12.0,
+      "eup": 8.0,
+      "cost": 936.17,
+      "co2_kg": 4.46
+     }
+    },
+    "trips": [
+     {
+      "vehicle": "truck",
+      "wave": "pre07",
+      "depart": "05:05",
+      "back": "06:57",
+      "km": 16.8,
+      "eup": 9.0,
+      "stops": [
+       "CAFE-09 bakery-cafe shop (K11 Oerlikon)",
+       "CAFE-05 bakery-cafe shop (K6 Unterstrass)",
+       "CAFE-03 bakery-cafe shop (K4 Langstrasse)",
+       "CAFE-04 bakery-cafe shop (K5 Industriequartier)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "pre07",
+      "depart": "04:59",
+      "back": "07:20",
+      "km": 17.9,
+      "eup": 13.0,
+      "stops": [
+       "CAFE-08 bakery-cafe shop (K3 Wiedikon)",
+       "CAFE-07 bakery-cafe shop (K2 Enge)",
+       "CAFE-06 bakery-cafe shop (K8 Seefeld)",
+       "CAFE-10 bakery-cafe shop (K7 Hottingen)",
+       "CAFE-02 bakery-cafe shop (K1 Niederdorf)",
+       "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)"
+      ]
+     },
+     {
+      "vehicle": "bike",
+      "wave": "early",
+      "depart": "05:33",
+      "back": "06:30",
+      "km": 9.5,
+      "eup": 1.0,
+      "stops": [
+       "FV-27 restaurant (K11 Affoltern)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "08:39",
+      "back": "09:30",
+      "km": 7.5,
+      "eup": 2.0,
+      "stops": [
+       "FV-14 restaurant (K5 Escher-Wyss)",
+       "FV-13 restaurant (K5 Industriequartier)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "08:30",
+      "back": "09:30",
+      "km": 9.9,
+      "eup": 2.5,
+      "stops": [
+       "FV-08 restaurant (K3 Wiedikon)",
+       "FV-09 restaurant (K3 Friesenberg/Binz)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "09:45",
+      "back": "10:08",
+      "km": 0.9,
+      "eup": 1.5,
+      "stops": [
+       "FV-21 restaurant (K9 Altstetten)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "05:30",
+      "back": "07:50",
+      "km": 21.7,
+      "eup": 5.0,
+      "stops": [
+       "FV-06 restaurant (K2 Enge)",
+       "FV-20 restaurant (K8 Riesbach)",
+       "FV-19 restaurant (K8 Seefeld)",
+       "FV-18 restaurant (K7 Witikon)",
+       "FV-17 restaurant (K7 Hottingen)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "05:23",
+      "back": "07:50",
+      "km": 19.9,
+      "eup": 7.5,
+      "stops": [
+       "FV-07 food_shop (K2 Wollishofen)",
+       "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)",
+       "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)",
+       "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)",
+       "FV-11 restaurant (K4 Langstrasse)",
+       "FV-12 restaurant (K4 Hard)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "07:52",
+      "back": "10:20",
+      "km": 21.0,
+      "eup": 6.0,
+      "stops": [
+       "FV-24 restaurant (K10 Hoengg)",
+       "FV-26 restaurant (K11 Seebach)",
+       "FV-28 restaurant (K12 Schwamendingen)",
+       "FV-29 restaurant (K12 Saatlen)",
+       "FV-25 restaurant (K11 Oerlikon)",
+       "FV-30 restaurant (K11 Oerlikon)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "07:58",
+      "back": "10:20",
+      "km": 15.1,
+      "eup": 9.0,
+      "stops": [
+       "FV-23 restaurant (K10 Wipkingen)",
+       "FV-15 restaurant (K6 Unterstrass)",
+       "FV-16 restaurant (K6 Oberstrass)",
+       "FV-05 restaurant (K1 Niederdorf)",
+       "FV-04 restaurant (K1 Niederdorf)",
+       "FV-10 restaurant (K4 Langstrasse)",
+       "FV-22 food_shop (K9 Albisrieden)"
+      ]
+     },
+     {
+      "vehicle": "bike",
+      "wave": "morning",
+      "depart": "07:38",
+      "back": "08:30",
+      "km": 8.5,
+      "eup": 0.5,
+      "stops": [
+       "GS-06 restaurant (K10 Wipkingen)"
+      ]
+     },
+     {
+      "vehicle": "bike",
+      "wave": "morning",
+      "depart": "08:38",
+      "back": "09:30",
+      "km": 8.4,
+      "eup": 0.5,
+      "stops": [
+       "GS-02 restaurant (K4 Langstrasse)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "morning",
+      "depart": "08:42",
+      "back": "09:30",
+      "km": 6.3,
+      "eup": 2.0,
+      "stops": [
+       "GS-05 restaurant (K9 Altstetten)",
+       "GS-03 restaurant (K5 Escher-Wyss)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "morning",
+      "depart": "07:31",
+      "back": "09:50",
+      "km": 25.5,
+      "eup": 3.0,
+      "stops": [
+       "GS-01 restaurant (K1 Niederdorf)",
+       "GS-04 restaurant (K8 Seefeld)",
+       "GS-08 restaurant (K12 Schwamendingen)",
+       "GS-07 restaurant (K11 Oerlikon)"
+      ]
+     }
+    ],
+    "lead_time_avg_h": 3.28,
+    "lead_time_max_h": 4.31
+   }
+  ],
+  "unserved": [],
+  "solver": [
+   "ortools"
+  ],
+  "params_used": {
+   "eup_weight_kg": 300.0,
+   "min_paid_h": 4.0,
+   "off_hours_mode": "citytrans",
+   "level": "mid",
+   "staff_rate": null,
+   "min_staff_per_hub": 1.0,
+   "site_fixed_chf_yr": 25000.0,
+   "bike_max_radius_km": 5.0,
+   "shippers": null
+  }
+ },
+ "base|OSRM|SINGLE_0": {
+  "volume_eup_day": 62.5,
+  "n_customers": 48,
+  "n_hubs": 1,
+  "cost_per_eup": {
+   "hub_handling": 6.55,
+   "hub_staff": 4.15,
+   "hub_space": 4.37,
+   "hub_infra_site_fixed": 2.24,
+   "hub_chilled_handling": 1.06,
+   "last_mile_vehicles": 61.82,
+   "shuttle": 0.0,
+   "total_excl_main_haul": 80.19
+  },
+  "cost_day": {
+   "hub_handling": 409.4,
+   "hub_staff": 259.3,
+   "hub_space": 273.0,
+   "hub_infra_site_fixed": 140.2,
+   "hub_chilled_handling": 66.3,
+   "last_mile_vehicles": 3863.9,
+   "shuttle": 0.0
+  },
+  "last_mile_components_per_eup": {
+   "time": 41.8,
+   "distance": 3.19,
+   "chilled": 5.64,
+   "off_hours_or_night": 7.17,
+   "congestion": 4.02
+  },
+  "road_benchmark": {
+   "chf_per_eup": 104.52,
+   "lead_avg_h": 3.19,
+   "co2_kg_per_eup": 14.02,
+   "eup": 62.5,
+   "by_shipper": {
+    "cafe_chain": {
+     "eup": 20.0,
+     "chf_per_eup": 101.93032564444445
+    },
+    "fv_wholesaler": {
+     "eup": 25.0,
+     "chf_per_eup": 124.92273159397382
+    },
+    "gastro_supplier": {
+     "eup": 17.5,
+     "chf_per_eup": 78.32902490582013
+    }
+   }
+  },
+  "max_main_haul_per_eup": 24.33,
+  "lead_time": {
+   "chain_avg_h": 3.28,
+   "chain_max_h": 4.27,
+   "road_avg_h": 3.19,
+   "note": "chain: container leaves consolidation hub -> unloaded at customer (funicular transit + transfer + unload + 30 min dispatch buffer + load + tour); road: start of loading -> unloaded (road_model)"
+  },
+  "vehicles": {
+   "bike": 1,
+   "truck": 4,
+   "van": 2
+  },
+  "staff": {
+   "hub_workers": 1.0,
+   "hub_paid_h": 6.8,
+   "drivers_riders": 7,
+   "driver_rider_paid_h": 31.4
+  },
+  "km": {
+   "last_mile_day": 202.2,
+   "shuttle_day": 0.0,
+   "per_eup": 3.24,
+   "road_truck_km_per_eup_est": null
+  },
+  "co2": {
+   "last_mile_kg_per_eup": 0.921,
+   "road_kg_per_eup": 14.02,
+   "note": "life-cycle, mobitool v3.1 (road_model); funicular electricity excluded (main haul unknown)"
+  },
+  "assignment": {
+   "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)": "S1-like single hub Altstetten (west edge)",
+   "CAFE-02 bakery-cafe shop (K1 Niederdorf)": "S1-like single hub Altstetten (west edge)",
+   "CAFE-03 bakery-cafe shop (K4 Langstrasse)": "S1-like single hub Altstetten (west edge)",
+   "CAFE-04 bakery-cafe shop (K5 Industriequartier)": "S1-like single hub Altstetten (west edge)",
+   "CAFE-05 bakery-cafe shop (K6 Unterstrass)": "S1-like single hub Altstetten (west edge)",
+   "CAFE-06 bakery-cafe shop (K8 Seefeld)": "S1-like single hub Altstetten (west edge)",
+   "CAFE-07 bakery-cafe shop (K2 Enge)": "S1-like single hub Altstetten (west edge)",
+   "CAFE-08 bakery-cafe shop (K3 Wiedikon)": "S1-like single hub Altstetten (west edge)",
+   "CAFE-09 bakery-cafe shop (K11 Oerlikon)": "S1-like single hub Altstetten (west edge)",
+   "CAFE-10 bakery-cafe shop (K7 Hottingen)": "S1-like single hub Altstetten (west edge)",
+   "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)": "S1-like single hub Altstetten (west edge)",
+   "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)": "S1-like single hub Altstetten (west edge)",
+   "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)": "S1-like single hub Altstetten (west edge)",
+   "FV-04 restaurant (K1 Niederdorf)": "S1-like single hub Altstetten (west edge)",
+   "FV-05 restaurant (K1 Niederdorf)": "S1-like single hub Altstetten (west edge)",
+   "FV-06 restaurant (K2 Enge)": "S1-like single hub Altstetten (west edge)",
+   "FV-07 food_shop (K2 Wollishofen)": "S1-like single hub Altstetten (west edge)",
+   "FV-08 restaurant (K3 Wiedikon)": "S1-like single hub Altstetten (west edge)",
+   "FV-09 restaurant (K3 Friesenberg/Binz)": "S1-like single hub Altstetten (west edge)",
+   "FV-10 restaurant (K4 Langstrasse)": "S1-like single hub Altstetten (west edge)",
+   "FV-11 restaurant (K4 Langstrasse)": "S1-like single hub Altstetten (west edge)",
+   "FV-12 restaurant (K4 Hard)": "S1-like single hub Altstetten (west edge)",
+   "FV-13 restaurant (K5 Industriequartier)": "S1-like single hub Altstetten (west edge)",
+   "FV-14 restaurant (K5 Escher-Wyss)": "S1-like single hub Altstetten (west edge)",
+   "FV-15 restaurant (K6 Unterstrass)": "S1-like single hub Altstetten (west edge)",
+   "FV-16 restaurant (K6 Oberstrass)": "S1-like single hub Altstetten (west edge)",
+   "FV-17 restaurant (K7 Hottingen)": "S1-like single hub Altstetten (west edge)",
+   "FV-18 restaurant (K7 Witikon)": "S1-like single hub Altstetten (west edge)",
+   "FV-19 restaurant (K8 Seefeld)": "S1-like single hub Altstetten (west edge)",
+   "FV-20 restaurant (K8 Riesbach)": "S1-like single hub Altstetten (west edge)",
+   "FV-21 restaurant (K9 Altstetten)": "S1-like single hub Altstetten (west edge)",
+   "FV-22 food_shop (K9 Albisrieden)": "S1-like single hub Altstetten (west edge)",
+   "FV-23 restaurant (K10 Wipkingen)": "S1-like single hub Altstetten (west edge)",
+   "FV-24 restaurant (K10 Hoengg)": "S1-like single hub Altstetten (west edge)",
+   "FV-25 restaurant (K11 Oerlikon)": "S1-like single hub Altstetten (west edge)",
+   "FV-26 restaurant (K11 Seebach)": "S1-like single hub Altstetten (west edge)",
+   "FV-27 restaurant (K11 Affoltern)": "S1-like single hub Altstetten (west edge)",
+   "FV-28 restaurant (K12 Schwamendingen)": "S1-like single hub Altstetten (west edge)",
+   "FV-29 restaurant (K12 Saatlen)": "S1-like single hub Altstetten (west edge)",
+   "FV-30 restaurant (K11 Oerlikon)": "S1-like single hub Altstetten (west edge)",
+   "GS-01 restaurant (K1 Niederdorf)": "S1-like single hub Altstetten (west edge)",
+   "GS-02 restaurant (K4 Langstrasse)": "S1-like single hub Altstetten (west edge)",
+   "GS-03 restaurant (K5 Escher-Wyss)": "S1-like single hub Altstetten (west edge)",
+   "GS-04 restaurant (K8 Seefeld)": "S1-like single hub Altstetten (west edge)",
+   "GS-05 restaurant (K9 Altstetten)": "S1-like single hub Altstetten (west edge)",
+   "GS-06 restaurant (K10 Wipkingen)": "S1-like single hub Altstetten (west edge)",
+   "GS-07 restaurant (K11 Oerlikon)": "S1-like single hub Altstetten (west edge)",
+   "GS-08 restaurant (K12 Schwamendingen)": "S1-like single hub Altstetten (west edge)"
+  },
+  "handling_steps": {
+   "road": 0,
+   "per_hub": {
+    "S1-like single hub Altstetten (west edge)": [
+     "unload CST container",
+     "load last-mile vehicle"
+    ]
+   },
+   "eup_weighted_extra_steps_vs_road": 2.0
+  },
+  "shuttle": {
+   "trips": 0,
+   "km": 0.0,
+   "cost": 0.0,
+   "co2_kg": 0.0,
+   "notes": []
+  },
+  "hubs": [
+   {
+    "name": "S1-like single hub Altstetten (west edge)",
+    "role": "single",
+    "feed": "funicular",
+    "rent_chf_m2": 140,
+    "funicular_km": 50.0,
+    "funicular_transit_min": 83.33,
+    "customers": [
+     "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)",
+     "CAFE-02 bakery-cafe shop (K1 Niederdorf)",
+     "CAFE-03 bakery-cafe shop (K4 Langstrasse)",
+     "CAFE-04 bakery-cafe shop (K5 Industriequartier)",
+     "CAFE-05 bakery-cafe shop (K6 Unterstrass)",
+     "CAFE-06 bakery-cafe shop (K8 Seefeld)",
+     "CAFE-07 bakery-cafe shop (K2 Enge)",
+     "CAFE-08 bakery-cafe shop (K3 Wiedikon)",
+     "CAFE-09 bakery-cafe shop (K11 Oerlikon)",
+     "CAFE-10 bakery-cafe shop (K7 Hottingen)",
+     "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)",
+     "FV-04 restaurant (K1 Niederdorf)",
+     "FV-05 restaurant (K1 Niederdorf)",
+     "FV-06 restaurant (K2 Enge)",
+     "FV-07 food_shop (K2 Wollishofen)",
+     "FV-08 restaurant (K3 Wiedikon)",
+     "FV-09 restaurant (K3 Friesenberg/Binz)",
+     "FV-10 restaurant (K4 Langstrasse)",
+     "FV-11 restaurant (K4 Langstrasse)",
+     "FV-12 restaurant (K4 Hard)",
+     "FV-13 restaurant (K5 Industriequartier)",
+     "FV-14 restaurant (K5 Escher-Wyss)",
+     "FV-15 restaurant (K6 Unterstrass)",
+     "FV-16 restaurant (K6 Oberstrass)",
+     "FV-17 restaurant (K7 Hottingen)",
+     "FV-18 restaurant (K7 Witikon)",
+     "FV-19 restaurant (K8 Seefeld)",
+     "FV-20 restaurant (K8 Riesbach)",
+     "FV-21 restaurant (K9 Altstetten)",
+     "FV-22 food_shop (K9 Albisrieden)",
+     "FV-23 restaurant (K10 Wipkingen)",
+     "FV-24 restaurant (K10 Hoengg)",
+     "FV-25 restaurant (K11 Oerlikon)",
+     "FV-26 restaurant (K11 Seebach)",
+     "FV-27 restaurant (K11 Affoltern)",
+     "FV-28 restaurant (K12 Schwamendingen)",
+     "FV-29 restaurant (K12 Saatlen)",
+     "FV-30 restaurant (K11 Oerlikon)",
+     "GS-01 restaurant (K1 Niederdorf)",
+     "GS-02 restaurant (K4 Langstrasse)",
+     "GS-03 restaurant (K5 Escher-Wyss)",
+     "GS-04 restaurant (K8 Seefeld)",
+     "GS-05 restaurant (K9 Altstetten)",
+     "GS-06 restaurant (K10 Wipkingen)",
+     "GS-07 restaurant (K11 Oerlikon)",
+     "GS-08 restaurant (K12 Schwamendingen)"
+    ],
+    "n_customers": 48,
+    "volume_eup": 62.5,
+    "volume_by_wave": {
+     "pre07": 22.0,
+     "early": 34.5,
+     "morning": 6.0
+    },
+    "hub": {
+     "volume_eup": 62.5,
+     "workers": 1.0,
+     "shift": [
+      2.98,
+      9.78
+     ],
+     "shift_h": 6.8,
+     "paid_staff_h": 6.8,
+     "unloading_points": 1,
+     "peak_inbound_eup_h": 17.2,
+     "area_m2": 300,
+     "fleet_m2": 304.0,
+     "night_share": 0.44,
+     "steps": [
+      "unload_container",
+      "movement"
+     ],
+     "infra_chf_yr": 17051.0,
+     "cost_day": {
+      "handling": 409.38,
+      "goods_receipt_picking": 0.0,
+      "staff_bottom_up": 259.31,
+      "chilled_handling": 66.31,
+      "space": 273.0,
+      "fixed_extra": 140.19
+     },
+     "cost_day_total": 1148.19
+    },
+    "fleet": {
+     "bike": {
+      "vehicles": 1,
+      "trips": 2,
+      "km": 18.74,
+      "paid_h": 4.0,
+      "eup": 1.0,
+      "cost": 161.69,
+      "co2_kg": 0.24
+     },
+     "truck": {
+      "vehicles": 4,
+      "trips": 7,
+      "km": 146.89,
+      "paid_h": 19.45,
+      "eup": 51.0,
+      "cost": 2984.1,
+      "co2_kg": 50.68
+     },
+     "van": {
+      "vehicles": 2,
+      "trips": 5,
+      "km": 36.57,
+      "paid_h": 8.0,
+      "eup": 10.5,
+      "cost": 718.08,
+      "co2_kg": 6.62
+     }
+    },
+    "trips": [
+     {
+      "vehicle": "truck",
+      "wave": "pre07",
+      "depart": "04:59",
+      "back": "07:20",
+      "km": 18.2,
+      "eup": 13.0,
+      "stops": [
+       "CAFE-08 bakery-cafe shop (K3 Wiedikon)",
+       "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)",
+       "CAFE-02 bakery-cafe shop (K1 Niederdorf)",
+       "CAFE-10 bakery-cafe shop (K7 Hottingen)",
+       "CAFE-06 bakery-cafe shop (K8 Seefeld)",
+       "CAFE-07 bakery-cafe shop (K2 Enge)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "pre07",
+      "depart": "05:05",
+      "back": "07:00",
+      "km": 17.7,
+      "eup": 9.0,
+      "stops": [
+       "CAFE-03 bakery-cafe shop (K4 Langstrasse)",
+       "CAFE-05 bakery-cafe shop (K6 Unterstrass)",
+       "CAFE-09 bakery-cafe shop (K11 Oerlikon)",
+       "CAFE-04 bakery-cafe shop (K5 Industriequartier)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "05:45",
+      "back": "06:11",
+      "km": 1.5,
+      "eup": 1.5,
+      "stops": [
+       "FV-21 restaurant (K9 Altstetten)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "06:32",
+      "back": "07:30",
+      "km": 9.5,
+      "eup": 2.5,
+      "stops": [
+       "FV-09 restaurant (K3 Friesenberg/Binz)",
+       "FV-08 restaurant (K3 Wiedikon)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "07:34",
+      "back": "08:30",
+      "km": 9.3,
+      "eup": 2.0,
+      "stops": [
+       "FV-10 restaurant (K4 Langstrasse)",
+       "FV-22 food_shop (K9 Albisrieden)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "early",
+      "depart": "08:34",
+      "back": "09:30",
+      "km": 8.7,
+      "eup": 2.5,
+      "stops": [
+       "FV-13 restaurant (K5 Industriequartier)",
+       "FV-12 restaurant (K4 Hard)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "05:23",
+      "back": "07:50",
+      "km": 24.0,
+      "eup": 4.5,
+      "stops": [
+       "FV-28 restaurant (K12 Schwamendingen)",
+       "FV-29 restaurant (K12 Saatlen)",
+       "FV-26 restaurant (K11 Seebach)",
+       "FV-27 restaurant (K11 Affoltern)",
+       "FV-24 restaurant (K10 Hoengg)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "05:26",
+      "back": "07:50",
+      "km": 18.7,
+      "eup": 7.5,
+      "stops": [
+       "FV-30 restaurant (K11 Oerlikon)",
+       "FV-25 restaurant (K11 Oerlikon)",
+       "FV-16 restaurant (K6 Oberstrass)",
+       "FV-15 restaurant (K6 Unterstrass)",
+       "FV-23 restaurant (K10 Wipkingen)",
+       "FV-14 restaurant (K5 Escher-Wyss)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "07:52",
+      "back": "10:20",
+      "km": 20.0,
+      "eup": 7.5,
+      "stops": [
+       "FV-06 restaurant (K2 Enge)",
+       "FV-07 food_shop (K2 Wollishofen)",
+       "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)",
+       "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)",
+       "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)",
+       "FV-05 restaurant (K1 Niederdorf)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "early",
+      "depart": "07:50",
+      "back": "10:20",
+      "km": 21.2,
+      "eup": 6.5,
+      "stops": [
+       "FV-11 restaurant (K4 Langstrasse)",
+       "FV-20 restaurant (K8 Riesbach)",
+       "FV-19 restaurant (K8 Seefeld)",
+       "FV-18 restaurant (K7 Witikon)",
+       "FV-17 restaurant (K7 Hottingen)",
+       "FV-04 restaurant (K1 Niederdorf)"
+      ]
+     },
+     {
+      "vehicle": "bike",
+      "wave": "morning",
+      "depart": "08:36",
+      "back": "09:30",
+      "km": 8.9,
+      "eup": 0.5,
+      "stops": [
+       "GS-02 restaurant (K4 Langstrasse)"
+      ]
+     },
+     {
+      "vehicle": "bike",
+      "wave": "morning",
+      "depart": "09:32",
+      "back": "10:30",
+      "km": 9.9,
+      "eup": 0.5,
+      "stops": [
+       "GS-06 restaurant (K10 Wipkingen)"
+      ]
+     },
+     {
+      "vehicle": "van",
+      "wave": "morning",
+      "depart": "07:38",
+      "back": "08:30",
+      "km": 7.6,
+      "eup": 2.0,
+      "stops": [
+       "GS-03 restaurant (K5 Escher-Wyss)",
+       "GS-05 restaurant (K9 Altstetten)"
+      ]
+     },
+     {
+      "vehicle": "truck",
+      "wave": "morning",
+      "depart": "07:26",
+      "back": "09:50",
+      "km": 27.0,
+      "eup": 3.0,
+      "stops": [
+       "GS-07 restaurant (K11 Oerlikon)",
+       "GS-08 restaurant (K12 Schwamendingen)",
+       "GS-04 restaurant (K8 Seefeld)",
+       "GS-01 restaurant (K1 Niederdorf)"
+      ]
+     }
+    ],
+    "lead_time_avg_h": 3.28,
+    "lead_time_max_h": 4.27
+   }
+  ],
+  "unserved": [],
+  "solver": [
+   "ortools"
+  ],
+  "params_used": {
+   "eup_weight_kg": 300.0,
+   "min_paid_h": 4.0,
+   "off_hours_mode": "citytrans",
+   "level": "mid",
+   "staff_rate": null,
+   "min_staff_per_hub": 1.0,
+   "site_fixed_chf_yr": 25000.0,
+   "bike_max_radius_km": 5.0,
+   "shippers": null
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "points": 72,
+ "code": "Ok",
+ "portal_to_customers": {
+  "n": 70,
+  "detour_mean": 1.81,
+  "detour_median": 1.63,
+  "detour_p10": 1.315,
+  "detour_p90": 2.821,
+  "osrm_speed_kmh_median": 27.9
+ },
+ "customers_to_portal": {
+  "n": 70,
+  "detour_mean": 1.638,
+  "detour_median": 1.502,
+  "detour_p10": 1.288,
+  "detour_p90": 2.161,
+  "osrm_speed_kmh_median": 26.5
+ },
+ "inter_customer_lt3km": {
+  "n": 4260,
+  "detour_mean": 1.687,
+  "detour_median": 1.517,
+  "detour_p10": 1.23,
+  "detour_p90": 2.269,
+  "osrm_speed_kmh_median": 28.5
+ },
+ "weighted_factor_portal_out": 1.705,
+ "weighted_factor_portal_in": 1.563,
+ "weighted_factor_inter": 1.577,
+ "straight_km_portal_to_customers_mean": 1.36,
+ "road_km_portal_to_customers_mean": 2.32,
+ "road_min_portal_to_customers_mean": 5.0
+}

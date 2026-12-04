@@ -1,0 +1,77 @@
+{
+ "_meta": {
+  "label": "[ASSUMPTION] three deliberately different S1 hub sites in Zurich. Coordinates: Nominatim street geocodes (OSM), site = representative point of the area, not a specific vacant property. Rent ranges: CST 3_Hub_Space (city edge 110-150, inner city 150-260, cold storage >= 200) narrowed by our judgement of the micro-location.",
+  "demand_centroid_base_customers": [
+   47.3747,
+   8.5353
+  ],
+  "how_to_use": "s1_model.evaluate_location(lat, lon, location_type, rent_mid, customers)",
+  "detour_note": "Model default detour factor 1.5 x straight line (other threads measured 1.4-1.7 on real Zurich roads); sensitivity at 1.3 and 1.7 in results_sensitivity.csv. Site C is most exposed (river/Milchbuck crossing, longest stems).",
+  "noise_note": "Operations run 23:00-09:00 (container unloading at night, van loading from 04:00). Swiss noise rules (LSV, Empfindlichkeitsstufen) make any night yard activity next to housing (ES II/III) a permit risk. Each candidate carries night_noise_risk; the mitigation in all cases is indoor/underground loading behind closed doors, electric vehicles only, no reversing beepers, and no outdoor handling between 22:00 and 06:00."
+ },
+ "candidates": [
+  {
+   "id": "A_herdern",
+   "name": "Zurich West - Herdern rail/industrial area (Herdernstrasse, Kreis 4/9 border)",
+   "lat": 47.3839,
+   "lon": 8.507,
+   "location_type": "city_edge",
+   "rationale": "Existing food-logistics/industrial zone on the SBB western approach (Altstetten-Hardbrücke) with freight sidings and large distribution centres already operating at night; direct access to Westtangente/Pfingstweidstrasse and the A1 (Hardturm/Europabrücke) without crossing residential streets, so an 18 t e-truck can use it from 05:00. Only ~2.5 km (straight line) from HB and ~2.3 km from the demand centroid: short stems for vans and bikes into Kreise 3/4/5 and the Altstadt. Natural portal for a CST line arriving from the west (Limmattal) [ASSUMPTION].",
+   "rent_range": [
+    120,
+    160
+   ],
+   "rent_mid": 140,
+   "floor_space_m2": [
+    1200,
+    2000
+   ],
+   "what_to_test": "Availability of ground-level hall with 3-4 docks + yard for 10-15 e-vans/bikes; whether the funicular portal can be at grade (2 min transfer) or needs a lift; night-time access/noise rules (industrial zone ES IV); stem time into Seefeld/Kreis 7-8 (farthest customers, ~4 km); co-location/space-sharing with existing distributors.",
+   "night_noise_risk": "LOW-MEDIUM",
+   "noise_detail": "Industrial/rail zone (ES IV) with existing night-operating food distribution centres and the SBB yard as neighbours. Nearest housing: Hardau estate south of Hardstrasse and new Hardturm-area housing north, both roughly 300-600 m away [ASSUMPTION, to be verified on the cadastral noise map]. Use the hall side facing the tracks for docks.",
+   "detour_sensitivity": "Moderate: Hardbrücke/Hardstrasse are the bottlenecks into Kreis 4/5; Seefeld (Kreis 8) is about 5-6 km by road."
+  },
+  {
+   "id": "B_sihlpost_hb",
+   "name": "Inner city - HB / Sihlpost (Kasernenstrasse, Europaallee service level, Kreis 4)",
+   "lat": 47.3771,
+   "lon": 8.5351,
+   "location_type": "inner_city",
+   "rationale": "Practically on the demand centroid (< 0.3 km): shortest last-mile stems, cargo-bike friendly (Altstadt, Kreise 1/4/5 within 2 km), and the Sihlpost was Swiss Post's historic rail-connected mail centre next to the HB tracks, so an underground CST terminal next to existing rail/basement logistics levels is plausible [ASSUMPTION]. Highest rent and limited height/turning space: e-vans and bikes only, no 18 t at the hub.",
+   "rent_range": [
+    190,
+    260
+   ],
+   "rent_mid": 225,
+   "floor_space_m2": [
+    500,
+    900
+   ],
+   "what_to_test": "Rent/space in a basement logistics level (Europaallee/Sihlpost delivery court) vs. 225 CHF/m2; vertical transfer from an underground funicular terminal (5-15 min lift = bottleneck); van access 04:00-07:00 through Kasernenstrasse/Lagerstrasse; whether bikes can take >40 % of drops; complementary use (city services, parcel lockers) to offset rent.",
+   "night_noise_risk": "HIGH",
+   "noise_detail": "Directly adjacent to Europaallee and Langstrasse apartments (mixed zone ES III). Only feasible if container discharge and van loading happen fully underground or indoors (basement service level) with e-vans; any outdoor night yard is a show-stopper. 18 t trucks are excluded anyway.",
+   "detour_sensitivity": "Lowest: short stems, central. One-way streets and Langstrasse underpass add detour, but the absolute km are small."
+  },
+  {
+   "id": "C_leutschenbach",
+   "name": "North - Leutschenbach / Hagenholzstrasse (Seebach-Oerlikon, Kreis 11)",
+   "lat": 47.4142,
+   "lon": 8.5519,
+   "location_type": "city_edge",
+   "rationale": "Large industrial/utility zone (municipal depots, recycling, media, logistics) next to the A1 Aubrugg junction and the Oerlikon rail node; big, cheaper halls and space for a full 18 t + e-van fleet, room to grow into Kreise 11/12 and the airport corridor. Deliberately the 'far edge' case: ~4.5 km straight line from the demand centroid in Kreise 1-8.",
+   "rent_range": [
+    110,
+    150
+   ],
+   "rent_mid": 130,
+   "floor_space_m2": [
+    1500,
+    3000
+   ],
+   "what_to_test": "Penalty of the longer stems (Milchbuck/Bucheggplatz congestion at 06:30-09:00) on tours before 07:00; whether 18 t e-trucks on the stem + vans/bikes beat the inner site; demand potential north of the river (Oerlikon, Schwamendingen) to rebalance the catchment; funicular routing (northern approach).",
+   "night_noise_risk": "MEDIUM-HIGH",
+   "noise_detail": "Leutschenbach is converting from industry to housing (Leutschenpark, new blocks along Hagenholz-/Leutschenbachstrasse, Hunziker area). A parcel must be picked on the A1/rail side (Aubrugg, municipal depots), not next to the new residential blocks [ASSUMPTION; other threads found map-picked sites next to housing].",
+   "detour_sensitivity": "Highest: every tour crosses Milchbuck/Bucheggplatz or Schaffhauserplatz. Road detour toward Kreise 1-8 likely 1.5-1.7, and morning congestion from 06:30."
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+site,eup_day,stops,eup_per_stop,hub,lastmile,total,road,max_main_haul,lt_hub_h,lt_road_h,bikes,vans,trucks,trips,hub_paid_h,drivers,km,co2_lm,co2_road,late,solver
+A_herdern,55.0,44,1.25,20.18,43.22,63.41,135.59,72.19,2.64,2.63,0,4,1,15,5.2,5,144.0,0.55,19.17,0,ortools_multitrip_vrptw
+B_sihlpost_hb,55.0,44,1.25,21.59,39.59,61.18,135.59,74.41,2.2,2.63,0,5,0,19,5.2,5,140.4,0.46,19.17,0,ortools_multitrip_vrptw*
+C_leutschenbach,55.0,44,1.25,20.61,55.21,75.81,135.59,59.78,3.32,2.63,0,4,2,11,5.2,6,193.6,0.83,19.17,0,ortools_multitrip_vrptw

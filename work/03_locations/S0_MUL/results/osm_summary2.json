@@ -1,0 +1,4125 @@
+{
+ "building:commercial": [
+  {
+   "km": 0.013,
+   "lat": 47.39456,
+   "lon": 8.47465,
+   "tags": {
+    "building": "commercial",
+    "name": "Gleis 70",
+    "operator": "Genossenschaft Gleis 70"
+   }
+  },
+  {
+   "km": 0.061,
+   "lat": 47.39495,
+   "lon": 8.47404,
+   "tags": {
+    "building": "commercial",
+    "name": "Stellwerk Zürich Mülligen"
+   }
+  },
+  {
+   "km": 0.601,
+   "lat": 47.3929,
+   "lon": 8.48213,
+   "tags": {
+    "building": "commercial",
+    "name": "Cargo Domizil Zentrum Mülligen"
+   }
+  }
+ ],
+ "railway:rail/yard": [
+  {
+   "km": 0.034,
+   "lat": 47.39473,
+   "lon": 8.4748,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.039,
+   "lat": 47.39482,
+   "lon": 8.47468,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.044,
+   "lat": 47.39466,
+   "lon": 8.47503,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.048,
+   "lat": 47.39493,
+   "lon": 8.47458,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.055,
+   "lat": 47.395,
+   "lon": 8.47453,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.055,
+   "lat": 47.39499,
+   "lon": 8.47451,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.072,
+   "lat": 47.39514,
+   "lon": 8.47432,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.075,
+   "lat": 47.39515,
+   "lon": 8.4742,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.075,
+   "lat": 47.39516,
+   "lon": 8.47429,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.094,
+   "lat": 47.39519,
+   "lon": 8.47522,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.096,
+   "lat": 47.39529,
+   "lon": 8.47396,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.098,
+   "lat": 47.39529,
+   "lon": 8.47392,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.104,
+   "lat": 47.39543,
+   "lon": 8.47442,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.117,
+   "lat": 47.39551,
+   "lon": 8.47405,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.134,
+   "lat": 47.39539,
+   "lon": 8.4733,
+   "tags": {
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.148,
+   "lat": 47.39424,
+   "lon": 8.47643,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.15,
+   "lat": 47.39571,
+   "lon": 8.47363,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.164,
+   "lat": 47.3943,
+   "lon": 8.47666,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.181,
+   "lat": 47.39428,
+   "lon": 8.47689,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.182,
+   "lat": 47.39417,
+   "lon": 8.47687,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.183,
+   "lat": 47.39428,
+   "lon": 8.47691,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.185,
+   "lat": 47.39573,
+   "lon": 8.47286,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.187,
+   "lat": 47.39441,
+   "lon": 8.47698,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.189,
+   "lat": 47.39583,
+   "lon": 8.47295,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.189,
+   "lat": 47.39439,
+   "lon": 8.477,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.19,
+   "lat": 47.39585,
+   "lon": 8.47296,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.19,
+   "lat": 47.39585,
+   "lon": 8.47296,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.191,
+   "lat": 47.39587,
+   "lon": 8.47297,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.202,
+   "lat": 47.39438,
+   "lon": 8.47718,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.204,
+   "lat": 47.39595,
+   "lon": 8.47284,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "ref": "708",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.204,
+   "lat": 47.39398,
+   "lon": 8.4771,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.206,
+   "lat": 47.39472,
+   "lon": 8.47722,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.219,
+   "lat": 47.3939,
+   "lon": 8.47727,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.221,
+   "lat": 47.39434,
+   "lon": 8.47742,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.223,
+   "lat": 47.39385,
+   "lon": 8.4773,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.223,
+   "lat": 47.39385,
+   "lon": 8.4773,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.232,
+   "lat": 47.39464,
+   "lon": 8.47758,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "ref": "708",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.236,
+   "lat": 47.39445,
+   "lon": 8.47764,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.237,
+   "lat": 47.39601,
+   "lon": 8.47229,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.239,
+   "lat": 47.39437,
+   "lon": 8.47767,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.239,
+   "lat": 47.39435,
+   "lon": 8.47766,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.241,
+   "lat": 47.39425,
+   "lon": 8.47767,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.25,
+   "lat": 47.39611,
+   "lon": 8.47217,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.256,
+   "lat": 47.3944,
+   "lon": 8.47789,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.259,
+   "lat": 47.39446,
+   "lon": 8.47795,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.272,
+   "lat": 47.39378,
+   "lon": 8.47795,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.276,
+   "lat": 47.39615,
+   "lon": 8.47176,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.287,
+   "lat": 47.39438,
+   "lon": 8.47831,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.303,
+   "lat": 47.39373,
+   "lon": 8.47836,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.306,
+   "lat": 47.39609,
+   "lon": 8.47118,
+   "tags": {
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.308,
+   "lat": 47.39628,
+   "lon": 8.47135,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.327,
+   "lat": 47.39354,
+   "lon": 8.47861,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.337,
+   "lat": 47.39643,
+   "lon": 8.47105,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "ref": "708",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.337,
+   "lat": 47.39367,
+   "lon": 8.4788,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.357,
+   "lat": 47.39648,
+   "lon": 8.47076,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.361,
+   "lat": 47.39361,
+   "lon": 8.47911,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.367,
+   "lat": 47.39361,
+   "lon": 8.47919,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.372,
+   "lat": 47.39362,
+   "lon": 8.47927,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.378,
+   "lat": 47.39348,
+   "lon": 8.47929,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.382,
+   "lat": 47.39328,
+   "lon": 8.47924,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.395,
+   "lat": 47.39358,
+   "lon": 8.47957,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.403,
+   "lat": 47.39369,
+   "lon": 8.47971,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.411,
+   "lat": 47.39356,
+   "lon": 8.47979,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.412,
+   "lat": 47.39312,
+   "lon": 8.47958,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.414,
+   "lat": 47.39665,
+   "lon": 8.47002,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.414,
+   "lat": 47.3931,
+   "lon": 8.4796,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.422,
+   "lat": 47.39344,
+   "lon": 8.47988,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.422,
+   "lat": 47.39342,
+   "lon": 8.47987,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.426,
+   "lat": 47.39347,
+   "lon": 8.47995,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.427,
+   "lat": 47.39356,
+   "lon": 8.48,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.43,
+   "lat": 47.39353,
+   "lon": 8.48002,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.434,
+   "lat": 47.39673,
+   "lon": 8.46978,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.434,
+   "lat": 47.39363,
+   "lon": 8.48013,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.45,
+   "lat": 47.39295,
+   "lon": 8.48002,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.455,
+   "lat": 47.39356,
+   "lon": 8.48038,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.461,
+   "lat": 47.3936,
+   "lon": 8.48049,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.47,
+   "lat": 47.39347,
+   "lon": 8.48056,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.47,
+   "lat": 47.39343,
+   "lon": 8.48055,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.47,
+   "lat": 47.39342,
+   "lon": 8.48054,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.471,
+   "lat": 47.39361,
+   "lon": 8.48062,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.479,
+   "lat": 47.39359,
+   "lon": 8.48073,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.486,
+   "lat": 47.39349,
+   "lon": 8.48078,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.488,
+   "lat": 47.39357,
+   "lon": 8.48083,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.5,
+   "lat": 47.39358,
+   "lon": 8.481,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.507,
+   "lat": 47.39359,
+   "lon": 8.4811,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.521,
+   "lat": 47.39707,
+   "lon": 8.46871,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "ref": "708",
+    "service": "yard"
+   }
+  },
+  {
+   "km": 0.599,
+   "lat": 47.393,
+   "lon": 8.48215,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard",
+    "usage": "freight"
+   }
+  },
+  {
+   "km": 0.6,
+   "lat": 47.39304,
+   "lon": 8.48217,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "yard",
+    "usage": "freight"
+   }
+  }
+ ],
+ "road:unclassified": [
+  {
+   "km": 0.049,
+   "lat": 47.39453,
+   "lon": 8.47386,
+   "tags": {
+    "highway": "unclassified",
+    "maxspeed": "50",
+    "name": "Hermetschloostrasse"
+   }
+  },
+  {
+   "km": 0.06,
+   "lat": 47.39417,
+   "lon": 8.47386,
+   "tags": {
+    "highway": "unclassified",
+    "maxspeed": "50",
+    "name": "Hermetschloostrasse"
+   }
+  },
+  {
+   "km": 0.082,
+   "lat": 47.39466,
+   "lon": 8.47344,
+   "tags": {
+    "highway": "unclassified",
+    "maxspeed": "60",
+    "name": "Hermetschloostrasse"
+   }
+  },
+  {
+   "km": 0.1,
+   "lat": 47.39385,
+   "lon": 8.47359,
+   "tags": {
+    "highway": "unclassified",
+    "maxspeed": "50",
+    "name": "Hermetschloostrasse"
+   }
+  },
+  {
+   "km": 0.122,
+   "lat": 47.39366,
+   "lon": 8.47345,
+   "tags": {
+    "highway": "unclassified",
+    "maxspeed": "50",
+    "name": "Hermetschloostrasse"
+   }
+  },
+  {
+   "km": 0.178,
+   "lat": 47.39601,
+   "lon": 8.47371,
+   "tags": {
+    "hgv": "delivery",
+    "highway": "unclassified",
+    "maxspeed": "30",
+    "name": "Vulkanstrasse"
+   }
+  },
+  {
+   "km": 0.199,
+   "lat": 47.39512,
+   "lon": 8.47698,
+   "tags": {
+    "highway": "unclassified",
+    "maxspeed": "30",
+    "name": "Vulkanstrasse"
+   }
+  },
+  {
+   "km": 0.237,
+   "lat": 47.39357,
+   "lon": 8.47734,
+   "tags": {
+    "highway": "unclassified",
+    "maxspeed": "50",
+    "name": "Hermetschloostrasse"
+   }
+  },
+  {
+   "km": 0.362,
+   "lat": 47.39447,
+   "lon": 8.4793,
+   "tags": {
+    "highway": "unclassified",
+    "maxspeed": "30",
+    "name": "Vulkanstrasse"
+   }
+  },
+  {
+   "km": 0.469,
+   "lat": 47.39103,
+   "lon": 8.47804,
+   "tags": {
+    "highway": "unclassified",
+    "maxspeed": "30",
+    "name": "Farbhofstrasse"
+   }
+  },
+  {
+   "km": 0.56,
+   "lat": 47.39379,
+   "lon": 8.48186,
+   "tags": {
+    "highway": "unclassified",
+    "maxspeed": "30",
+    "name": "Vulkanstrasse"
+   }
+  }
+ ],
+ "landuse:basin": [
+  {
+   "km": 0.092,
+   "lat": 47.39529,
+   "lon": 8.47417,
+   "tags": {
+    "landuse": "basin"
+   }
+  }
+ ],
+ "road:secondary": [
+  {
+   "km": 0.099,
+   "lat": 47.39476,
+   "lon": 8.47324,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Hermetschloobrücke"
+   }
+  },
+  {
+   "km": 0.114,
+   "lat": 47.39444,
+   "lon": 8.47298,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Hermetschloobrücke"
+   }
+  },
+  {
+   "km": 0.115,
+   "lat": 47.39431,
+   "lon": 8.473,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Hermetschloobrücke"
+   }
+  },
+  {
+   "km": 0.128,
+   "lat": 47.39489,
+   "lon": 8.4729,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Hermetschloobrücke"
+   }
+  },
+  {
+   "km": 0.143,
+   "lat": 47.39405,
+   "lon": 8.47273,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Hermetschloobrücke"
+   }
+  },
+  {
+   "km": 0.143,
+   "lat": 47.39498,
+   "lon": 8.47273,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Hermetschloobrücke"
+   }
+  },
+  {
+   "km": 0.153,
+   "lat": 47.39385,
+   "lon": 8.4727,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Hermetschloobrücke"
+   }
+  },
+  {
+   "km": 0.158,
+   "lat": 47.39389,
+   "lon": 8.4726,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Hermetschloobrücke"
+   }
+  },
+  {
+   "km": 0.162,
+   "lat": 47.39381,
+   "lon": 8.47261,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Badenerstrasse"
+   }
+  },
+  {
+   "km": 0.163,
+   "lat": 47.39573,
+   "lon": 8.47332,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Hermetschloobrücke"
+   }
+  },
+  {
+   "km": 0.166,
+   "lat": 47.39374,
+   "lon": 8.47259,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50"
+   }
+  },
+  {
+   "km": 0.168,
+   "lat": 47.39509,
+   "lon": 8.47244,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Hermetschloobrücke"
+   }
+  },
+  {
+   "km": 0.169,
+   "lat": 47.39376,
+   "lon": 8.47254,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50"
+   }
+  },
+  {
+   "km": 0.174,
+   "lat": 47.39424,
+   "lon": 8.47222,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Hermetschloobrücke"
+   }
+  },
+  {
+   "km": 0.178,
+   "lat": 47.39393,
+   "lon": 8.47229,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Badenerstrasse"
+   }
+  },
+  {
+   "km": 0.187,
+   "lat": 47.39381,
+   "lon": 8.47224,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Badenerstrasse"
+   }
+  },
+  {
+   "km": 0.203,
+   "lat": 47.39493,
+   "lon": 8.47188,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Hermetschloobrücke"
+   }
+  },
+  {
+   "km": 0.206,
+   "lat": 47.39449,
+   "lon": 8.47177,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Hermetschloobrücke"
+   }
+  },
+  {
+   "km": 0.211,
+   "lat": 47.39399,
+   "lon": 8.47181,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 0.294,
+   "lat": 47.39458,
+   "lon": 8.47059,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 0.312,
+   "lat": 47.3973,
+   "lon": 8.47425,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Hermetschloobrücke"
+   }
+  },
+  {
+   "km": 0.352,
+   "lat": 47.39767,
+   "lon": 8.47443,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Hermetschloobrücke"
+   }
+  },
+  {
+   "km": 0.381,
+   "lat": 47.39484,
+   "lon": 8.46946,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 0.457,
+   "lat": 47.39534,
+   "lon": 8.46856,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 0.515,
+   "lat": 47.39558,
+   "lon": 8.46785,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 0.537,
+   "lat": 47.39569,
+   "lon": 8.46759,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 0.556,
+   "lat": 47.39578,
+   "lon": 8.46736,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 0.562,
+   "lat": 47.39565,
+   "lon": 8.46722,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 0.599,
+   "lat": 47.39585,
+   "lon": 8.46679,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 0.647,
+   "lat": 47.39612,
+   "lon": 8.46624,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 0.72,
+   "lat": 47.39645,
+   "lon": 8.46538,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 0.8,
+   "lat": 47.39664,
+   "lon": 8.46435,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 0.909,
+   "lat": 47.39715,
+   "lon": 8.46307,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 0.964,
+   "lat": 47.39727,
+   "lon": 8.46236,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 1.004,
+   "lat": 47.39736,
+   "lon": 8.46184,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 1.015,
+   "lat": 47.39728,
+   "lon": 8.46165,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 1.055,
+   "lat": 47.39752,
+   "lon": 8.46122,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 1.119,
+   "lat": 47.39344,
+   "lon": 8.48928,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Max-Högger-Strasse"
+   }
+  },
+  {
+   "km": 1.121,
+   "lat": 47.39759,
+   "lon": 8.46032,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 1.138,
+   "lat": 47.39297,
+   "lon": 8.48944,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Aargauerstrasse"
+   }
+  },
+  {
+   "km": 1.175,
+   "lat": 47.39779,
+   "lon": 8.45966,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 1.18,
+   "lat": 47.3943,
+   "lon": 8.49017,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Meierwiesenstrasse"
+   }
+  },
+  {
+   "km": 1.202,
+   "lat": 47.39367,
+   "lon": 8.49042,
+   "tags": {
+    "highway": "secondary",
+    "maxheight": "default",
+    "maxspeed": "50",
+    "name": "Max-Högger-Strasse"
+   }
+  },
+  {
+   "km": 1.204,
+   "lat": 47.39444,
+   "lon": 8.4905,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Meierwiesenstrasse"
+   }
+  },
+  {
+   "km": 1.21,
+   "lat": 47.39423,
+   "lon": 8.49057,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Meierwiesenstrasse"
+   }
+  },
+  {
+   "km": 1.212,
+   "lat": 47.39794,
+   "lon": 8.45922,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 1.213,
+   "lat": 47.40535,
+   "lon": 8.47617,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 1.22,
+   "lat": 47.4052,
+   "lon": 8.47806,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Limmattalstrasse"
+   }
+  },
+  {
+   "km": 1.221,
+   "lat": 47.40548,
+   "lon": 8.47462,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 1.222,
+   "lat": 47.39462,
+   "lon": 8.49074,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Meierwiesenstrasse"
+   }
+  },
+  {
+   "km": 1.227,
+   "lat": 47.39264,
+   "lon": 8.49057,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Aargauerstrasse"
+   }
+  },
+  {
+   "km": 1.229,
+   "lat": 47.40513,
+   "lon": 8.47898,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Limmattalstrasse"
+   }
+  },
+  {
+   "km": 1.229,
+   "lat": 47.40555,
+   "lon": 8.47406,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 1.239,
+   "lat": 47.40512,
+   "lon": 8.47946,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Limmattalstrasse"
+   }
+  },
+  {
+   "km": 1.251,
+   "lat": 47.40515,
+   "lon": 8.47988,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Limmattalstrasse"
+   }
+  },
+  {
+   "km": 1.27,
+   "lat": 47.4052,
+   "lon": 8.48041,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Limmattalstrasse"
+   }
+  },
+  {
+   "km": 1.274,
+   "lat": 47.39463,
+   "lon": 8.49142,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Bändlistrasse"
+   }
+  },
+  {
+   "km": 1.282,
+   "lat": 47.39803,
+   "lon": 8.45829,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 1.293,
+   "lat": 47.40519,
+   "lon": 8.48127,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Limmattalstrasse"
+   }
+  },
+  {
+   "km": 1.296,
+   "lat": 47.3924,
+   "lon": 8.49144,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Aargauerstrasse"
+   }
+  },
+  {
+   "km": 1.303,
+   "lat": 47.40541,
+   "lon": 8.4808,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Frankentalerstrasse"
+   }
+  },
+  {
+   "km": 1.316,
+   "lat": 47.40291,
+   "lon": 8.48681,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Winzerstrasse"
+   }
+  },
+  {
+   "km": 1.317,
+   "lat": 47.40483,
+   "lon": 8.48305,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Limmattalstrasse"
+   }
+  },
+  {
+   "km": 1.323,
+   "lat": 47.39813,
+   "lon": 8.45777,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 1.324,
+   "lat": 47.40359,
+   "lon": 8.48587,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Winzerstrasse"
+   }
+  },
+  {
+   "km": 1.328,
+   "lat": 47.3934,
+   "lon": 8.49207,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Max-Högger-Strasse"
+   }
+  },
+  {
+   "km": 1.332,
+   "lat": 47.40367,
+   "lon": 8.48589,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Winzerstrasse"
+   }
+  },
+  {
+   "km": 1.332,
+   "lat": 47.40382,
+   "lon": 8.4856,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Winzerstrasse"
+   }
+  },
+  {
+   "km": 1.337,
+   "lat": 47.40412,
+   "lon": 8.48516,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Limmattalstrasse"
+   }
+  },
+  {
+   "km": 1.337,
+   "lat": 47.40571,
+   "lon": 8.48091,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Frankentalerstrasse"
+   }
+  },
+  {
+   "km": 1.337,
+   "lat": 47.40439,
+   "lon": 8.4846,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Limmattalstrasse"
+   }
+  },
+  {
+   "km": 1.345,
+   "lat": 47.4041,
+   "lon": 8.48537,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Limmattalstrasse"
+   }
+  },
+  {
+   "km": 1.347,
+   "lat": 47.40387,
+   "lon": 8.48584,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Limmattalstrasse"
+   }
+  },
+  {
+   "km": 1.349,
+   "lat": 47.39227,
+   "lon": 8.49211,
+   "tags": {
+    "highway": "secondary",
+    "maxheight": "default",
+    "maxspeed": "50",
+    "name": "Aargauerstrasse"
+   }
+  },
+  {
+   "km": 1.357,
+   "lat": 47.40646,
+   "lon": 8.47091,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 1.361,
+   "lat": 47.39435,
+   "lon": 8.49258,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Bändlistrasse"
+   }
+  },
+  {
+   "km": 1.365,
+   "lat": 47.40178,
+   "lon": 8.48911,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Winzerstrasse"
+   }
+  },
+  {
+   "km": 1.4,
+   "lat": 47.3933,
+   "lon": 8.49302,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Europabrücke"
+   }
+  },
+  {
+   "km": 1.4,
+   "lat": 47.39373,
+   "lon": 8.49307,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Europabrücke"
+   }
+  },
+  {
+   "km": 1.404,
+   "lat": 47.39337,
+   "lon": 8.49307,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Würzgrabenstrasse"
+   }
+  },
+  {
+   "km": 1.409,
+   "lat": 47.39323,
+   "lon": 8.49313,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Würzgrabenstrasse"
+   }
+  },
+  {
+   "km": 1.409,
+   "lat": 47.39373,
+   "lon": 8.49318,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Europabrücke"
+   }
+  },
+  {
+   "km": 1.411,
+   "lat": 47.39218,
+   "lon": 8.49293,
+   "tags": {
+    "highway": "secondary",
+    "maxheight": "default",
+    "maxspeed": "50",
+    "name": "Aargauerstrasse"
+   }
+  },
+  {
+   "km": 1.412,
+   "lat": 47.40641,
+   "lon": 8.48103,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Frankentalerstrasse",
+    "ref": "295.3"
+   }
+  },
+  {
+   "km": 1.413,
+   "lat": 47.39331,
+   "lon": 8.49318,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Würzgrabenstrasse"
+   }
+  },
+  {
+   "km": 1.45,
+   "lat": 47.39326,
+   "lon": 8.49368,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Würzgrabenstrasse"
+   }
+  },
+  {
+   "km": 1.466,
+   "lat": 47.40706,
+   "lon": 8.48042,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Frankentalerstrasse",
+    "ref": "295.3"
+   }
+  },
+  {
+   "km": 1.471,
+   "lat": 47.40726,
+   "lon": 8.47963,
+   "tags": {
+    "highway": "secondary",
+    "name": "Frankentalerstrasse",
+    "ref": "295.3"
+   }
+  },
+  {
+   "km": 1.475,
+   "lat": 47.39835,
+   "lon": 8.45574,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 1.484,
+   "lat": 47.40753,
+   "lon": 8.47878,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Frankentalerstrasse",
+    "ref": "295.3"
+   }
+  },
+  {
+   "km": 1.486,
+   "lat": 47.39618,
+   "lon": 8.49408,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Europabrücke"
+   }
+  },
+  {
+   "km": 1.486,
+   "lat": 47.3922,
+   "lon": 8.49395,
+   "tags": {
+    "highway": "secondary",
+    "maxheight": "default",
+    "maxspeed": "50",
+    "name": "Aargauerstrasse"
+   }
+  },
+  {
+   "km": 1.486,
+   "lat": 47.39327,
+   "lon": 8.49416,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Würzgrabenstrasse"
+   }
+  },
+  {
+   "km": 1.502,
+   "lat": 47.40776,
+   "lon": 8.47829,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Frankentalerstrasse",
+    "ref": "295.3"
+   }
+  },
+  {
+   "km": 1.504,
+   "lat": 47.3985,
+   "lon": 8.45541,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 1.508,
+   "lat": 47.39326,
+   "lon": 8.49446,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Würzgrabenstrasse"
+   }
+  },
+  {
+   "km": 1.51,
+   "lat": 47.39691,
+   "lon": 8.49424,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Europabrücke"
+   }
+  },
+  {
+   "km": 1.512,
+   "lat": 47.40073,
+   "lon": 8.49236,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Winzerstrasse"
+   }
+  }
+ ],
+ "road:secondary_link": [
+  {
+   "km": 0.1,
+   "lat": 47.39471,
+   "lon": 8.4732,
+   "tags": {
+    "highway": "secondary_link",
+    "maxspeed": "60"
+   }
+  },
+  {
+   "km": 0.564,
+   "lat": 47.39574,
+   "lon": 8.46723,
+   "tags": {
+    "highway": "secondary_link",
+    "maxspeed": "60",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 0.939,
+   "lat": 47.39715,
+   "lon": 8.46265,
+   "tags": {
+    "highway": "secondary_link",
+    "maxspeed": "60",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 1.09,
+   "lat": 47.39756,
+   "lon": 8.46074,
+   "tags": {
+    "highway": "secondary_link",
+    "maxspeed": "50",
+    "name": "Zürcherstrasse"
+   }
+  },
+  {
+   "km": 1.414,
+   "lat": 47.39417,
+   "lon": 8.49328,
+   "tags": {
+    "highway": "secondary_link",
+    "maxspeed": "50"
+   }
+  },
+  {
+   "km": 1.418,
+   "lat": 47.39407,
+   "lon": 8.49333,
+   "tags": {
+    "highway": "secondary_link",
+    "maxspeed": "60",
+    "name": "Hönggerrampe"
+   }
+  },
+  {
+   "km": 1.424,
+   "lat": 47.39383,
+   "lon": 8.49339,
+   "tags": {
+    "highway": "secondary_link",
+    "maxspeed": "60",
+    "name": "Hönggerrampe"
+   }
+  },
+  {
+   "km": 1.429,
+   "lat": 47.39418,
+   "lon": 8.49348,
+   "tags": {
+    "highway": "secondary_link",
+    "maxspeed": "60",
+    "name": "Hönggerrampe"
+   }
+  },
+  {
+   "km": 1.429,
+   "lat": 47.3941,
+   "lon": 8.49347,
+   "tags": {
+    "highway": "secondary_link",
+    "maxspeed": "60",
+    "name": "Hönggerrampe"
+   }
+  },
+  {
+   "km": 1.46,
+   "lat": 47.39403,
+   "lon": 8.49389,
+   "tags": {
+    "highway": "secondary_link",
+    "maxspeed": "60",
+    "name": "Hönggerrampe"
+   }
+  },
+  {
+   "km": 1.486,
+   "lat": 47.3938,
+   "lon": 8.49421,
+   "tags": {
+    "highway": "secondary_link",
+    "maxspeed": "60",
+    "name": "Hönggerrampe"
+   }
+  },
+  {
+   "km": 1.487,
+   "lat": 47.39425,
+   "lon": 8.49425,
+   "tags": {
+    "highway": "secondary_link",
+    "maxheight": "default",
+    "maxspeed": "60",
+    "name": "Hönggerrampe"
+   }
+  },
+  {
+   "km": 1.49,
+   "lat": 47.3942,
+   "lon": 8.49428,
+   "tags": {
+    "highway": "secondary_link",
+    "maxheight": "default",
+    "maxspeed": "60",
+    "name": "Hönggerrampe"
+   }
+  },
+  {
+   "km": 1.502,
+   "lat": 47.39393,
+   "lon": 8.49444,
+   "tags": {
+    "highway": "secondary_link",
+    "maxspeed": "60",
+    "name": "Hönggerrampe"
+   }
+  },
+  {
+   "km": 1.51,
+   "lat": 47.39311,
+   "lon": 8.49445,
+   "tags": {
+    "highway": "secondary_link",
+    "maxspeed": "50",
+    "name": "Würzgrabenstrasse"
+   }
+  }
+ ],
+ "landuse:railway": [
+  {
+   "km": 0.123,
+   "lat": 47.39551,
+   "lon": 8.47381,
+   "tags": {
+    "landuse": "railway",
+    "name": "Rangierbahnhof Mülligen"
+   }
+  },
+  {
+   "km": 1.022,
+   "lat": 47.39533,
+   "lon": 8.46098,
+   "tags": {
+    "landuse": "railway"
+   }
+  }
+ ],
+ "road:tertiary": [
+  {
+   "km": 0.137,
+   "lat": 47.3934,
+   "lon": 8.47369,
+   "tags": {
+    "highway": "tertiary",
+    "maxspeed": "50",
+    "name": "Badenerstrasse"
+   }
+  },
+  {
+   "km": 0.147,
+   "lat": 47.39366,
+   "lon": 8.473,
+   "tags": {
+    "highway": "tertiary",
+    "maxspeed": "50",
+    "name": "Badenerstrasse"
+   }
+  },
+  {
+   "km": 0.2,
+   "lat": 47.39275,
+   "lon": 8.47515,
+   "tags": {
+    "highway": "tertiary",
+    "maxspeed": "50",
+    "name": "Badenerstrasse"
+   }
+  },
+  {
+   "km": 0.237,
+   "lat": 47.3926,
+   "lon": 8.47593,
+   "tags": {
+    "highway": "tertiary",
+    "maxspeed": "50",
+    "name": "Badenerstrasse"
+   }
+  },
+  {
+   "km": 0.403,
+   "lat": 47.39171,
+   "lon": 8.47792,
+   "tags": {
+    "highway": "tertiary",
+    "maxspeed": "50",
+    "name": "Badenerstrasse"
+   }
+  },
+  {
+   "km": 0.433,
+   "lat": 47.39157,
+   "lon": 8.4783,
+   "tags": {
+    "highway": "tertiary",
+    "maxspeed": "30",
+    "name": "Badenerstrasse"
+   }
+  },
+  {
+   "km": 0.449,
+   "lat": 47.39139,
+   "lon": 8.4783,
+   "tags": {
+    "highway": "tertiary",
+    "maxspeed": "50",
+    "name": "Badenerstrasse"
+   }
+  },
+  {
+   "km": 0.493,
+   "lat": 47.39107,
+   "lon": 8.47865,
+   "tags": {
+    "highway": "tertiary",
+    "maxspeed": "50",
+    "name": "Badenerstrasse"
+   }
+  },
+  {
+   "km": 0.5,
+   "lat": 47.39113,
+   "lon": 8.4789,
+   "tags": {
+    "highway": "tertiary",
+    "maxspeed": "30",
+    "name": "Badenerstrasse"
+   }
+  }
+ ],
+ "railway:rail/siding": [
+  {
+   "km": 0.148,
+   "lat": 47.39509,
+   "lon": 8.47627,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "siding"
+   }
+  },
+  {
+   "km": 0.156,
+   "lat": 47.39517,
+   "lon": 8.47631,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "siding"
+   }
+  },
+  {
+   "km": 0.379,
+   "lat": 47.39426,
+   "lon": 8.47953,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "siding"
+   }
+  },
+  {
+   "km": 0.433,
+   "lat": 47.39404,
+   "lon": 8.48021,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "siding"
+   }
+  },
+  {
+   "km": 0.496,
+   "lat": 47.39391,
+   "lon": 8.48103,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "service": "siding"
+   }
+  }
+ ],
+ "railway:rail/-": [
+  {
+   "km": 0.201,
+   "lat": 47.39487,
+   "lon": 8.47712,
+   "tags": {
+    "maxspeed": "130",
+    "operator": "SBB",
+    "railway": "rail",
+    "ref": "710",
+    "usage": "main"
+   }
+  },
+  {
+   "km": 0.205,
+   "lat": 47.39493,
+   "lon": 8.47715,
+   "tags": {
+    "maxspeed": "130",
+    "operator": "SBB",
+    "railway": "rail",
+    "ref": "710",
+    "usage": "main"
+   }
+  },
+  {
+   "km": 0.231,
+   "lat": 47.39253,
+   "lon": 8.4735,
+   "tags": {
+    "maxspeed": "100",
+    "operator": "SBB",
+    "railway": "rail",
+    "usage": "branch"
+   }
+  },
+  {
+   "km": 0.268,
+   "lat": 47.39462,
+   "lon": 8.47806,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "ref": "710",
+    "usage": "branch"
+   }
+  },
+  {
+   "km": 0.27,
+   "lat": 47.39465,
+   "lon": 8.47808,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "ref": "710",
+    "usage": "branch"
+   }
+  },
+  {
+   "km": 0.284,
+   "lat": 47.39208,
+   "lon": 8.4757,
+   "tags": {
+    "maxspeed": "100",
+    "operator": "SBB",
+    "railway": "rail",
+    "usage": "branch"
+   }
+  },
+  {
+   "km": 0.316,
+   "lat": 47.39455,
+   "lon": 8.4787,
+   "tags": {
+    "maxspeed": "130",
+    "operator": "SBB",
+    "railway": "rail",
+    "ref": "710",
+    "usage": "main"
+   }
+  },
+  {
+   "km": 0.317,
+   "lat": 47.39451,
+   "lon": 8.47871,
+   "tags": {
+    "maxspeed": "130",
+    "operator": "SBB",
+    "railway": "rail",
+    "ref": "710",
+    "usage": "main"
+   }
+  },
+  {
+   "km": 0.331,
+   "lat": 47.39441,
+   "lon": 8.4789,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "usage": "branch"
+   }
+  },
+  {
+   "km": 0.349,
+   "lat": 47.39431,
+   "lon": 8.47912,
+   "tags": {
+    "maxspeed": "130",
+    "operator": "SBB",
+    "railway": "rail",
+    "ref": "710",
+    "usage": "main"
+   }
+  },
+  {
+   "km": 0.351,
+   "lat": 47.39434,
+   "lon": 8.47916,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "usage": "branch"
+   }
+  },
+  {
+   "km": 0.353,
+   "lat": 47.39428,
+   "lon": 8.47918,
+   "tags": {
+    "maxspeed": "130",
+    "operator": "SBB",
+    "railway": "rail",
+    "ref": "710",
+    "usage": "main"
+   }
+  },
+  {
+   "km": 0.418,
+   "lat": 47.39164,
+   "lon": 8.47809,
+   "tags": {
+    "maxspeed": "100",
+    "operator": "SBB",
+    "railway": "rail",
+    "usage": "branch"
+   }
+  },
+  {
+   "km": 0.432,
+   "lat": 47.3941,
+   "lon": 8.4802,
+   "tags": {
+    "maxspeed": "130",
+    "operator": "SBB",
+    "railway": "rail",
+    "usage": "main"
+   }
+  },
+  {
+   "km": 0.444,
+   "lat": 47.39166,
+   "lon": 8.47865,
+   "tags": {
+    "maxspeed": "100",
+    "operator": "SBB",
+    "railway": "rail",
+    "usage": "branch"
+   }
+  },
+  {
+   "km": 0.491,
+   "lat": 47.39706,
+   "lon": 8.46918,
+   "tags": {
+    "maxspeed": "130",
+    "operator": "SBB",
+    "railway": "rail",
+    "ref": "710",
+    "usage": "main"
+   }
+  },
+  {
+   "km": 0.499,
+   "lat": 47.39705,
+   "lon": 8.46905,
+   "tags": {
+    "maxspeed": "130",
+    "operator": "SBB",
+    "railway": "rail",
+    "ref": "710",
+    "usage": "main"
+   }
+  },
+  {
+   "km": 0.507,
+   "lat": 47.39376,
+   "lon": 8.48114,
+   "tags": {
+    "maxspeed": "130",
+    "operator": "SBB",
+    "railway": "rail",
+    "ref": "710",
+    "usage": "main"
+   }
+  },
+  {
+   "km": 0.62,
+   "lat": 47.39208,
+   "lon": 8.48193,
+   "tags": {
+    "maxspeed": "100",
+    "operator": "SBB",
+    "railway": "rail",
+    "ref": "711",
+    "usage": "branch"
+   }
+  },
+  {
+   "km": 0.625,
+   "lat": 47.39206,
+   "lon": 8.48198,
+   "tags": {
+    "maxspeed": "100",
+    "operator": "SBB",
+    "railway": "rail",
+    "ref": "711",
+    "usage": "branch"
+   }
+  },
+  {
+   "km": 0.642,
+   "lat": 47.39338,
+   "lon": 8.48287,
+   "tags": {
+    "operator": "SBB",
+    "railway": "rail",
+    "ref": "710",
+    "usage": "branch"
+   }
+  },
+  {
+   "km": 0.669,
+   "lat": 47.39333,
+   "lon": 8.48322,
+   "tags": {
+    "maxspeed": "130",
+    "operator": "SBB",
+    "railway": "rail",
+    "ref": "710",
+    "usage": "main"
+   }
+  },
+  {
+   "km": 0.759,
+   "lat": 47.39748,
+   "lon": 8.46543,
+   "tags": {
+    "maxspeed": "130",
+    "operator": "SBB",
+    "railway": "rail",
+    "ref": "710",
+    "usage": "main"
+   }
+  },
+  {
+   "km": 0.857,
+   "lat": 47.39771,
+   "lon": 8.46415,
+   "tags": {
+    "maxspeed": "130",
+    "operator": "SBB",
+    "railway": "rail",
+    "ref": "710",
+    "usage": "main"
+   }
+  },
+  {
+   "km": 1.314,
+   "lat": 47.39393,
+   "lon": 8.45706,
+   "tags": {
+    "maxspeed": "100",
+    "operator": "SBB",
+    "railway": "rail",
+    "usage": "branch"
+   }
+  }
+ ],
+ "landuse:construction": [
+  {
+   "km": 0.248,
+   "lat": 47.39669,
+   "lon": 8.47511,
+   "tags": {
+    "landuse": "construction"
+   }
+  },
+  {
+   "km": 0.262,
+   "lat": 47.39278,
+   "lon": 8.47213,
+   "tags": {
+    "landuse": "construction"
+   }
+  },
+  {
+   "km": 0.473,
+   "lat": 47.39861,
+   "lon": 8.47614,
+   "tags": {
+    "landuse": "construction",
+    "name": "Anschluss Schlieren"
+   }
+  },
+  {
+   "km": 0.521,
+   "lat": 47.39054,
+   "lon": 8.4782,
+   "tags": {
+    "landuse": "construction"
+   }
+  },
+  {
+   "km": 0.572,
+   "lat": 47.38952,
+   "lon": 8.47643,
+   "tags": {
+    "landuse": "construction",
+    "name": "Urban Pulse"
+   }
+  }
+ ],
+ "landuse:industrial": [
+  {
+   "km": 0.265,
+   "lat": 47.39278,
+   "lon": 8.47694,
+   "tags": {
+    "industrial": "factory",
+    "landuse": "industrial",
+    "name": "Hitachi Energy"
+   }
+  },
+  {
+   "km": 0.595,
+   "lat": 47.39703,
+   "lon": 8.48147,
+   "tags": {
+    "landuse": "industrial"
+   }
+  },
+  {
+   "km": 0.643,
+   "lat": 47.39279,
+   "lon": 8.48266,
+   "tags": {
+    "landuse": "industrial"
+   }
+  }
+ ],
+ "road:service": [
+  {
+   "km": 0.268,
+   "lat": 47.39509,
+   "lon": 8.47105,
+   "tags": {
+    "highway": "service",
+    "maxheight": "default"
+   }
+  },
+  {
+   "km": 0.346,
+   "lat": 47.39168,
+   "lon": 8.47643,
+   "tags": {
+    "highway": "service",
+    "name": "Ernst-Zöbeli-Weg"
+   }
+  },
+  {
+   "km": 0.393,
+   "lat": 47.39308,
+   "lon": 8.46972,
+   "tags": {
+    "highway": "service",
+    "maxspeed": "30",
+    "name": "Dachslernstrasse"
+   }
+  },
+  {
+   "km": 0.644,
+   "lat": 47.39854,
+   "lon": 8.46838,
+   "tags": {
+    "hgv": "no",
+    "highway": "service",
+    "service": "parking_aisle"
+   }
+  },
+  {
+   "km": 0.742,
+   "lat": 47.40037,
+   "lon": 8.47918,
+   "tags": {
+    "hgv": "no",
+    "highway": "service",
+    "maxspeed": "20"
+   }
+  },
+  {
+   "km": 0.756,
+   "lat": 47.39333,
+   "lon": 8.48439,
+   "tags": {
+    "highway": "service",
+    "maxspeed": "10",
+    "maxweight": "18"
+   }
+  },
+  {
+   "km": 0.772,
+   "lat": 47.39346,
+   "lon": 8.48463,
+   "tags": {
+    "highway": "service",
+    "maxspeed": "10",
+    "maxweight": "32"
+   }
+  }
+ ],
+ "road:residential": [
+  {
+   "km": 0.287,
+   "lat": 47.39201,
+   "lon": 8.47348,
+   "tags": {
+    "highway": "residential",
+    "maxspeed": "30",
+    "name": "Ernst-Zöbeli-Strasse"
+   }
+  },
+  {
+   "km": 0.312,
+   "lat": 47.39294,
+   "lon": 8.47105,
+   "tags": {
+    "highway": "residential",
+    "maxspeed": "30",
+    "name": "Feusisbergli"
+   }
+  },
+  {
+   "km": 0.331,
+   "lat": 47.39182,
+   "lon": 8.47258,
+   "tags": {
+    "highway": "residential",
+    "maxspeed": "30",
+    "name": "Dachslernstrasse"
+   }
+  },
+  {
+   "km": 0.339,
+   "lat": 47.39263,
+   "lon": 8.47094,
+   "tags": {
+    "highway": "residential",
+    "maxspeed": "30",
+    "name": "Dachslernstrasse"
+   }
+  },
+  {
+   "km": 0.356,
+   "lat": 47.39258,
+   "lon": 8.47829,
+   "tags": {
+    "highway": "residential",
+    "name": "Micafilstrasse"
+   }
+  },
+  {
+   "km": 0.372,
+   "lat": 47.39266,
+   "lon": 8.47037,
+   "tags": {
+    "highway": "residential",
+    "maxspeed": "30",
+    "name": "Dachslernstrasse"
+   }
+  },
+  {
+   "km": 0.389,
+   "lat": 47.39155,
+   "lon": 8.47173,
+   "tags": {
+    "highway": "residential",
+    "maxspeed": "30",
+    "name": "Tischlerweg"
+   }
+  },
+  {
+   "km": 0.424,
+   "lat": 47.39088,
+   "lon": 8.47627,
+   "tags": {
+    "highway": "residential",
+    "maxspeed": "30",
+    "name": "Im Stückler"
+   }
+  },
+  {
+   "km": 0.43,
+   "lat": 47.39064,
+   "lon": 8.47415,
+   "tags": {
+    "highway": "residential",
+    "maxspeed": "30",
+    "name": "Neeserweg"
+   }
+  },
+  {
+   "km": 0.434,
+   "lat": 47.39697,
+   "lon": 8.47004,
+   "tags": {
+    "highway": "residential",
+    "name": "Vulkanstrasse"
+   }
+  },
+  {
+   "km": 0.441,
+   "lat": 47.39054,
+   "lon": 8.47491,
+   "tags": {
+    "highway": "residential",
+    "maxspeed": "30",
+    "name": "Dachslernstrasse"
+   }
+  },
+  {
+   "km": 0.449,
+   "lat": 47.39059,
+   "lon": 8.47301,
+   "tags": {
+    "highway": "residential",
+    "maxspeed": "30",
+    "name": "Neeserweg"
+   }
+  },
+  {
+   "km": 0.476,
+   "lat": 47.39091,
+   "lon": 8.47105,
+   "tags": {
+    "highway": "residential",
+    "maxspeed": "30",
+    "name": "Am Suteracher"
+   }
+  },
+  {
+   "km": 0.485,
+   "lat": 47.39013,
+   "lon": 8.47443,
+   "tags": {
+    "highway": "residential",
+    "maxspeed": "30",
+    "name": "Eigenheimstrasse"
+   }
+  },
+  {
+   "km": 0.529,
+   "lat": 47.39526,
+   "lon": 8.46756,
+   "tags": {
+    "highway": "residential",
+    "name": "Hüblerweg"
+   }
+  },
+  {
+   "km": 0.778,
+   "lat": 47.39528,
+   "lon": 8.48476,
+   "tags": {
+    "highway": "residential",
+    "maxheight": "3.2",
+    "maxspeed": "30",
+    "name": "Bändliweg"
+   }
+  },
+  {
+   "km": 0.868,
+   "lat": 47.38865,
+   "lon": 8.48213,
+   "tags": {
+    "highway": "residential",
+    "maxspeed": "10",
+    "maxweight": "28",
+    "name": "Im Struppen"
+   }
+  }
+ ],
+ "landuse:allotments": [
+  {
+   "km": 0.293,
+   "lat": 47.396,
+   "lon": 8.47771,
+   "tags": {
+    "landuse": "allotments",
+    "name": "Gartenareal Vulkan",
+    "operator": "Familiengartenverein Altstetten-Albisrieden"
+   }
+  },
+  {
+   "km": 0.531,
+   "lat": 47.39383,
+   "lon": 8.46752,
+   "tags": {
+    "landuse": "allotments"
+   }
+  },
+  {
+   "km": 0.56,
+   "lat": 47.39953,
+   "lon": 8.47499,
+   "tags": {
+    "landuse": "allotments",
+    "name": "Gartenareal Juchhof",
+    "operator": "Familiengartenverein Juchhof"
+   }
+  },
+  {
+   "km": 0.562,
+   "lat": 47.39167,
+   "lon": 8.46831,
+   "tags": {
+    "landuse": "allotments",
+    "name": "Gartenareal Herrenbergli",
+    "operator": "Familiengartenverein Altstetten-Albisrieden"
+   }
+  }
+ ],
+ "building:yes": [
+  {
+   "km": 0.342,
+   "lat": 47.39705,
+   "lon": 8.47195,
+   "tags": {
+    "building": "yes",
+    "name": "Rasensportanlage Juchhof 1",
+    "operator": "Stadt Zürich, SSD, Sportamt"
+   }
+  }
+ ],
+ "road:primary": [
+  {
+   "km": 0.347,
+   "lat": 47.39745,
+   "lon": 8.47602,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernerstrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.365,
+   "lat": 47.39776,
+   "lon": 8.47508,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernerstrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.381,
+   "lat": 47.3968,
+   "lon": 8.47824,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernerstrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.391,
+   "lat": 47.39801,
+   "lon": 8.47462,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bändlistrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.392,
+   "lat": 47.39802,
+   "lon": 8.47427,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernerstrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.392,
+   "lat": 47.39803,
+   "lon": 8.47427,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernerstrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.409,
+   "lat": 47.39815,
+   "lon": 8.47381,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernerstrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.411,
+   "lat": 47.3982,
+   "lon": 8.47473,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bändlistrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.422,
+   "lat": 47.39823,
+   "lon": 8.47347,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernerstrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.434,
+   "lat": 47.39839,
+   "lon": 8.47488,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bändlistrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.453,
+   "lat": 47.39856,
+   "lon": 8.47505,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bändlistrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.477,
+   "lat": 47.39875,
+   "lon": 8.4753,
+   "tags": {
+    "highway": "primary",
+    "maxheight": "default",
+    "maxspeed": "60",
+    "name": "Bändlistrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.503,
+   "lat": 47.39866,
+   "lon": 8.47187,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernerstrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.506,
+   "lat": 47.39899,
+   "lon": 8.47562,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bändlistrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.534,
+   "lat": 47.39918,
+   "lon": 8.47607,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bändlistrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.536,
+   "lat": 47.39699,
+   "lon": 8.4806,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernerstrasse Nord",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.555,
+   "lat": 47.39662,
+   "lon": 8.48118,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernerstrasse Nord",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.571,
+   "lat": 47.39946,
+   "lon": 8.47646,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bändlistrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.572,
+   "lat": 47.39889,
+   "lon": 8.47846,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bändlistrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.576,
+   "lat": 47.39744,
+   "lon": 8.4808,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernerstrasse Nord",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.579,
+   "lat": 47.39802,
+   "lon": 8.48016,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bändlistrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.583,
+   "lat": 47.39578,
+   "lon": 8.48202,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernerstrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.603,
+   "lat": 47.39969,
+   "lon": 8.4768,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bändlistrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.605,
+   "lat": 47.39626,
+   "lon": 8.48211,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernerstrasse Nord",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.606,
+   "lat": 47.39961,
+   "lon": 8.47732,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bändlistrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.618,
+   "lat": 47.39915,
+   "lon": 8.47001,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernerstrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.664,
+   "lat": 47.39933,
+   "lon": 8.46931,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernerstrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.697,
+   "lat": 47.39945,
+   "lon": 8.46882,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernerstrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.728,
+   "lat": 47.39957,
+   "lon": 8.46837,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernerstrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.761,
+   "lat": 47.39968,
+   "lon": 8.4679,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernerstrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.831,
+   "lat": 47.3949,
+   "lon": 8.48552,
+   "tags": {
+    "highway": "primary",
+    "maxheight": "default",
+    "maxspeed": "60",
+    "name": "Bernerstrasse Süd",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.831,
+   "lat": 47.39994,
+   "lon": 8.46693,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernerstrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.838,
+   "lat": 47.39531,
+   "lon": 8.48557,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernerstrasse Nord",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 0.914,
+   "lat": 47.40023,
+   "lon": 8.46579,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernstrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 1.037,
+   "lat": 47.39427,
+   "lon": 8.48827,
+   "tags": {
+    "highway": "primary",
+    "maxheight": "default",
+    "maxspeed": "60",
+    "name": "Bernerstrasse Süd",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 1.043,
+   "lat": 47.40068,
+   "lon": 8.46408,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernstrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 1.113,
+   "lat": 47.39435,
+   "lon": 8.48928,
+   "tags": {
+    "highway": "primary",
+    "maxheight": "default",
+    "maxspeed": "60",
+    "name": "Bernerstrasse Nord",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 1.192,
+   "lat": 47.39414,
+   "lon": 8.49033,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernerstrasse Nord",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 1.214,
+   "lat": 47.40125,
+   "lon": 8.46183,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernstrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 1.214,
+   "lat": 47.39389,
+   "lon": 8.4906,
+   "tags": {
+    "highway": "primary",
+    "maxheight": "default",
+    "maxspeed": "60",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 1.224,
+   "lat": 47.39376,
+   "lon": 8.49072,
+   "tags": {
+    "highway": "primary",
+    "maxheight": "default",
+    "maxspeed": "60",
+    "name": "Bernerstrasse Süd",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 1.27,
+   "lat": 47.39392,
+   "lon": 8.49135,
+   "tags": {
+    "highway": "primary"
+   }
+  },
+  {
+   "km": 1.298,
+   "lat": 47.40153,
+   "lon": 8.46073,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernstrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 1.319,
+   "lat": 47.39393,
+   "lon": 8.49201,
+   "tags": {
+    "highway": "primary",
+    "maxheight": "default",
+    "maxspeed": "60",
+    "name": "Bernerstrasse Nord",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 1.353,
+   "lat": 47.39287,
+   "lon": 8.49231,
+   "tags": {
+    "highway": "primary",
+    "maxheight": "default",
+    "maxspeed": "50",
+    "name": "Bernerstrasse Süd",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 1.405,
+   "lat": 47.39351,
+   "lon": 8.4931,
+   "tags": {
+    "highway": "primary",
+    "maxheight": "default",
+    "maxspeed": "60",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 1.44,
+   "lat": 47.40181,
+   "lon": 8.45871,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernstrasse",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 1.461,
+   "lat": 47.39377,
+   "lon": 8.49388,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "name": "Bernerstrasse Nord",
+    "ref": "1;3"
+   }
+  },
+  {
+   "km": 1.523,
+   "lat": 47.39337,
+   "lon": 8.49466,
+   "tags": {
+    "highway": "primary",
+    "maxspeed": "60",
+    "ref": "A1H"
+   }
+  }
+ ],
+ "landuse:grass": [
+  {
+   "km": 0.352,
+   "lat": 47.39477,
+   "lon": 8.46984,
+   "tags": {
+    "landuse": "grass"
+   }
+  },
+  {
+   "km": 0.378,
+   "lat": 47.39337,
+   "lon": 8.47924,
+   "tags": {
+    "landuse": "grass"
+   }
+  },
+  {
+   "km": 0.46,
+   "lat": 47.39145,
+   "lon": 8.47038,
+   "tags": {
+    "landuse": "grass"
+   }
+  },
+  {
+   "km": 0.51,
+   "lat": 47.39126,
+   "lon": 8.46971,
+   "tags": {
+    "landuse": "grass"
+   }
+  },
+  {
+   "km": 0.515,
+   "lat": 47.39099,
+   "lon": 8.47004,
+   "tags": {
+    "landuse": "grass"
+   }
+  }
+ ],
+ "landuse:farmland": [
+  {
+   "km": 0.39,
+   "lat": 47.39383,
+   "lon": 8.46941,
+   "tags": {
+    "landuse": "farmland",
+    "name": "Pflanzplatz Dunkelhölzli",
+    "operator": "Verein Stadtrandacker"
+   }
+  }
+ ],
+ "building:warehouse": [
+  {
+   "km": 0.405,
+   "lat": 47.39592,
+   "lon": 8.46954,
+   "tags": {
+    "building": "warehouse",
+    "name": "Postzentrum Mülligen"
+   }
+  }
+ ],
+ "landuse:residential": [
+  {
+   "km": 0.414,
+   "lat": 47.39088,
+   "lon": 8.47582,
+   "tags": {
+    "landuse": "residential",
+    "name": "Wohnsiedlung Im Stückler",
+    "operator": "Baugenossenschaft Halde Zürich"
+   }
+  },
+  {
+   "km": 0.873,
+   "lat": 47.38725,
+   "lon": 8.47892,
+   "tags": {
+    "landuse": "residential"
+   }
+  },
+  {
+   "km": 0.978,
+   "lat": 47.39658,
+   "lon": 8.48712,
+   "tags": {
+    "landuse": "residential"
+   }
+  },
+  {
+   "km": 1.98,
+   "lat": 47.39563,
+   "lon": 8.44825,
+   "tags": {
+    "landuse": "residential"
+   }
+  }
+ ],
+ "road:motorway": [
+  {
+   "km": 0.417,
+   "lat": 47.39777,
+   "lon": 8.4772,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "80",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 0.421,
+   "lat": 47.39791,
+   "lon": 8.47693,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "80",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 0.424,
+   "lat": 47.39764,
+   "lon": 8.4777,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "120",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 0.427,
+   "lat": 47.39794,
+   "lon": 8.47702,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "120",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 0.437,
+   "lat": 47.39824,
+   "lon": 8.47632,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "100",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 0.439,
+   "lat": 47.39821,
+   "lon": 8.47647,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "120",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 0.456,
+   "lat": 47.39694,
+   "lon": 8.47937,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "60",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 0.463,
+   "lat": 47.39859,
+   "lon": 8.47567,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "80",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 0.465,
+   "lat": 47.3986,
+   "lon": 8.47577,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "120",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 0.472,
+   "lat": 47.3987,
+   "lon": 8.47547,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "120",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 0.477,
+   "lat": 47.39684,
+   "lon": 8.47981,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "120",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 0.541,
+   "lat": 47.39937,
+   "lon": 8.47436,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "100",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 0.688,
+   "lat": 47.39573,
+   "lon": 8.48346,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "80",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 0.692,
+   "lat": 47.40061,
+   "lon": 8.47276,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "120",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 0.709,
+   "lat": 47.39554,
+   "lon": 8.48379,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "60",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 0.786,
+   "lat": 47.40127,
+   "lon": 8.47147,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "100",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 0.893,
+   "lat": 47.39497,
+   "lon": 8.48634,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "80",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 0.949,
+   "lat": 47.39468,
+   "lon": 8.48711,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "60",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 0.992,
+   "lat": 47.39464,
+   "lon": 8.48768,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "80",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 1.023,
+   "lat": 47.40296,
+   "lon": 8.46915,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "120",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 1.038,
+   "lat": 47.40299,
+   "lon": 8.46876,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "100",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 1.068,
+   "lat": 47.3943,
+   "lon": 8.48869,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "60",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 1.175,
+   "lat": 47.39414,
+   "lon": 8.4901,
+   "tags": {
+    "highway": "motorway",
+    "maxheight": "default",
+    "maxspeed": "80",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 1.203,
+   "lat": 47.4039,
+   "lon": 8.4666,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "100",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 1.349,
+   "lat": 47.40444,
+   "lon": 8.46423,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "120",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 1.366,
+   "lat": 47.40458,
+   "lon": 8.46413,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "100",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 1.37,
+   "lat": 47.39375,
+   "lon": 8.49266,
+   "tags": {
+    "highway": "motorway",
+    "maxheight": "default",
+    "maxspeed": "80",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 1.37,
+   "lat": 47.39371,
+   "lon": 8.49266,
+   "tags": {
+    "highway": "motorway",
+    "maxheight": "default",
+    "maxspeed": "80",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 1.479,
+   "lat": 47.39363,
+   "lon": 8.49411,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "60",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 1.479,
+   "lat": 47.39368,
+   "lon": 8.49411,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "60",
+    "ref": "A1H"
+   }
+  },
+  {
+   "km": 1.497,
+   "lat": 47.40497,
+   "lon": 8.462,
+   "tags": {
+    "highway": "motorway",
+    "maxspeed": "120",
+    "ref": "A1H"
+   }
+  }
+ ],
+ "building:stadium": [
+  {
+   "km": 0.426,
+   "lat": 47.39534,
+   "lon": 8.48002,
+   "tags": {
+    "building": "stadium",
+    "name": "Swiss Life Arena",
+    "operator": "ZSC Lions AG"
+   }
+  }
+ ],
+ "road:motorway_link": [
+  {
+   "km": 0.432,
+   "lat": 47.39796,
+   "lon": 8.47709,
+   "tags": {
+    "highway": "motorway_link",
+    "maxspeed": "40"
+   }
+  },
+  {
+   "km": 0.492,
+   "lat": 47.39864,
+   "lon": 8.47679,
+   "tags": {
+    "highway": "motorway_link",
+    "maxspeed": "40"
+   }
+  },
+  {
+   "km": 0.504,
+   "lat": 47.39888,
+   "lon": 8.4762,
+   "tags": {
+    "highway": "motorway_link",
+    "maxspeed": "40"
+   }
+  },
+  {
+   "km": 0.506,
+   "lat": 47.39905,
+   "lon": 8.47429,
+   "tags": {
+    "highway": "motorway_link",
+    "maxspeed": "80"
+   }
+  },
+  {
+   "km": 0.548,
+   "lat": 47.39924,
+   "lon": 8.47647,
+   "tags": {
+    "highway": "motorway_link",
+    "maxspeed": "50"
+   }
+  },
+  {
+   "km": 0.8,
+   "lat": 47.39508,
+   "lon": 8.4851,
+   "tags": {
+    "highway": "motorway_link",
+    "maxspeed": "60"
+   }
+  },
+  {
+   "km": 1.579,
+   "lat": 47.40522,
+   "lon": 8.46073,
+   "tags": {
+    "highway": "motorway_link",
+    "maxspeed": "80"
+   }
+  }
+ ],
+ "landuse:emergency": [
+  {
+   "km": 0.448,
+   "lat": 47.39467,
+   "lon": 8.48044,
+   "tags": {
+    "landuse": "emergency"
+   }
+  },
+  {
+   "km": 0.503,
+   "lat": 47.39555,
+   "lon": 8.481,
+   "tags": {
+    "landuse": "emergency"
+   }
+  }
+ ],
+ "landuse:forest": [
+  {
+   "km": 0.46,
+   "lat": 47.39745,
+   "lon": 8.47878,
+   "tags": {
+    "landuse": "forest"
+   }
+  }
+ ],
+ "road:footway": [
+  {
+   "km": 0.48,
+   "lat": 47.39879,
+   "lon": 8.47525,
+   "tags": {
+    "highway": "footway",
+    "maxheight": "default"
+   }
+  },
+  {
+   "km": 0.773,
+   "lat": 47.3953,
+   "lon": 8.4847,
+   "tags": {
+    "highway": "footway",
+    "maxheight": "3.2"
+   }
+  }
+ ],
+ "landuse:farmyard": [
+  {
+   "km": 0.49,
+   "lat": 47.39825,
+   "lon": 8.47108,
+   "tags": {
+    "landuse": "farmyard",
+    "name": "Juchhof"
+   }
+  }
+ ],
+ "road:track": [
+  {
+   "km": 0.73,
+   "lat": 47.39493,
+   "lon": 8.46483,
+   "tags": {
+    "highway": "track",
+    "maxheight": "2.8",
+    "name": "Pestalozziweg"
+   }
+  }
+ ],
+ "landuse:commercial": [
+  {
+   "km": 0.832,
+   "lat": 47.39628,
+   "lon": 8.46377,
+   "tags": {
+    "landuse": "commercial"
+   }
+  },
+  {
+   "km": 0.896,
+   "lat": 47.39357,
+   "lon": 8.48632,
+   "tags": {
+    "landuse": "commercial"
+   }
+  }
+ ]
+}

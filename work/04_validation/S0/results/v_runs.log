@@ -1,0 +1,111 @@
+=== 5. Road reconciliation, 2 shippers (road cost is portal-independent; only the basis differs)
+   106.36  model 1.3 x straight, 18 km/h (S0 README)
+   117.39  detour 1.52, 18 km/h (BINZ thread)
+   117.95  OSRM km, 18 km/h (HB thread / this validation)
+    98.61  OSRM km, 22 km/h (MUL calibrated, no rush)
+    76.50  model 1.3, traffic_time_factor 0.65 (HB 'OSRM speeds' - also speeds up the 50 km line-haul!)
+   102.83  MUL thread headline (OSRM km, 22 km/h, rush x1.3 >= 06:30)
+  hop km per road group (OSRM): [('A_cafe', (4.5, 7.0), 1.99, 4), ('B_frui', (4.5, 7.0), 2.62, 2), ('B_frui', (5.0, 8.0), 2.18, 1), ('B_frui', (7.0, 11.0), 1.44, 2)]
+
+=== 8. Consistent site table (OSRM km both chains, 18/20 km/h both chains, S0-P 2 steps, auto fleet)
+  HB_c      1_shipper_20eup    S0  68.79 road 111.35/ 77.86 MH  42.56/  9.07 LT 2.49/1.73 fleet {'evan': 2} late 0
+  HB_c      2_shippers         S0  54.51 road 117.95/ 87.60 MH  63.44/ 33.09 LT 3.49/2.43 fleet {'etruck75': 3} late 0
+  HB_c      3_shippers_100eup  S0  51.53 road  91.02/ 74.44 MH  39.48/ 22.91 LT 2.91/3.02 fleet {'etruck75': 5, 'bike': 2} late 0
+  HB_c      300_drops_x3       S0  31.89 road  50.43/ 48.12 MH  18.54/ 16.23 LT 2.66/2.28 fleet {'etruck75': 11} late 0
+  HB_c      300_addr_x3        S0  47.08 road  68.84/ 63.82 MH  21.76/ 16.74 LT 3.05/2.96 fleet {'etruck75': 19} late 0
+  BINZ_c    1_shipper_20eup    S0  72.74 road 111.35/ 77.86 MH  38.61/  5.13 LT 3.46/1.73 fleet {'etruck75': 2} late 0
+  BINZ_c    2_shippers         S0  52.68 road 117.95/ 87.60 MH  65.27/ 34.92 LT 3.2/2.43 fleet {'etruck75': 3} late 0
+  BINZ_c    3_shippers_100eup  S0  48.12 road  91.02/ 74.44 MH  42.90/ 26.32 LT 3.06/3.02 fleet {'etruck75': 6} late 0
+  BINZ_c    300_drops_x3       S0  33.55 road  50.43/ 48.12 MH  16.88/ 14.56 LT 2.7/2.28 fleet {'etruck75': 12} late 0
+  BINZ_c    300_addr_x3        S0  47.38 road  68.84/ 63.82 MH  21.46/ 16.44 LT 3.06/2.96 fleet {'etruck75': 17, 'bike': 4} late 0
+  MUL_c     1_shipper_20eup    S0  72.05 road 111.35/ 77.86 MH  39.30/  5.81 LT 3.62/1.73 fleet {'etruck75': 2} late 0
+  MUL_c     2_shippers         S0  58.13 road 117.95/ 87.60 MH  59.82/ 29.47 LT 3.65/2.43 fleet {'etruck75': 3} late 0
+  MUL_c     3_shippers_100eup  S0  56.59 road  91.02/ 74.44 MH  34.43/ 17.85 LT 3.89/3.02 fleet {'etruck18': 5} late 0
+  MUL_c     300_drops_x3       S0  42.83 road  50.43/ 48.12 MH   7.59/  5.28 LT 3.1/2.28 fleet {'etruck75': 17} late 0
+  MUL_c     300_addr_x3        S0  55.63 road  68.84/ 63.82 MH  13.21/  8.19 LT 4.08/2.96 fleet {'etruck18': 16} late 0
+  HB_orig   1_shipper_20eup    S0  75.95 road 111.35/ 77.86 MH  35.40/  1.91 LT 3.51/1.73 fleet {'etruck75': 2} late 0
+  HB_orig   2_shippers         S0  54.24 road 117.95/ 87.60 MH  63.71/ 33.36 LT 3.48/2.43 fleet {'etruck75': 3} late 0
+  HB_orig   3_shippers_100eup  S0  50.66 road  91.02/ 74.44 MH  40.35/ 23.78 LT 2.96/3.02 fleet {'etruck75': 6} late 0
+  HB_orig   300_drops_x3       S0  34.14 road  50.43/ 48.12 MH  16.28/ 13.97 LT 2.65/2.28 fleet {'etruck75': 12} late 0
+  HB_orig   300_addr_x3        S0  47.66 road  68.84/ 63.82 MH  21.17/ 16.16 LT 3.24/2.96 fleet {'etruck75': 18, 'bike': 5} late 0
+  BINZ_orig 1_shipper_20eup    S0  72.70 road 111.35/ 77.86 MH  38.65/  5.16 LT 3.45/1.73 fleet {'etruck75': 2} late 0
+  BINZ_orig 2_shippers         S0  52.15 road 117.95/ 87.60 MH  65.80/ 35.44 LT 3.21/2.43 fleet {'etruck75': 3} late 0
+  BINZ_orig 3_shippers_100eup  S0  49.98 road  91.02/ 74.44 MH  41.04/ 24.46 LT 2.95/3.02 fleet {'etruck75': 5, 'bike': 2} late 0
+  BINZ_orig 300_drops_x3       S0  33.97 road  50.43/ 48.12 MH  16.46/ 14.15 LT 2.67/2.28 fleet {'etruck75': 12} late 0
+  BINZ_orig 300_addr_x3        S0  47.72 road  68.84/ 63.82 MH  21.12/ 16.11 LT 3.12/2.96 fleet {'etruck75': 19} late 0
+  MUL_orig  1_shipper_20eup    S0  72.00 road 111.35/ 77.86 MH  39.35/  5.86 LT 3.65/1.73 fleet {'etruck75': 2} late 0
+  MUL_orig  2_shippers         S0  57.92 road 117.95/ 87.60 MH  60.03/ 29.68 LT 3.62/2.43 fleet {'etruck75': 3} late 0
+  MUL_orig  3_shippers_100eup  S0  57.60 road  91.02/ 74.44 MH  33.42/ 16.85 LT 3.98/3.02 fleet {'etruck18': 5} late 0
+  MUL_orig  300_drops_x3       S0  40.82 road  50.43/ 48.12 MH   9.61/  7.30 LT 2.85/2.28 fleet {'etruck75': 16} late 0
+  MUL_orig  300_addr_x3        S0  54.49 road  68.84/ 63.82 MH  14.35/  9.33 LT 4.08/2.96 fleet {'etruck18': 15} late 0
+
+  speed sensitivity: 22 km/h city speed for BOTH chains
+  HB_c      2_shippers         S0  53.15 road  98.61/ 86.11 MH  45.45/ 32.96 LT 3.44/2.45 fleet {'etruck75': 3}
+  HB_c      3_shippers_100eup  S0  50.81 road  80.54/ 73.08 MH  29.73/ 22.26 LT 2.92/3.0 fleet {'etruck75': 6}
+  HB_c      300_drops_x3       S0  31.65 road  50.10/ 47.79 MH  18.45/ 16.14 LT 2.63/2.27 fleet {'etruck75': 11}
+  BINZ_c    2_shippers         S0  51.20 road  98.61/ 86.11 MH  47.40/ 34.91 LT 3.14/2.45 fleet {'etruck75': 3}
+  BINZ_c    3_shippers_100eup  S0  47.49 road  80.54/ 73.08 MH  33.06/ 25.59 LT 3.03/3.0 fleet {'etruck75': 6}
+  BINZ_c    300_drops_x3       S0  33.13 road  50.10/ 47.79 MH  16.97/ 14.66 LT 2.67/2.27 fleet {'etruck75': 12}
+  MUL_c     2_shippers         S0  55.44 road  98.61/ 86.11 MH  43.17/ 30.67 LT 3.56/2.45 fleet {'etruck75': 3}
+  MUL_c     3_shippers_100eup  S0  56.46 road  80.54/ 73.08 MH  24.08/ 16.62 LT 3.11/3.0 fleet {'etruck75': 8}
+  MUL_c     300_drops_x3       S0  40.68 road  50.10/ 47.79 MH   9.42/  7.11 LT 2.8/2.27 fleet {'etruck75': 16}
+
+=== 3. Handling steps (strict vs lenient) at BINZ_c, OSRM basis
+  1_shipper_20eup    S0-P(2)  72.74/MH  38.61/  5.13 | S0-R(1)  66.96/ 10.91 | S0-R strict(2, cost)  70.43/  7.43 | strict(2, cost+time)  71.79/  6.08
+  2_shippers         S0-P(2)  52.68/MH  65.27/ 34.92 | S0-R(1)  45.88/ 41.72 | S0-R strict(2, cost)  49.55/ 38.05 | strict(2, cost+time)  53.72/ 33.88
+  3_shippers_100eup  S0-P(2)  48.12/MH  42.90/ 26.32 | S0-R(1)  43.09/ 31.35 | S0-R strict(2, cost)  46.56/ 27.88 | strict(2, cost+time)  51.52/ 22.93
+  300_drops_x3       S0-P(2)  33.55/MH  16.88/ 14.56 | S0-R(1)  28.26/ 19.85 | S0-R strict(2, cost)  31.74/ 16.38 | strict(2, cost+time)  37.12/ 11.00
+  steps list pallet: ['unload_container', 'movement']  roll: ['unload_container']
+
+=== 4. Vehicles: data-pack only (e-van 3.5 t + 18 t e), at BINZ_c, OSRM
+  1_shipper_20eup    auto (incl. 7.5 t + bike)                  S0  72.74 MH  38.61/  5.13 LT 3.46 fleet {'etruck75': 2} late 0
+  1_shipper_20eup    CST only: evan + etruck18                  S0  89.46 MH  21.89/-11.60 LT 3.46 fleet {'etruck18': 2} late 0
+  1_shipper_20eup    CST + bike                                 S0  80.62 MH  30.73/ -2.76 LT 2.76 fleet {'bike': 2, 'etruck18': 1} late 0
+  1_shipper_20eup    7.5 t payload 2.5 t                        S0  72.74 MH  38.61/  5.13 LT 3.46 fleet {'etruck75': 2} late 0
+  1_shipper_20eup    7.5 t rates +15 % (fixed 87.4, var 0.76)   S0  76.14 MH  35.21/  1.73 LT 2.76 fleet {'bike': 2, 'etruck75': 1} late 0
+  1_shipper_20eup    7.5 t = 18 t e rates (upper bound)         S0  80.02 MH  31.33/ -2.16 LT 2.76 fleet {'bike': 2, 'etruck75': 1} late 0
+  2_shippers         auto (incl. 7.5 t + bike)                  S0  52.68 MH  65.27/ 34.92 LT 3.2 fleet {'etruck75': 3} late 0
+  2_shippers         CST only: evan + etruck18                  S0  63.22 MH  54.73/ 24.37 LT 2.36 fleet {'evan': 4} late 0
+  2_shippers         CST + bike                                 S0  63.22 MH  54.73/ 24.37 LT 2.36 fleet {'evan': 4} late 0
+  2_shippers         7.5 t payload 2.5 t                        S0  54.89 MH  63.06/ 32.70 LT 3.02 fleet {'etruck75': 3} late 0
+  2_shippers         7.5 t rates +15 % (fixed 87.4, var 0.76)   S0  58.04 MH  59.91/ 29.56 LT 3.2 fleet {'etruck75': 3} late 0
+  2_shippers         7.5 t = 18 t e rates (upper bound)         S0  63.73 MH  54.22/ 23.87 LT 3.2 fleet {'etruck75': 3} late 0
+  3_shippers_100eup  auto (incl. 7.5 t + bike)                  S0  48.12 MH  42.90/ 26.32 LT 3.06 fleet {'etruck75': 6} late 0
+  3_shippers_100eup  CST only: evan + etruck18                  S0  55.80 MH  35.21/ 18.64 LT 4.18 fleet {'etruck18': 5} late 0
+  3_shippers_100eup  CST + bike                                 S0  55.20 MH  35.82/ 19.24 LT 4.2 fleet {'bike': 1, 'etruck18': 5} late 0
+  3_shippers_100eup  7.5 t payload 2.5 t                        S0  50.79 MH  40.23/ 23.65 LT 2.97 fleet {'etruck75': 7} late 0
+  3_shippers_100eup  7.5 t rates +15 % (fixed 87.4, var 0.76)   S0  55.20 MH  35.82/ 19.24 LT 4.2 fleet {'bike': 1, 'etruck18': 5} late 0
+  3_shippers_100eup  7.5 t = 18 t e rates (upper bound)         S0  55.20 MH  35.82/ 19.24 LT 4.2 fleet {'bike': 1, 'etruck18': 5} late 0
+  300_drops_x3       auto (incl. 7.5 t + bike)                  S0  33.55 MH  16.88/ 14.56 LT 2.7 fleet {'etruck75': 12} late 0
+  300_drops_x3       CST only: evan + etruck18                  S0  36.34 MH  14.09/ 11.78 LT 3.19 fleet {'etruck18': 9} late 0
+  300_drops_x3       CST + bike                                 S0  36.34 MH  14.09/ 11.78 LT 3.19 fleet {'etruck18': 9} late 0
+  300_drops_x3       7.5 t payload 2.5 t                        S0  36.34 MH  14.09/ 11.78 LT 3.19 fleet {'etruck18': 9} late 0
+  300_drops_x3       7.5 t rates +15 % (fixed 87.4, var 0.76)   S0  36.34 MH  14.09/ 11.78 LT 3.19 fleet {'etruck18': 9} late 0
+  300_drops_x3       7.5 t = 18 t e rates (upper bound)         S0  36.34 MH  14.09/ 11.78 LT 3.19 fleet {'etruck18': 9} late 0
+
+=== 4/6. Night ban, Altstadt 05:00, driver span audit (BINZ_c, OSRM)
+  1_shipper_20eup    {'violations': [], 'eup_dropped_before_0500': 0.0, 'max_driver_span_h': 2.73, 'last_pre07_drop': 6.67, 'n_vehicles': 2, 'fleet': {'etruck75': 2}}
+  2_shippers         {'violations': [], 'eup_dropped_before_0500': 0.0, 'max_driver_span_h': 5.22, 'last_pre07_drop': 6.97, 'n_vehicles': 3, 'fleet': {'etruck75': 3}}
+  3_shippers_100eup  {'violations': [], 'eup_dropped_before_0500': 0.0, 'max_driver_span_h': 6.67, 'last_pre07_drop': 6.97, 'n_vehicles': 6, 'fleet': {'etruck75': 6}}
+  300_drops_x3       {'violations': [], 'eup_dropped_before_0500': 0.0, 'max_driver_span_h': 6.36, 'last_pre07_drop': 6.76, 'n_vehicles': 12, 'fleet': {'etruck75': 12}}
+
+=== 6. Noise: portal opens 06:00 (no outdoor loading) vs enclosed hall cost
+  1_shipper_20eup    base S0  72.74 | open 06:00: S0 138.89 MH best -61.03 late 0 | hall 192 m2, 2 bays -> {'low': {'capex': 380600, 'annual': 34855, 'chf_per_eup': 5.81}, 'high': {'capex': 515000, 'annual': 46146, 'chf_per_eup': 7.69}}
+  2_shippers         base S0  52.68 | open 06:00: S0  84.57 MH best   3.03 late 0 | hall 268 m2, 3 bays -> {'low': {'capex': 552400, 'annual': 50428, 'chf_per_eup': 3.3}, 'high': {'capex': 740000, 'annual': 66189, 'chf_per_eup': 4.33}}
+  3_shippers_100eup  base S0  48.12 | open 06:00: S0  50.14 MH best  24.30 late 0 | hall 342 m2, 4 bays -> {'low': {'capex': 685600, 'annual': 62729, 'chf_per_eup': 2.09}, 'high': {'capex': 925000, 'annual': 82841, 'chf_per_eup': 2.76}}
+  300_drops_x3       base S0  33.55 | open 06:00: S0  34.20 MH best  13.91 late 0 | hall 726 m2, 9 bays -> {'low': {'capex': 1481800, 'annual': 135379, 'chf_per_eup': 1.5}, 'high': {'capex': 1990000, 'annual': 178074, 'chf_per_eup': 1.98}}
+
+=== 9. +5 min per stop: hand check on fixed tours (BINZ_c, 2 shippers)
+   {'vehicle': 'etruck75#1', 'stops': 13, 'paid_h': (5.02, 6.1), 'd_paid_h': 1.08, 'expected_dh': 1.083, 'd_cost_model': 106.0, 'd_cost_hand_upper': 105.7, 'd_cost_hand_lower': 88.1}
+   {'vehicle': 'etruck75#2', 'stops': 12, 'paid_h': (5.22, 6.22), 'd_paid_h': 1.0, 'expected_dh': 1.0, 'd_cost_model': 97.9, 'd_cost_hand_upper': 97.8, 'd_cost_hand_lower': 81.5}
+   {'vehicle': 'etruck75#3', 'stops': 10, 'paid_h': (4.62, 5.29), 'd_paid_h': 0.67, 'expected_dh': 0.833, 'd_cost_model': 65.2, 'd_cost_hand_upper': 65.6, 'd_cost_hand_lower': 54.6}
+  fixed tours: vehicle cost 35.74 -> 41.01 CHF/EUP (+5.28); re-optimised model: S0 52.68 -> 63.63 late 0
+  road 18 t pre-07, 3 stops: 611.6 -> 646.3 (model d=34.8; hand d=0.25 h x 90.92 x (1+0.5 off-hours share) x 1.0728 x 1.08 = up to 39.5); off-h 2.24->2.40
+
+=== 2. Cost basis: legal 10 % night supplement (night_mode=cost) vs +50 % Citytrans off-hours, BINZ_c
+  1_shipper_20eup    benchmark S0  72.74 road 111.35/ 77.86 MH  38.61/  5.13 | cost S0  61.58 road  92.59/ 62.77 MH  31.01/  1.18
+  2_shippers         benchmark S0  52.68 road 117.95/ 87.60 MH  65.27/ 34.92 | cost S0  46.67 road 104.41/ 77.23 MH  57.74/ 30.55
+  3_shippers_100eup  benchmark S0  48.12 road  91.02/ 74.44 MH  42.90/ 26.32 | cost S0  44.99 road  83.21/ 68.25 MH  38.22/ 23.27
+  300_drops_x3       benchmark S0  33.55 road  50.43/ 48.12 MH  16.88/ 14.56 | cost S0  31.57 road  47.81/ 45.50 MH  16.25/ 13.94
+
+OSRM lookups: {'hit': 3415236, 'miss': 1915312}

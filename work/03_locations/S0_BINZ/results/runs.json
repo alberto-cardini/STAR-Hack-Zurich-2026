@@ -1,0 +1,8184 @@
+{
+ "site": {
+  "lat": 47.3615,
+  "lon": 8.52,
+  "type": "industrial",
+  "rent": 150.0
+ },
+ "osrm_detour": 1.52,
+ "runs": {
+  "1 shipper 20 EUP | detour 1.3 (model)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 20.0,
+   "stops_after_merging": 10,
+   "customer_records": 10,
+   "avg_eup_per_stop": 2.0,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 7.26,
+    "portal_chilled_handling": 0.39,
+    "portal_space (loading area)": 3.23,
+    "portal_bays_chargers_fleet_parking": 1.6,
+    "last_mile_vehicles": 47.31,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "evan: distance": 0.93,
+    "evan: time": 27.61,
+    "evan: chilled": 5.71,
+    "evan: night": 9.86,
+    "evan: congestion": 3.21
+   },
+   "s0_total_excl_main_haul": 66.34,
+   "road_ref_per_eup": 110.64,
+   "road_best_per_eup": 77.51,
+   "max_main_haul_per_eup": 44.3,
+   "max_main_haul_vs_best_road": 11.17,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 2.46,
+    "s0_max_h": 2.78,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 1.72,
+    "road_max_h": 2.05
+   },
+   "by_window": [
+    {
+     "window": "04.50-07.00",
+     "eup": 20.0,
+     "tours": 5,
+     "s0_cost_per_eup": 66.34,
+     "road_ref_cost_per_eup": 110.64,
+     "max_main_haul": 44.3,
+     "container_dispatch_from_cons_hub": "2.31-4.44 h"
+    }
+   ],
+   "vehicles": {
+    "evan": 2
+   },
+   "vehicle_paid_hours": {
+    "evan": 8.0
+   },
+   "staff": {
+    "drivers_riders": 2,
+    "portal_peak_workers": 1,
+    "portal_staff_hours": 3.0,
+    "portal_shift": "3.75-6.50",
+    "night_share_portal": 1.0
+   },
+   "portal": {
+    "area_m2": 129.0,
+    "fleet_parking_m2": 60.0,
+    "bays": {
+     "evan": 2
+    },
+    "peak_container_discharge_eup_per_h": 17.1,
+    "unloading_points": 1,
+    "staged_peak_eup": 8.0
+   },
+   "km": {
+    "s0_last_mile": 38.7,
+    "road": 410.6,
+    "road_truck_tours": 4
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.38,
+    "road": 20.3
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.9,
+    "30min": 0.8,
+    "60min": 0.6
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "evan#1",
+     "type": "evan",
+     "start_h": 4.06,
+     "end_h": 7.07,
+     "paid_h": 4.0,
+     "tours": 3,
+     "eup": 12.0,
+     "stops": 6,
+     "km": 23.2,
+     "cost_chf": 478.5
+    },
+    {
+     "vehicle": "evan#2",
+     "type": "evan",
+     "start_h": 4.22,
+     "end_h": 6.23,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 8.0,
+     "stops": 4,
+     "km": 15.5,
+     "cost_chf": 467.8
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.51
+    }
+   ],
+   "params_used": {
+    "discharge_by": "portal_staff"
+   }
+  },
+  "1 shipper 20 EUP | detour 1.52 (OSRM)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 20.0,
+   "stops_after_merging": 10,
+   "customer_records": 10,
+   "avg_eup_per_stop": 2.0,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 7.26,
+    "portal_chilled_handling": 0.39,
+    "portal_space (loading area)": 4.8,
+    "portal_bays_chargers_fleet_parking": 2.05,
+    "last_mile_vehicles": 51.64,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 1.01,
+    "etruck75: time": 30.4,
+    "etruck75: chilled": 6.28,
+    "etruck75: night": 10.45,
+    "etruck75: congestion": 3.5
+   },
+   "s0_total_excl_main_haul": 72.69,
+   "road_ref_per_eup": 111.56,
+   "road_best_per_eup": 77.97,
+   "max_main_haul_per_eup": 38.87,
+   "max_main_haul_vs_best_road": 5.28,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "driver",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 3.44,
+    "s0_max_h": 4.21,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 1.74,
+    "road_max_h": 2.09
+   },
+   "by_window": [
+    {
+     "window": "04.50-07.00",
+     "eup": 20.0,
+     "tours": 2,
+     "s0_cost_per_eup": 72.69,
+     "road_ref_cost_per_eup": 111.56,
+     "max_main_haul": 38.87,
+     "container_dispatch_from_cons_hub": "2.49-2.49 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 2
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 8.0
+   },
+   "staff": {
+    "drivers_riders": 2,
+    "portal_peak_workers": 1,
+    "portal_staff_hours": 3.0,
+    "portal_shift": "4.00-5.00",
+    "night_share_portal": 1.0
+   },
+   "portal": {
+    "area_m2": 192.0,
+    "fleet_parking_m2": 90.0,
+    "bays": {
+     "etruck75": 2
+    },
+    "peak_container_discharge_eup_per_h": 20.0,
+    "unloading_points": 1,
+    "staged_peak_eup": 20.0
+   },
+   "km": {
+    "s0_last_mile": 30.5,
+    "road": 412.3,
+    "road_truck_tours": 4
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.42,
+    "road": 20.39
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 1.0,
+    "30min": 0.9,
+    "60min": 0.6
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.25,
+     "end_h": 6.96,
+     "paid_h": 4.0,
+     "tours": 1,
+     "eup": 10.0,
+     "stops": 5,
+     "km": 17.2,
+     "cost_chf": 518.1
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.25,
+     "end_h": 6.74,
+     "paid_h": 4.0,
+     "tours": 1,
+     "eup": 10.0,
+     "stops": 5,
+     "km": 13.3,
+     "cost_chf": 514.7
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.97
+    }
+   ],
+   "params_used": {
+    "discharge_by": "driver",
+    "detour_factor": 1.52
+   }
+  },
+  "1 shipper 20 EUP | OSRM, roll containers (S0-R)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 20.0,
+   "stops_after_merging": 10,
+   "customer_records": 10,
+   "avg_eup_per_stop": 2.0,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 3.27,
+    "portal_staff (bottom-up)": 7.26,
+    "portal_chilled_handling": 0.2,
+    "portal_space (loading area)": 3.85,
+    "portal_bays_chargers_fleet_parking": 2.05,
+    "last_mile_vehicles": 50.28,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 1.01,
+    "etruck75: time": 30.4,
+    "etruck75: chilled": 6.28,
+    "etruck75: night": 9.18,
+    "etruck75: congestion": 3.41
+   },
+   "s0_total_excl_main_haul": 66.91,
+   "road_ref_per_eup": 111.56,
+   "road_best_per_eup": 77.97,
+   "max_main_haul_per_eup": 44.65,
+   "max_main_haul_vs_best_road": 11.06,
+   "handling_steps": 1,
+   "handling_steps_list": [
+    "unload_container"
+   ],
+   "handling_mode": "roll",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 3.1,
+    "s0_max_h": 3.88,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 1.74,
+    "road_max_h": 2.09
+   },
+   "by_window": [
+    {
+     "window": "04.50-07.00",
+     "eup": 20.0,
+     "tours": 2,
+     "s0_cost_per_eup": 66.91,
+     "road_ref_cost_per_eup": 111.56,
+     "max_main_haul": 44.65,
+     "container_dispatch_from_cons_hub": "2.83-2.83 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 2
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 8.0
+   },
+   "staff": {
+    "drivers_riders": 2,
+    "portal_peak_workers": 1,
+    "portal_staff_hours": 3.0,
+    "portal_shift": "4.25-5.00",
+    "night_share_portal": 1.0
+   },
+   "portal": {
+    "area_m2": 154.0,
+    "fleet_parking_m2": 90.0,
+    "bays": {
+     "etruck75": 2
+    },
+    "peak_container_discharge_eup_per_h": 30.0,
+    "unloading_points": 2,
+    "staged_peak_eup": 20.0
+   },
+   "km": {
+    "s0_last_mile": 30.5,
+    "road": 412.3,
+    "road_truck_tours": 4
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.42,
+    "road": 20.39
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 1.0,
+    "30min": 0.9,
+    "60min": 0.6
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.58,
+     "end_h": 6.96,
+     "paid_h": 4.0,
+     "tours": 1,
+     "eup": 10.0,
+     "stops": 5,
+     "km": 17.2,
+     "cost_chf": 504.5
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.58,
+     "end_h": 6.74,
+     "paid_h": 4.0,
+     "tours": 1,
+     "eup": 10.0,
+     "stops": 5,
+     "km": 13.3,
+     "cost_chf": 501.2
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.97
+    }
+   ],
+   "params_used": {
+    "handling_mode": "roll",
+    "discharge_by": "portal_staff",
+    "detour_factor": 1.52
+   }
+  },
+  "2 shippers 51 EUP | detour 1.3 (model)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 51.0,
+   "stops_after_merging": 36,
+   "customer_records": 40,
+   "avg_eup_per_stop": 1.42,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 5.82,
+    "portal_chilled_handling": 0.79,
+    "portal_space (loading area)": 2.63,
+    "portal_bays_chargers_fleet_parking": 1.2,
+    "last_mile_vehicles": 34.04,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 0.91,
+    "etruck75: time": 21.07,
+    "etruck75: chilled": 4.4,
+    "etruck75: night": 5.35,
+    "etruck75: congestion": 2.31
+   },
+   "s0_total_excl_main_haul": 51.03,
+   "road_ref_per_eup": 106.36,
+   "road_best_per_eup": 85.71,
+   "max_main_haul_per_eup": 55.33,
+   "max_main_haul_vs_best_road": 34.68,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 3.15,
+    "s0_max_h": 4.49,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.39,
+    "road_max_h": 5.18
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 3,
+     "s0_cost_per_eup": 43.51,
+     "road_ref_cost_per_eup": 106.36,
+     "max_main_haul": 62.85,
+     "container_dispatch_from_cons_hub": "2.76-3.01 h"
+    },
+    {
+     "window": "07.00-11.00",
+     "eup": 23.0,
+     "tours": 3,
+     "s0_cost_per_eup": 60.19,
+     "road_ref_cost_per_eup": 85.78,
+     "max_main_haul": 25.6,
+     "container_dispatch_from_cons_hub": "4.75-5.29 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 3
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 14.1
+   },
+   "staff": {
+    "drivers_riders": 3,
+    "portal_peak_workers": 2,
+    "portal_staff_hours": 6.0,
+    "portal_shift": "4.25-7.50",
+    "night_share_portal": 0.83
+   },
+   "portal": {
+    "area_m2": 268.0,
+    "fleet_parking_m2": 135.0,
+    "bays": {
+     "etruck75": 3
+    },
+    "peak_container_discharge_eup_per_h": 41.7,
+    "unloading_points": 2,
+    "staged_peak_eup": 28.0
+   },
+   "km": {
+    "s0_last_mile": 70.2,
+    "road": 844.9,
+    "road_truck_tours": 8
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.38,
+    "road": 16.38
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.961,
+    "30min": 0.922,
+    "60min": 0.882
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.52,
+     "end_h": 9.15,
+     "paid_h": 4.64,
+     "tours": 2,
+     "eup": 18.5,
+     "stops": 12,
+     "km": 25.4,
+     "cost_chf": 576.3
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.53,
+     "end_h": 9.3,
+     "paid_h": 4.77,
+     "tours": 2,
+     "eup": 19.5,
+     "stops": 13,
+     "km": 23.7,
+     "cost_chf": 587.3
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.77,
+     "end_h": 9.5,
+     "paid_h": 4.74,
+     "tours": 2,
+     "eup": 13.0,
+     "stops": 11,
+     "km": 21.1,
+     "cost_chf": 572.3
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.51
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 215.55
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 110.44
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 75.09
+    }
+   ],
+   "params_used": {
+    "discharge_by": "portal_staff"
+   }
+  },
+  "2 shippers 51 EUP | detour 1.52 (OSRM)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 51.0,
+   "stops_after_merging": 36,
+   "customer_records": 40,
+   "avg_eup_per_stop": 1.42,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 5.82,
+    "portal_chilled_handling": 0.79,
+    "portal_space (loading area)": 2.63,
+    "portal_bays_chargers_fleet_parking": 1.2,
+    "last_mile_vehicles": 35.37,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 1.06,
+    "etruck75: time": 21.95,
+    "etruck75: chilled": 4.6,
+    "etruck75: night": 5.35,
+    "etruck75: congestion": 2.4
+   },
+   "s0_total_excl_main_haul": 52.36,
+   "road_ref_per_eup": 117.39,
+   "road_best_per_eup": 87.02,
+   "max_main_haul_per_eup": 65.03,
+   "max_main_haul_vs_best_road": 34.66,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "etruck75 all day",
+   "lead_time": {
+    "s0_avg_h": 3.19,
+    "s0_max_h": 4.58,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.42,
+    "road_max_h": 5.32
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 3,
+     "s0_cost_per_eup": 44.65,
+     "road_ref_cost_per_eup": 117.39,
+     "max_main_haul": 72.74,
+     "container_dispatch_from_cons_hub": "2.76-3.01 h"
+    },
+    {
+     "window": "07.00-11.00",
+     "eup": 23.0,
+     "tours": 3,
+     "s0_cost_per_eup": 61.74,
+     "road_ref_cost_per_eup": 87.57,
+     "max_main_haul": 25.82,
+     "container_dispatch_from_cons_hub": "4.73-5.42 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 3
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 14.7
+   },
+   "staff": {
+    "drivers_riders": 3,
+    "portal_peak_workers": 2,
+    "portal_staff_hours": 6.0,
+    "portal_shift": "4.25-7.50",
+    "night_share_portal": 0.83
+   },
+   "portal": {
+    "area_m2": 268.0,
+    "fleet_parking_m2": 135.0,
+    "bays": {
+     "etruck75": 3
+    },
+    "peak_container_discharge_eup_per_h": 41.7,
+    "unloading_points": 2,
+    "staged_peak_eup": 28.0
+   },
+   "km": {
+    "s0_last_mile": 82.1,
+    "road": 950.0,
+    "road_truck_tours": 9
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.44,
+    "road": 18.42
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.922,
+    "30min": 0.922,
+    "60min": 0.882
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.52,
+     "end_h": 9.39,
+     "paid_h": 4.87,
+     "tours": 2,
+     "eup": 18.5,
+     "stops": 12,
+     "km": 29.7,
+     "cost_chf": 603.4
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.53,
+     "end_h": 9.53,
+     "paid_h": 4.99,
+     "tours": 2,
+     "eup": 19.5,
+     "stops": 13,
+     "km": 27.7,
+     "cost_chf": 612.6
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.77,
+     "end_h": 9.63,
+     "paid_h": 4.86,
+     "tours": 2,
+     "eup": 13.0,
+     "stops": 11,
+     "km": 24.7,
+     "cost_chf": 587.8
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.97
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 219.27
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 111.99
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 76.87
+    }
+   ],
+   "params_used": {
+    "discharge_by": "portal_staff",
+    "detour_factor": 1.52
+   }
+  },
+  "2 shippers 51 EUP | OSRM, roll containers (S0-R)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 51.0,
+   "stops_after_merging": 36,
+   "customer_records": 40,
+   "avg_eup_per_stop": 1.42,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 3.27,
+    "portal_staff (bottom-up)": 3.16,
+    "portal_chilled_handling": 0.4,
+    "portal_space (loading area)": 2.11,
+    "portal_bays_chargers_fleet_parking": 1.2,
+    "last_mile_vehicles": 35.37,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 1.06,
+    "etruck75: time": 21.95,
+    "etruck75: chilled": 4.6,
+    "etruck75: night": 5.35,
+    "etruck75: congestion": 2.4
+   },
+   "s0_total_excl_main_haul": 45.51,
+   "road_ref_per_eup": 117.39,
+   "road_best_per_eup": 87.02,
+   "max_main_haul_per_eup": 71.88,
+   "max_main_haul_vs_best_road": 41.5,
+   "handling_steps": 1,
+   "handling_steps_list": [
+    "unload_container"
+   ],
+   "handling_mode": "roll",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "etruck75 all day",
+   "lead_time": {
+    "s0_avg_h": 3.19,
+    "s0_max_h": 4.58,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.42,
+    "road_max_h": 5.32
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 3,
+     "s0_cost_per_eup": 37.8,
+     "road_ref_cost_per_eup": 117.39,
+     "max_main_haul": 79.59,
+     "container_dispatch_from_cons_hub": "2.76-3.01 h"
+    },
+    {
+     "window": "07.00-11.00",
+     "eup": 23.0,
+     "tours": 3,
+     "s0_cost_per_eup": 54.9,
+     "road_ref_cost_per_eup": 87.57,
+     "max_main_haul": 32.67,
+     "container_dispatch_from_cons_hub": "4.73-5.42 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 3
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 14.7
+   },
+   "staff": {
+    "drivers_riders": 3,
+    "portal_peak_workers": 1,
+    "portal_staff_hours": 3.2,
+    "portal_shift": "4.25-7.50",
+    "night_share_portal": 0.85
+   },
+   "portal": {
+    "area_m2": 215.0,
+    "fleet_parking_m2": 135.0,
+    "bays": {
+     "etruck75": 3
+    },
+    "peak_container_discharge_eup_per_h": 41.7,
+    "unloading_points": 2,
+    "staged_peak_eup": 28.0
+   },
+   "km": {
+    "s0_last_mile": 82.1,
+    "road": 950.0,
+    "road_truck_tours": 9
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.44,
+    "road": 18.42
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.922,
+    "30min": 0.922,
+    "60min": 0.882
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.52,
+     "end_h": 9.39,
+     "paid_h": 4.87,
+     "tours": 2,
+     "eup": 18.5,
+     "stops": 12,
+     "km": 29.7,
+     "cost_chf": 603.4
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.53,
+     "end_h": 9.53,
+     "paid_h": 4.99,
+     "tours": 2,
+     "eup": 19.5,
+     "stops": 13,
+     "km": 27.7,
+     "cost_chf": 612.6
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.77,
+     "end_h": 9.63,
+     "paid_h": 4.86,
+     "tours": 2,
+     "eup": 13.0,
+     "stops": 11,
+     "km": 24.7,
+     "cost_chf": 587.8
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.97
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 219.27
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 111.99
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 76.87
+    }
+   ],
+   "params_used": {
+    "handling_mode": "roll",
+    "discharge_by": "portal_staff",
+    "detour_factor": 1.52
+   }
+  },
+  "3 shippers 100 EUP | detour 1.3 (model)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 100.0,
+   "stops_after_merging": 69,
+   "customer_records": 90,
+   "avg_eup_per_stop": 1.45,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 5.1,
+    "portal_chilled_handling": 0.4,
+    "portal_space (loading area)": 2.36,
+    "portal_bays_chargers_fleet_parking": 1.23,
+    "last_mile_vehicles": 32.75,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 0.79,
+    "etruck75: time": 22.37,
+    "etruck75: chilled": 4.63,
+    "etruck75: night": 2.73,
+    "etruck75: congestion": 2.22
+   },
+   "s0_total_excl_main_haul": 48.39,
+   "road_ref_per_eup": 83.77,
+   "road_best_per_eup": 72.17,
+   "max_main_haul_per_eup": 35.37,
+   "max_main_haul_vs_best_road": 23.78,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 2.99,
+    "s0_max_h": 4.07,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.95,
+    "road_max_h": 5.34
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 3,
+     "s0_cost_per_eup": 44.53,
+     "road_ref_cost_per_eup": 106.36,
+     "max_main_haul": 61.83,
+     "container_dispatch_from_cons_hub": "2.76-3.01 h"
+    },
+    {
+     "window": "07.00-12.00",
+     "eup": 72.0,
+     "tours": 11,
+     "s0_cost_per_eup": 49.89,
+     "road_ref_cost_per_eup": 69.75,
+     "max_main_haul": 19.85,
+     "container_dispatch_from_cons_hub": "5.77-7.91 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 6
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 29.4
+   },
+   "staff": {
+    "drivers_riders": 6,
+    "portal_peak_workers": 4,
+    "portal_staff_hours": 12.0,
+    "portal_shift": "4.25-10.00",
+    "night_share_portal": 0.39
+   },
+   "portal": {
+    "area_m2": 472.0,
+    "fleet_parking_m2": 270.0,
+    "bays": {
+     "etruck75": 6
+    },
+    "peak_container_discharge_eup_per_h": 75.1,
+    "unloading_points": 4,
+    "staged_peak_eup": 43.0
+   },
+   "km": {
+    "s0_last_mile": 120.2,
+    "road": 1270.5,
+    "road_truck_tours": 12
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.33,
+    "road": 12.57
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.97,
+    "30min": 0.875,
+    "60min": 0.705
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.52,
+     "end_h": 9.82,
+     "paid_h": 5.3,
+     "tours": 2,
+     "eup": 19.5,
+     "stops": 13,
+     "km": 23.7,
+     "cost_chf": 640.3
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.53,
+     "end_h": 10.19,
+     "paid_h": 5.66,
+     "tours": 3,
+     "eup": 20.0,
+     "stops": 12,
+     "km": 28.5,
+     "cost_chf": 678.5
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.77,
+     "end_h": 11.24,
+     "paid_h": 6.47,
+     "tours": 3,
+     "eup": 18.5,
+     "stops": 13,
+     "km": 18.9,
+     "cost_chf": 740.3
+    },
+    {
+     "vehicle": "etruck75#4",
+     "type": "etruck75",
+     "start_h": 7.53,
+     "end_h": 11.19,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 14.5,
+     "stops": 9,
+     "km": 19.1,
+     "cost_chf": 407.6
+    },
+    {
+     "vehicle": "etruck75#5",
+     "type": "etruck75",
+     "start_h": 7.54,
+     "end_h": 11.3,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 13.0,
+     "stops": 11,
+     "km": 16.2,
+     "cost_chf": 405.1
+    },
+    {
+     "vehicle": "etruck75#6",
+     "type": "etruck75",
+     "start_h": 7.58,
+     "end_h": 11.28,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 14.5,
+     "stops": 11,
+     "km": 13.8,
+     "cost_chf": 403.1
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.51
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 215.55
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 110.44
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 75.09
+    },
+    {
+     "shipper": "C_gastro_supplies",
+     "window": [
+      8.0,
+      12.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 58.09
+    }
+   ],
+   "params_used": {
+    "discharge_by": "portal_staff"
+   }
+  },
+  "3 shippers 100 EUP | detour 1.52 (OSRM)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 100.0,
+   "stops_after_merging": 69,
+   "customer_records": 90,
+   "avg_eup_per_stop": 1.45,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 5.09,
+    "portal_chilled_handling": 0.4,
+    "portal_space (loading area)": 2.36,
+    "portal_bays_chargers_fleet_parking": 1.23,
+    "last_mile_vehicles": 33.23,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 0.93,
+    "etruck75: time": 22.61,
+    "etruck75: chilled": 4.71,
+    "etruck75: night": 2.73,
+    "etruck75: congestion": 2.26
+   },
+   "s0_total_excl_main_haul": 48.86,
+   "road_ref_per_eup": 89.84,
+   "road_best_per_eup": 73.27,
+   "max_main_haul_per_eup": 40.97,
+   "max_main_haul_vs_best_road": 24.41,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 3.02,
+    "s0_max_h": 4.16,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.98,
+    "road_max_h": 5.41
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 3,
+     "s0_cost_per_eup": 45.19,
+     "road_ref_cost_per_eup": 117.39,
+     "max_main_haul": 72.2,
+     "container_dispatch_from_cons_hub": "2.76-3.01 h"
+    },
+    {
+     "window": "07.00-12.00",
+     "eup": 72.0,
+     "tours": 11,
+     "s0_cost_per_eup": 50.29,
+     "road_ref_cost_per_eup": 70.98,
+     "max_main_haul": 20.69,
+     "container_dispatch_from_cons_hub": "5.75-8.01 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 6
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 29.8
+   },
+   "staff": {
+    "drivers_riders": 6,
+    "portal_peak_workers": 4,
+    "portal_staff_hours": 12.0,
+    "portal_shift": "4.25-10.00",
+    "night_share_portal": 0.38
+   },
+   "portal": {
+    "area_m2": 472.0,
+    "fleet_parking_m2": 270.0,
+    "bays": {
+     "etruck75": 6
+    },
+    "peak_container_discharge_eup_per_h": 75.1,
+    "unloading_points": 4,
+    "staged_peak_eup": 43.0
+   },
+   "km": {
+    "s0_last_mile": 140.5,
+    "road": 1380.0,
+    "road_truck_tours": 13
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.39,
+    "road": 13.65
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.9,
+    "30min": 0.85,
+    "60min": 0.695
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.52,
+     "end_h": 9.89,
+     "paid_h": 5.37,
+     "tours": 2,
+     "eup": 19.5,
+     "stops": 13,
+     "km": 27.8,
+     "cost_chf": 650.5
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.53,
+     "end_h": 10.33,
+     "paid_h": 5.8,
+     "tours": 3,
+     "eup": 20.0,
+     "stops": 12,
+     "km": 33.3,
+     "cost_chf": 696.0
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.77,
+     "end_h": 11.35,
+     "paid_h": 6.58,
+     "tours": 3,
+     "eup": 19.0,
+     "stops": 11,
+     "km": 28.4,
+     "cost_chf": 759.3
+    },
+    {
+     "vehicle": "etruck75#5",
+     "type": "etruck75",
+     "start_h": 7.52,
+     "end_h": 11.43,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 13.0,
+     "stops": 11,
+     "km": 18.9,
+     "cost_chf": 407.4
+    },
+    {
+     "vehicle": "etruck75#4",
+     "type": "etruck75",
+     "start_h": 7.53,
+     "end_h": 11.34,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 14.0,
+     "stops": 11,
+     "km": 16.1,
+     "cost_chf": 405.0
+    },
+    {
+     "vehicle": "etruck75#6",
+     "type": "etruck75",
+     "start_h": 7.56,
+     "end_h": 11.39,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 14.5,
+     "stops": 11,
+     "km": 16.1,
+     "cost_chf": 405.0
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.97
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 219.27
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 111.99
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 76.87
+    },
+    {
+     "shipper": "C_gastro_supplies",
+     "window": [
+      8.0,
+      12.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 58.97
+    }
+   ],
+   "params_used": {
+    "discharge_by": "portal_staff",
+    "detour_factor": 1.52
+   }
+  },
+  "3 shippers 100 EUP | OSRM, roll containers (S0-R)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 100.0,
+   "stops_after_merging": 69,
+   "customer_records": 90,
+   "avg_eup_per_stop": 1.45,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 3.27,
+    "portal_staff (bottom-up)": 2.5,
+    "portal_chilled_handling": 0.2,
+    "portal_space (loading area)": 1.95,
+    "portal_bays_chargers_fleet_parking": 1.23,
+    "last_mile_vehicles": 33.23,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 0.93,
+    "etruck75: time": 22.61,
+    "etruck75: chilled": 4.71,
+    "etruck75: night": 2.73,
+    "etruck75: congestion": 2.26
+   },
+   "s0_total_excl_main_haul": 42.38,
+   "road_ref_per_eup": 89.84,
+   "road_best_per_eup": 73.27,
+   "max_main_haul_per_eup": 47.45,
+   "max_main_haul_vs_best_road": 30.89,
+   "handling_steps": 1,
+   "handling_steps_list": [
+    "unload_container"
+   ],
+   "handling_mode": "roll",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 3.02,
+    "s0_max_h": 4.16,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.98,
+    "road_max_h": 5.41
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 3,
+     "s0_cost_per_eup": 38.71,
+     "road_ref_cost_per_eup": 117.39,
+     "max_main_haul": 78.68,
+     "container_dispatch_from_cons_hub": "2.76-3.01 h"
+    },
+    {
+     "window": "07.00-12.00",
+     "eup": 72.0,
+     "tours": 11,
+     "s0_cost_per_eup": 43.81,
+     "road_ref_cost_per_eup": 70.98,
+     "max_main_haul": 27.17,
+     "container_dispatch_from_cons_hub": "5.75-8.01 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 6
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 29.8
+   },
+   "staff": {
+    "drivers_riders": 6,
+    "portal_peak_workers": 1,
+    "portal_staff_hours": 5.8,
+    "portal_shift": "4.25-10.00",
+    "night_share_portal": 0.48
+   },
+   "portal": {
+    "area_m2": 390.0,
+    "fleet_parking_m2": 270.0,
+    "bays": {
+     "etruck75": 6
+    },
+    "peak_container_discharge_eup_per_h": 75.1,
+    "unloading_points": 4,
+    "staged_peak_eup": 43.0
+   },
+   "km": {
+    "s0_last_mile": 140.5,
+    "road": 1380.0,
+    "road_truck_tours": 13
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.39,
+    "road": 13.65
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.9,
+    "30min": 0.85,
+    "60min": 0.695
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.52,
+     "end_h": 9.89,
+     "paid_h": 5.37,
+     "tours": 2,
+     "eup": 19.5,
+     "stops": 13,
+     "km": 27.8,
+     "cost_chf": 650.5
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.53,
+     "end_h": 10.33,
+     "paid_h": 5.8,
+     "tours": 3,
+     "eup": 20.0,
+     "stops": 12,
+     "km": 33.3,
+     "cost_chf": 696.0
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.77,
+     "end_h": 11.35,
+     "paid_h": 6.58,
+     "tours": 3,
+     "eup": 19.0,
+     "stops": 11,
+     "km": 28.4,
+     "cost_chf": 759.3
+    },
+    {
+     "vehicle": "etruck75#5",
+     "type": "etruck75",
+     "start_h": 7.52,
+     "end_h": 11.43,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 13.0,
+     "stops": 11,
+     "km": 18.9,
+     "cost_chf": 407.4
+    },
+    {
+     "vehicle": "etruck75#4",
+     "type": "etruck75",
+     "start_h": 7.53,
+     "end_h": 11.34,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 14.0,
+     "stops": 11,
+     "km": 16.1,
+     "cost_chf": 405.0
+    },
+    {
+     "vehicle": "etruck75#6",
+     "type": "etruck75",
+     "start_h": 7.56,
+     "end_h": 11.39,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 14.5,
+     "stops": 11,
+     "km": 16.1,
+     "cost_chf": 405.0
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.97
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 219.27
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 111.99
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 76.87
+    },
+    {
+     "shipper": "C_gastro_supplies",
+     "window": [
+      8.0,
+      12.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 58.97
+    }
+   ],
+   "params_used": {
+    "handling_mode": "roll",
+    "discharge_by": "portal_staff",
+    "detour_factor": 1.52
+   }
+  },
+  "3 shippers x2 drops (200 EUP) | OSRM": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 200.0,
+   "stops_after_merging": 69,
+   "customer_records": 90,
+   "avg_eup_per_stop": 2.9,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 3.78,
+    "portal_chilled_handling": 0.4,
+    "portal_space (loading area)": 1.82,
+    "portal_bays_chargers_fleet_parking": 1.01,
+    "last_mile_vehicles": 26.95,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "bike: distance": 0.04,
+    "bike: time": 3.1,
+    "bike: chilled": 0.16,
+    "bike: night": 0.26,
+    "bike: congestion": 0.0,
+    "etruck75: distance": 0.73,
+    "etruck75: time": 16.39,
+    "etruck75: chilled": 2.81,
+    "etruck75: night": 1.87,
+    "etruck75: congestion": 1.59
+   },
+   "s0_total_excl_main_haul": 40.52,
+   "road_ref_per_eup": 57.63,
+   "road_best_per_eup": 52.86,
+   "max_main_haul_per_eup": 17.12,
+   "max_main_haul_vs_best_road": 12.34,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 2.73,
+    "s0_max_h": 3.51,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.54,
+    "road_max_h": 3.79
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 56.0,
+     "tours": 8,
+     "s0_cost_per_eup": 36.37,
+     "road_ref_cost_per_eup": 70.06,
+     "max_main_haul": 33.69,
+     "container_dispatch_from_cons_hub": "2.76-4.28 h"
+    },
+    {
+     "window": "07.00-12.00",
+     "eup": 144.0,
+     "tours": 38,
+     "s0_cost_per_eup": 42.13,
+     "road_ref_cost_per_eup": 50.99,
+     "max_main_haul": 8.86,
+     "container_dispatch_from_cons_hub": "5.67-8.78 h"
+    }
+   ],
+   "vehicles": {
+    "bike": 3,
+    "etruck75": 9
+   },
+   "vehicle_paid_hours": {
+    "bike": 14.1,
+    "etruck75": 43.1
+   },
+   "staff": {
+    "drivers_riders": 12,
+    "portal_peak_workers": 6,
+    "portal_staff_hours": 18.0,
+    "portal_shift": "4.25-10.75",
+    "night_share_portal": 0.34
+   },
+   "portal": {
+    "area_m2": 730.0,
+    "fleet_parking_m2": 417.0,
+    "bays": {
+     "etruck75": 9,
+     "bike": 3
+    },
+    "peak_container_discharge_eup_per_h": 113.1,
+    "unloading_points": 6,
+    "staged_peak_eup": 62.6
+   },
+   "km": {
+    "s0_last_mile": 322.6,
+    "road": 1875.3,
+    "road_truck_tours": 18
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.32,
+    "road": 9.27
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.895,
+    "30min": 0.87,
+    "60min": 0.78
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.52,
+     "end_h": 10.47,
+     "paid_h": 5.95,
+     "tours": 3,
+     "eup": 27.0,
+     "stops": 8,
+     "km": 31.9,
+     "cost_chf": 710.4
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.52,
+     "end_h": 10.42,
+     "paid_h": 5.91,
+     "tours": 3,
+     "eup": 25.0,
+     "stops": 8,
+     "km": 29.5,
+     "cost_chf": 704.2
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.52,
+     "end_h": 10.24,
+     "paid_h": 5.73,
+     "tours": 3,
+     "eup": 23.0,
+     "stops": 8,
+     "km": 26.6,
+     "cost_chf": 650.6
+    },
+    {
+     "vehicle": "etruck75#4",
+     "type": "etruck75",
+     "start_h": 4.62,
+     "end_h": 10.17,
+     "paid_h": 5.55,
+     "tours": 4,
+     "eup": 30.0,
+     "stops": 9,
+     "km": 28.6,
+     "cost_chf": 664.3
+    },
+    {
+     "vehicle": "bike#1",
+     "type": "bike",
+     "start_h": 4.66,
+     "end_h": 10.73,
+     "paid_h": 6.07,
+     "tours": 8,
+     "eup": 4.29,
+     "stops": 8,
+     "km": 47.5,
+     "cost_chf": 349.7
+    },
+    {
+     "vehicle": "etruck75#5",
+     "type": "etruck75",
+     "start_h": 7.43,
+     "end_h": 10.15,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 15.0,
+     "stops": 4,
+     "km": 16.5,
+     "cost_chf": 405.4
+    },
+    {
+     "vehicle": "etruck75#8",
+     "type": "etruck75",
+     "start_h": 7.46,
+     "end_h": 11.21,
+     "paid_h": 4.0,
+     "tours": 3,
+     "eup": 17.0,
+     "stops": 6,
+     "km": 24.7,
+     "cost_chf": 366.6
+    },
+    {
+     "vehicle": "etruck75#7",
+     "type": "etruck75",
+     "start_h": 7.53,
+     "end_h": 11.16,
+     "paid_h": 4.0,
+     "tours": 3,
+     "eup": 19.0,
+     "stops": 6,
+     "km": 20.6,
+     "cost_chf": 382.8
+    },
+    {
+     "vehicle": "etruck75#6",
+     "type": "etruck75",
+     "start_h": 7.56,
+     "end_h": 11.08,
+     "paid_h": 4.0,
+     "tours": 3,
+     "eup": 16.0,
+     "stops": 5,
+     "km": 25.2,
+     "cost_chf": 412.8
+    },
+    {
+     "vehicle": "etruck75#9",
+     "type": "etruck75",
+     "start_h": 7.56,
+     "end_h": 10.95,
+     "paid_h": 4.0,
+     "tours": 3,
+     "eup": 18.0,
+     "stops": 6,
+     "km": 17.4,
+     "cost_chf": 379.2
+    },
+    {
+     "vehicle": "bike#2",
+     "type": "bike",
+     "start_h": 7.65,
+     "end_h": 10.81,
+     "paid_h": 4.0,
+     "tours": 6,
+     "eup": 3.25,
+     "stops": 6,
+     "km": 25.7,
+     "cost_chf": 178.4
+    },
+    {
+     "vehicle": "bike#3",
+     "type": "bike",
+     "start_h": 7.65,
+     "end_h": 10.75,
+     "paid_h": 4.0,
+     "tours": 5,
+     "eup": 2.46,
+     "stops": 5,
+     "km": 28.3,
+     "cost_chf": 184.6
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 55.83
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 181.14
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 61.19
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 58.28
+    },
+    {
+     "shipper": "C_gastro_supplies",
+     "window": [
+      8.0,
+      12.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 42.85
+    }
+   ],
+   "params_used": {
+    "discharge_by": "portal_staff",
+    "detour_factor": 1.52
+   }
+  },
+  "3 shippers x2 addresses (200 EUP) | OSRM": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 200.0,
+   "stops_after_merging": 155,
+   "customer_records": 180,
+   "avg_eup_per_stop": 1.29,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 1.14,
+    "portal_chilled_handling": 0.4,
+    "portal_space (loading area)": 2.63,
+    "portal_bays_chargers_fleet_parking": 1.25,
+    "last_mile_vehicles": 39.43,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck18: distance": 1.0,
+    "etruck18: time": 26.92,
+    "etruck18: chilled": 5.58,
+    "etruck18: night": 3.25,
+    "etruck18: congestion": 2.68
+   },
+   "s0_total_excl_main_haul": 51.41,
+   "road_ref_per_eup": 70.82,
+   "road_best_per_eup": 65.67,
+   "max_main_haul_per_eup": 19.41,
+   "max_main_haul_vs_best_road": 14.27,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "driver",
+   "fleet_plan": "etruck18 all day",
+   "lead_time": {
+    "s0_avg_h": 4.34,
+    "s0_max_h": 6.39,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 3.02,
+    "road_max_h": 5.23
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 56.0,
+     "tours": 4,
+     "s0_cost_per_eup": 47.76,
+     "road_ref_cost_per_eup": 85.81,
+     "max_main_haul": 38.05,
+     "container_dispatch_from_cons_hub": "2.09-2.36 h"
+    },
+    {
+     "window": "07.00-12.00",
+     "eup": 144.0,
+     "tours": 10,
+     "s0_cost_per_eup": 52.83,
+     "road_ref_cost_per_eup": 62.29,
+     "max_main_haul": 9.47,
+     "container_dispatch_from_cons_hub": "4.94-6.03 h"
+    }
+   ],
+   "vehicles": {
+    "etruck18": 10
+   },
+   "vehicle_paid_hours": {
+    "etruck18": 55.1
+   },
+   "staff": {
+    "drivers_riders": 10,
+    "portal_peak_workers": 1,
+    "portal_staff_hours": 5.0,
+    "portal_shift": "3.50-8.50",
+    "night_share_portal": 0.7
+   },
+   "portal": {
+    "area_m2": 1054.0,
+    "fleet_parking_m2": 600.0,
+    "bays": {
+     "etruck18": 10
+    },
+    "peak_container_discharge_eup_per_h": 109.4,
+    "unloading_points": 6,
+    "staged_peak_eup": 144.0
+   },
+   "km": {
+    "s0_last_mile": 162.8,
+    "road": 1994.8,
+    "road_truck_tours": 19
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.31,
+    "road": 9.86
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.932,
+    "30min": 0.877,
+    "60min": 0.73
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck18#1",
+     "type": "etruck18",
+     "start_h": 3.85,
+     "end_h": 10.22,
+     "paid_h": 6.37,
+     "tours": 2,
+     "eup": 24.5,
+     "stops": 16,
+     "km": 22.9,
+     "cost_chf": 1002.3
+    },
+    {
+     "vehicle": "etruck18#2",
+     "type": "etruck18",
+     "start_h": 3.95,
+     "end_h": 11.35,
+     "paid_h": 7.4,
+     "tours": 2,
+     "eup": 30.0,
+     "stops": 19,
+     "km": 23.1,
+     "cost_chf": 1126.4
+    },
+    {
+     "vehicle": "etruck18#3",
+     "type": "etruck18",
+     "start_h": 4.02,
+     "end_h": 11.24,
+     "paid_h": 7.22,
+     "tours": 2,
+     "eup": 29.5,
+     "stops": 19,
+     "km": 21.2,
+     "cost_chf": 1098.3
+    },
+    {
+     "vehicle": "etruck18#4",
+     "type": "etruck18",
+     "start_h": 4.12,
+     "end_h": 11.25,
+     "paid_h": 7.13,
+     "tours": 2,
+     "eup": 26.5,
+     "stops": 19,
+     "km": 23.8,
+     "cost_chf": 1085.2
+    },
+    {
+     "vehicle": "etruck18#5",
+     "type": "etruck18",
+     "start_h": 6.7,
+     "end_h": 11.48,
+     "paid_h": 4.78,
+     "tours": 1,
+     "eup": 16.0,
+     "stops": 16,
+     "km": 7.9,
+     "cost_chf": 629.8
+    },
+    {
+     "vehicle": "etruck18#9",
+     "type": "etruck18",
+     "start_h": 6.77,
+     "end_h": 11.16,
+     "paid_h": 4.4,
+     "tours": 1,
+     "eup": 16.0,
+     "stops": 13,
+     "km": 10.3,
+     "cost_chf": 581.8
+    },
+    {
+     "vehicle": "etruck18#6",
+     "type": "etruck18",
+     "start_h": 6.79,
+     "end_h": 11.37,
+     "paid_h": 4.59,
+     "tours": 1,
+     "eup": 14.5,
+     "stops": 15,
+     "km": 10.1,
+     "cost_chf": 603.6
+    },
+    {
+     "vehicle": "etruck18#8",
+     "type": "etruck18",
+     "start_h": 6.82,
+     "end_h": 11.25,
+     "paid_h": 4.43,
+     "tours": 1,
+     "eup": 14.5,
+     "stops": 13,
+     "km": 13.4,
+     "cost_chf": 587.5
+    },
+    {
+     "vehicle": "etruck18#10",
+     "type": "etruck18",
+     "start_h": 6.83,
+     "end_h": 11.2,
+     "paid_h": 4.37,
+     "tours": 1,
+     "eup": 14.5,
+     "stops": 12,
+     "km": 15.3,
+     "cost_chf": 582.1
+    },
+    {
+     "vehicle": "etruck18#7",
+     "type": "etruck18",
+     "start_h": 6.84,
+     "end_h": 11.28,
+     "paid_h": 4.44,
+     "tours": 1,
+     "eup": 14.0,
+     "stops": 13,
+     "km": 14.7,
+     "cost_chf": 589.9
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 73.45
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 205.69
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 71.36
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 71.54
+    },
+    {
+     "shipper": "C_gastro_supplies",
+     "window": [
+      8.0,
+      12.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 53.34
+    }
+   ],
+   "params_used": {
+    "discharge_by": "driver",
+    "detour_factor": 1.52
+   }
+  },
+  "3 shippers x3 drops (300 EUP) | OSRM": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 300.0,
+   "stops_after_merging": 69,
+   "customer_records": 90,
+   "avg_eup_per_stop": 4.35,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 2.94,
+    "portal_chilled_handling": 0.4,
+    "portal_space (loading area)": 1.54,
+    "portal_bays_chargers_fleet_parking": 0.82,
+    "last_mile_vehicles": 21.82,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 0.73,
+    "etruck75: time": 15.57,
+    "etruck75: chilled": 2.24,
+    "etruck75: night": 1.79,
+    "etruck75: congestion": 1.48
+   },
+   "s0_total_excl_main_haul": 34.07,
+   "road_ref_per_eup": 50.17,
+   "road_best_per_eup": 47.87,
+   "max_main_haul_per_eup": 16.11,
+   "max_main_haul_vs_best_road": 13.81,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 2.68,
+    "s0_max_h": 3.12,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.27,
+    "road_max_h": 3.12
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 84.0,
+     "tours": 11,
+     "s0_cost_per_eup": 31.0,
+     "road_ref_cost_per_eup": 60.29,
+     "max_main_haul": 29.28,
+     "container_dispatch_from_cons_hub": "2.76-4.36 h"
+    },
+    {
+     "window": "07.00-12.00",
+     "eup": 216.0,
+     "tours": 36,
+     "s0_cost_per_eup": 35.26,
+     "road_ref_cost_per_eup": 46.76,
+     "max_main_haul": 11.5,
+     "container_dispatch_from_cons_hub": "5.61-8.38 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 12
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 61.5
+   },
+   "staff": {
+    "drivers_riders": 12,
+    "portal_peak_workers": 7,
+    "portal_staff_hours": 21.0,
+    "portal_shift": "4.25-10.50",
+    "night_share_portal": 0.33
+   },
+   "portal": {
+    "area_m2": 922.0,
+    "fleet_parking_m2": 540.0,
+    "bays": {
+     "etruck75": 12
+    },
+    "peak_container_discharge_eup_per_h": 143.4,
+    "unloading_points": 7,
+    "staged_peak_eup": 85.0
+   },
+   "km": {
+    "s0_last_mile": 331.9,
+    "road": 2566.7,
+    "road_truck_tours": 25
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.31,
+    "road": 8.46
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.908,
+    "30min": 0.753,
+    "60min": 0.75
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.52,
+     "end_h": 10.83,
+     "paid_h": 6.31,
+     "tours": 4,
+     "eup": 27.0,
+     "stops": 6,
+     "km": 37.2,
+     "cost_chf": 727.7
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.57,
+     "end_h": 10.94,
+     "paid_h": 6.37,
+     "tours": 5,
+     "eup": 34.0,
+     "stops": 8,
+     "km": 33.6,
+     "cost_chf": 751.4
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.62,
+     "end_h": 10.9,
+     "paid_h": 6.28,
+     "tours": 5,
+     "eup": 33.0,
+     "stops": 7,
+     "km": 36.4,
+     "cost_chf": 675.3
+    },
+    {
+     "vehicle": "etruck75#4",
+     "type": "etruck75",
+     "start_h": 4.67,
+     "end_h": 10.87,
+     "paid_h": 6.2,
+     "tours": 5,
+     "eup": 36.0,
+     "stops": 7,
+     "km": 31.2,
+     "cost_chf": 699.7
+    },
+    {
+     "vehicle": "etruck75#5",
+     "type": "etruck75",
+     "start_h": 4.72,
+     "end_h": 10.89,
+     "paid_h": 6.17,
+     "tours": 5,
+     "eup": 28.5,
+     "stops": 9,
+     "km": 30.6,
+     "cost_chf": 672.9
+    },
+    {
+     "vehicle": "etruck75#6",
+     "type": "etruck75",
+     "start_h": 4.77,
+     "end_h": 10.89,
+     "paid_h": 6.13,
+     "tours": 5,
+     "eup": 29.0,
+     "stops": 7,
+     "km": 34.7,
+     "cost_chf": 703.2
+    },
+    {
+     "vehicle": "etruck75#8",
+     "type": "etruck75",
+     "start_h": 7.36,
+     "end_h": 10.85,
+     "paid_h": 4.0,
+     "tours": 3,
+     "eup": 16.0,
+     "stops": 5,
+     "km": 24.5,
+     "cost_chf": 388.8
+    },
+    {
+     "vehicle": "etruck75#12",
+     "type": "etruck75",
+     "start_h": 7.41,
+     "end_h": 10.86,
+     "paid_h": 4.0,
+     "tours": 3,
+     "eup": 18.0,
+     "stops": 4,
+     "km": 24.4,
+     "cost_chf": 392.5
+    },
+    {
+     "vehicle": "etruck75#10",
+     "type": "etruck75",
+     "start_h": 7.47,
+     "end_h": 10.91,
+     "paid_h": 4.0,
+     "tours": 3,
+     "eup": 23.0,
+     "stops": 4,
+     "km": 18.5,
+     "cost_chf": 407.1
+    },
+    {
+     "vehicle": "etruck75#9",
+     "type": "etruck75",
+     "start_h": 7.49,
+     "end_h": 10.88,
+     "paid_h": 4.0,
+     "tours": 3,
+     "eup": 18.0,
+     "stops": 5,
+     "km": 20.3,
+     "cost_chf": 386.5
+    },
+    {
+     "vehicle": "etruck75#7",
+     "type": "etruck75",
+     "start_h": 7.52,
+     "end_h": 10.87,
+     "paid_h": 4.0,
+     "tours": 3,
+     "eup": 19.5,
+     "stops": 4,
+     "km": 20.9,
+     "cost_chf": 381.3
+    },
+    {
+     "vehicle": "etruck75#11",
+     "type": "etruck75",
+     "start_h": 7.54,
+     "end_h": 10.9,
+     "paid_h": 4.0,
+     "tours": 3,
+     "eup": 18.0,
+     "stops": 5,
+     "km": 19.5,
+     "cost_chf": 359.0
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 45.45
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 199.4
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 66.78
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 53.09
+    },
+    {
+     "shipper": "C_gastro_supplies",
+     "window": [
+      8.0,
+      12.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 37.91
+    }
+   ],
+   "params_used": {
+    "discharge_by": "portal_staff",
+    "detour_factor": 1.52
+   }
+  },
+  "3 shippers x3 addresses (300 EUP) | OSRM": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 300.0,
+   "stops_after_merging": 234,
+   "customer_records": 270,
+   "avg_eup_per_stop": 1.28,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 4.66,
+    "portal_chilled_handling": 0.4,
+    "portal_space (loading area)": 2.23,
+    "portal_bays_chargers_fleet_parking": 1.39,
+    "last_mile_vehicles": 34.59,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 0.78,
+    "etruck75: time": 24.21,
+    "etruck75: chilled": 4.67,
+    "etruck75: night": 2.58,
+    "etruck75: congestion": 2.35
+   },
+   "s0_total_excl_main_haul": 49.82,
+   "road_ref_per_eup": 68.7,
+   "road_best_per_eup": 63.69,
+   "max_main_haul_per_eup": 18.87,
+   "max_main_haul_vs_best_road": 13.86,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "etruck75 all day",
+   "lead_time": {
+    "s0_avg_h": 3.12,
+    "s0_max_h": 4.27,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.96,
+    "road_max_h": 5.11
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 84.0,
+     "tours": 8,
+     "s0_cost_per_eup": 44.06,
+     "road_ref_cost_per_eup": 84.18,
+     "max_main_haul": 40.12,
+     "container_dispatch_from_cons_hub": "2.76-2.96 h"
+    },
+    {
+     "window": "07.00-12.00",
+     "eup": 216.0,
+     "tours": 31,
+     "s0_cost_per_eup": 52.07,
+     "road_ref_cost_per_eup": 59.15,
+     "max_main_haul": 7.08,
+     "container_dispatch_from_cons_hub": "4.74-7.92 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 21
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 95.6
+   },
+   "staff": {
+    "drivers_riders": 21,
+    "portal_peak_workers": 11,
+    "portal_staff_hours": 33.0,
+    "portal_shift": "4.25-10.00",
+    "night_share_portal": 0.38
+   },
+   "portal": {
+    "area_m2": 1338.0,
+    "fleet_parking_m2": 945.0,
+    "bays": {
+     "etruck75": 18
+    },
+    "peak_container_discharge_eup_per_h": 226.7,
+    "unloading_points": 11,
+    "staged_peak_eup": 130.5
+   },
+   "km": {
+    "s0_last_mile": 352.9,
+    "road": 2902.5,
+    "road_truck_tours": 28
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.33,
+    "road": 9.57
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.973,
+    "30min": 0.903,
+    "60min": 0.767
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.52,
+     "end_h": 10.22,
+     "paid_h": 5.7,
+     "tours": 2,
+     "eup": 19.5,
+     "stops": 14,
+     "km": 28.0,
+     "cost_chf": 683.0
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.52,
+     "end_h": 9.73,
+     "paid_h": 5.22,
+     "tours": 2,
+     "eup": 19.5,
+     "stops": 14,
+     "km": 22.0,
+     "cost_chf": 630.2
+    },
+    {
+     "vehicle": "etruck75#4",
+     "type": "etruck75",
+     "start_h": 4.53,
+     "end_h": 9.95,
+     "paid_h": 5.41,
+     "tours": 2,
+     "eup": 19.0,
+     "stops": 15,
+     "km": 17.8,
+     "cost_chf": 645.4
+    },
+    {
+     "vehicle": "etruck75#7",
+     "type": "etruck75",
+     "start_h": 4.53,
+     "end_h": 9.78,
+     "paid_h": 5.25,
+     "tours": 2,
+     "eup": 19.0,
+     "stops": 14,
+     "km": 17.1,
+     "cost_chf": 628.7
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.55,
+     "end_h": 10.02,
+     "paid_h": 5.47,
+     "tours": 2,
+     "eup": 19.0,
+     "stops": 14,
+     "km": 23.4,
+     "cost_chf": 654.5
+    },
+    {
+     "vehicle": "etruck75#6",
+     "type": "etruck75",
+     "start_h": 4.57,
+     "end_h": 9.81,
+     "paid_h": 5.25,
+     "tours": 2,
+     "eup": 18.0,
+     "stops": 12,
+     "km": 24.3,
+     "cost_chf": 633.0
+    },
+    {
+     "vehicle": "etruck75#5",
+     "type": "etruck75",
+     "start_h": 4.6,
+     "end_h": 9.84,
+     "paid_h": 5.24,
+     "tours": 2,
+     "eup": 16.5,
+     "stops": 15,
+     "km": 17.0,
+     "cost_chf": 624.8
+    },
+    {
+     "vehicle": "etruck75#8",
+     "type": "etruck75",
+     "start_h": 4.72,
+     "end_h": 9.83,
+     "paid_h": 5.12,
+     "tours": 2,
+     "eup": 13.0,
+     "stops": 10,
+     "km": 14.0,
+     "cost_chf": 605.5
+    },
+    {
+     "vehicle": "etruck75#19",
+     "type": "etruck75",
+     "start_h": 6.5,
+     "end_h": 11.02,
+     "paid_h": 4.52,
+     "tours": 2,
+     "eup": 16.0,
+     "stops": 12,
+     "km": 13.2,
+     "cost_chf": 474.1
+    },
+    {
+     "vehicle": "etruck75#18",
+     "type": "etruck75",
+     "start_h": 6.6,
+     "end_h": 11.01,
+     "paid_h": 4.41,
+     "tours": 2,
+     "eup": 15.0,
+     "stops": 12,
+     "km": 14.6,
+     "cost_chf": 460.4
+    },
+    {
+     "vehicle": "etruck75#10",
+     "type": "etruck75",
+     "start_h": 7.48,
+     "end_h": 11.29,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 13.5,
+     "stops": 11,
+     "km": 16.5,
+     "cost_chf": 405.3
+    },
+    {
+     "vehicle": "etruck75#12",
+     "type": "etruck75",
+     "start_h": 7.53,
+     "end_h": 10.25,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 8.0,
+     "stops": 8,
+     "km": 12.5,
+     "cost_chf": 402.0
+    },
+    {
+     "vehicle": "etruck75#14",
+     "type": "etruck75",
+     "start_h": 7.53,
+     "end_h": 11.4,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 13.0,
+     "stops": 11,
+     "km": 18.2,
+     "cost_chf": 369.6
+    },
+    {
+     "vehicle": "etruck75#16",
+     "type": "etruck75",
+     "start_h": 7.53,
+     "end_h": 11.37,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 14.5,
+     "stops": 11,
+     "km": 16.2,
+     "cost_chf": 368.3
+    },
+    {
+     "vehicle": "etruck75#13",
+     "type": "etruck75",
+     "start_h": 7.54,
+     "end_h": 11.24,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 14.5,
+     "stops": 11,
+     "km": 13.4,
+     "cost_chf": 402.8
+    },
+    {
+     "vehicle": "etruck75#15",
+     "type": "etruck75",
+     "start_h": 7.54,
+     "end_h": 11.4,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 13.0,
+     "stops": 10,
+     "km": 21.0,
+     "cost_chf": 378.4
+    },
+    {
+     "vehicle": "etruck75#21",
+     "type": "etruck75",
+     "start_h": 7.56,
+     "end_h": 11.36,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 13.5,
+     "stops": 11,
+     "km": 16.5,
+     "cost_chf": 405.4
+    },
+    {
+     "vehicle": "etruck75#20",
+     "type": "etruck75",
+     "start_h": 7.61,
+     "end_h": 11.38,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 13.0,
+     "stops": 10,
+     "km": 19.4,
+     "cost_chf": 407.8
+    },
+    {
+     "vehicle": "etruck75#17",
+     "type": "etruck75",
+     "start_h": 7.62,
+     "end_h": 9.68,
+     "paid_h": 4.0,
+     "tours": 1,
+     "eup": 8.0,
+     "stops": 6,
+     "km": 8.5,
+     "cost_chf": 398.6
+    },
+    {
+     "vehicle": "etruck75#9",
+     "type": "etruck75",
+     "start_h": 7.65,
+     "end_h": 9.84,
+     "paid_h": 4.0,
+     "tours": 1,
+     "eup": 7.5,
+     "stops": 7,
+     "km": 8.1,
+     "cost_chf": 398.3
+    },
+    {
+     "vehicle": "etruck75#11",
+     "type": "etruck75",
+     "start_h": 7.66,
+     "end_h": 9.82,
+     "paid_h": 4.0,
+     "tours": 1,
+     "eup": 7.0,
+     "stops": 6,
+     "km": 11.1,
+     "cost_chf": 400.8
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 75.59
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 201.81
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 81.24
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 64.15
+    },
+    {
+     "shipper": "C_gastro_supplies",
+     "window": [
+      8.0,
+      12.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 50.82
+    }
+   ],
+   "params_used": {
+    "discharge_by": "portal_staff",
+    "detour_factor": 1.52
+   }
+  },
+  "2 shippers 51 EUP | rent 130": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 130.0
+   },
+   "volume_eup_per_day": 51.0,
+   "stops_after_merging": 36,
+   "customer_records": 40,
+   "avg_eup_per_stop": 1.42,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 5.82,
+    "portal_chilled_handling": 0.79,
+    "portal_space (loading area)": 2.28,
+    "portal_bays_chargers_fleet_parking": 1.1,
+    "last_mile_vehicles": 35.37,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 1.06,
+    "etruck75: time": 21.95,
+    "etruck75: chilled": 4.6,
+    "etruck75: night": 5.35,
+    "etruck75: congestion": 2.4
+   },
+   "s0_total_excl_main_haul": 51.9,
+   "road_ref_per_eup": 117.39,
+   "road_best_per_eup": 87.02,
+   "max_main_haul_per_eup": 65.48,
+   "max_main_haul_vs_best_road": 35.11,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "etruck75 all day",
+   "lead_time": {
+    "s0_avg_h": 3.19,
+    "s0_max_h": 4.58,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.42,
+    "road_max_h": 5.32
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 3,
+     "s0_cost_per_eup": 44.2,
+     "road_ref_cost_per_eup": 117.39,
+     "max_main_haul": 73.19,
+     "container_dispatch_from_cons_hub": "2.76-3.01 h"
+    },
+    {
+     "window": "07.00-11.00",
+     "eup": 23.0,
+     "tours": 3,
+     "s0_cost_per_eup": 61.29,
+     "road_ref_cost_per_eup": 87.57,
+     "max_main_haul": 26.28,
+     "container_dispatch_from_cons_hub": "4.73-5.42 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 3
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 14.7
+   },
+   "staff": {
+    "drivers_riders": 3,
+    "portal_peak_workers": 2,
+    "portal_staff_hours": 6.0,
+    "portal_shift": "4.25-7.50",
+    "night_share_portal": 0.83
+   },
+   "portal": {
+    "area_m2": 268.0,
+    "fleet_parking_m2": 135.0,
+    "bays": {
+     "etruck75": 3
+    },
+    "peak_container_discharge_eup_per_h": 41.7,
+    "unloading_points": 2,
+    "staged_peak_eup": 28.0
+   },
+   "km": {
+    "s0_last_mile": 82.1,
+    "road": 950.0,
+    "road_truck_tours": 9
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.44,
+    "road": 18.42
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.922,
+    "30min": 0.922,
+    "60min": 0.882
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.52,
+     "end_h": 9.39,
+     "paid_h": 4.87,
+     "tours": 2,
+     "eup": 18.5,
+     "stops": 12,
+     "km": 29.7,
+     "cost_chf": 603.4
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.53,
+     "end_h": 9.53,
+     "paid_h": 4.99,
+     "tours": 2,
+     "eup": 19.5,
+     "stops": 13,
+     "km": 27.7,
+     "cost_chf": 612.6
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.77,
+     "end_h": 9.63,
+     "paid_h": 4.86,
+     "tours": 2,
+     "eup": 13.0,
+     "stops": 11,
+     "km": 24.7,
+     "cost_chf": 587.8
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.97
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 219.27
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 111.99
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 76.87
+    }
+   ],
+   "params_used": {
+    "discharge_by": "portal_staff",
+    "detour_factor": 1.52
+   }
+  },
+  "2 shippers 51 EUP | rent 180": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 180.0
+   },
+   "volume_eup_per_day": 51.0,
+   "stops_after_merging": 36,
+   "customer_records": 40,
+   "avg_eup_per_stop": 1.42,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 5.82,
+    "portal_chilled_handling": 0.79,
+    "portal_space (loading area)": 3.16,
+    "portal_bays_chargers_fleet_parking": 1.36,
+    "last_mile_vehicles": 35.37,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 1.06,
+    "etruck75: time": 21.95,
+    "etruck75: chilled": 4.6,
+    "etruck75: night": 5.35,
+    "etruck75: congestion": 2.4
+   },
+   "s0_total_excl_main_haul": 53.05,
+   "road_ref_per_eup": 117.39,
+   "road_best_per_eup": 87.02,
+   "max_main_haul_per_eup": 64.34,
+   "max_main_haul_vs_best_road": 33.97,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "etruck75 all day",
+   "lead_time": {
+    "s0_avg_h": 3.19,
+    "s0_max_h": 4.58,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.42,
+    "road_max_h": 5.32
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 3,
+     "s0_cost_per_eup": 45.34,
+     "road_ref_cost_per_eup": 117.39,
+     "max_main_haul": 72.05,
+     "container_dispatch_from_cons_hub": "2.76-3.01 h"
+    },
+    {
+     "window": "07.00-11.00",
+     "eup": 23.0,
+     "tours": 3,
+     "s0_cost_per_eup": 62.43,
+     "road_ref_cost_per_eup": 87.57,
+     "max_main_haul": 25.14,
+     "container_dispatch_from_cons_hub": "4.73-5.42 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 3
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 14.7
+   },
+   "staff": {
+    "drivers_riders": 3,
+    "portal_peak_workers": 2,
+    "portal_staff_hours": 6.0,
+    "portal_shift": "4.25-7.50",
+    "night_share_portal": 0.83
+   },
+   "portal": {
+    "area_m2": 268.0,
+    "fleet_parking_m2": 135.0,
+    "bays": {
+     "etruck75": 3
+    },
+    "peak_container_discharge_eup_per_h": 41.7,
+    "unloading_points": 2,
+    "staged_peak_eup": 28.0
+   },
+   "km": {
+    "s0_last_mile": 82.1,
+    "road": 950.0,
+    "road_truck_tours": 9
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.44,
+    "road": 18.42
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.922,
+    "30min": 0.922,
+    "60min": 0.882
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.52,
+     "end_h": 9.39,
+     "paid_h": 4.87,
+     "tours": 2,
+     "eup": 18.5,
+     "stops": 12,
+     "km": 29.7,
+     "cost_chf": 603.4
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.53,
+     "end_h": 9.53,
+     "paid_h": 4.99,
+     "tours": 2,
+     "eup": 19.5,
+     "stops": 13,
+     "km": 27.7,
+     "cost_chf": 612.6
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.77,
+     "end_h": 9.63,
+     "paid_h": 4.86,
+     "tours": 2,
+     "eup": 13.0,
+     "stops": 11,
+     "km": 24.7,
+     "cost_chf": 587.8
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.97
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 219.27
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 111.99
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 76.87
+    }
+   ],
+   "params_used": {
+    "discharge_by": "portal_staff",
+    "detour_factor": 1.52
+   }
+  },
+  "2 shippers 51 EUP | 30% customers moved to Kreis 6/7": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 51.0,
+   "stops_after_merging": 36,
+   "customer_records": 40,
+   "avg_eup_per_stop": 1.42,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 5.82,
+    "portal_chilled_handling": 0.79,
+    "portal_space (loading area)": 2.63,
+    "portal_bays_chargers_fleet_parking": 1.2,
+    "last_mile_vehicles": 35.45,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 1.11,
+    "etruck75: time": 21.97,
+    "etruck75: chilled": 4.62,
+    "etruck75: night": 5.35,
+    "etruck75: congestion": 2.41
+   },
+   "s0_total_excl_main_haul": 52.45,
+   "road_ref_per_eup": 117.82,
+   "road_best_per_eup": 87.38,
+   "max_main_haul_per_eup": 65.37,
+   "max_main_haul_vs_best_road": 34.93,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "etruck75 all day",
+   "lead_time": {
+    "s0_avg_h": 3.21,
+    "s0_max_h": 4.7,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.42,
+    "road_max_h": 5.3
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 3,
+     "s0_cost_per_eup": 44.51,
+     "road_ref_cost_per_eup": 117.82,
+     "max_main_haul": 73.31,
+     "container_dispatch_from_cons_hub": "2.76-3.01 h"
+    },
+    {
+     "window": "07.00-11.00",
+     "eup": 23.0,
+     "tours": 3,
+     "s0_cost_per_eup": 62.11,
+     "road_ref_cost_per_eup": 87.32,
+     "max_main_haul": 25.21,
+     "container_dispatch_from_cons_hub": "4.72-5.32 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 3
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 14.7
+   },
+   "staff": {
+    "drivers_riders": 3,
+    "portal_peak_workers": 2,
+    "portal_staff_hours": 6.0,
+    "portal_shift": "4.25-7.50",
+    "night_share_portal": 0.83
+   },
+   "portal": {
+    "area_m2": 268.0,
+    "fleet_parking_m2": 135.0,
+    "bays": {
+     "etruck75": 3
+    },
+    "peak_container_discharge_eup_per_h": 41.7,
+    "unloading_points": 2,
+    "staged_peak_eup": 28.0
+   },
+   "km": {
+    "s0_last_mile": 85.6,
+    "road": 951.8,
+    "road_truck_tours": 9
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.45,
+    "road": 18.46
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.961,
+    "30min": 0.922,
+    "60min": 0.833
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.52,
+     "end_h": 9.41,
+     "paid_h": 4.89,
+     "tours": 2,
+     "eup": 18.5,
+     "stops": 12,
+     "km": 30.0,
+     "cost_chf": 605.1
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.53,
+     "end_h": 9.48,
+     "paid_h": 4.94,
+     "tours": 2,
+     "eup": 19.5,
+     "stops": 13,
+     "km": 26.9,
+     "cost_chf": 607.2
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.77,
+     "end_h": 9.68,
+     "paid_h": 4.91,
+     "tours": 2,
+     "eup": 13.0,
+     "stops": 11,
+     "km": 28.7,
+     "cost_chf": 595.8
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.99
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 231.69
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 111.82
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 76.61
+    }
+   ],
+   "params_used": {
+    "discharge_by": "portal_staff",
+    "detour_factor": 1.52
+   }
+  },
+  "2 shippers 51 EUP | e-van only (no 7.5 t, no bikes)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 51.0,
+   "stops_after_merging": 36,
+   "customer_records": 40,
+   "avg_eup_per_stop": 1.42,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 5.27,
+    "portal_chilled_handling": 0.79,
+    "portal_space (loading area)": 1.68,
+    "portal_bays_chargers_fleet_parking": 1.16,
+    "last_mile_vehicles": 47.2,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "evan: distance": 1.77,
+    "evan: time": 28.7,
+    "evan: chilled": 6.09,
+    "evan: night": 7.43,
+    "evan: congestion": 3.2
+   },
+   "s0_total_excl_main_haul": 62.65,
+   "road_ref_per_eup": 117.39,
+   "road_best_per_eup": 87.02,
+   "max_main_haul_per_eup": 54.74,
+   "max_main_haul_vs_best_road": 24.37,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 2.35,
+    "s0_max_h": 2.7,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.42,
+    "road_max_h": 5.32
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 12,
+     "s0_cost_per_eup": 53.31,
+     "road_ref_cost_per_eup": 117.39,
+     "max_main_haul": 64.08,
+     "container_dispatch_from_cons_hub": "2.34-4.51 h"
+    },
+    {
+     "window": "07.00-11.00",
+     "eup": 23.0,
+     "tours": 15,
+     "s0_cost_per_eup": 74.01,
+     "road_ref_cost_per_eup": 87.57,
+     "max_main_haul": 13.55,
+     "container_dispatch_from_cons_hub": "4.79-7.47 h"
+    }
+   ],
+   "vehicles": {
+    "evan": 4
+   },
+   "vehicle_paid_hours": {
+    "evan": 21.2
+   },
+   "staff": {
+    "drivers_riders": 4,
+    "portal_peak_workers": 1,
+    "portal_staff_hours": 5.8,
+    "portal_shift": "3.75-9.50",
+    "night_share_portal": 0.57
+   },
+   "portal": {
+    "area_m2": 171.0,
+    "fleet_parking_m2": 120.0,
+    "bays": {
+     "evan": 3
+    },
+    "peak_container_discharge_eup_per_h": 19.4,
+    "unloading_points": 1,
+    "staged_peak_eup": 8.5
+   },
+   "km": {
+    "s0_last_mile": 187.8,
+    "road": 950.0,
+    "road_truck_tours": 9
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.7,
+    "road": 18.42
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 1.0,
+    "30min": 0.912,
+    "60min": 0.814
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "evan#3",
+     "type": "evan",
+     "start_h": 4.09,
+     "end_h": 9.23,
+     "paid_h": 5.14,
+     "tours": 7,
+     "eup": 12.5,
+     "stops": 9,
+     "km": 47.5,
+     "cost_chf": 593.6
+    },
+    {
+     "vehicle": "evan#4",
+     "type": "evan",
+     "start_h": 4.11,
+     "end_h": 9.65,
+     "paid_h": 5.54,
+     "tours": 7,
+     "eup": 12.5,
+     "stops": 8,
+     "km": 54.7,
+     "cost_chf": 632.6
+    },
+    {
+     "vehicle": "evan#1",
+     "type": "evan",
+     "start_h": 4.15,
+     "end_h": 9.69,
+     "paid_h": 5.54,
+     "tours": 7,
+     "eup": 14.5,
+     "stops": 9,
+     "km": 51.4,
+     "cost_chf": 629.4
+    },
+    {
+     "vehicle": "evan#2",
+     "type": "evan",
+     "start_h": 4.66,
+     "end_h": 9.65,
+     "paid_h": 4.99,
+     "tours": 6,
+     "eup": 11.5,
+     "stops": 10,
+     "km": 34.3,
+     "cost_chf": 551.5
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.97
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 219.27
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 111.99
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 76.87
+    }
+   ],
+   "params_used": {
+    "discharge_by": "portal_staff",
+    "vehicles_allowed": [
+     "evan"
+    ],
+    "detour_factor": 1.52
+   }
+  },
+  "2 shippers 51 EUP | e-van + bike (no trucks)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 51.0,
+   "stops_after_merging": 36,
+   "customer_records": 40,
+   "avg_eup_per_stop": 1.42,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 5.27,
+    "portal_chilled_handling": 0.79,
+    "portal_space (loading area)": 1.68,
+    "portal_bays_chargers_fleet_parking": 1.16,
+    "last_mile_vehicles": 47.2,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "evan: distance": 1.77,
+    "evan: time": 28.7,
+    "evan: chilled": 6.09,
+    "evan: night": 7.43,
+    "evan: congestion": 3.2
+   },
+   "s0_total_excl_main_haul": 62.65,
+   "road_ref_per_eup": 117.39,
+   "road_best_per_eup": 87.02,
+   "max_main_haul_per_eup": 54.74,
+   "max_main_haul_vs_best_road": 24.37,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 2.35,
+    "s0_max_h": 2.7,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.42,
+    "road_max_h": 5.32
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 12,
+     "s0_cost_per_eup": 53.31,
+     "road_ref_cost_per_eup": 117.39,
+     "max_main_haul": 64.08,
+     "container_dispatch_from_cons_hub": "2.34-4.51 h"
+    },
+    {
+     "window": "07.00-11.00",
+     "eup": 23.0,
+     "tours": 15,
+     "s0_cost_per_eup": 74.01,
+     "road_ref_cost_per_eup": 87.57,
+     "max_main_haul": 13.55,
+     "container_dispatch_from_cons_hub": "4.79-7.47 h"
+    }
+   ],
+   "vehicles": {
+    "evan": 4
+   },
+   "vehicle_paid_hours": {
+    "evan": 21.2
+   },
+   "staff": {
+    "drivers_riders": 4,
+    "portal_peak_workers": 1,
+    "portal_staff_hours": 5.8,
+    "portal_shift": "3.75-9.50",
+    "night_share_portal": 0.57
+   },
+   "portal": {
+    "area_m2": 171.0,
+    "fleet_parking_m2": 120.0,
+    "bays": {
+     "evan": 3
+    },
+    "peak_container_discharge_eup_per_h": 19.4,
+    "unloading_points": 1,
+    "staged_peak_eup": 8.5
+   },
+   "km": {
+    "s0_last_mile": 187.8,
+    "road": 950.0,
+    "road_truck_tours": 9
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.7,
+    "road": 18.42
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 1.0,
+    "30min": 0.912,
+    "60min": 0.814
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "evan#3",
+     "type": "evan",
+     "start_h": 4.09,
+     "end_h": 9.23,
+     "paid_h": 5.14,
+     "tours": 7,
+     "eup": 12.5,
+     "stops": 9,
+     "km": 47.5,
+     "cost_chf": 593.6
+    },
+    {
+     "vehicle": "evan#4",
+     "type": "evan",
+     "start_h": 4.11,
+     "end_h": 9.65,
+     "paid_h": 5.54,
+     "tours": 7,
+     "eup": 12.5,
+     "stops": 8,
+     "km": 54.7,
+     "cost_chf": 632.6
+    },
+    {
+     "vehicle": "evan#1",
+     "type": "evan",
+     "start_h": 4.15,
+     "end_h": 9.69,
+     "paid_h": 5.54,
+     "tours": 7,
+     "eup": 14.5,
+     "stops": 9,
+     "km": 51.4,
+     "cost_chf": 629.4
+    },
+    {
+     "vehicle": "evan#2",
+     "type": "evan",
+     "start_h": 4.66,
+     "end_h": 9.65,
+     "paid_h": 4.99,
+     "tours": 6,
+     "eup": 11.5,
+     "stops": 10,
+     "km": 34.3,
+     "cost_chf": 551.5
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.97
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 219.27
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 111.99
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 76.87
+    }
+   ],
+   "params_used": {
+    "discharge_by": "portal_staff",
+    "vehicles_allowed": [
+     "bike",
+     "evan"
+    ],
+    "detour_factor": 1.52
+   }
+  },
+  "2 shippers 51 EUP | e-van only + K6/7 shift": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 51.0,
+   "stops_after_merging": 36,
+   "customer_records": 40,
+   "avg_eup_per_stop": 1.42,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 5.72,
+    "portal_chilled_handling": 0.79,
+    "portal_space (loading area)": 2.07,
+    "portal_bays_chargers_fleet_parking": 1.25,
+    "last_mile_vehicles": 50.58,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "evan: distance": 2.07,
+    "evan: time": 30.72,
+    "evan: chilled": 6.56,
+    "evan: night": 7.8,
+    "evan: congestion": 3.43
+   },
+   "s0_total_excl_main_haul": 66.96,
+   "road_ref_per_eup": 117.82,
+   "road_best_per_eup": 87.38,
+   "max_main_haul_per_eup": 50.86,
+   "max_main_haul_vs_best_road": 20.42,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 2.36,
+    "s0_max_h": 2.69,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.42,
+    "road_max_h": 5.3
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 13,
+     "s0_cost_per_eup": 56.55,
+     "road_ref_cost_per_eup": 117.82,
+     "max_main_haul": 61.27,
+     "container_dispatch_from_cons_hub": "2.34-4.50 h"
+    },
+    {
+     "window": "07.00-11.00",
+     "eup": 23.0,
+     "tours": 15,
+     "s0_cost_per_eup": 79.63,
+     "road_ref_cost_per_eup": 87.32,
+     "max_main_haul": 7.69,
+     "container_dispatch_from_cons_hub": "4.78-7.68 h"
+    }
+   ],
+   "vehicles": {
+    "evan": 4
+   },
+   "vehicle_paid_hours": {
+    "evan": 22.7
+   },
+   "staff": {
+    "drivers_riders": 4,
+    "portal_peak_workers": 2,
+    "portal_staff_hours": 6.2,
+    "portal_shift": "3.75-9.75",
+    "night_share_portal": 0.56
+   },
+   "portal": {
+    "area_m2": 211.0,
+    "fleet_parking_m2": 120.0,
+    "bays": {
+     "evan": 4
+    },
+    "peak_container_discharge_eup_per_h": 25.4,
+    "unloading_points": 2,
+    "staged_peak_eup": 11.0
+   },
+   "km": {
+    "s0_last_mile": 219.8,
+    "road": 951.8,
+    "road_truck_tours": 9
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.81,
+    "road": 18.46
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 1.0,
+    "30min": 0.961,
+    "60min": 0.824
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "evan#2",
+     "type": "evan",
+     "start_h": 4.09,
+     "end_h": 9.94,
+     "paid_h": 5.85,
+     "tours": 8,
+     "eup": 13.0,
+     "stops": 9,
+     "km": 59.0,
+     "cost_chf": 664.1
+    },
+    {
+     "vehicle": "evan#3",
+     "type": "evan",
+     "start_h": 4.11,
+     "end_h": 9.94,
+     "paid_h": 5.82,
+     "tours": 7,
+     "eup": 12.5,
+     "stops": 8,
+     "km": 61.4,
+     "cost_chf": 662.2
+    },
+    {
+     "vehicle": "evan#4",
+     "type": "evan",
+     "start_h": 4.11,
+     "end_h": 9.44,
+     "paid_h": 5.32,
+     "tours": 6,
+     "eup": 11.5,
+     "stops": 9,
+     "km": 48.6,
+     "cost_chf": 609.7
+    },
+    {
+     "vehicle": "evan#1",
+     "type": "evan",
+     "start_h": 4.15,
+     "end_h": 9.85,
+     "paid_h": 5.7,
+     "tours": 7,
+     "eup": 14.0,
+     "stops": 10,
+     "km": 50.9,
+     "cost_chf": 643.4
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.99
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 231.69
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 111.82
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 76.61
+    }
+   ],
+   "params_used": {
+    "discharge_by": "portal_staff",
+    "vehicles_allowed": [
+     "evan"
+    ],
+    "detour_factor": 1.52
+   }
+  },
+  "2 shippers 51 EUP | no loading before 06:00 (portal opens 06:00)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 51.0,
+   "stops_after_merging": 36,
+   "customer_records": 40,
+   "avg_eup_per_stop": 1.42,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 8.0,
+    "portal_chilled_handling": 0.79,
+    "portal_space (loading area)": 4.36,
+    "portal_bays_chargers_fleet_parking": 2.52,
+    "last_mile_vehicles": 57.19,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "bike: distance": 0.06,
+    "bike: time": 3.59,
+    "bike: chilled": 0.73,
+    "bike: night": 0.43,
+    "bike: congestion": 0.0,
+    "etruck75: distance": 1.2,
+    "etruck75: time": 35.76,
+    "etruck75: chilled": 7.39,
+    "etruck75: night": 4.47,
+    "etruck75: congestion": 3.55
+   },
+   "s0_total_excl_main_haul": 79.41,
+   "road_ref_per_eup": 117.39,
+   "road_best_per_eup": 87.02,
+   "max_main_haul_per_eup": 37.97,
+   "max_main_haul_vs_best_road": 7.6,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 2.77,
+    "s0_max_h": 4.15,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.42,
+    "road_max_h": 5.32
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 8,
+     "s0_cost_per_eup": 86.53,
+     "road_ref_cost_per_eup": 117.39,
+     "max_main_haul": 30.85,
+     "container_dispatch_from_cons_hub": "4.24-4.93 h"
+    },
+    {
+     "window": "07.00-11.00",
+     "eup": 23.0,
+     "tours": 7,
+     "s0_cost_per_eup": 70.75,
+     "road_ref_cost_per_eup": 87.57,
+     "max_main_haul": 16.82,
+     "container_dispatch_from_cons_hub": "4.78-7.88 h"
+    }
+   ],
+   "vehicles": {
+    "bike": 1,
+    "etruck75": 6
+   },
+   "vehicle_paid_hours": {
+    "bike": 4.1,
+    "etruck75": 24.0
+   },
+   "staff": {
+    "drivers_riders": 7,
+    "portal_peak_workers": 3,
+    "portal_staff_hours": 9.0,
+    "portal_shift": "5.75-9.75",
+    "night_share_portal": 0.43
+   },
+   "portal": {
+    "area_m2": 445.0,
+    "fleet_parking_m2": 274.0,
+    "bays": {
+     "etruck75": 6,
+     "bike": 1
+    },
+    "peak_container_discharge_eup_per_h": 56.5,
+    "unloading_points": 3,
+    "staged_peak_eup": 27.7
+   },
+   "km": {
+    "s0_last_mile": 132.7,
+    "road": 950.0,
+    "road_truck_tours": 9
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.5,
+    "road": 18.42
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.794,
+    "30min": 0.608,
+    "60min": 0.494
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "bike#1",
+     "type": "bike",
+     "start_h": 6.0,
+     "end_h": 10.15,
+     "paid_h": 4.15,
+     "tours": 6,
+     "eup": 3.0,
+     "stops": 6,
+     "km": 40.1,
+     "cost_chf": 245.4
+    },
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 6.0,
+     "end_h": 7.49,
+     "paid_h": 4.0,
+     "tours": 1,
+     "eup": 6.0,
+     "stops": 3,
+     "km": 10.5,
+     "cost_chf": 441.0
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 6.0,
+     "end_h": 7.45,
+     "paid_h": 4.0,
+     "tours": 1,
+     "eup": 6.5,
+     "stops": 3,
+     "km": 9.2,
+     "cost_chf": 439.9
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 6.0,
+     "end_h": 7.24,
+     "paid_h": 4.0,
+     "tours": 1,
+     "eup": 4.0,
+     "stops": 2,
+     "km": 11.3,
+     "cost_chf": 441.7
+    },
+    {
+     "vehicle": "etruck75#4",
+     "type": "etruck75",
+     "start_h": 6.0,
+     "end_h": 8.8,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 9.0,
+     "stops": 6,
+     "km": 19.7,
+     "cost_chf": 448.9
+    },
+    {
+     "vehicle": "etruck75#5",
+     "type": "etruck75",
+     "start_h": 6.0,
+     "end_h": 9.58,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 13.0,
+     "stops": 9,
+     "km": 20.7,
+     "cost_chf": 449.7
+    },
+    {
+     "vehicle": "etruck75#6",
+     "type": "etruck75",
+     "start_h": 6.0,
+     "end_h": 9.25,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 9.5,
+     "stops": 8,
+     "km": 21.3,
+     "cost_chf": 450.2
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.97
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 219.27
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 111.99
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 76.87
+    }
+   ],
+   "params_used": {
+    "portal_open_h": 6.0,
+    "discharge_by": "portal_staff",
+    "detour_factor": 1.52
+   }
+  },
+  "2 shippers 51 EUP | +5 min per stop (S0 only)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 51.0,
+   "stops_after_merging": 36,
+   "customer_records": 40,
+   "avg_eup_per_stop": 1.42,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 3.86,
+    "portal_chilled_handling": 0.79,
+    "portal_space (loading area)": 2.63,
+    "portal_bays_chargers_fleet_parking": 1.2,
+    "last_mile_vehicles": 43.78,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 1.07,
+    "etruck75: time": 27.9,
+    "etruck75: chilled": 5.79,
+    "etruck75: night": 6.05,
+    "etruck75: congestion": 2.97
+   },
+   "s0_total_excl_main_haul": 58.81,
+   "road_ref_per_eup": 117.39,
+   "road_best_per_eup": 87.02,
+   "max_main_haul_per_eup": 58.57,
+   "max_main_haul_vs_best_road": 28.2,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "driver",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 3.67,
+    "s0_max_h": 5.62,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.42,
+    "road_max_h": 5.32
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 3,
+     "s0_cost_per_eup": 50.22,
+     "road_ref_cost_per_eup": 117.39,
+     "max_main_haul": 67.17,
+     "container_dispatch_from_cons_hub": "2.46-2.59 h"
+    },
+    {
+     "window": "07.00-11.00",
+     "eup": 23.0,
+     "tours": 3,
+     "s0_cost_per_eup": 69.28,
+     "road_ref_cost_per_eup": 87.57,
+     "max_main_haul": 18.29,
+     "container_dispatch_from_cons_hub": "5.22-5.37 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 3
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 18.7
+   },
+   "staff": {
+    "drivers_riders": 3,
+    "portal_peak_workers": 1,
+    "portal_staff_hours": 4.0,
+    "portal_shift": "3.75-7.75",
+    "night_share_portal": 0.81
+   },
+   "portal": {
+    "area_m2": 268.0,
+    "fleet_parking_m2": 135.0,
+    "bays": {
+     "etruck75": 3
+    },
+    "peak_container_discharge_eup_per_h": 29.2,
+    "unloading_points": 2,
+    "staged_peak_eup": 28.0
+   },
+   "km": {
+    "s0_last_mile": 82.5,
+    "road": 950.0,
+    "road_truck_tours": 9
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.44,
+    "road": 18.42
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.941,
+    "30min": 0.902,
+    "60min": 0.725
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.22,
+     "end_h": 10.4,
+     "paid_h": 6.18,
+     "tours": 2,
+     "eup": 18.5,
+     "stops": 12,
+     "km": 24.2,
+     "cost_chf": 739.0
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.32,
+     "end_h": 10.05,
+     "paid_h": 5.74,
+     "tours": 2,
+     "eup": 15.5,
+     "stops": 11,
+     "km": 25.3,
+     "cost_chf": 692.0
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.35,
+     "end_h": 11.15,
+     "paid_h": 6.8,
+     "tours": 2,
+     "eup": 17.0,
+     "stops": 13,
+     "km": 33.0,
+     "cost_chf": 801.5
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.97
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 219.27
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 111.99
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 76.87
+    }
+   ],
+   "params_used": {
+    "discharge_by": "driver",
+    "detour_factor": 1.52,
+    "veh_bike_stop_fixed_min": 11.0,
+    "veh_evan_stop_fixed_min": 15.0,
+    "veh_etruck75_stop_fixed_min": 15.0,
+    "veh_etruck18_stop_fixed_min": 15.0
+   }
+  },
+  "2 shippers 51 EUP | +5 min per stop (both chains)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 51.0,
+   "stops_after_merging": 36,
+   "customer_records": 40,
+   "avg_eup_per_stop": 1.42,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 3.86,
+    "portal_chilled_handling": 0.79,
+    "portal_space (loading area)": 2.63,
+    "portal_bays_chargers_fleet_parking": 1.2,
+    "last_mile_vehicles": 43.78,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 1.07,
+    "etruck75: time": 27.9,
+    "etruck75: chilled": 5.79,
+    "etruck75: night": 6.05,
+    "etruck75: congestion": 2.97
+   },
+   "s0_total_excl_main_haul": 58.81,
+   "road_ref_per_eup": 128.18,
+   "road_best_per_eup": 96.72,
+   "max_main_haul_per_eup": 69.37,
+   "max_main_haul_vs_best_road": 37.9,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "driver",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 3.67,
+    "s0_max_h": 5.62,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.68,
+    "road_max_h": 5.33
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 3,
+     "s0_cost_per_eup": 50.22,
+     "road_ref_cost_per_eup": 128.18,
+     "max_main_haul": 77.97,
+     "container_dispatch_from_cons_hub": "2.46-2.59 h"
+    },
+    {
+     "window": "07.00-11.00",
+     "eup": 23.0,
+     "tours": 3,
+     "s0_cost_per_eup": 69.28,
+     "road_ref_cost_per_eup": 99.99,
+     "max_main_haul": 30.71,
+     "container_dispatch_from_cons_hub": "5.22-5.37 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 3
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 18.7
+   },
+   "staff": {
+    "drivers_riders": 3,
+    "portal_peak_workers": 1,
+    "portal_staff_hours": 4.0,
+    "portal_shift": "3.75-7.75",
+    "night_share_portal": 0.81
+   },
+   "portal": {
+    "area_m2": 268.0,
+    "fleet_parking_m2": 135.0,
+    "bays": {
+     "etruck75": 3
+    },
+    "peak_container_discharge_eup_per_h": 29.2,
+    "unloading_points": 2,
+    "staged_peak_eup": 28.0
+   },
+   "km": {
+    "s0_last_mile": 82.5,
+    "road": 950.0,
+    "road_truck_tours": 9
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.44,
+    "road": 18.42
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.941,
+    "30min": 0.902,
+    "60min": 0.725
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.22,
+     "end_h": 10.4,
+     "paid_h": 6.18,
+     "tours": 2,
+     "eup": 18.5,
+     "stops": 12,
+     "km": 24.2,
+     "cost_chf": 739.0
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.32,
+     "end_h": 10.05,
+     "paid_h": 5.74,
+     "tours": 2,
+     "eup": 15.5,
+     "stops": 11,
+     "km": 25.3,
+     "cost_chf": 692.0
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.35,
+     "end_h": 11.15,
+     "paid_h": 6.8,
+     "tours": 2,
+     "eup": 17.0,
+     "stops": 13,
+     "km": 33.0,
+     "cost_chf": 801.5
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 82.59
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 240.25
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 121.89
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 89.95
+    }
+   ],
+   "params_used": {
+    "discharge_by": "driver",
+    "detour_factor": 1.52,
+    "veh_bike_stop_fixed_min": 11.0,
+    "veh_evan_stop_fixed_min": 15.0,
+    "veh_etruck75_stop_fixed_min": 15.0,
+    "veh_etruck18_stop_fixed_min": 15.0
+   }
+  },
+  "2 shippers 51 EUP | traffic time x1.25 (both)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 51.0,
+   "stops_after_merging": 36,
+   "customer_records": 40,
+   "avg_eup_per_stop": 1.42,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 4.06,
+    "portal_chilled_handling": 0.79,
+    "portal_space (loading area)": 2.63,
+    "portal_bays_chargers_fleet_parking": 1.2,
+    "last_mile_vehicles": 40.61,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 1.1,
+    "etruck75: time": 25.41,
+    "etruck75: chilled": 5.3,
+    "etruck75: night": 6.05,
+    "etruck75: congestion": 2.76
+   },
+   "s0_total_excl_main_haul": 55.85,
+   "road_ref_per_eup": 140.0,
+   "road_best_per_eup": 97.89,
+   "max_main_haul_per_eup": 84.14,
+   "max_main_haul_vs_best_road": 42.03,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "driver",
+   "fleet_plan": "etruck75 all day",
+   "lead_time": {
+    "s0_avg_h": 3.52,
+    "s0_max_h": 5.04,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.64,
+    "road_max_h": 5.8
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 3,
+     "s0_cost_per_eup": 49.04,
+     "road_ref_cost_per_eup": 140.0,
+     "max_main_haul": 90.95,
+     "container_dispatch_from_cons_hub": "2.39-2.69 h"
+    },
+    {
+     "window": "07.00-11.00",
+     "eup": 23.0,
+     "tours": 3,
+     "s0_cost_per_eup": 64.14,
+     "road_ref_cost_per_eup": 96.85,
+     "max_main_haul": 32.71,
+     "container_dispatch_from_cons_hub": "4.52-5.46 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 3
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 17.0
+   },
+   "staff": {
+    "drivers_riders": 3,
+    "portal_peak_workers": 1,
+    "portal_staff_hours": 4.2,
+    "portal_shift": "3.75-8.00",
+    "night_share_portal": 0.76
+   },
+   "portal": {
+    "area_m2": 268.0,
+    "fleet_parking_m2": 135.0,
+    "bays": {
+     "etruck75": 3
+    },
+    "peak_container_discharge_eup_per_h": 29.0,
+    "unloading_points": 2,
+    "staged_peak_eup": 28.0
+   },
+   "km": {
+    "s0_last_mile": 85.1,
+    "road": 1047.9,
+    "road_truck_tours": 10
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.45,
+    "road": 20.32
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.922,
+    "30min": 0.922,
+    "60min": 0.843
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.15,
+     "end_h": 9.82,
+     "paid_h": 5.67,
+     "tours": 2,
+     "eup": 18.0,
+     "stops": 12,
+     "km": 27.1,
+     "cost_chf": 694.4
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.28,
+     "end_h": 10.15,
+     "paid_h": 5.86,
+     "tours": 2,
+     "eup": 17.5,
+     "stops": 12,
+     "km": 30.2,
+     "cost_chf": 710.1
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.45,
+     "end_h": 9.96,
+     "paid_h": 5.51,
+     "tours": 2,
+     "eup": 15.5,
+     "stops": 12,
+     "km": 27.8,
+     "cost_chf": 666.7
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 89.2
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 249.53
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 125.8
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 84.97
+    }
+   ],
+   "params_used": {
+    "discharge_by": "driver",
+    "detour_factor": 1.52,
+    "traffic_time_factor": 1.25
+   }
+  },
+  "2 shippers 51 EUP | sync slack 30 min (robustness buffer)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 51.0,
+   "stops_after_merging": 36,
+   "customer_records": 40,
+   "avg_eup_per_stop": 1.42,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 5.89,
+    "portal_chilled_handling": 0.79,
+    "portal_space (loading area)": 2.63,
+    "portal_bays_chargers_fleet_parking": 1.2,
+    "last_mile_vehicles": 35.37,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 1.06,
+    "etruck75: time": 21.95,
+    "etruck75: chilled": 4.6,
+    "etruck75: night": 5.35,
+    "etruck75: congestion": 2.4
+   },
+   "s0_total_excl_main_haul": 52.43,
+   "road_ref_per_eup": 117.39,
+   "road_best_per_eup": 87.02,
+   "max_main_haul_per_eup": 64.95,
+   "max_main_haul_vs_best_road": 34.58,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "etruck75 all day",
+   "lead_time": {
+    "s0_avg_h": 3.44,
+    "s0_max_h": 4.83,
+    "s0_fixed_part_h": 2.04,
+    "road_avg_h": 2.42,
+    "road_max_h": 5.32
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 3,
+     "s0_cost_per_eup": 44.73,
+     "road_ref_cost_per_eup": 117.39,
+     "max_main_haul": 72.66,
+     "container_dispatch_from_cons_hub": "2.51-2.76 h"
+    },
+    {
+     "window": "07.00-11.00",
+     "eup": 23.0,
+     "tours": 3,
+     "s0_cost_per_eup": 61.82,
+     "road_ref_cost_per_eup": 87.57,
+     "max_main_haul": 25.75,
+     "container_dispatch_from_cons_hub": "4.48-5.17 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 3
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 14.7
+   },
+   "staff": {
+    "drivers_riders": 3,
+    "portal_peak_workers": 2,
+    "portal_staff_hours": 6.0,
+    "portal_shift": "4.00-7.50",
+    "night_share_portal": 0.89
+   },
+   "portal": {
+    "area_m2": 268.0,
+    "fleet_parking_m2": 135.0,
+    "bays": {
+     "etruck75": 3
+    },
+    "peak_container_discharge_eup_per_h": 30.2,
+    "unloading_points": 2,
+    "staged_peak_eup": 28.0
+   },
+   "km": {
+    "s0_last_mile": 82.1,
+    "road": 950.0,
+    "road_truck_tours": 9
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.44,
+    "road": 18.42
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.922,
+    "30min": 0.922,
+    "60min": 0.882
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.52,
+     "end_h": 9.39,
+     "paid_h": 4.87,
+     "tours": 2,
+     "eup": 18.5,
+     "stops": 12,
+     "km": 29.7,
+     "cost_chf": 603.4
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.53,
+     "end_h": 9.53,
+     "paid_h": 4.99,
+     "tours": 2,
+     "eup": 19.5,
+     "stops": 13,
+     "km": 27.7,
+     "cost_chf": 612.6
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.77,
+     "end_h": 9.63,
+     "paid_h": 4.86,
+     "tours": 2,
+     "eup": 13.0,
+     "stops": 11,
+     "km": 24.7,
+     "cost_chf": 587.8
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.97
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 219.27
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 111.99
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 76.87
+    }
+   ],
+   "params_used": {
+    "sync_slack_min": 30,
+    "discharge_by": "portal_staff",
+    "detour_factor": 1.52
+   }
+  },
+  "3 shippers 100 EUP | rent 130": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 130.0
+   },
+   "volume_eup_per_day": 100.0,
+   "stops_after_merging": 69,
+   "customer_records": 90,
+   "avg_eup_per_stop": 1.45,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 5.09,
+    "portal_chilled_handling": 0.4,
+    "portal_space (loading area)": 2.04,
+    "portal_bays_chargers_fleet_parking": 1.12,
+    "last_mile_vehicles": 33.23,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 0.93,
+    "etruck75: time": 22.61,
+    "etruck75: chilled": 4.71,
+    "etruck75: night": 2.73,
+    "etruck75: congestion": 2.26
+   },
+   "s0_total_excl_main_haul": 48.44,
+   "road_ref_per_eup": 89.84,
+   "road_best_per_eup": 73.27,
+   "max_main_haul_per_eup": 41.39,
+   "max_main_haul_vs_best_road": 24.83,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 3.02,
+    "s0_max_h": 4.16,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.98,
+    "road_max_h": 5.41
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 3,
+     "s0_cost_per_eup": 44.77,
+     "road_ref_cost_per_eup": 117.39,
+     "max_main_haul": 72.62,
+     "container_dispatch_from_cons_hub": "2.76-3.01 h"
+    },
+    {
+     "window": "07.00-12.00",
+     "eup": 72.0,
+     "tours": 11,
+     "s0_cost_per_eup": 49.87,
+     "road_ref_cost_per_eup": 70.98,
+     "max_main_haul": 21.11,
+     "container_dispatch_from_cons_hub": "5.75-8.01 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 6
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 29.8
+   },
+   "staff": {
+    "drivers_riders": 6,
+    "portal_peak_workers": 4,
+    "portal_staff_hours": 12.0,
+    "portal_shift": "4.25-10.00",
+    "night_share_portal": 0.38
+   },
+   "portal": {
+    "area_m2": 472.0,
+    "fleet_parking_m2": 270.0,
+    "bays": {
+     "etruck75": 6
+    },
+    "peak_container_discharge_eup_per_h": 75.1,
+    "unloading_points": 4,
+    "staged_peak_eup": 43.0
+   },
+   "km": {
+    "s0_last_mile": 140.5,
+    "road": 1380.0,
+    "road_truck_tours": 13
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.39,
+    "road": 13.65
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.9,
+    "30min": 0.85,
+    "60min": 0.695
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.52,
+     "end_h": 9.89,
+     "paid_h": 5.37,
+     "tours": 2,
+     "eup": 19.5,
+     "stops": 13,
+     "km": 27.8,
+     "cost_chf": 650.5
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.53,
+     "end_h": 10.33,
+     "paid_h": 5.8,
+     "tours": 3,
+     "eup": 20.0,
+     "stops": 12,
+     "km": 33.3,
+     "cost_chf": 696.0
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.77,
+     "end_h": 11.35,
+     "paid_h": 6.58,
+     "tours": 3,
+     "eup": 19.0,
+     "stops": 11,
+     "km": 28.4,
+     "cost_chf": 759.3
+    },
+    {
+     "vehicle": "etruck75#5",
+     "type": "etruck75",
+     "start_h": 7.52,
+     "end_h": 11.43,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 13.0,
+     "stops": 11,
+     "km": 18.9,
+     "cost_chf": 407.4
+    },
+    {
+     "vehicle": "etruck75#4",
+     "type": "etruck75",
+     "start_h": 7.53,
+     "end_h": 11.34,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 14.0,
+     "stops": 11,
+     "km": 16.1,
+     "cost_chf": 405.0
+    },
+    {
+     "vehicle": "etruck75#6",
+     "type": "etruck75",
+     "start_h": 7.56,
+     "end_h": 11.39,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 14.5,
+     "stops": 11,
+     "km": 16.1,
+     "cost_chf": 405.0
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.97
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 219.27
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 111.99
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 76.87
+    },
+    {
+     "shipper": "C_gastro_supplies",
+     "window": [
+      8.0,
+      12.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 58.97
+    }
+   ],
+   "params_used": {
+    "discharge_by": "portal_staff",
+    "detour_factor": 1.52
+   }
+  },
+  "3 shippers 100 EUP | rent 180": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 180.0
+   },
+   "volume_eup_per_day": 100.0,
+   "stops_after_merging": 69,
+   "customer_records": 90,
+   "avg_eup_per_stop": 1.45,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 5.09,
+    "portal_chilled_handling": 0.4,
+    "portal_space (loading area)": 2.83,
+    "portal_bays_chargers_fleet_parking": 1.39,
+    "last_mile_vehicles": 33.23,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 0.93,
+    "etruck75: time": 22.61,
+    "etruck75: chilled": 4.71,
+    "etruck75: night": 2.73,
+    "etruck75: congestion": 2.26
+   },
+   "s0_total_excl_main_haul": 49.5,
+   "road_ref_per_eup": 89.84,
+   "road_best_per_eup": 73.27,
+   "max_main_haul_per_eup": 40.34,
+   "max_main_haul_vs_best_road": 23.78,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 3.02,
+    "s0_max_h": 4.16,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.98,
+    "road_max_h": 5.41
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 3,
+     "s0_cost_per_eup": 45.82,
+     "road_ref_cost_per_eup": 117.39,
+     "max_main_haul": 71.57,
+     "container_dispatch_from_cons_hub": "2.76-3.01 h"
+    },
+    {
+     "window": "07.00-12.00",
+     "eup": 72.0,
+     "tours": 11,
+     "s0_cost_per_eup": 50.93,
+     "road_ref_cost_per_eup": 70.98,
+     "max_main_haul": 20.05,
+     "container_dispatch_from_cons_hub": "5.75-8.01 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 6
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 29.8
+   },
+   "staff": {
+    "drivers_riders": 6,
+    "portal_peak_workers": 4,
+    "portal_staff_hours": 12.0,
+    "portal_shift": "4.25-10.00",
+    "night_share_portal": 0.38
+   },
+   "portal": {
+    "area_m2": 472.0,
+    "fleet_parking_m2": 270.0,
+    "bays": {
+     "etruck75": 6
+    },
+    "peak_container_discharge_eup_per_h": 75.1,
+    "unloading_points": 4,
+    "staged_peak_eup": 43.0
+   },
+   "km": {
+    "s0_last_mile": 140.5,
+    "road": 1380.0,
+    "road_truck_tours": 13
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.39,
+    "road": 13.65
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.9,
+    "30min": 0.85,
+    "60min": 0.695
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.52,
+     "end_h": 9.89,
+     "paid_h": 5.37,
+     "tours": 2,
+     "eup": 19.5,
+     "stops": 13,
+     "km": 27.8,
+     "cost_chf": 650.5
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.53,
+     "end_h": 10.33,
+     "paid_h": 5.8,
+     "tours": 3,
+     "eup": 20.0,
+     "stops": 12,
+     "km": 33.3,
+     "cost_chf": 696.0
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.77,
+     "end_h": 11.35,
+     "paid_h": 6.58,
+     "tours": 3,
+     "eup": 19.0,
+     "stops": 11,
+     "km": 28.4,
+     "cost_chf": 759.3
+    },
+    {
+     "vehicle": "etruck75#5",
+     "type": "etruck75",
+     "start_h": 7.52,
+     "end_h": 11.43,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 13.0,
+     "stops": 11,
+     "km": 18.9,
+     "cost_chf": 407.4
+    },
+    {
+     "vehicle": "etruck75#4",
+     "type": "etruck75",
+     "start_h": 7.53,
+     "end_h": 11.34,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 14.0,
+     "stops": 11,
+     "km": 16.1,
+     "cost_chf": 405.0
+    },
+    {
+     "vehicle": "etruck75#6",
+     "type": "etruck75",
+     "start_h": 7.56,
+     "end_h": 11.39,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 14.5,
+     "stops": 11,
+     "km": 16.1,
+     "cost_chf": 405.0
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.97
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 219.27
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 111.99
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 76.87
+    },
+    {
+     "shipper": "C_gastro_supplies",
+     "window": [
+      8.0,
+      12.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 58.97
+    }
+   ],
+   "params_used": {
+    "discharge_by": "portal_staff",
+    "detour_factor": 1.52
+   }
+  },
+  "3 shippers 100 EUP | 30% customers moved to Kreis 6/7": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 100.0,
+   "stops_after_merging": 70,
+   "customer_records": 90,
+   "avg_eup_per_stop": 1.43,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 5.14,
+    "portal_chilled_handling": 0.4,
+    "portal_space (loading area)": 2.5,
+    "portal_bays_chargers_fleet_parking": 1.35,
+    "last_mile_vehicles": 36.65,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 1.03,
+    "etruck75: time": 22.34,
+    "etruck75: chilled": 4.67,
+    "etruck75: night": 2.73,
+    "etruck75: congestion": 2.24,
+    "bike: distance": 0.04,
+    "bike: time": 3.53,
+    "bike: chilled": 0.06,
+    "bike: night": 0.0,
+    "bike: congestion": 0.0
+   },
+   "s0_total_excl_main_haul": 52.58,
+   "road_ref_per_eup": 91.15,
+   "road_best_per_eup": 74.63,
+   "max_main_haul_per_eup": 38.56,
+   "max_main_haul_vs_best_road": 22.04,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 2.96,
+    "s0_max_h": 3.97,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 3.03,
+    "road_max_h": 5.6
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 3,
+     "s0_cost_per_eup": 46.84,
+     "road_ref_cost_per_eup": 117.86,
+     "max_main_haul": 71.02,
+     "container_dispatch_from_cons_hub": "2.79-2.94 h"
+    },
+    {
+     "window": "07.00-12.00",
+     "eup": 72.0,
+     "tours": 18,
+     "s0_cost_per_eup": 54.82,
+     "road_ref_cost_per_eup": 72.67,
+     "max_main_haul": 17.85,
+     "container_dispatch_from_cons_hub": "5.72-8.08 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 6,
+    "bike": 2
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 29.4,
+    "bike": 8.0
+   },
+   "staff": {
+    "drivers_riders": 8,
+    "portal_peak_workers": 4,
+    "portal_staff_hours": 12.0,
+    "portal_shift": "4.25-10.00",
+    "night_share_portal": 0.42
+   },
+   "portal": {
+    "area_m2": 500.0,
+    "fleet_parking_m2": 278.0,
+    "bays": {
+     "etruck75": 6,
+     "bike": 2
+    },
+    "peak_container_discharge_eup_per_h": 77.2,
+    "unloading_points": 4,
+    "staged_peak_eup": 45.0
+   },
+   "km": {
+    "s0_last_mile": 208.6,
+    "road": 1392.6,
+    "road_truck_tours": 13
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.43,
+    "road": 13.77
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.965,
+    "30min": 0.905,
+    "60min": 0.755
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.55,
+     "end_h": 10.04,
+     "paid_h": 5.49,
+     "tours": 2,
+     "eup": 18.5,
+     "stops": 12,
+     "km": 31.1,
+     "cost_chf": 663.5
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.57,
+     "end_h": 9.87,
+     "paid_h": 5.3,
+     "tours": 2,
+     "eup": 18.0,
+     "stops": 11,
+     "km": 26.8,
+     "cost_chf": 640.6
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.7,
+     "end_h": 11.3,
+     "paid_h": 6.6,
+     "tours": 3,
+     "eup": 18.5,
+     "stops": 13,
+     "km": 32.7,
+     "cost_chf": 767.2
+    },
+    {
+     "vehicle": "bike#1",
+     "type": "bike",
+     "start_h": 7.48,
+     "end_h": 10.12,
+     "paid_h": 4.0,
+     "tours": 4,
+     "eup": 2.0,
+     "stops": 4,
+     "km": 24.8,
+     "cost_chf": 178.3
+    },
+    {
+     "vehicle": "etruck75#6",
+     "type": "etruck75",
+     "start_h": 7.48,
+     "end_h": 11.02,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 14.5,
+     "stops": 8,
+     "km": 19.8,
+     "cost_chf": 408.2
+    },
+    {
+     "vehicle": "etruck75#5",
+     "type": "etruck75",
+     "start_h": 7.49,
+     "end_h": 11.27,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 12.5,
+     "stops": 9,
+     "km": 23.6,
+     "cost_chf": 411.4
+    },
+    {
+     "vehicle": "bike#2",
+     "type": "bike",
+     "start_h": 7.51,
+     "end_h": 10.33,
+     "paid_h": 4.0,
+     "tours": 4,
+     "eup": 2.0,
+     "stops": 4,
+     "km": 27.4,
+     "cost_chf": 185.0
+    },
+    {
+     "vehicle": "etruck75#4",
+     "type": "etruck75",
+     "start_h": 7.52,
+     "end_h": 11.34,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 14.0,
+     "stops": 9,
+     "km": 22.5,
+     "cost_chf": 410.5
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.51
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 227.33
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 108.81
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 78.73
+    },
+    {
+     "shipper": "C_gastro_supplies",
+     "window": [
+      8.0,
+      12.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 61.11
+    }
+   ],
+   "params_used": {
+    "discharge_by": "portal_staff",
+    "detour_factor": 1.52
+   }
+  },
+  "3 shippers 100 EUP | e-van only (no 7.5 t, no bikes)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 100.0,
+   "stops_after_merging": 69,
+   "customer_records": 90,
+   "avg_eup_per_stop": 1.45,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 3.82,
+    "portal_chilled_handling": 0.4,
+    "portal_space (loading area)": 2.24,
+    "portal_bays_chargers_fleet_parking": 1.71,
+    "last_mile_vehicles": 50.85,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "evan: distance": 1.85,
+    "evan: time": 36.59,
+    "evan: chilled": 5.01,
+    "evan: night": 3.95,
+    "evan: congestion": 3.45
+   },
+   "s0_total_excl_main_haul": 65.58,
+   "road_ref_per_eup": 89.84,
+   "road_best_per_eup": 73.27,
+   "max_main_haul_per_eup": 24.25,
+   "max_main_haul_vs_best_road": 7.69,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 2.36,
+    "s0_max_h": 2.69,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.98,
+    "road_max_h": 5.41
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 12,
+     "s0_cost_per_eup": 57.82,
+     "road_ref_cost_per_eup": 117.39,
+     "max_main_haul": 59.56,
+     "container_dispatch_from_cons_hub": "2.34-4.51 h"
+    },
+    {
+     "window": "07.00-12.00",
+     "eup": 72.0,
+     "tours": 42,
+     "s0_cost_per_eup": 68.6,
+     "road_ref_cost_per_eup": 70.98,
+     "max_main_haul": 2.38,
+     "container_dispatch_from_cons_hub": "4.79-8.49 h"
+    }
+   ],
+   "vehicles": {
+    "evan": 11
+   },
+   "vehicle_paid_hours": {
+    "evan": 53.0
+   },
+   "staff": {
+    "drivers_riders": 11,
+    "portal_peak_workers": 3,
+    "portal_staff_hours": 9.0,
+    "portal_shift": "3.75-10.50",
+    "night_share_portal": 0.38
+   },
+   "portal": {
+    "area_m2": 449.0,
+    "fleet_parking_m2": 330.0,
+    "bays": {
+     "evan": 10
+    },
+    "peak_container_discharge_eup_per_h": 49.5,
+    "unloading_points": 3,
+    "staged_peak_eup": 20.4
+   },
+   "km": {
+    "s0_last_mile": 384.9,
+    "road": 1380.0,
+    "road_truck_tours": 13
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.73,
+    "road": 13.65
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 1.0,
+    "30min": 0.842,
+    "60min": 0.649
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "evan#3",
+     "type": "evan",
+     "start_h": 4.09,
+     "end_h": 10.76,
+     "paid_h": 6.67,
+     "tours": 8,
+     "eup": 15.27,
+     "stops": 9,
+     "km": 54.8,
+     "cost_chf": 688.3
+    },
+    {
+     "vehicle": "evan#4",
+     "type": "evan",
+     "start_h": 4.11,
+     "end_h": 10.25,
+     "paid_h": 6.14,
+     "tours": 6,
+     "eup": 11.53,
+     "stops": 7,
+     "km": 48.0,
+     "cost_chf": 668.6
+    },
+    {
+     "vehicle": "evan#1",
+     "type": "evan",
+     "start_h": 4.15,
+     "end_h": 10.32,
+     "paid_h": 6.17,
+     "tours": 6,
+     "eup": 13.94,
+     "stops": 9,
+     "km": 46.1,
+     "cost_chf": 681.9
+    },
+    {
+     "vehicle": "evan#2",
+     "type": "evan",
+     "start_h": 4.66,
+     "end_h": 10.41,
+     "paid_h": 5.76,
+     "tours": 5,
+     "eup": 10.26,
+     "stops": 8,
+     "km": 36.4,
+     "cost_chf": 604.2
+    },
+    {
+     "vehicle": "evan#5",
+     "type": "evan",
+     "start_h": 6.55,
+     "end_h": 10.83,
+     "paid_h": 4.28,
+     "tours": 5,
+     "eup": 9.27,
+     "stops": 7,
+     "km": 38.6,
+     "cost_chf": 391.6
+    },
+    {
+     "vehicle": "evan#6",
+     "type": "evan",
+     "start_h": 7.67,
+     "end_h": 10.81,
+     "paid_h": 4.0,
+     "tours": 4,
+     "eup": 5.2,
+     "stops": 5,
+     "km": 32.7,
+     "cost_chf": 346.3
+    },
+    {
+     "vehicle": "evan#8",
+     "type": "evan",
+     "start_h": 7.68,
+     "end_h": 10.77,
+     "paid_h": 4.0,
+     "tours": 4,
+     "eup": 6.5,
+     "stops": 6,
+     "km": 26.6,
+     "cost_chf": 336.2
+    },
+    {
+     "vehicle": "evan#10",
+     "type": "evan",
+     "start_h": 7.69,
+     "end_h": 10.72,
+     "paid_h": 4.0,
+     "tours": 4,
+     "eup": 7.8,
+     "stops": 6,
+     "km": 23.6,
+     "cost_chf": 318.0
+    },
+    {
+     "vehicle": "evan#9",
+     "type": "evan",
+     "start_h": 7.71,
+     "end_h": 10.79,
+     "paid_h": 4.0,
+     "tours": 4,
+     "eup": 6.44,
+     "stops": 6,
+     "km": 26.6,
+     "cost_chf": 353.7
+    },
+    {
+     "vehicle": "evan#7",
+     "type": "evan",
+     "start_h": 7.72,
+     "end_h": 10.81,
+     "paid_h": 4.0,
+     "tours": 4,
+     "eup": 7.5,
+     "stops": 6,
+     "km": 25.3,
+     "cost_chf": 354.0
+    },
+    {
+     "vehicle": "evan#11",
+     "type": "evan",
+     "start_h": 7.74,
+     "end_h": 10.8,
+     "paid_h": 4.0,
+     "tours": 4,
+     "eup": 6.3,
+     "stops": 6,
+     "km": 26.3,
+     "cost_chf": 342.3
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.97
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 219.27
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 111.99
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 76.87
+    },
+    {
+     "shipper": "C_gastro_supplies",
+     "window": [
+      8.0,
+      12.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 58.97
+    }
+   ],
+   "params_used": {
+    "discharge_by": "portal_staff",
+    "vehicles_allowed": [
+     "evan"
+    ],
+    "detour_factor": 1.52
+   }
+  },
+  "3 shippers 100 EUP | e-van + bike (no trucks)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 100.0,
+   "stops_after_merging": 69,
+   "customer_records": 90,
+   "avg_eup_per_stop": 1.45,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 3.82,
+    "portal_chilled_handling": 0.4,
+    "portal_space (loading area)": 2.24,
+    "portal_bays_chargers_fleet_parking": 1.71,
+    "last_mile_vehicles": 50.85,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "evan: distance": 1.85,
+    "evan: time": 36.59,
+    "evan: chilled": 5.01,
+    "evan: night": 3.95,
+    "evan: congestion": 3.45
+   },
+   "s0_total_excl_main_haul": 65.58,
+   "road_ref_per_eup": 89.84,
+   "road_best_per_eup": 73.27,
+   "max_main_haul_per_eup": 24.25,
+   "max_main_haul_vs_best_road": 7.69,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 2.36,
+    "s0_max_h": 2.69,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.98,
+    "road_max_h": 5.41
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 12,
+     "s0_cost_per_eup": 57.82,
+     "road_ref_cost_per_eup": 117.39,
+     "max_main_haul": 59.56,
+     "container_dispatch_from_cons_hub": "2.34-4.51 h"
+    },
+    {
+     "window": "07.00-12.00",
+     "eup": 72.0,
+     "tours": 42,
+     "s0_cost_per_eup": 68.6,
+     "road_ref_cost_per_eup": 70.98,
+     "max_main_haul": 2.38,
+     "container_dispatch_from_cons_hub": "4.79-8.49 h"
+    }
+   ],
+   "vehicles": {
+    "evan": 11
+   },
+   "vehicle_paid_hours": {
+    "evan": 53.0
+   },
+   "staff": {
+    "drivers_riders": 11,
+    "portal_peak_workers": 3,
+    "portal_staff_hours": 9.0,
+    "portal_shift": "3.75-10.50",
+    "night_share_portal": 0.38
+   },
+   "portal": {
+    "area_m2": 449.0,
+    "fleet_parking_m2": 330.0,
+    "bays": {
+     "evan": 10
+    },
+    "peak_container_discharge_eup_per_h": 49.5,
+    "unloading_points": 3,
+    "staged_peak_eup": 20.4
+   },
+   "km": {
+    "s0_last_mile": 384.9,
+    "road": 1380.0,
+    "road_truck_tours": 13
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.73,
+    "road": 13.65
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 1.0,
+    "30min": 0.842,
+    "60min": 0.649
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "evan#3",
+     "type": "evan",
+     "start_h": 4.09,
+     "end_h": 10.76,
+     "paid_h": 6.67,
+     "tours": 8,
+     "eup": 15.27,
+     "stops": 9,
+     "km": 54.8,
+     "cost_chf": 688.3
+    },
+    {
+     "vehicle": "evan#4",
+     "type": "evan",
+     "start_h": 4.11,
+     "end_h": 10.25,
+     "paid_h": 6.14,
+     "tours": 6,
+     "eup": 11.53,
+     "stops": 7,
+     "km": 48.0,
+     "cost_chf": 668.6
+    },
+    {
+     "vehicle": "evan#1",
+     "type": "evan",
+     "start_h": 4.15,
+     "end_h": 10.32,
+     "paid_h": 6.17,
+     "tours": 6,
+     "eup": 13.94,
+     "stops": 9,
+     "km": 46.1,
+     "cost_chf": 681.9
+    },
+    {
+     "vehicle": "evan#2",
+     "type": "evan",
+     "start_h": 4.66,
+     "end_h": 10.41,
+     "paid_h": 5.76,
+     "tours": 5,
+     "eup": 10.26,
+     "stops": 8,
+     "km": 36.4,
+     "cost_chf": 604.2
+    },
+    {
+     "vehicle": "evan#5",
+     "type": "evan",
+     "start_h": 6.55,
+     "end_h": 10.83,
+     "paid_h": 4.28,
+     "tours": 5,
+     "eup": 9.27,
+     "stops": 7,
+     "km": 38.6,
+     "cost_chf": 391.6
+    },
+    {
+     "vehicle": "evan#6",
+     "type": "evan",
+     "start_h": 7.67,
+     "end_h": 10.81,
+     "paid_h": 4.0,
+     "tours": 4,
+     "eup": 5.2,
+     "stops": 5,
+     "km": 32.7,
+     "cost_chf": 346.3
+    },
+    {
+     "vehicle": "evan#8",
+     "type": "evan",
+     "start_h": 7.68,
+     "end_h": 10.77,
+     "paid_h": 4.0,
+     "tours": 4,
+     "eup": 6.5,
+     "stops": 6,
+     "km": 26.6,
+     "cost_chf": 336.2
+    },
+    {
+     "vehicle": "evan#10",
+     "type": "evan",
+     "start_h": 7.69,
+     "end_h": 10.72,
+     "paid_h": 4.0,
+     "tours": 4,
+     "eup": 7.8,
+     "stops": 6,
+     "km": 23.6,
+     "cost_chf": 318.0
+    },
+    {
+     "vehicle": "evan#9",
+     "type": "evan",
+     "start_h": 7.71,
+     "end_h": 10.79,
+     "paid_h": 4.0,
+     "tours": 4,
+     "eup": 6.44,
+     "stops": 6,
+     "km": 26.6,
+     "cost_chf": 353.7
+    },
+    {
+     "vehicle": "evan#7",
+     "type": "evan",
+     "start_h": 7.72,
+     "end_h": 10.81,
+     "paid_h": 4.0,
+     "tours": 4,
+     "eup": 7.5,
+     "stops": 6,
+     "km": 25.3,
+     "cost_chf": 354.0
+    },
+    {
+     "vehicle": "evan#11",
+     "type": "evan",
+     "start_h": 7.74,
+     "end_h": 10.8,
+     "paid_h": 4.0,
+     "tours": 4,
+     "eup": 6.3,
+     "stops": 6,
+     "km": 26.3,
+     "cost_chf": 342.3
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.97
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 219.27
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 111.99
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 76.87
+    },
+    {
+     "shipper": "C_gastro_supplies",
+     "window": [
+      8.0,
+      12.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 58.97
+    }
+   ],
+   "params_used": {
+    "discharge_by": "portal_staff",
+    "vehicles_allowed": [
+     "bike",
+     "evan"
+    ],
+    "detour_factor": 1.52
+   }
+  },
+  "3 shippers 100 EUP | e-van only + K6/7 shift": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 100.0,
+   "stops_after_merging": 70,
+   "customer_records": 90,
+   "avg_eup_per_stop": 1.43,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 3.84,
+    "portal_chilled_handling": 0.4,
+    "portal_space (loading area)": 2.05,
+    "portal_bays_chargers_fleet_parking": 1.67,
+    "last_mile_vehicles": 53.09,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "evan: distance": 2.13,
+    "evan: time": 37.89,
+    "evan: chilled": 5.16,
+    "evan: night": 4.31,
+    "evan: congestion": 3.6
+   },
+   "s0_total_excl_main_haul": 67.6,
+   "road_ref_per_eup": 91.15,
+   "road_best_per_eup": 74.63,
+   "max_main_haul_per_eup": 23.55,
+   "max_main_haul_vs_best_road": 7.03,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 2.39,
+    "s0_max_h": 3.31,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 3.03,
+    "road_max_h": 5.6
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 12,
+     "s0_cost_per_eup": 59.11,
+     "road_ref_cost_per_eup": 117.86,
+     "max_main_haul": 58.75,
+     "container_dispatch_from_cons_hub": "2.26-4.25 h"
+    },
+    {
+     "window": "07.00-12.00",
+     "eup": 72.0,
+     "tours": 42,
+     "s0_cost_per_eup": 70.9,
+     "road_ref_cost_per_eup": 72.67,
+     "max_main_haul": 1.77,
+     "container_dispatch_from_cons_hub": "4.79-8.66 h"
+    }
+   ],
+   "vehicles": {
+    "evan": 11
+   },
+   "vehicle_paid_hours": {
+    "evan": 54.9
+   },
+   "staff": {
+    "drivers_riders": 11,
+    "portal_peak_workers": 3,
+    "portal_staff_hours": 9.0,
+    "portal_shift": "3.75-10.75",
+    "night_share_portal": 0.4
+   },
+   "portal": {
+    "area_m2": 410.0,
+    "fleet_parking_m2": 330.0,
+    "bays": {
+     "evan": 9
+    },
+    "peak_container_discharge_eup_per_h": 44.1,
+    "unloading_points": 3,
+    "staged_peak_eup": 18.2
+   },
+   "km": {
+    "s0_last_mile": 443.8,
+    "road": 1392.6,
+    "road_truck_tours": 13
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.84,
+    "road": 13.77
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.894,
+    "30min": 0.894,
+    "60min": 0.724
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "evan#1",
+     "type": "evan",
+     "start_h": 4.02,
+     "end_h": 10.45,
+     "paid_h": 6.44,
+     "tours": 6,
+     "eup": 14.3,
+     "stops": 8,
+     "km": 53.3,
+     "cost_chf": 675.5
+    },
+    {
+     "vehicle": "evan#3",
+     "type": "evan",
+     "start_h": 4.08,
+     "end_h": 11.05,
+     "paid_h": 6.98,
+     "tours": 7,
+     "eup": 10.5,
+     "stops": 9,
+     "km": 60.9,
+     "cost_chf": 700.4
+    },
+    {
+     "vehicle": "evan#2",
+     "type": "evan",
+     "start_h": 4.09,
+     "end_h": 10.46,
+     "paid_h": 6.37,
+     "tours": 6,
+     "eup": 12.41,
+     "stops": 9,
+     "km": 50.3,
+     "cost_chf": 689.1
+    },
+    {
+     "vehicle": "evan#4",
+     "type": "evan",
+     "start_h": 4.09,
+     "end_h": 10.54,
+     "paid_h": 6.45,
+     "tours": 6,
+     "eup": 11.26,
+     "stops": 9,
+     "km": 48.3,
+     "cost_chf": 693.7
+    },
+    {
+     "vehicle": "evan#10",
+     "type": "evan",
+     "start_h": 6.55,
+     "end_h": 11.01,
+     "paid_h": 4.46,
+     "tours": 5,
+     "eup": 9.03,
+     "stops": 7,
+     "km": 41.7,
+     "cost_chf": 422.8
+    },
+    {
+     "vehicle": "evan#11",
+     "type": "evan",
+     "start_h": 6.68,
+     "end_h": 10.87,
+     "paid_h": 4.19,
+     "tours": 4,
+     "eup": 6.2,
+     "stops": 6,
+     "km": 33.8,
+     "cost_chf": 375.9
+    },
+    {
+     "vehicle": "evan#8",
+     "type": "evan",
+     "start_h": 7.65,
+     "end_h": 11.06,
+     "paid_h": 4.0,
+     "tours": 4,
+     "eup": 7.0,
+     "stops": 6,
+     "km": 32.4,
+     "cost_chf": 341.7
+    },
+    {
+     "vehicle": "evan#6",
+     "type": "evan",
+     "start_h": 7.66,
+     "end_h": 10.96,
+     "paid_h": 4.0,
+     "tours": 4,
+     "eup": 7.77,
+     "stops": 6,
+     "km": 29.2,
+     "cost_chf": 352.8
+    },
+    {
+     "vehicle": "evan#5",
+     "type": "evan",
+     "start_h": 7.67,
+     "end_h": 10.98,
+     "paid_h": 4.0,
+     "tours": 4,
+     "eup": 6.77,
+     "stops": 5,
+     "km": 33.9,
+     "cost_chf": 344.7
+    },
+    {
+     "vehicle": "evan#7",
+     "type": "evan",
+     "start_h": 7.71,
+     "end_h": 11.07,
+     "paid_h": 4.0,
+     "tours": 4,
+     "eup": 7.0,
+     "stops": 6,
+     "km": 31.5,
+     "cost_chf": 355.2
+    },
+    {
+     "vehicle": "evan#9",
+     "type": "evan",
+     "start_h": 7.78,
+     "end_h": 10.89,
+     "paid_h": 4.0,
+     "tours": 4,
+     "eup": 7.77,
+     "stops": 5,
+     "km": 28.7,
+     "cost_chf": 357.5
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.51
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 227.33
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 108.81
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 78.73
+    },
+    {
+     "shipper": "C_gastro_supplies",
+     "window": [
+      8.0,
+      12.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 61.11
+    }
+   ],
+   "params_used": {
+    "discharge_by": "portal_staff",
+    "vehicles_allowed": [
+     "evan"
+    ],
+    "detour_factor": 1.52
+   }
+  },
+  "3 shippers 100 EUP | no loading before 06:00 (portal opens 06:00)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 100.0,
+   "stops_after_merging": 69,
+   "customer_records": 90,
+   "avg_eup_per_stop": 1.45,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 4.98,
+    "portal_chilled_handling": 0.4,
+    "portal_space (loading area)": 2.42,
+    "portal_bays_chargers_fleet_parking": 1.29,
+    "last_mile_vehicles": 35.31,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "bike: distance": 0.01,
+    "bike: time": 1.76,
+    "bike: chilled": 0.35,
+    "bike: night": 0.22,
+    "bike: congestion": 0.0,
+    "etruck75: distance": 1.02,
+    "etruck75: time": 22.68,
+    "etruck75: chilled": 4.74,
+    "etruck75: night": 2.28,
+    "etruck75: congestion": 2.24
+   },
+   "s0_total_excl_main_haul": 50.94,
+   "road_ref_per_eup": 89.84,
+   "road_best_per_eup": 73.27,
+   "max_main_haul_per_eup": 38.89,
+   "max_main_haul_vs_best_road": 22.33,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 2.85,
+    "s0_max_h": 3.87,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.98,
+    "road_max_h": 5.41
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 8,
+     "s0_cost_per_eup": 53.43,
+     "road_ref_cost_per_eup": 117.39,
+     "max_main_haul": 63.96,
+     "container_dispatch_from_cons_hub": "4.24-4.93 h"
+    },
+    {
+     "window": "07.00-12.00",
+     "eup": 72.0,
+     "tours": 11,
+     "s0_cost_per_eup": 49.98,
+     "road_ref_cost_per_eup": 70.98,
+     "max_main_haul": 21.0,
+     "container_dispatch_from_cons_hub": "5.75-8.01 h"
+    }
+   ],
+   "vehicles": {
+    "bike": 1,
+    "etruck75": 6
+   },
+   "vehicle_paid_hours": {
+    "bike": 4.0,
+    "etruck75": 29.8
+   },
+   "staff": {
+    "drivers_riders": 7,
+    "portal_peak_workers": 4,
+    "portal_staff_hours": 12.0,
+    "portal_shift": "5.75-10.00",
+    "night_share_portal": 0.28
+   },
+   "portal": {
+    "area_m2": 484.0,
+    "fleet_parking_m2": 274.0,
+    "bays": {
+     "etruck75": 6,
+     "bike": 1
+    },
+    "peak_container_discharge_eup_per_h": 75.1,
+    "unloading_points": 4,
+    "staged_peak_eup": 43.0
+   },
+   "km": {
+    "s0_last_mile": 167.9,
+    "road": 1380.0,
+    "road_truck_tours": 13
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.42,
+    "road": 13.65
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.835,
+    "30min": 0.69,
+    "60min": 0.502
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "bike#1",
+     "type": "bike",
+     "start_h": 6.0,
+     "end_h": 7.35,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 1.0,
+     "stops": 2,
+     "km": 12.8,
+     "cost_chf": 234.8
+    },
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 6.0,
+     "end_h": 9.89,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 13.5,
+     "stops": 10,
+     "km": 21.5,
+     "cost_chf": 450.4
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 6.0,
+     "end_h": 10.33,
+     "paid_h": 4.33,
+     "tours": 3,
+     "eup": 15.0,
+     "stops": 9,
+     "km": 28.4,
+     "cost_chf": 488.5
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 6.0,
+     "end_h": 11.35,
+     "paid_h": 5.35,
+     "tours": 3,
+     "eup": 18.5,
+     "stops": 11,
+     "km": 33.6,
+     "cost_chf": 592.8
+    },
+    {
+     "vehicle": "etruck75#4",
+     "type": "etruck75",
+     "start_h": 6.0,
+     "end_h": 11.34,
+     "paid_h": 5.34,
+     "tours": 3,
+     "eup": 18.0,
+     "stops": 13,
+     "km": 26.4,
+     "cost_chf": 586.2
+    },
+    {
+     "vehicle": "etruck75#5",
+     "type": "etruck75",
+     "start_h": 6.0,
+     "end_h": 11.43,
+     "paid_h": 5.43,
+     "tours": 3,
+     "eup": 17.5,
+     "stops": 13,
+     "km": 25.7,
+     "cost_chf": 593.5
+    },
+    {
+     "vehicle": "etruck75#6",
+     "type": "etruck75",
+     "start_h": 6.0,
+     "end_h": 11.39,
+     "paid_h": 5.39,
+     "tours": 3,
+     "eup": 16.5,
+     "stops": 12,
+     "km": 19.5,
+     "cost_chf": 584.4
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.97
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 219.27
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 111.99
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 76.87
+    },
+    {
+     "shipper": "C_gastro_supplies",
+     "window": [
+      8.0,
+      12.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 58.97
+    }
+   ],
+   "params_used": {
+    "portal_open_h": 6.0,
+    "discharge_by": "portal_staff",
+    "detour_factor": 1.52
+   }
+  },
+  "3 shippers 100 EUP | +5 min per stop (S0 only)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 100.0,
+   "stops_after_merging": 69,
+   "customer_records": 90,
+   "avg_eup_per_stop": 1.45,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 2.83,
+    "portal_chilled_handling": 0.4,
+    "portal_space (loading area)": 3.38,
+    "portal_bays_chargers_fleet_parking": 1.84,
+    "last_mile_vehicles": 46.14,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 0.93,
+    "etruck75: time": 32.34,
+    "etruck75: chilled": 6.65,
+    "etruck75: night": 3.08,
+    "etruck75: congestion": 3.13
+   },
+   "s0_total_excl_main_haul": 61.16,
+   "road_ref_per_eup": 89.84,
+   "road_best_per_eup": 73.27,
+   "max_main_haul_per_eup": 28.68,
+   "max_main_haul_vs_best_road": 12.12,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "driver",
+   "fleet_plan": "etruck75 all day",
+   "lead_time": {
+    "s0_avg_h": 3.48,
+    "s0_max_h": 4.71,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 2.98,
+    "road_max_h": 5.41
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 3,
+     "s0_cost_per_eup": 51.74,
+     "road_ref_cost_per_eup": 117.39,
+     "max_main_haul": 65.65,
+     "container_dispatch_from_cons_hub": "2.46-2.59 h"
+    },
+    {
+     "window": "07.00-12.00",
+     "eup": 72.0,
+     "tours": 11,
+     "s0_cost_per_eup": 64.82,
+     "road_ref_cost_per_eup": 70.98,
+     "max_main_haul": 6.16,
+     "container_dispatch_from_cons_hub": "5.50-8.12 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 9
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 42.6
+   },
+   "staff": {
+    "drivers_riders": 9,
+    "portal_peak_workers": 1,
+    "portal_staff_hours": 6.5,
+    "portal_shift": "3.75-10.25",
+    "night_share_portal": 0.5
+   },
+   "portal": {
+    "area_m2": 677.0,
+    "fleet_parking_m2": 405.0,
+    "bays": {
+     "etruck75": 9
+    },
+    "peak_container_discharge_eup_per_h": 79.1,
+    "unloading_points": 4,
+    "staged_peak_eup": 64.0
+   },
+   "km": {
+    "s0_last_mile": 140.9,
+    "road": 1380.0,
+    "road_truck_tours": 13
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.39,
+    "road": 13.65
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.965,
+    "30min": 0.91,
+    "60min": 0.815
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.22,
+     "end_h": 10.47,
+     "paid_h": 6.26,
+     "tours": 2,
+     "eup": 18.0,
+     "stops": 12,
+     "km": 21.6,
+     "cost_chf": 743.9
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.32,
+     "end_h": 10.24,
+     "paid_h": 5.92,
+     "tours": 2,
+     "eup": 16.0,
+     "stops": 12,
+     "km": 19.7,
+     "cost_chf": 705.6
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.35,
+     "end_h": 10.18,
+     "paid_h": 5.83,
+     "tours": 2,
+     "eup": 16.0,
+     "stops": 9,
+     "km": 29.1,
+     "cost_chf": 703.5
+    },
+    {
+     "vehicle": "etruck75#4",
+     "type": "etruck75",
+     "start_h": 7.25,
+     "end_h": 10.04,
+     "paid_h": 4.0,
+     "tours": 1,
+     "eup": 7.5,
+     "stops": 5,
+     "km": 13.0,
+     "cost_chf": 402.4
+    },
+    {
+     "vehicle": "etruck75#5",
+     "type": "etruck75",
+     "start_h": 7.29,
+     "end_h": 10.01,
+     "paid_h": 4.0,
+     "tours": 1,
+     "eup": 7.0,
+     "stops": 6,
+     "km": 7.9,
+     "cost_chf": 398.1
+    },
+    {
+     "vehicle": "etruck75#6",
+     "type": "etruck75",
+     "start_h": 7.34,
+     "end_h": 10.04,
+     "paid_h": 4.0,
+     "tours": 1,
+     "eup": 6.5,
+     "stops": 6,
+     "km": 8.6,
+     "cost_chf": 398.6
+    },
+    {
+     "vehicle": "etruck75#8",
+     "type": "etruck75",
+     "start_h": 7.34,
+     "end_h": 10.56,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 9.0,
+     "stops": 6,
+     "km": 12.0,
+     "cost_chf": 401.6
+    },
+    {
+     "vehicle": "etruck75#9",
+     "type": "etruck75",
+     "start_h": 7.37,
+     "end_h": 11.91,
+     "paid_h": 4.55,
+     "tours": 2,
+     "eup": 14.0,
+     "stops": 8,
+     "km": 18.0,
+     "cost_chf": 460.0
+    },
+    {
+     "vehicle": "etruck75#7",
+     "type": "etruck75",
+     "start_h": 7.49,
+     "end_h": 10.03,
+     "paid_h": 4.0,
+     "tours": 1,
+     "eup": 6.0,
+     "stops": 5,
+     "km": 10.9,
+     "cost_chf": 400.7
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.97
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 219.27
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 111.99
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 76.87
+    },
+    {
+     "shipper": "C_gastro_supplies",
+     "window": [
+      8.0,
+      12.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 58.97
+    }
+   ],
+   "params_used": {
+    "discharge_by": "driver",
+    "detour_factor": 1.52,
+    "veh_bike_stop_fixed_min": 11.0,
+    "veh_evan_stop_fixed_min": 15.0,
+    "veh_etruck75_stop_fixed_min": 15.0,
+    "veh_etruck18_stop_fixed_min": 15.0
+   }
+  },
+  "3 shippers 100 EUP | +5 min per stop (both chains)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 100.0,
+   "stops_after_merging": 69,
+   "customer_records": 90,
+   "avg_eup_per_stop": 1.45,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 2.83,
+    "portal_chilled_handling": 0.4,
+    "portal_space (loading area)": 3.38,
+    "portal_bays_chargers_fleet_parking": 1.84,
+    "last_mile_vehicles": 46.14,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 0.93,
+    "etruck75: time": 32.34,
+    "etruck75: chilled": 6.65,
+    "etruck75: night": 3.08,
+    "etruck75: congestion": 3.13
+   },
+   "s0_total_excl_main_haul": 61.16,
+   "road_ref_per_eup": 103.46,
+   "road_best_per_eup": 86.09,
+   "max_main_haul_per_eup": 42.3,
+   "max_main_haul_vs_best_road": 24.94,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "driver",
+   "fleet_plan": "etruck75 all day",
+   "lead_time": {
+    "s0_avg_h": 3.48,
+    "s0_max_h": 4.71,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 3.08,
+    "road_max_h": 5.34
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 3,
+     "s0_cost_per_eup": 51.74,
+     "road_ref_cost_per_eup": 128.18,
+     "max_main_haul": 76.45,
+     "container_dispatch_from_cons_hub": "2.46-2.59 h"
+    },
+    {
+     "window": "07.00-12.00",
+     "eup": 72.0,
+     "tours": 11,
+     "s0_cost_per_eup": 64.82,
+     "road_ref_cost_per_eup": 86.0,
+     "max_main_haul": 21.18,
+     "container_dispatch_from_cons_hub": "5.50-8.12 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 9
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 42.6
+   },
+   "staff": {
+    "drivers_riders": 9,
+    "portal_peak_workers": 1,
+    "portal_staff_hours": 6.5,
+    "portal_shift": "3.75-10.25",
+    "night_share_portal": 0.5
+   },
+   "portal": {
+    "area_m2": 677.0,
+    "fleet_parking_m2": 405.0,
+    "bays": {
+     "etruck75": 9
+    },
+    "peak_container_discharge_eup_per_h": 79.1,
+    "unloading_points": 4,
+    "staged_peak_eup": 64.0
+   },
+   "km": {
+    "s0_last_mile": 140.9,
+    "road": 1479.3,
+    "road_truck_tours": 14
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.39,
+    "road": 14.63
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.965,
+    "30min": 0.91,
+    "60min": 0.815
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.22,
+     "end_h": 10.47,
+     "paid_h": 6.26,
+     "tours": 2,
+     "eup": 18.0,
+     "stops": 12,
+     "km": 21.6,
+     "cost_chf": 743.9
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.32,
+     "end_h": 10.24,
+     "paid_h": 5.92,
+     "tours": 2,
+     "eup": 16.0,
+     "stops": 12,
+     "km": 19.7,
+     "cost_chf": 705.6
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.35,
+     "end_h": 10.18,
+     "paid_h": 5.83,
+     "tours": 2,
+     "eup": 16.0,
+     "stops": 9,
+     "km": 29.1,
+     "cost_chf": 703.5
+    },
+    {
+     "vehicle": "etruck75#4",
+     "type": "etruck75",
+     "start_h": 7.25,
+     "end_h": 10.04,
+     "paid_h": 4.0,
+     "tours": 1,
+     "eup": 7.5,
+     "stops": 5,
+     "km": 13.0,
+     "cost_chf": 402.4
+    },
+    {
+     "vehicle": "etruck75#5",
+     "type": "etruck75",
+     "start_h": 7.29,
+     "end_h": 10.01,
+     "paid_h": 4.0,
+     "tours": 1,
+     "eup": 7.0,
+     "stops": 6,
+     "km": 7.9,
+     "cost_chf": 398.1
+    },
+    {
+     "vehicle": "etruck75#6",
+     "type": "etruck75",
+     "start_h": 7.34,
+     "end_h": 10.04,
+     "paid_h": 4.0,
+     "tours": 1,
+     "eup": 6.5,
+     "stops": 6,
+     "km": 8.6,
+     "cost_chf": 398.6
+    },
+    {
+     "vehicle": "etruck75#8",
+     "type": "etruck75",
+     "start_h": 7.34,
+     "end_h": 10.56,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 9.0,
+     "stops": 6,
+     "km": 12.0,
+     "cost_chf": 401.6
+    },
+    {
+     "vehicle": "etruck75#9",
+     "type": "etruck75",
+     "start_h": 7.37,
+     "end_h": 11.91,
+     "paid_h": 4.55,
+     "tours": 2,
+     "eup": 14.0,
+     "stops": 8,
+     "km": 18.0,
+     "cost_chf": 460.0
+    },
+    {
+     "vehicle": "etruck75#7",
+     "type": "etruck75",
+     "start_h": 7.49,
+     "end_h": 10.03,
+     "paid_h": 4.0,
+     "tours": 1,
+     "eup": 6.0,
+     "stops": 5,
+     "km": 10.9,
+     "cost_chf": 400.7
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 82.59
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 240.25
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 121.89
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 89.95
+    },
+    {
+     "shipper": "C_gastro_supplies",
+     "window": [
+      8.0,
+      12.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 75.03
+    }
+   ],
+   "params_used": {
+    "discharge_by": "driver",
+    "detour_factor": 1.52,
+    "veh_bike_stop_fixed_min": 11.0,
+    "veh_evan_stop_fixed_min": 15.0,
+    "veh_etruck75_stop_fixed_min": 15.0,
+    "veh_etruck18_stop_fixed_min": 15.0
+   }
+  },
+  "3 shippers 100 EUP | traffic time x1.25 (both)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 100.0,
+   "stops_after_merging": 69,
+   "customer_records": 90,
+   "avg_eup_per_stop": 1.45,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 6.43,
+    "portal_chilled_handling": 0.4,
+    "portal_space (loading area)": 2.83,
+    "portal_bays_chargers_fleet_parking": 1.55,
+    "last_mile_vehicles": 38.58,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 0.89,
+    "etruck75: time": 24.36,
+    "etruck75: chilled": 4.59,
+    "etruck75: night": 2.73,
+    "etruck75: congestion": 2.37,
+    "bike: distance": 0.03,
+    "bike: time": 3.53,
+    "bike: chilled": 0.07,
+    "bike: night": 0.0,
+    "bike: congestion": 0.0
+   },
+   "s0_total_excl_main_haul": 56.35,
+   "road_ref_per_eup": 104.28,
+   "road_best_per_eup": 81.73,
+   "max_main_haul_per_eup": 47.93,
+   "max_main_haul_vs_best_road": 25.38,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "etruck75 + bikes (drops <= 0.5 EUP, <= 4.0 km)",
+   "lead_time": {
+    "s0_avg_h": 3.0,
+    "s0_max_h": 4.17,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 3.24,
+    "road_max_h": 5.8
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 3,
+     "s0_cost_per_eup": 49.92,
+     "road_ref_cost_per_eup": 140.0,
+     "max_main_haul": 90.08,
+     "container_dispatch_from_cons_hub": "2.78-2.93 h"
+    },
+    {
+     "window": "07.00-12.00",
+     "eup": 72.0,
+     "tours": 18,
+     "s0_cost_per_eup": 58.85,
+     "road_ref_cost_per_eup": 78.16,
+     "max_main_haul": 19.32,
+     "container_dispatch_from_cons_hub": "5.71-7.85 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 7,
+    "bike": 2
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 32.1,
+    "bike": 8.0
+   },
+   "staff": {
+    "drivers_riders": 9,
+    "portal_peak_workers": 5,
+    "portal_staff_hours": 15.0,
+    "portal_shift": "4.25-10.00",
+    "night_share_portal": 0.42
+   },
+   "portal": {
+    "area_m2": 567.0,
+    "fleet_parking_m2": 323.0,
+    "bays": {
+     "etruck75": 7,
+     "bike": 2
+    },
+    "peak_container_discharge_eup_per_h": 90.8,
+    "unloading_points": 5,
+    "staged_peak_eup": 51.5
+   },
+   "km": {
+    "s0_last_mile": 176.6,
+    "road": 1477.9,
+    "road_truck_tours": 14
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.38,
+    "road": 14.62
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.94,
+    "30min": 0.915,
+    "60min": 0.81
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.53,
+     "end_h": 10.2,
+     "paid_h": 5.67,
+     "tours": 2,
+     "eup": 19.0,
+     "stops": 13,
+     "km": 27.9,
+     "cost_chf": 678.7
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.6,
+     "end_h": 9.94,
+     "paid_h": 5.34,
+     "tours": 2,
+     "eup": 17.0,
+     "stops": 10,
+     "km": 31.2,
+     "cost_chf": 646.9
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.68,
+     "end_h": 9.73,
+     "paid_h": 5.05,
+     "tours": 2,
+     "eup": 14.0,
+     "stops": 10,
+     "km": 16.9,
+     "cost_chf": 553.3
+    },
+    {
+     "vehicle": "etruck75#4",
+     "type": "etruck75",
+     "start_h": 7.47,
+     "end_h": 11.23,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 14.0,
+     "stops": 9,
+     "km": 17.0,
+     "cost_chf": 405.8
+    },
+    {
+     "vehicle": "etruck75#5",
+     "type": "etruck75",
+     "start_h": 7.48,
+     "end_h": 11.26,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 14.5,
+     "stops": 9,
+     "km": 16.9,
+     "cost_chf": 405.8
+    },
+    {
+     "vehicle": "etruck75#6",
+     "type": "etruck75",
+     "start_h": 7.55,
+     "end_h": 9.48,
+     "paid_h": 4.0,
+     "tours": 1,
+     "eup": 6.5,
+     "stops": 4,
+     "km": 10.9,
+     "cost_chf": 400.6
+    },
+    {
+     "vehicle": "etruck75#7",
+     "type": "etruck75",
+     "start_h": 7.56,
+     "end_h": 10.44,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 11.0,
+     "stops": 6,
+     "km": 14.5,
+     "cost_chf": 403.7
+    },
+    {
+     "vehicle": "bike#1",
+     "type": "bike",
+     "start_h": 7.65,
+     "end_h": 10.09,
+     "paid_h": 4.0,
+     "tours": 4,
+     "eup": 2.0,
+     "stops": 4,
+     "km": 22.0,
+     "cost_chf": 185.5
+    },
+    {
+     "vehicle": "bike#2",
+     "type": "bike",
+     "start_h": 7.66,
+     "end_h": 9.89,
+     "paid_h": 4.0,
+     "tours": 4,
+     "eup": 2.0,
+     "stops": 4,
+     "km": 19.1,
+     "cost_chf": 177.8
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 89.2
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 249.53
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 125.8
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 84.97
+    },
+    {
+     "shipper": "C_gastro_supplies",
+     "window": [
+      8.0,
+      12.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 64.91
+    }
+   ],
+   "params_used": {
+    "discharge_by": "portal_staff",
+    "detour_factor": 1.52,
+    "traffic_time_factor": 1.25
+   }
+  },
+  "3 shippers 100 EUP | sync slack 30 min (robustness buffer)": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 100.0,
+   "stops_after_merging": 69,
+   "customer_records": 90,
+   "avg_eup_per_stop": 1.45,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 4.17,
+    "portal_chilled_handling": 0.4,
+    "portal_space (loading area)": 2.36,
+    "portal_bays_chargers_fleet_parking": 1.23,
+    "last_mile_vehicles": 33.23,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 0.93,
+    "etruck75: time": 22.61,
+    "etruck75: chilled": 4.71,
+    "etruck75: night": 2.73,
+    "etruck75: congestion": 2.26
+   },
+   "s0_total_excl_main_haul": 47.94,
+   "road_ref_per_eup": 89.84,
+   "road_best_per_eup": 73.27,
+   "max_main_haul_per_eup": 41.9,
+   "max_main_haul_vs_best_road": 25.34,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "portal_staff",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 3.27,
+    "s0_max_h": 4.41,
+    "s0_fixed_part_h": 2.04,
+    "road_avg_h": 2.98,
+    "road_max_h": 5.41
+   },
+   "by_window": [
+    {
+     "window": "04.50-08.00",
+     "eup": 28.0,
+     "tours": 3,
+     "s0_cost_per_eup": 44.26,
+     "road_ref_cost_per_eup": 117.39,
+     "max_main_haul": 73.12,
+     "container_dispatch_from_cons_hub": "2.51-2.76 h"
+    },
+    {
+     "window": "07.00-12.00",
+     "eup": 72.0,
+     "tours": 11,
+     "s0_cost_per_eup": 49.37,
+     "road_ref_cost_per_eup": 70.98,
+     "max_main_haul": 21.61,
+     "container_dispatch_from_cons_hub": "5.50-7.76 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 6
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 29.8
+   },
+   "staff": {
+    "drivers_riders": 6,
+    "portal_peak_workers": 3,
+    "portal_staff_hours": 9.8,
+    "portal_shift": "4.00-10.00",
+    "night_share_portal": 0.41
+   },
+   "portal": {
+    "area_m2": 472.0,
+    "fleet_parking_m2": 270.0,
+    "bays": {
+     "etruck75": 6
+    },
+    "peak_container_discharge_eup_per_h": 52.3,
+    "unloading_points": 3,
+    "staged_peak_eup": 43.0
+   },
+   "km": {
+    "s0_last_mile": 140.5,
+    "road": 1380.0,
+    "road_truck_tours": 13
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.39,
+    "road": 13.65
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 0.9,
+    "30min": 0.85,
+    "60min": 0.695
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.52,
+     "end_h": 9.89,
+     "paid_h": 5.37,
+     "tours": 2,
+     "eup": 19.5,
+     "stops": 13,
+     "km": 27.8,
+     "cost_chf": 650.5
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.53,
+     "end_h": 10.33,
+     "paid_h": 5.8,
+     "tours": 3,
+     "eup": 20.0,
+     "stops": 12,
+     "km": 33.3,
+     "cost_chf": 696.0
+    },
+    {
+     "vehicle": "etruck75#3",
+     "type": "etruck75",
+     "start_h": 4.77,
+     "end_h": 11.35,
+     "paid_h": 6.58,
+     "tours": 3,
+     "eup": 19.0,
+     "stops": 11,
+     "km": 28.4,
+     "cost_chf": 759.3
+    },
+    {
+     "vehicle": "etruck75#5",
+     "type": "etruck75",
+     "start_h": 7.52,
+     "end_h": 11.43,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 13.0,
+     "stops": 11,
+     "km": 18.9,
+     "cost_chf": 407.4
+    },
+    {
+     "vehicle": "etruck75#4",
+     "type": "etruck75",
+     "start_h": 7.53,
+     "end_h": 11.34,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 14.0,
+     "stops": 11,
+     "km": 16.1,
+     "cost_chf": 405.0
+    },
+    {
+     "vehicle": "etruck75#6",
+     "type": "etruck75",
+     "start_h": 7.56,
+     "end_h": 11.39,
+     "paid_h": 4.0,
+     "tours": 2,
+     "eup": 14.5,
+     "stops": 11,
+     "km": 16.1,
+     "cost_chf": 405.0
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.97
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 219.27
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      5.0,
+      8.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 111.99
+    },
+    {
+     "shipper": "B_fruit_veg_wholesaler",
+     "window": [
+      7.0,
+      11.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 76.87
+    },
+    {
+     "shipper": "C_gastro_supplies",
+     "window": [
+      8.0,
+      12.0
+     ],
+     "vehicle": "truck18_electric",
+     "cost_per_eup": 58.97
+    }
+   ],
+   "params_used": {
+    "sync_slack_min": 30,
+    "discharge_by": "portal_staff",
+    "detour_factor": 1.52
+   }
+  },
+  "1 shipper 20 EUP | 30% customers moved to Kreis 6/7": {
+   "location": {
+    "lat": 47.3615,
+    "lon": 8.52,
+    "location_type": "industrial",
+    "rent_chf_m2": 150.0
+   },
+   "volume_eup_per_day": 20.0,
+   "stops_after_merging": 10,
+   "customer_records": 10,
+   "avg_eup_per_stop": 2.0,
+   "cost_per_eup": {
+    "portal_handling_rate (equipment, energy, IT, admin, reserve)": 6.55,
+    "portal_staff (bottom-up)": 7.26,
+    "portal_chilled_handling": 0.39,
+    "portal_space (loading area)": 4.8,
+    "portal_bays_chargers_fleet_parking": 2.05,
+    "last_mile_vehicles": 51.52,
+    "passive_cooling_boxes": 0.0
+   },
+   "last_mile_breakdown_per_eup": {
+    "etruck75: distance": 0.91,
+    "etruck75: time": 30.4,
+    "etruck75: chilled": 6.26,
+    "etruck75: night": 10.45,
+    "etruck75: congestion": 3.5
+   },
+   "s0_total_excl_main_haul": 72.56,
+   "road_ref_per_eup": 89.5,
+   "road_best_per_eup": 77.38,
+   "max_main_haul_per_eup": 16.94,
+   "max_main_haul_vs_best_road": 4.81,
+   "handling_steps": 2,
+   "handling_steps_list": [
+    "unload_container",
+    "movement"
+   ],
+   "handling_mode": "pallet",
+   "discharge_by": "driver",
+   "fleet_plan": "per-wave cheapest",
+   "lead_time": {
+    "s0_avg_h": 3.47,
+    "s0_max_h": 4.42,
+    "s0_fixed_part_h": 1.79,
+    "road_avg_h": 1.86,
+    "road_max_h": 2.37
+   },
+   "by_window": [
+    {
+     "window": "04.50-07.00",
+     "eup": 20.0,
+     "tours": 2,
+     "s0_cost_per_eup": 72.56,
+     "road_ref_cost_per_eup": 89.5,
+     "max_main_haul": 16.94,
+     "container_dispatch_from_cons_hub": "2.36-2.63 h"
+    }
+   ],
+   "vehicles": {
+    "etruck75": 2
+   },
+   "vehicle_paid_hours": {
+    "etruck75": 8.0
+   },
+   "staff": {
+    "drivers_riders": 2,
+    "portal_peak_workers": 1,
+    "portal_staff_hours": 3.0,
+    "portal_shift": "3.75-5.00",
+    "night_share_portal": 1.0
+   },
+   "portal": {
+    "area_m2": 192.0,
+    "fleet_parking_m2": 90.0,
+    "bays": {
+     "etruck75": 2
+    },
+    "peak_container_discharge_eup_per_h": 19.8,
+    "unloading_points": 1,
+    "staged_peak_eup": 20.0
+   },
+   "km": {
+    "s0_last_mile": 27.5,
+    "road": 311.7,
+    "road_truck_tours": 3
+   },
+   "co2_kg_per_eup": {
+    "s0": 0.38,
+    "road": 15.41
+   },
+   "robustness_on_time_share_after_funicular_delay": {
+    "15min": 1.0,
+    "30min": 0.8,
+    "60min": 0.6
+   },
+   "late_eup_in_plan": 0,
+   "shift_plan": [
+    {
+     "vehicle": "etruck75#1",
+     "type": "etruck75",
+     "start_h": 4.12,
+     "end_h": 7.03,
+     "paid_h": 4.0,
+     "tours": 1,
+     "eup": 12.0,
+     "stops": 6,
+     "km": 14.9,
+     "cost_chf": 521.6
+    },
+    {
+     "vehicle": "etruck75#2",
+     "type": "etruck75",
+     "start_h": 4.38,
+     "end_h": 6.5,
+     "paid_h": 4.0,
+     "tours": 1,
+     "eup": 8.0,
+     "stops": 4,
+     "km": 12.6,
+     "cost_chf": 508.7
+    }
+   ],
+   "road_best_groups": [
+    {
+     "shipper": "A_cafe_bakery_chain",
+     "window": [
+      4.5,
+      7.0
+     ],
+     "vehicle": "van_electric",
+     "cost_per_eup": 77.38
+    }
+   ],
+   "params_used": {
+    "discharge_by": "driver",
+    "detour_factor": 1.52
+   }
+  }
+ }
+}

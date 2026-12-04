@@ -1,0 +1,58 @@
+base|S2_factor1.3|a1                                                        chain   99.38 road  104.52 maxMH    5.14 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 5} sat 36.0
+base|OSRM|a1                                                                chain   96.90 road  104.52 maxMH    7.61 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 4} sat 29.0
+base|S2_factor1.3|a2                                                        chain  112.37 road  104.52 maxMH   -7.85 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 5} sat 36.0
+base|OSRM|a2                                                                chain  108.21 road  104.52 maxMH   -3.70 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 4} sat 29.0
+base|S2_factor1.3|SINGLE_1                                                  chain   72.63 road  104.52 maxMH   31.88 bike 0.03 veh {'bike': 1, 'truck': 3, 'van': 3} sat None
+base|OSRM|SINGLE_1                                                          chain   80.43 road  104.52 maxMH   24.09 bike 0.02 veh {'bike': 2, 'truck': 3, 'van': 3} sat None
+base|S2_factor1.3|SINGLE_0                                                  chain   84.36 road  104.52 maxMH   20.16 bike 0.03 veh {'bike': 1, 'truck': 4, 'van': 3} sat None
+base|OSRM|SINGLE_0                                                          chain   80.19 road  104.52 maxMH   24.33 bike 0.02 veh {'bike': 1, 'truck': 4, 'van': 2} sat None
+noise|TL1.0|a1                                                              chain   95.60 road  104.52 maxMH    8.92 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 4} sat 29.0
+noise|TL1.0|a2                                                              chain  106.91 road  104.52 maxMH   -2.39 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 4} sat 29.0
+noise|TL1.0|SINGLE_1                                                        chain   80.43 road  104.52 maxMH   24.09 bike 0.02 veh {'bike': 2, 'truck': 3, 'van': 3} sat None
+noise|TL4.0|a1                                                              chain   96.90 road  104.52 maxMH    7.61 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 4} sat 29.0
+noise|TL4.0|a2                                                              chain  108.21 road  104.52 maxMH   -3.70 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 4} sat 29.0
+noise|TL4.0|SINGLE_1                                                        chain   80.43 road  104.52 maxMH   24.09 bike 0.02 veh {'bike': 2, 'truck': 3, 'van': 3} sat None
+volume|20|a1                                                                chain  123.32 road  101.93 maxMH  -21.39 bike 0.00 veh {'truck': 1, 'van': 2} sat 12.0
+volume|20|a2                                                                chain  121.33 road  101.93 maxMH  -19.40 bike 0.00 veh {'truck': 1, 'van': 2} sat 12.0
+volume|20|SINGLE_1                                                          chain   91.22 road  101.93 maxMH   10.71 bike 0.00 veh {'truck': 2} sat None
+volume|20|SINGLE_0                                                          chain   91.60 road  101.93 maxMH   10.33 bike 0.00 veh {'truck': 2} sat None
+volume|100|a1                                                               chain   85.42 road  106.25 maxMH   20.83 bike 0.09 veh {'bike': 4, 'truck': 3, 'van': 8} sat 55.0
+volume|100|a2                                                               chain   96.91 road  106.25 maxMH    9.33 bike 0.09 veh {'bike': 4, 'truck': 3, 'van': 8} sat 55.0
+volume|100|SINGLE_1                                                         chain   82.68 road  106.25 maxMH   23.57 bike 0.07 veh {'bike': 4, 'truck': 3, 'van': 8} sat None
+volume|100|SINGLE_0                                                         chain   93.21 road  106.25 maxMH   13.04 bike 0.04 veh {'bike': 2, 'truck': 3, 'van': 10} sat None
+volume|300|a1                                                               chain   77.63 road  104.87 maxMH   27.24 bike 0.08 veh {'bike': 10, 'truck': 8, 'van': 24} sat 155.5
+volume|300|a2                                                               chain   87.22 road  104.87 maxMH   17.65 bike 0.08 veh {'bike': 10, 'truck': 8, 'van': 24} sat 155.5
+volume|300|SINGLE_1                                                         chain   78.20 road  104.87 maxMH   26.67 bike 0.10 veh {'bike': 10, 'truck': 5, 'van': 28} sat None
+volume|300|SINGLE_0                                                         chain   80.14 road  104.87 maxMH   24.73 bike 0.05 veh {'bike': 5, 'truck': 8, 'van': 25} sat None
+volume|1000|a1                                                              chain   75.12 road  104.52 maxMH   29.40 bike 0.11 veh {'bike': 29, 'truck': 21, 'van': 82} sat 480.5
+volume|1000|a2                                                              chain   84.71 road  104.52 maxMH   19.81 bike 0.11 veh {'bike': 29, 'truck': 21, 'van': 82} sat 480.5
+volume|1000|SINGLE_1                                                        chain   78.37 road  104.52 maxMH   26.14 bike 0.11 veh {'bike': 30, 'truck': 20, 'van': 93} sat None
+volume|1000|SINGLE_0                                                        chain   79.43 road  104.52 maxMH   25.09 bike 0.05 veh {'bike': 12, 'truck': 31, 'van': 77} sat None
+sens|micro rent 150|a1                                                      chain   95.99 road  104.52 maxMH    8.53 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 4} sat 29.0
+sens|micro rent 190|a1                                                      chain   96.43 road  104.52 maxMH    8.09 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 4} sat 29.0
+sens|micro rent 260|a1                                                      chain   97.26 road  104.52 maxMH    7.26 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 4} sat 29.0
+sens|satellite radius 1.5 km|a1                                             chain   92.81 road  104.52 maxMH   11.71 bike 0.02 veh {'bike': 2, 'truck': 3, 'van': 4} sat 15.0
+sens|satellite radius 3.5 km|a1                                             chain   97.01 road  104.52 maxMH    7.51 bike 0.06 veh {'truck': 3, 'bike': 2, 'van': 4} sat 44.0
+sens|stop time +5 min|a1                                                    chain  109.93 road  104.52 maxMH   -5.41 bike 0.11 veh {'bike': 2, 'truck': 3, 'van': 6} sat 29.0
+sens|Altstetten moved to OSM industrial land (47.3950,8.4840)|a1            chain  106.88 road  104.52 maxMH   -2.36 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 6} sat 29.0
+sens|micro rent 150|a2                                                      chain  107.43 road  104.52 maxMH   -2.91 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 4} sat 29.0
+sens|micro rent 190|a2                                                      chain  107.81 road  104.52 maxMH   -3.29 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 4} sat 29.0
+sens|micro rent 260|a2                                                      chain  108.52 road  104.52 maxMH   -4.00 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 4} sat 29.0
+sens|satellite radius 1.5 km|a2                                             chain   99.00 road  104.52 maxMH    5.52 bike 0.02 veh {'bike': 2, 'truck': 3, 'van': 4} sat 15.0
+sens|satellite radius 3.5 km|a2                                             chain  108.74 road  104.52 maxMH   -4.22 bike 0.06 veh {'truck': 3, 'bike': 2, 'van': 4} sat 44.0
+sens|stop time +5 min|a2                                                    chain  119.49 road  104.52 maxMH  -14.97 bike 0.11 veh {'bike': 2, 'truck': 3, 'van': 6} sat 29.0
+sens|Altstetten moved to OSM industrial land (47.3950,8.4840)|a2            chain  118.46 road  104.52 maxMH  -13.94 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 6} sat 29.0
+sens|Altstetten moved to OSM industrial land (47.3950,8.4840)|SINGLE_0      chain   86.56 road  104.52 maxMH   17.96 bike 0.06 veh {'bike': 1, 'truck': 4, 'van': 3} sat None
+sens|satellite 0.5 FTE-shift, 100 m2 lease|a1                               chain   96.90 road  104.52 maxMH    7.61 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 4} sat 29.0
+sens|satellite 0.5 shift, 50 m2 (car-park bay/arch)|a1                      chain   96.48 road  104.52 maxMH    8.04 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 4} sat 29.0
+sens|satellite 1 worker, 50 m2|a1                                           chain   96.48 road  104.52 maxMH    8.04 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 4} sat 29.0
+sens|satellite 2 workers (no lone work)|a1                                  chain  102.21 road  104.52 maxMH    2.31 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 4} sat 29.0
+sens|satellite 1 worker, 200 m2 lease|a1                                    chain   98.06 road  104.52 maxMH    6.46 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 4} sat 29.0
+sens|tunnel factor 1.5|a1                                                   chain   96.90 road  104.52 maxMH    7.61 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 4} sat 29.0
+sens|tunnel factor 2.0|a1                                                   chain   96.90 road  104.52 maxMH    7.61 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 4} sat 29.0
+sens|urban speeds x0.8|a1                                                   chain  108.95 road  104.52 maxMH   -4.44 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 5} sat 29.0
+sens|urban speeds x0.8|SINGLE_1                                             chain   94.43 road  104.52 maxMH   10.09 bike 0.02 veh {'bike': 1, 'truck': 4, 'van': 3} sat None
+sens|stop time +5 min|SINGLE_1                                              chain   90.85 road  104.52 maxMH   13.67 bike 0.10 veh {'bike': 3, 'truck': 3, 'van': 4} sat None
+vsens|300|micro rent 260|a1                                                 chain   73.14 road  104.87 maxMH   31.73 bike 0.08 veh {'bike': 10, 'truck': 8, 'van': 19} sat 155.5
+vsens|300|satellite radius 3.5 km|a1                                        chain   77.13 road  104.87 maxMH   27.74 bike 0.11 veh {'bike': 10, 'truck': 6, 'van': 25} sat 205.5
+vsens|300|satellite radius 1.5 km|a1                                        chain   80.89 road  104.87 maxMH   23.98 bike 0.07 veh {'bike': 7, 'truck': 8, 'van': 26} sat 73.0

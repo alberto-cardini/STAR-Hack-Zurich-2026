@@ -1,0 +1,78 @@
+A_sites    model | 1_shipper_20eup                          MUL_given S0   72.0 road  110.6 MH   38.7/   5.6 LT 3.64/1.72 {"etruck75": 2} late 0
+A_sites    model | 2_shippers                               MUL_given S0   56.5 road  106.4 MH   49.9/  29.2 LT 3.57/2.39 {"etruck75": 3} late 0
+A_sites    model | 3_shippers_100eup                        MUL_given S0   58.3 road   83.8 MH   25.5/  13.9 LT 3.23/2.95 {"etruck75": 8} late 0
+A_sites    model | 1_shipper_20eup                          MUL_rail  S0   72.0 road  110.6 MH   38.6/   5.5 LT 3.62/1.72 {"etruck75": 2} late 0
+A_sites    model | 2_shippers                               MUL_rail  S0   56.2 road  106.4 MH   50.2/  29.6 LT 3.61/2.39 {"etruck75": 3} late 0
+A_sites    model | 3_shippers_100eup                        MUL_rail  S0   57.6 road   83.8 MH   26.2/  14.6 LT 3.91/2.95 {"etruck18": 5, "bike": 1} late 0
+A_sites    model | 1_shipper_20eup                          BINZ      S0   65.5 road  110.6 MH   45.1/  12.0 LT 2.46/1.72 {"evan": 2} late 0
+A_sites    model | 2_shippers                               BINZ      S0   50.4 road  106.4 MH   56.0/  35.4 LT 3.15/2.39 {"etruck75": 3} late 0
+A_sites    model | 3_shippers_100eup                        BINZ      S0   47.8 road   83.8 MH   36.0/  24.4 LT 2.99/2.95 {"etruck75": 6} late 0
+A_sites    osrm_night | 1_shipper_20eup                     MUL_given S0   72.0 road   89.6 MH   17.6/   5.4 LT 3.54/1.86 {"etruck75": 2} late 0
+A_sites    osrm_night | 2_shippers                          MUL_given S0   54.5 road   98.6 MH   44.1/  31.6 LT 3.51/2.45 {"etruck75": 3} late 0
+A_sites    osrm_night | 3_shippers_100eup                   MUL_given S0   56.7 road   80.5 MH   23.8/  16.4 LT 3.23/3.0 {"etruck75": 7, "bike": 3} late 0
+A_sites    osrm_night | 1_shipper_20eup                     MUL_rail  S0   72.0 road   89.6 MH   17.6/   5.4 LT 3.57/1.86 {"etruck75": 2} late 0
+A_sites    osrm_night | 2_shippers                          MUL_rail  S0   54.6 road   98.6 MH   44.0/  31.5 LT 3.54/2.45 {"etruck75": 3} late 0
+A_sites    osrm_night | 3_shippers_100eup                   MUL_rail  S0   56.7 road   80.5 MH   23.8/  16.4 LT 3.9/3.0 {"etruck18": 5} late 0
+A_sites    osrm_night | 1_shipper_20eup                     BINZ      S0   65.8 road   89.6 MH   23.8/  11.6 LT 2.47/1.86 {"evan": 2} late 0
+A_sites    osrm_night | 2_shippers                          BINZ      S0   50.1 road   98.6 MH   48.5/  36.0 LT 3.17/2.45 {"etruck75": 3} late 0
+A_sites    osrm_night | 3_shippers_100eup                   BINZ      S0   48.1 road   80.5 MH   32.5/  25.0 LT 3.01/3.0 {"etruck75": 6} late 0
+A_sites    osrm_rush | 1_shipper_20eup                      MUL_given S0   72.0 road   89.6 MH   17.6/   5.4 LT 3.54/1.86 {"etruck75": 2} late 0
+A_sites    osrm_rush | 2_shippers                           MUL_given S0   56.6 road  102.8 MH   46.3/  33.8 LT 3.55/2.62 {"etruck75": 3} late 0
+A_sites    osrm_rush | 3_shippers_100eup                    MUL_given S0   58.9 road   86.2 MH   27.3/  19.8 LT 3.2/3.26 {"etruck75": 8} late 0
+A_sites    osrm_rush | 1_shipper_20eup                      MUL_rail  S0   72.0 road   89.6 MH   17.6/   5.4 LT 3.58/1.86 {"etruck75": 2} late 0
+A_sites    osrm_rush | 2_shippers                           MUL_rail  S0   56.6 road  102.8 MH   46.2/  33.8 LT 3.59/2.62 {"etruck75": 3} late 0
+A_sites    osrm_rush | 3_shippers_100eup                    MUL_rail  S0   58.4 road   86.2 MH   27.8/  20.3 LT 3.97/3.26 {"etruck18": 5} late 0
+A_sites    osrm_rush | 1_shipper_20eup                      BINZ      S0   65.8 road   89.6 MH   23.8/  11.6 LT 2.47/1.86 {"evan": 2} late 0
+A_sites    osrm_rush | 2_shippers                           BINZ      S0   51.5 road  102.8 MH   51.3/  38.8 LT 3.2/2.62 {"etruck75": 3} late 0
+A_sites    osrm_rush | 3_shippers_100eup                    BINZ      S0   52.2 road   86.2 MH   34.0/  26.6 LT 3.05/3.26 {"etruck75": 7} late 0
+B_volume   20 EUP (1 shipper)                               MUL_rail  S0   72.0 road   89.6 MH   17.6/   5.4 LT 3.58/1.86 {"etruck75": 2} late 0
+B_volume   51 EUP (2 shippers)                              MUL_rail  S0   56.6 road  102.8 MH   46.2/  33.8 LT 3.59/2.62 {"etruck75": 3} late 0
+B_volume   100 EUP (3 shippers)                             MUL_rail  S0   58.4 road   86.2 MH   27.8/  20.3 LT 3.97/3.26 {"etruck18": 5} late 0
+B_volume   200 EUP (drops x2)                               MUL_rail  S0   46.1 road   61.4 MH   15.2/  10.5 LT 3.55/2.76 {"etruck18": 9} late 0
+B_volume   300 EUP (drops x3)                               MUL_rail  S0   40.4 road   53.7 MH   13.3/  11.0 LT 3.04/2.48 {"etruck75": 17} late 0
+B_volume   300 EUP (addresses x3)                           MUL_rail  S0   52.5 road   72.5 MH   20.0/  15.0 LT 4.02/3.16 {"etruck18": 15} late 0
+B_volume   20 EUP (1 shipper)                               BINZ      S0   65.8 road   89.6 MH   23.8/  11.6 LT 2.47/1.86 {"evan": 2} late 0
+B_volume   51 EUP (2 shippers)                              BINZ      S0   51.5 road  102.8 MH   51.3/  38.8 LT 3.2/2.62 {"etruck75": 3} late 0
+B_volume   100 EUP (3 shippers)                             BINZ      S0   52.2 road   86.2 MH   34.0/  26.6 LT 3.05/3.26 {"etruck75": 7} late 0
+B_volume   200 EUP (drops x2)                               BINZ      S0   41.3 road   61.4 MH   20.0/  15.3 LT 3.07/2.76 {"etruck75": 11} late 0
+B_volume   300 EUP (drops x3)                               BINZ      S0   33.8 road   53.7 MH   19.9/  17.5 LT 2.66/2.48 {"etruck75": 12} late 0
+B_volume   300 EUP (addresses x3)                           BINZ      S0   47.7 road   72.5 MH   24.7/  19.7 LT 3.11/3.16 {"etruck75": 20} late 0
+C_sens_2sh base (headline)                                  MUL_rail  S0   56.6 road  102.8 MH   46.2/  33.8 LT 3.59/2.62 {"etruck75": 3} late 0
+C_sens_2sh rent 100                                         MUL_rail  S0   56.1 road  102.8 MH   46.7/  34.2 LT 3.59/2.62 {"etruck75": 3} late 0
+C_sens_2sh rent 150                                         MUL_rail  S0   57.3 road  102.8 MH   45.6/  33.1 LT 3.59/2.62 {"etruck75": 3} late 0
+C_sens_2sh roll containers (1 handling step)                MUL_rail  S0   48.2 road  102.8 MH   54.6/  42.1 LT 3.29/2.62 {"etruck75": 3} late 0
+C_sens_2sh no 7.5 t (CST vehicles only: e-van, 18 t, bike)  MUL_rail  S0   67.9 road  102.8 MH   34.9/  22.4 LT 3.76/2.62 {"bike": 1, "etruck18": 3} late 0
+C_sens_2sh e-van only                                       MUL_rail  S0   79.1 road  102.8 MH   23.7/  11.2 LT 2.46/2.62 {"evan": 5} late 0
+C_sens_2sh e-van only, pre-07 windows open 04:00 (night-drop boxes), vans leave ~03:45-04:00 MUL_rail  S0   79.1 road  102.8 MH   23.7/  11.2 LT 2.46/2.62 {"evan": 4} late 0
+C_sens_2sh auto fleet, pre-07 windows open 04:00            MUL_rail  S0   56.6 road  102.8 MH   46.2/  33.8 LT 3.59/2.62 {"etruck75": 3} late 0
+C_sens_2sh 7.5 t e-truck night-ban permit (from 03:00)      MUL_rail  S0   58.8 road  102.8 MH   44.0/  31.5 LT 3.6/2.62 {"etruck75": 3} late 0
+C_sens_2sh +5 min per stop, S0 only                         MUL_rail  S0   63.0 road  102.8 MH   39.9/  27.4 LT 3.85/2.62 {"etruck75": 3} late 0
+C_sens_2sh +5 min per stop, both chains                     MUL_rail  S0   63.0 road  131.6 MH   68.7/  37.4 LT 3.85/2.81 {"etruck75": 3} late 0
+C_sens_2sh rush x1.5 after 06:30 (both)                     MUL_rail  S0   57.9 road  105.8 MH   47.8/  35.4 LT 3.62/2.7 {"etruck75": 3} late 0
+C_sens_2sh rush x1.3 S0 only (road free-flow)               MUL_rail  S0   56.6 road   98.6 MH   42.0/  29.5 LT 3.59/2.45 {"etruck75": 3} late 0
+C_sens_2sh slow city: truck factor 1.6 all day + rush 1.3   MUL_rail  S0   59.3 road  122.5 MH   63.2/  32.8 LT 3.64/2.58 {"etruck75": 3} late 0
+C_sens_2sh funicular 45 km (portal on western edge)         MUL_rail  S0   56.6 road  102.8 MH   46.2/  33.8 LT 3.45/2.62 {"etruck75": 3} late 0
+C_sens_2sh funicular 40 km                                  MUL_rail  S0   56.6 road  102.8 MH   46.2/  33.8 LT 3.31/2.62 {"etruck75": 3} late 0
+C_sens_2sh sync slack 30 min                                MUL_rail  S0   54.8 road  102.8 MH   48.1/  35.6 LT 3.54/2.62 {"etruck75": 3} late 0
+C_sens_2sh night mode cost (10 % legal, both chains)        MUL_rail  S0   50.2 road   91.3 MH   41.2/  29.6 LT 3.59/2.62 {"etruck75": 3} late 0
+C_sens_2sh pre-07 drops only (wave-1 robustness)            MUL_rail  S0   73.7 road  115.0 MH   41.3/  21.0 LT 3.49/1.89 {"etruck75": 3} late 0
+C_sens_3sh base (headline)                                  MUL_rail  S0   58.4 road   86.2 MH   27.8/  20.3 LT 3.97/3.26 {"etruck18": 5} late 0
+C_sens_3sh rent 100                                         MUL_rail  S0   58.0 road   86.2 MH   28.2/  20.8 LT 3.97/3.26 {"etruck18": 5} late 0
+C_sens_3sh rent 150                                         MUL_rail  S0   59.0 road   86.2 MH   27.2/  19.7 LT 3.97/3.26 {"etruck18": 5} late 0
+C_sens_3sh roll containers (1 handling step)                MUL_rail  S0   51.0 road   86.2 MH   35.2/  27.8 LT 3.97/3.26 {"etruck18": 5} late 0
+C_sens_3sh no 7.5 t (CST vehicles only: e-van, 18 t, bike)  MUL_rail  S0   57.0 road   86.2 MH   29.2/  21.8 LT 4.0/3.26 {"bike": 1, "etruck18": 5} late 0
+C_sens_3sh e-van only                                       MUL_rail  S0   80.3 road   86.2 MH    5.9/  -1.6 LT 2.49/3.26 {"evan": 13} late 0
+C_sens_3sh e-van only, pre-07 windows open 04:00 (night-drop boxes), vans leave ~03:45-04:00 MUL_rail  S0   79.4 road   86.2 MH    6.8/  -0.6 LT 2.49/3.26 {"evan": 13} late 0
+C_sens_3sh auto fleet, pre-07 windows open 04:00            MUL_rail  S0   58.4 road   86.2 MH   27.8/  20.3 LT 3.97/3.26 {"etruck18": 5} late 0
+C_sens_3sh 7.5 t e-truck night-ban permit (from 03:00)      MUL_rail  S0   56.4 road   86.2 MH   29.8/  22.3 LT 4.0/3.26 {"etruck18": 5} late 0
+C_sens_3sh +5 min per stop, S0 only                         MUL_rail  S0   64.5 road   86.2 MH   21.7/  14.2 LT 3.74/3.26 {"etruck75": 10} late 0
+C_sens_3sh +5 min per stop, both chains                     MUL_rail  S0   64.5 road  109.7 MH   45.2/  27.9 LT 3.74/3.32 {"etruck75": 10} late 0
+C_sens_3sh rush x1.5 after 06:30 (both)                     MUL_rail  S0   59.6 road   89.6 MH   30.0/  22.6 LT 4.02/3.31 {"etruck18": 5} late 0
+C_sens_3sh rush x1.3 S0 only (road free-flow)               MUL_rail  S0   58.4 road   80.5 MH   22.1/  14.7 LT 3.97/3.0 {"etruck18": 5} late 0
+C_sens_3sh slow city: truck factor 1.6 all day + rush 1.3   MUL_rail  S0   59.8 road   96.6 MH   36.8/  20.2 LT 4.01/3.17 {"etruck18": 5} late 0
+C_sens_3sh funicular 45 km (portal on western edge)         MUL_rail  S0   58.4 road   86.2 MH   27.8/  20.3 LT 3.83/3.26 {"etruck18": 5} late 0
+C_sens_3sh funicular 40 km                                  MUL_rail  S0   58.4 road   86.2 MH   27.8/  20.3 LT 3.69/3.26 {"etruck18": 5} late 0
+C_sens_3sh sync slack 30 min                                MUL_rail  S0   57.2 road   86.2 MH   29.0/  21.5 LT 4.22/3.26 {"etruck18": 5} late 0
+C_sens_3sh night mode cost (10 % legal, both chains)        MUL_rail  S0   54.1 road   79.0 MH   24.9/  17.9 LT 3.97/3.26 {"etruck18": 5} late 0
+C_sens_3sh pre-07 drops only (wave-1 robustness)            MUL_rail  S0   73.7 road  115.0 MH   41.3/  21.0 LT 3.49/1.89 {"etruck75": 3} late 0
+geometry: MUL_rail -> BINZ straight km 5.02 | MUL_given -> MUL_rail 1.0

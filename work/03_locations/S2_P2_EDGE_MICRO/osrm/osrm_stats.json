@@ -1,0 +1,28 @@
+{
+ "car": {
+  "pairs": 2578,
+  "detour_mean_all": 1.462,
+  "detour_median_all": 1.363,
+  "detour_mean_from_altstetten": 1.512,
+  "detour_mean_from_micro": 1.523,
+  "hub_to_hub_km": 5.12,
+  "hub_to_hub_straight_km": 3.99,
+  "hub_to_hub_min": 8.9,
+  "freeflow_speed_kmh_mean": 31.1,
+  "detour_weighted_hub_to_customer": 1.392,
+  "detour_weighted_customer_to_customer": 1.383
+ },
+ "bike": {
+  "pairs": 2578,
+  "detour_mean_all": 1.346,
+  "detour_median_all": 1.327,
+  "detour_mean_from_altstetten": 1.347,
+  "detour_mean_from_micro": 1.433,
+  "hub_to_hub_km": 5.67,
+  "hub_to_hub_straight_km": 3.99,
+  "hub_to_hub_min": 24.4,
+  "freeflow_speed_kmh_mean": 13.7,
+  "detour_weighted_hub_to_customer": 1.347,
+  "detour_weighted_customer_to_customer": 1.314
+ }
+}

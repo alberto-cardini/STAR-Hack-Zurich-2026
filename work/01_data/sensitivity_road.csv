@@ -1,0 +1,45 @@
+param,eup_per_stop,value,chf_per_eup
+pallets_per_stop x congestion_pct,1,0.0,59.4
+pallets_per_stop x congestion_pct,1,0.0728,63.4
+pallets_per_stop x congestion_pct,1,0.15,67.6
+pallets_per_stop x congestion_pct,1,0.25,73.1
+pallets_per_stop x congestion_pct,2,0.0,42.5
+pallets_per_stop x congestion_pct,2,0.0728,45.4
+pallets_per_stop x congestion_pct,2,0.15,48.4
+pallets_per_stop x congestion_pct,2,0.25,52.4
+pallets_per_stop x congestion_pct,4,0.0,34.1
+pallets_per_stop x congestion_pct,4,0.0728,36.4
+pallets_per_stop x congestion_pct,4,0.15,38.9
+pallets_per_stop x congestion_pct,4,0.25,42.0
+pallets_per_stop x congestion_pct,8,0.0,29.9
+pallets_per_stop x congestion_pct,8,0.0728,31.9
+pallets_per_stop x congestion_pct,8,0.15,34.1
+pallets_per_stop x congestion_pct,8,0.25,36.8
+distance_km_one_way,2,20,32.4
+distance_km_one_way,2,35,38.9
+distance_km_one_way,2,50,45.4
+distance_km_one_way,2,75,56.3
+distance_km_one_way,2,100,67.1
+"stops_per_tour (2 EUP/stop, partial load)",2,4,67.6
+"stops_per_tour (2 EUP/stop, partial load)",2,6,52.8
+"stops_per_tour (2 EUP/stop, partial load)",2,8,45.4
+e-truck kWh/100km,2,150,43.6
+e-truck kWh/100km,2,120,42.4
+e-truck kWh/100km,2,100,41.6
+"van: EUP weight kg (1 EUP/stop, full by weight)",1,200,78.3
+"van: EUP weight kg (1 EUP/stop, full by weight)",1,300,131.2
+"van: EUP weight kg (1 EUP/stop, full by weight)",1,400,132.5
+"van: EUP weight kg (1 EUP/stop, full by weight)",1,500,236.9
+congestion_time_factor (travel time x),2,1.0,45.4
+congestion_time_factor (travel time x),2,1.25,50.0
+congestion_time_factor (travel time x),2,1.5,54.5
+stop_fixed_min,2,5,41.0
+stop_fixed_min,2,10,45.4
+stop_fixed_min,2,15,49.8
+stop_fixed_min,2,20,54.1
+carrier margin on cost rates,2,0.0,45.4
+carrier margin on cost rates,2,0.1,49.9
+carrier margin on cost rates,2,0.2,54.5
+Post Cargo window fee per stop,2,by_08,85.4
+Post Cargo window fee per stop,2,window_2h,70.4
+chilled +20%,2,True,58.3

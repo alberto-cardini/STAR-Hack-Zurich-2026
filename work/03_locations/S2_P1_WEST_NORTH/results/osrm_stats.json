@@ -1,0 +1,220 @@
+{
+ "detour_factor": {
+  "customer_customer": {
+   "n": 2186,
+   "median": 1.363,
+   "mean": 1.462,
+   "km_weighted": 1.383,
+   "p10": 1.192,
+   "p90": 1.776
+  },
+  "all_used_for_clones": 1.382,
+  "ALT_hub_to_cust": {
+   "n": 48,
+   "median": 1.355,
+   "mean": 1.562,
+   "km_weighted": 1.453,
+   "p10": 1.24,
+   "p90": 2.564
+  },
+  "ALT_cust_to_hub": {
+   "n": 48,
+   "median": 1.242,
+   "mean": 1.289,
+   "km_weighted": 1.271,
+   "p10": 1.071,
+   "p90": 1.522
+  },
+  "LEU_hub_to_cust": {
+   "n": 48,
+   "median": 1.331,
+   "mean": 1.438,
+   "km_weighted": 1.36,
+   "p10": 1.268,
+   "p90": 1.819
+  },
+  "LEU_cust_to_hub": {
+   "n": 48,
+   "median": 1.269,
+   "mean": 1.348,
+   "km_weighted": 1.286,
+   "p10": 1.207,
+   "p90": 1.563
+  },
+  "ALT_N_hub_to_cust": {
+   "n": 48,
+   "median": 1.25,
+   "mean": 1.355,
+   "km_weighted": 1.307,
+   "p10": 1.196,
+   "p90": 1.65
+  },
+  "ALT_N_cust_to_hub": {
+   "n": 48,
+   "median": 1.42,
+   "mean": 1.534,
+   "km_weighted": 1.477,
+   "p10": 1.242,
+   "p90": 2.153
+  },
+  "GIE_hub_to_cust": {
+   "n": 48,
+   "median": 1.382,
+   "mean": 1.43,
+   "km_weighted": 1.402,
+   "p10": 1.263,
+   "p90": 1.569
+  },
+  "GIE_cust_to_hub": {
+   "n": 48,
+   "median": 1.398,
+   "mean": 1.444,
+   "km_weighted": 1.401,
+   "p10": 1.225,
+   "p90": 1.715
+  }
+ },
+ "osrm_free_flow_speed_kmh_cust_cust": 31.7,
+ "osrm_free_flow_speed_kmh_ALT_to_cust": 35.2,
+ "osrm_free_flow_speed_kmh_LEU_to_cust": 32.5,
+ "osrm_free_flow_speed_kmh_ALT_N_to_cust": 32.6,
+ "osrm_free_flow_speed_kmh_GIE_to_cust": 33.0,
+ "note_speeds": "OSRM speeds are free-flow; the model keeps its urban speeds (van 20, truck 18, bike 14 km/h, x1.15 pre-07) [ASSUMPTION/CST road_model], i.e. OSRM is used for distances only.",
+ "hub_hub_km": {
+  "ALT->LEU": 8.7785,
+  "LEU->ALT": 8.744,
+  "ALT_N->LEU": 8.6636
+ },
+ "coverage": {
+  "km_P1": {
+   "eup_weighted_mean_km": 4.98,
+   "bike_reachable_5km": {
+    "drops": 0.625,
+    "eup": 0.592
+   },
+   "within_3km": {
+    "drops": 0.208,
+    "eup": 0.192
+   }
+  },
+  "km_P1_reloc": {
+   "eup_weighted_mean_km": 5.49,
+   "bike_reachable_5km": {
+    "drops": 0.458,
+    "eup": 0.424
+   },
+   "within_3km": {
+    "drops": 0.208,
+    "eup": 0.192
+   }
+  },
+  "km_from_ALT": {
+   "eup_weighted_mean_km": 6.29,
+   "bike_reachable_5km": {
+    "drops": 0.375,
+    "eup": 0.352
+   },
+   "within_3km": {
+    "drops": 0.042,
+    "eup": 0.04
+   }
+  },
+  "km_from_GIE": {
+   "eup_weighted_mean_km": 4.25,
+   "bike_reachable_5km": {
+    "drops": 0.75,
+    "eup": 0.784
+   },
+   "within_3km": {
+    "drops": 0.417,
+    "eup": 0.424
+   }
+  }
+ },
+ "north_K11_12": {
+  "drops": 9,
+  "eup": 10.5,
+  "mean_km_from_ALT": 9.61,
+  "mean_km_from_LEU": 2.52,
+  "mean_km_from_GIE": 8.35
+ },
+ "east_K7_8": {
+  "drops": 7,
+  "eup": 9.5,
+  "mean_km_P1": 7.86,
+  "mean_km_from_GIE": 4.01,
+  "per_customer": [
+   [
+    "CAFE-06 bakery-cafe shop (K8 Seefeld)",
+    "ALT",
+    8.15,
+    3.97
+   ],
+   [
+    "CAFE-10 bakery-cafe shop (K7 Hottingen)",
+    "LEU",
+    7.13,
+    3.66
+   ],
+   [
+    "FV-17 restaurant (K7 Hottingen)",
+    "LEU",
+    7.17,
+    3.7
+   ],
+   [
+    "FV-18 restaurant (K7 Witikon)",
+    "LEU",
+    9.63,
+    6.37
+   ],
+   [
+    "FV-19 restaurant (K8 Seefeld)",
+    "ALT",
+    7.9,
+    3.72
+   ],
+   [
+    "FV-20 restaurant (K8 Riesbach)",
+    "ALT",
+    7.11,
+    2.93
+   ],
+   [
+    "GS-04 restaurant (K8 Seefeld)",
+    "ALT",
+    7.93,
+    3.75
+   ]
+  ]
+ },
+ "P1_assignment_by_osrm_km": {
+  "ALT": {
+   "drops": 27,
+   "eup": 34.0,
+   "kreise": {
+    "1": 5,
+    "4": 5,
+    "5": 4,
+    "8": 4,
+    "2": 2,
+    "3": 3,
+    "9": 3,
+    "10": 1
+   }
+  },
+  "LEU": {
+   "drops": 21,
+   "eup": 28.5,
+   "kreise": {
+    "1": 3,
+    "6": 3,
+    "11": 6,
+    "7": 3,
+    "2": 1,
+    "10": 2,
+    "12": 3
+   }
+  }
+ }
+}

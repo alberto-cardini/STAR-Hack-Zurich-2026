@@ -1,0 +1,83 @@
+{
+ "candidate_47.3771_8.5351": {
+  "hub_to_cust": {
+   "n": 44,
+   "dist_weighted": 1.471,
+   "median": 1.341,
+   "p10": 1.217,
+   "p90": 1.932,
+   "mean_straight_km": 1.84,
+   "mean_road_km": 2.7,
+   "mean_min": 5.4
+  },
+  "cust_to_hub": {
+   "n": 44,
+   "dist_weighted": 1.658,
+   "median": 1.64,
+   "p10": 1.312,
+   "p90": 2.334,
+   "mean_straight_km": 1.84,
+   "mean_road_km": 3.05,
+   "mean_min": 6.4
+  },
+  "eup_weighted_road_km_out": 2.78,
+  "eup_weighted_road_km_back": 3.11,
+  "eup_weighted_straight_km": 1.9
+ },
+ "ramp_47.3783_8.5340": {
+  "hub_to_cust": {
+   "n": 44,
+   "dist_weighted": 1.497,
+   "median": 1.373,
+   "p10": 1.247,
+   "p90": 1.965,
+   "mean_straight_km": 1.86,
+   "mean_road_km": 2.78,
+   "mean_min": 5.8
+  },
+  "cust_to_hub": {
+   "n": 44,
+   "dist_weighted": 1.529,
+   "median": 1.496,
+   "p10": 1.22,
+   "p90": 1.996,
+   "mean_straight_km": 1.86,
+   "mean_road_km": 2.84,
+   "mean_min": 6.1
+  },
+  "eup_weighted_road_km_out": 2.85,
+  "eup_weighted_road_km_back": 2.91,
+  "eup_weighted_straight_km": 1.92
+ },
+ "cust_to_cust_gt0.3km": {
+  "n": 1872,
+  "dist_weighted": 1.461,
+  "median": 1.448,
+  "p10": 1.196,
+  "p90": 1.889,
+  "mean_straight_km": 2.55,
+  "mean_road_km": 3.73,
+  "mean_min": 7.4
+ },
+ "cust_to_cust_lt3km": {
+  "n": 1220,
+  "dist_weighted": 1.533,
+  "median": 1.498,
+  "p10": 1.206,
+  "p90": 2.012,
+  "mean_straight_km": 1.85,
+  "mean_road_km": 2.83,
+  "mean_min": 5.7
+ },
+ "all_legs_candidate": {
+  "n": 1960,
+  "dist_weighted": 1.464,
+  "median": 1.453,
+  "p10": 1.197,
+  "p90": 1.904,
+  "mean_straight_km": 2.52,
+  "mean_road_km": 3.69,
+  "mean_min": 7.3
+ },
+ "osrm_speed_kmh_all": 30.3
+}

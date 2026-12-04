@@ -1,0 +1,162 @@
+{
+ "BINZ_c|2_shippers||osrm": {
+  "model_claim": {
+   "15min": 0.961,
+   "30min": 0.922,
+   "60min": 0.843
+  },
+  "discharge": "portal_staff",
+  "workers": 2,
+  "first_container_h": 4.27,
+  "no_delay": [
+   1.0,
+   0.0
+  ],
+  "stop_15min_at_wave1": [
+   0.961,
+   17.7
+  ],
+  "stop_30min_at_wave1": [
+   0.922,
+   28.7
+  ],
+  "stop_60min_at_wave1": [
+   0.843,
+   58.7
+  ],
+  "stop_90min_at_wave1": [
+   0.608,
+   88.7
+  ],
+  "MC_10pct_days_exp20min_mean_on_time": 1.0,
+  "MC_share_days_with_any_late": 0.0
+ },
+ "BINZ_c|1_shipper_20eup||osrm": {
+  "model_claim": {
+   "15min": 1.0,
+   "30min": 0.9,
+   "60min": 0.6
+  },
+  "discharge": "driver",
+  "workers": 1,
+  "first_container_h": 4.0,
+  "no_delay": [
+   1.0,
+   0.0
+  ],
+  "stop_15min_at_wave1": [
+   1.0,
+   0.0
+  ],
+  "stop_30min_at_wave1": [
+   1.0,
+   0.0
+  ],
+  "stop_60min_at_wave1": [
+   0.7,
+   25.5
+  ],
+  "stop_90min_at_wave1": [
+   0.4,
+   55.5
+  ],
+  "MC_10pct_days_exp20min_mean_on_time": 1.0,
+  "MC_share_days_with_any_late": 0.0
+ },
+ "BINZ_c|3_shippers_100eup||osrm": {
+  "model_claim": {
+   "15min": 0.95,
+   "30min": 0.885,
+   "60min": 0.725
+  },
+  "discharge": "portal_staff",
+  "workers": 3,
+  "first_container_h": 4.27,
+  "no_delay": [
+   1.0,
+   0.0
+  ],
+  "stop_15min_at_wave1": [
+   0.95,
+   16.0
+  ],
+  "stop_30min_at_wave1": [
+   0.95,
+   27.0
+  ],
+  "stop_60min_at_wave1": [
+   0.89,
+   57.0
+  ],
+  "stop_90min_at_wave1": [
+   0.78,
+   87.0
+  ],
+  "MC_10pct_days_exp20min_mean_on_time": 0.9994,
+  "MC_share_days_with_any_late": 0.005
+ },
+ "BINZ_c|2_shippers|{'sync_slack_min': 30.0}|osrm": {
+  "model_claim": {
+   "15min": 0.961,
+   "30min": 0.922,
+   "60min": 0.843
+  },
+  "discharge": "portal_staff",
+  "workers": 2,
+  "first_container_h": 4.02,
+  "no_delay": [
+   1.0,
+   0.0
+  ],
+  "stop_15min_at_wave1": [
+   0.961,
+   2.7
+  ],
+  "stop_30min_at_wave1": [
+   0.961,
+   13.7
+  ],
+  "stop_60min_at_wave1": [
+   0.882,
+   43.7
+  ],
+  "stop_90min_at_wave1": [
+   0.755,
+   73.7
+  ],
+  "MC_10pct_days_exp20min_mean_on_time": 1.0,
+  "MC_share_days_with_any_late": 0.0
+ },
+ "BINZ_orig|2_shippers||model": {
+  "model_claim": {
+   "15min": 0.961,
+   "30min": 0.922,
+   "60min": 0.882
+  },
+  "discharge": "portal_staff",
+  "workers": 2,
+  "first_container_h": 4.27,
+  "no_delay": [
+   1.0,
+   0.0
+  ],
+  "stop_15min_at_wave1": [
+   0.922,
+   8.9
+  ],
+  "stop_30min_at_wave1": [
+   0.922,
+   19.9
+  ],
+  "stop_60min_at_wave1": [
+   0.843,
+   49.9
+  ],
+  "stop_90min_at_wave1": [
+   0.667,
+   79.9
+  ],
+  "MC_10pct_days_exp20min_mean_on_time": 1.0,
+  "MC_share_days_with_any_late": 0.0
+ }
+}

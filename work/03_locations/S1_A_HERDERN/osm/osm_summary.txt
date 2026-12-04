@@ -1,0 +1,165 @@
+ref point (47.3839, 8.507)
+LANDUSE (dist to centroid m):
+  (114, 'allotments', 'Gartenareal Hard', 'way', 14390451)
+  (131, 'industrial', 'Schlachthofareal', 'way', 14390488)
+  (180, 'emergency', '', 'way', 1070284388)
+  (189, 'emergency', '', 'way', 1069626188)
+  (197, 'emergency', '', 'way', 1070284389)
+  (218, 'emergency', '', 'way', 1070284390)
+  (221, 'industrial', 'Busgarage Hardau', 'way', 1470191222)
+  (354, 'grass', '', 'way', 1193440006)
+  (396, 'meadow', '', 'way', 375610890)
+  (397, 'grass', '', 'way', 1193438984)
+  (402, 'railway', '', 'way', 158762844)
+  (420, 'grass', '', 'way', 375610892)
+  (425, 'construction', '', 'way', 1501682042)
+  (443, 'construction', '', 'way', 1254308743)
+  (455, 'grass', '', 'way', 375610889)
+  (459, 'meadow', '', 'way', 306388518)
+  (484, 'grass', '', 'way', 1193659929)
+  (512, 'grass', '', 'relation', 17731388)
+  (518, 'construction', 'Kinderheim Pilgerbrunnen', 'way', 1276184841)
+  (538, 'flowerbed', '', 'way', 1036816984)
+  (556, 'construction', 'Letzigarten', 'way', 1442182578)
+  (568, 'grass', '', 'way', 1193659931)
+  (592, 'residential', 'Blüemliquartier', 'way', 1365833298)
+  (627, 'grass', '', 'way', 375610888)
+  (631, 'construction', '', 'way', 1280247444)
+BUILDINGS within 250 m (residential-type tags highlighted):
+  (14, 'apartments', 'Herdernstrasse', '70', '')
+  (21, 'apartments', 'Herdernstrasse', '72', '')
+  (27, 'apartments', 'Herdernstrasse', '66', '')
+  (30, 'yes', 'Herdernstrasse', '63', '')
+  (37, 'apartments', 'Herdernstrasse', '74', '')
+  (38, 'yes', 'Herdernstrasse', '69', '')
+  (44, 'apartments', 'Herdernstrasse', '64', '')
+  (50, 'apartments', 'Eichbühlstrasse', '69', '')
+  (53, 'yes', 'Herdernstrasse', '61a', '')
+  (60, 'apartments', 'Herdernstrasse', '62', '')
+  (63, 'apartments', 'Eichbühlstrasse', '67', '')
+  (65, 'yes', 'Herdernstrasse', '71', '')
+  (72, 'residential', 'Eichbühlstrasse', '68', '')
+  (75, 'apartments', 'Herdernstrasse', '60', '')
+  (78, 'apartments', 'Bullingerstrasse', '102', '')
+  (78, 'apartments', 'Eichbühlstrasse', '65', '')
+  (79, 'residential', 'Eichbühlstrasse', '66', '')
+  (84, 'apartments', 'Bullingerstrasse', '100', '')
+  (86, 'residential', 'Herdernstrasse', '82', '')
+  (89, 'yes', 'Herdernstrasse', '73', '')
+  (92, 'apartments', 'Eichbühlstrasse', '63', '')
+  (93, 'residential', 'Eichbühlstrasse', '64', '')
+  (99, 'residential', 'Herdernstrasse', '84', '')
+  (105, 'apartments', 'Eichbühlstrasse', '61', '')
+  (107, 'residential', 'Eichbühlstrasse', '62', '')
+  (108, 'yes', 'Herdernstrasse', '75', '')
+  (112, 'residential', 'Herdernstrasse', '86', '')
+  (117, 'apartments', 'Eichbühlstrasse', '59', '')
+  (119, 'residential', 'Knüslistrasse', '12', '')
+  (120, 'yes', 'Knüslistrasse', '4', '')
+  (122, 'apartments', 'Bullingerstrasse', '105', '')
+  (123, 'apartments', 'Herdernstrasse', '56', '')
+  (124, 'residential', 'Herdernstrasse', '88', '')
+  (125, 'yes', 'Herdernstrasse', '53', '')
+  (130, 'apartments', 'Eichbühlstrasse', '57', '')
+  (131, 'residential', 'Knüslistrasse', '10', '')
+  (133, 'yes', '', '', '')
+  (134, 'yes', 'Bullingerstrasse', '91', '')
+  (135, 'residential', 'Herdernstrasse', '90', '')
+  (136, 'yes', 'Herdernstrasse', '77', '')
+  (138, 'apartments', 'Herdernstrasse', '50', '')
+  (142, 'residential', 'Knüslistrasse', '17', '')
+  (144, 'apartments', 'Eichbühlstrasse', '55', '')
+  (145, 'residential', 'Knüslistrasse', '8', '')
+  (151, 'residential', 'Hohlstrasse', '365', '')
+  (157, 'apartments', 'Eichbühlstrasse', '53', '')
+  (159, 'residential', 'Knüslistrasse', '6', '')
+  (160, 'residential', 'Hohlstrasse', '359', '')
+  (160, 'residential', 'Zimmerlistrasse', '11', '')
+  (166, 'residential', 'Knüslistrasse', '5', '')
+  (167, 'residential', 'Hohlstrasse', '357', '')
+  (170, 'apartments', 'Eichbühlstrasse', '51', '')
+  (174, 'residential', 'Hohlstrasse', '355', '')
+  (176, 'residential', 'Zimmerlistrasse', '14', '')
+  (177, 'residential', 'Zimmerlistrasse', '9', '')
+  (179, 'residential', 'Knüslistrasse', '3', '')
+  (183, 'apartments', 'Eichbühlstrasse', '49', '')
+  (191, 'apartments', 'Zimmerlistrasse', '12', '')
+  (193, 'residential', 'Knüslistrasse', '1', '')
+  (195, 'residential', 'Zimmerlistrasse', '7', '')
+  (197, 'apartments', 'Eichbühlstrasse', '47', '')
+  (201, 'yes', 'Zimmerlistrasse', '7a', '')
+  (204, 'apartments', 'Zimmerlistrasse', '10', '')
+  (207, 'residential', 'Hohlstrasse', '349', '')
+  (207, 'yes', 'Baslerstrasse', '4e', '')
+  (210, 'apartments', 'Eichbühlstrasse', '45', '')
+  (213, 'residential', 'Zimmerlistrasse', '5', '')
+  (216, 'yes', 'Hohlstrasse', '343', '')
+  (219, 'residential', 'Hohlstrasse', '347', '')
+  (219, 'yes', '', '', '')
+  (221, 'yes', 'Hardgutstrasse', '1a', '')
+  (224, 'apartments', 'Eichbühlstrasse', '43', '')
+  (233, 'apartments', 'Hohlstrasse', '345', '')
+  (233, 'residential', 'Eglistrasse', '30', '')
+  (235, 'yes', '', '', '')
+  (235, 'yes', 'Hohlstrasse', '350d', '')
+  (237, 'yes', 'Hohlstrasse', '350e', '')
+  (241, 'yes', '', '', '')
+  (241, 'yes', 'Hohlstrasse', '358', 'Stellwerk Vorbahnhof')
+  (247, 'apartments', 'Hohlstrasse', '337', '')
+  (247, 'yes', 'Eglistrasse', '26', '')
+building tag counts <=300 m: {'industrial': 10, 'commercial': 5, 'sports_hall': 1, 'apartments': 36, 'school': 2, 'residential': 32, 'yes': 30, 'warehouse': 1, 'shed': 2, 'bridge': 1, 'roof': 15, 'garages': 1, 'grandstand': 2, 'service': 1}
+NAMED non-highway features:
+  106 Herdernwiese {}
+  114 Gartenareal Hard {'landuse': 'allotments', 'operator': 'Familiengartenverein Aussersihl'}
+  131 Schlachthofareal {'landuse': 'industrial'}
+  201 B {'building': 'grandstand'}
+  205 Hardau {'operator': 'Grün Stadt Zürich'}
+  213 Sporthalle Hardau {'building': 'sports_hall', 'operator': 'Stadt Zürich, SSD, Sportamt, Schulkreis Limmattal, Schuleinheit Hardau'}
+  216 Minigolf Hard {'operator': 'Verein Minigolf Hard'}
+  221 Busgarage Hardau {'industrial': 'depot', 'landuse': 'industrial', 'operator': 'VBZ'}
+  223 Unterwerk Hardgut {'building': 'industrial', 'operator': 'EWZ'}
+  241 Stellwerk Vorbahnhof {'building': 'yes'}
+  250 Ateliers {'building': 'commercial'}
+  257 C {'building': 'grandstand'}
+  267 Schulschwimmanlage Hardau {'building': 'school'}
+  273 Schule Hardau {'amenity': 'school', 'operator': 'Stadt Zürich, SSD, Schulkreis Limmattal, Schuleinheit Hardau'}
+  279 Stadion Letzigrund {}
+  280 Musikerwohnhaus {'building': 'apartments'}
+  284 Schulhaus Hardau A {'building': 'school'}
+  292 Musikerwohnhaus {'building': 'apartments'}
+  304 A {'building': 'grandstand'}
+  330 SBB Reparaturcenter Zürich Altstetten {'building': 'industrial', 'operator': 'SBB', 'railway': 'workshop'}
+  342 SBB Serviceanlage Herdern {'building': 'industrial', 'operator': 'SBB', 'railway': 'workshop'}
+  352 D {'building': 'grandstand'}
+  379 Hardau II {'building': 'yes'}
+  380 Letzigrund {'railway': 'platform'}
+  383 Letzigrund {'railway': 'platform'}
+  392 Letzigrund {'railway': 'platform'}
+  394 SBB Serviceanlage Herdern {'building': 'industrial', 'operator': 'SBB', 'railway': 'workshop'}
+  395 Fachschule Viventa, Schulhaus Bullinger {'amenity': 'school', 'operator': 'Stadt Zürich, SSD, Fachschule Viventa'}
+  396 Letzigrund {'railway': 'platform'}
+  397 Crowne Plaza Zürich {'building': 'hotel'}
+  420 Waschanlage E/Z {'building': 'industrial'}
+  426 Waschanlage E/Z {'building': 'industrial', 'operator': 'SBB', 'railway': 'wash'}
+  431 Gesundheitszentrum für das Alter Bullinger-Hardau {'amenity': 'social_facility', 'building': 'residential', 'operator': 'Stadt Zürich, GUD'}
+  444 Schule Albisriederplatz {'amenity': 'school', 'building': 'school', 'operator': 'Stadt Zürich, SSD, Schulkreis Limmattal'}
+  452 Gravity9 {'amenity': 'community_centre', 'building': 'yes', 'operator': 'Gravity9'}
+  455 Duttweilerbrücke {}
+  466 Alto Tower {'building': 'residential'}
+  516 Energiezentrale Hardau {'building': 'industrial', 'operator': 'ewz'}
+  518 Kinderheim Pilgerbrunnen {'landuse': 'construction', 'operator': 'Evangelischer Frauenbund Zürich'}
+  526 Hardaupark {}
+MOTORWAY JUNCTIONS:
+  1220 Hardturm 3
+  2198 Zürich Wiedikon 1
+  2250 Zürich Letten 1
+  2275 Zürich Letten 1
+  2730 Zürich Altstetten 2
+  3214 Zürich Altstetten 2
+  3323 Zürich Unterstrass 2
+  3592 Zürich Brunau 2
+  3875 Zürich Unterstrass 2
+  4138 Verzweigung Zürich Süd 32
+  4165 None None
+HIGHWAYS <=300 m: [('', 'cycleway', '', '', ''), ('', 'footway', '', '', ''), ('', 'path', '', '', ''), ('', 'service', '', '', ''), ('', 'service', '', '', '30'), ('', 'service', '', 'delivery', ''), ('', 'service', '5.5', '', ''), ('', 'steps', '', '', ''), ('Baslerstrasse', 'residential', '', '', '30'), ('Bienenstrasse', 'residential', '', '', '30'), ('Bullingerstrasse', 'residential', '', '', '30'), ('Duttweilerbrücke', 'tertiary', '', '', '50'), ('Duttweilerbrücke', 'tertiary_link', '', '', ''), ('Eglistrasse', 'residential', '', '', '30'), ('Eichbühlstrasse', 'residential', '', '', '30'), ('Hardauweg', 'service', '', '', ''), ('Hardgutstrasse', 'residential', '', '', '30'), ('Herdernstrasse', 'platform', '', '', ''), ('Herdernstrasse', 'tertiary', '', '', '30'), ('Herdernstrasse', 'tertiary', '', '', '50'), ('Hohlstrasse', 'tertiary', '', '', '50'), ('Knüslistrasse', 'residential', '', '', '30'), ('Norastrasse', 'residential', '', '', '30'), ('Zimmerlistrasse', 'residential', '', '', '30')]
+RAILWAY: {('tram', '', ''): 5, ('rail', '', 'branch'): 16, ('workshop', '', ''): 3, ('wash', '', ''): 1, ('rail', '', 'main'): 11, ('turntable', '', ''): 1, ('rail', 'yard', ''): 216, ('disused', 'yard', ''): 6, ('traverser', '', ''): 3, ('rail', 'siding', ''): 10, ('rail', 'spur', ''): 7, ('abandoned', 'yard', ''): 5, ('platform', '', ''): 4, ('disused', '', ''): 1}

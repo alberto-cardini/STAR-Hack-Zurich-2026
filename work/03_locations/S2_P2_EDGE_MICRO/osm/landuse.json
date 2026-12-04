@@ -1,0 +1,353 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-04T20:36:37Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 4533222,
+  "center": {
+    "lat": 47.3767158,
+    "lon": 8.5317966
+  },
+  "tags": {
+    "access": "yes",
+    "landuse": "grass",
+    "leisure": "park",
+    "name": "Kasernenwiese"
+  }
+},
+{
+  "type": "way",
+  "id": 28943682,
+  "center": {
+    "lat": 47.3760990,
+    "lon": 8.5310420
+  },
+  "tags": {
+    "landuse": "grass",
+    "leisure": "park",
+    "name": "Kasernenwiese"
+  }
+},
+{
+  "type": "way",
+  "id": 31859393,
+  "center": {
+    "lat": 47.3899254,
+    "lon": 8.4830140
+  },
+  "tags": {
+    "landuse": "grass",
+    "leisure": "pitch",
+    "sport": "multi"
+  }
+},
+{
+  "type": "way",
+  "id": 32858296,
+  "center": {
+    "lat": 47.3843261,
+    "lon": 8.5158523
+  },
+  "tags": {
+    "landuse": "railway"
+  }
+},
+{
+  "type": "way",
+  "id": 37521300,
+  "center": {
+    "lat": 47.3751266,
+    "lon": 8.5263375
+  },
+  "tags": {
+    "landuse": "residential"
+  }
+},
+{
+  "type": "way",
+  "id": 41224804,
+  "center": {
+    "lat": 47.3871533,
+    "lon": 8.4831627
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 42429911,
+  "center": {
+    "lat": 47.3866445,
+    "lon": 8.4852409
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 106496650,
+  "center": {
+    "lat": 47.3920603,
+    "lon": 8.4819801
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "maxspeed": "100",
+    "operator": "SBB",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:etcs": "1",
+    "ref": "711",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 106496659,
+  "center": {
+    "lat": 47.3920832,
+    "lon": 8.4819258
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "maxspeed": "100",
+    "operator": "SBB",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:etcs": "1",
+    "ref": "711",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 158768391,
+  "center": {
+    "lat": 47.3912131,
+    "lon": 8.4874969
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 264771608,
+  "center": {
+    "lat": 47.3781209,
+    "lon": 8.5310333
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 282672813,
+  "center": {
+    "lat": 47.3838862,
+    "lon": 8.5307376
+  },
+  "tags": {
+    "landuse": "residential"
+  }
+},
+{
+  "type": "way",
+  "id": 440453951,
+  "center": {
+    "lat": 47.3721292,
+    "lon": 8.5368403
+  },
+  "tags": {
+    "landuse": "residential"
+  }
+},
+{
+  "type": "way",
+  "id": 617645767,
+  "center": {
+    "lat": 47.3862154,
+    "lon": 8.4840782
+  },
+  "tags": {
+    "landuse": "meadow"
+  }
+},
+{
+  "type": "way",
+  "id": 650457579,
+  "center": {
+    "lat": 47.3786811,
+    "lon": 8.5321372
+  },
+  "tags": {
+    "landuse": "retail"
+  }
+},
+{
+  "type": "way",
+  "id": 1061110584,
+  "center": {
+    "lat": 47.3785377,
+    "lon": 8.5340953
+  },
+  "tags": {
+    "description:emergency": "ausgewiesene Aufstellfläche für die Feuerwehr",
+    "emergency": "ladder_site",
+    "landuse": "emergency"
+  }
+},
+{
+  "type": "way",
+  "id": 1063169352,
+  "center": {
+    "lat": 47.3786740,
+    "lon": 8.5334540
+  },
+  "tags": {
+    "description:emergency": "ausgewiesene Aufstellfläche für die Feuerwehr",
+    "emergency": "ladder_site",
+    "landuse": "emergency"
+  }
+},
+{
+  "type": "way",
+  "id": 1078766436,
+  "center": {
+    "lat": 47.3794902,
+    "lon": 8.5321631
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 1107777354,
+  "center": {
+    "lat": 47.3864928,
+    "lon": 8.4838021
+  },
+  "tags": {
+    "crop": "flowers",
+    "description": "Blumen zum Selbstschneiden, Verfügbarkeit je nach Saison. Tulpen 0.70 chf /Stück, Gladiolen 1.00 chf / Stück, Sonnenblumen 1.20 chf / Stück, Dahlien 0.80 chf / Stück. Messer zum Schneiden der Blumen vorhanden. Zahlung in bar oder mit Twint.",
+    "fee": "yes",
+    "landuse": "farmland",
+    "name": "Blumen selbst schneiden",
+    "operator": "Blumen Seiler",
+    "payment:cash": "yes",
+    "payment:twint": "yes",
+    "self_harvesting": "only"
+  }
+},
+{
+  "type": "way",
+  "id": 1121987020,
+  "center": {
+    "lat": 47.3789754,
+    "lon": 8.5322106
+  },
+  "tags": {
+    "description:emergency": "nicht ausgewiesene Aufstellfläche für die Feuerwehr. Fenster 1. OG links über dem Gebäudedurchgang ist mit einem roten \"F\" gekennzeichnet.",
+    "emergency": "ladder_site",
+    "landuse": "emergency",
+    "survey:date": "2022-12-01"
+  }
+},
+{
+  "type": "way",
+  "id": 1121987021,
+  "center": {
+    "lat": 47.3788735,
+    "lon": 8.5325337
+  },
+  "tags": {
+    "description:emergency": "nicht ausgewiesene Aufstellfläche für die Feuerwehr. Fenster 1. OG ist mit einem roten \"F\" gekennzeichnet.",
+    "emergency": "ladder_site",
+    "landuse": "emergency",
+    "survey:date": "2022-12-01"
+  }
+},
+{
+  "type": "way",
+  "id": 1290988368,
+  "center": {
+    "lat": 47.3899672,
+    "lon": 8.4800276
+  },
+  "tags": {
+    "landuse": "construction"
+  }
+},
+{
+  "type": "way",
+  "id": 1303734166,
+  "center": {
+    "lat": 47.3908161,
+    "lon": 8.4863783
+  },
+  "tags": {
+    "landuse": "construction"
+  }
+},
+{
+  "type": "way",
+  "id": 1436660481,
+  "center": {
+    "lat": 47.3921378,
+    "lon": 8.4841302
+  },
+  "tags": {
+    "area": "yes",
+    "description": "als Notausgangsweg beschriftet.",
+    "emergency": "escape_way",
+    "landuse": "emergency",
+    "note": "signed on the surface",
+    "road_marking": "yellow",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1452837994,
+  "center": {
+    "lat": 47.3871301,
+    "lon": 8.4866980
+  },
+  "tags": {
+    "landuse": "construction"
+  }
+},
+{
+  "type": "way",
+  "id": 1474227970,
+  "center": {
+    "lat": 47.3878616,
+    "lon": 8.4799925
+  },
+  "tags": {
+    "landuse": "construction",
+    "name": "Monolith",
+    "website": "https://monolith8048.ch"
+  }
+}
+
+  ]
+}

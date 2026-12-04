@@ -1,0 +1,61 @@
+ref point (47.3893, 8.506)
+LANDUSE (dist to centroid m):
+  (115, 'grass', '', 'way', 375610888)
+  (176, 'grass', '', 'way', 375610889)
+  (194, 'grass', '', 'way', 375610892)
+  (204, 'grass', '', 'way', 1367421883)
+  (215, 'grass', '', 'way', 1367421880)
+  (233, 'grass', '', 'way', 1367421881)
+  (244, 'grass', '', 'way', 1367421879)
+  (246, 'grass', '', 'way', 1367421894)
+  (247, 'grass', '', 'way', 1367421886)
+  (262, 'industrial', '', 'way', 282639984)
+  (279, 'grass', '', 'way', 1172017419)
+  (279, 'grass', '', 'way', 1367421878)
+  (285, 'grass', '', 'way', 1123586534)
+  (287, 'grass', '', 'way', 1367421885)
+  (296, 'grass', '', 'way', 1416754312)
+  (306, 'grass', '', 'way', 1247116217)
+  (311, 'grass', '', 'way', 1247116216)
+  (313, 'grass', '', 'way', 1367421882)
+  (320, 'grass', '', 'way', 1367421884)
+  (323, 'grass', '', 'way', 1367421877)
+  (324, 'grass', '', 'way', 1123586542)
+  (328, 'grass', '', 'way', 1367421887)
+  (330, 'grass', '', 'way', 1247116213)
+  (339, 'grass', '', 'way', 1123586541)
+  (342, 'residential', '', 'way', 1396585730)
+BUILDINGS within 250 m (residential-type tags highlighted):
+  (150, 'yes', 'Aargauerstrasse', '3b', '')
+building tag counts <=300 m: {'retail': 2, 'industrial': 5, 'office': 2, 'service': 1, 'yes': 4, 'commercial': 3, 'residential': 7, 'roof': 8}
+NAMED non-highway features:
+  128 E-Auto {'amenity': 'parking', 'operator': 'Migros'}
+  132 Betriebszentrale Migros Zürich {'building': 'commercial', 'operator': 'Genossenschaft Migros Zürich'}
+  205 Halle 3 {'building': 'retail'}
+  253 Sportweg {'railway': 'platform'}
+  261 Sportweg {'railway': 'platform'}
+  269 Halle 2 {'building': 'retail'}
+  286 Zürcher Engrosmarkt {}
+  303 The Beast Skatepark {}
+  303 SBB Reparaturcenter Zürich Altstetten {'building': 'industrial', 'operator': 'SBB', 'railway': 'workshop'}
+  304 Döltschibach {}
+  314 SBB Serviceanlage Herdern {'building': 'industrial', 'operator': 'SBB', 'railway': 'workshop'}
+  320 SBB Serviceanlage Herdern {'building': 'industrial', 'operator': 'SBB', 'railway': 'workshop'}
+  335 Halle 1 {'building': 'retail'}
+  344 Central Hardturmbrache {'building': 'roof', 'operator': 'Verein Stadionbrache'}
+  358 Duttweilerbrücke {}
+  359 Toni-Areal {'railway': 'platform'}
+  367 Toni-Areal {'railway': 'platform'}
+  393 Waschanlage Herdern {'building': 'industrial', 'operator': 'SBB', 'railway': 'wash'}
+  399 SBB Serviceanlage Herdern II {'building': 'transportation', 'operator': 'SBB', 'railway': 'workshop'}
+  400 Waschanlage E/Z {'building': 'industrial', 'operator': 'SBB', 'railway': 'wash'}
+  400 Stadionbrache Hardturm {'landuse': 'brownfield', 'operator': 'Verein Stadionbrache'}
+  403 Waschanlage E/Z {'building': 'industrial'}
+  428 SBB Serviceanlage Herdern I {'building': 'transportation', 'operator': 'SBB', 'railway': 'workshop'}
+  477 SIX Group {'building': 'commercial', 'office': 'company'}
+  488 Abstellanlage Zürich Herdern {'landuse': 'railway'}
+  495 Hardturmviadukt {}
+  516 Schlachthofareal {'landuse': 'industrial'}
+MOTORWAY JUNCTIONS:
+HIGHWAYS <=300 m: [('', 'footway', '', '', ''), ('', 'service', '', '', ''), ('', 'steps', '', '', '')]
+RAILWAY: {('workshop', '', ''): 5, ('wash', '', ''): 2, ('platform', '', ''): 4}

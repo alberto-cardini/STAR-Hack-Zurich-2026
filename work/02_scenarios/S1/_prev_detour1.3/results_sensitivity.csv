@@ -1,0 +1,23 @@
+case,eup_day,stops,eup_per_stop,hub,lastmile,total,road,max_main_haul,lt_hub_h,lt_road_h,bikes,vans,trucks,trips,hub_paid_h,drivers,km,co2_lm,co2_road,late,solver
+base,55.0,44,1.25,19.78,42.64,62.42,135.59,73.17,2.23,2.63,0,5,0,19,5.2,5,161.3,0.53,19.17,0,ortools_multitrip_vrptw*
+staff 94 CHF/h (market) hub + bike riders,55.0,44,1.25,33.39,42.64,76.02,135.59,59.57,2.23,2.63,0,5,0,19,5.2,5,161.3,0.53,19.17,0,ortools_multitrip_vrptw*
+handling level low,55.0,44,1.25,12.14,42.64,54.78,135.59,80.81,2.14,2.63,0,5,0,19,4.0,5,161.3,0.53,19.17,0,ortools_multitrip_vrptw*
+handling level high,55.0,44,1.25,37.09,42.64,79.72,135.59,55.87,2.44,2.63,0,5,0,19,11.7,5,161.3,0.53,19.17,0,ortools_multitrip_vrptw*
+market basis handling rates,55.0,44,1.25,20.13,42.64,62.77,135.59,72.82,2.23,2.63,0,5,0,19,5.2,5,161.3,0.53,19.17,0,ortools_multitrip_vrptw*
+"unload 4 min/container (manual, lift)",55.0,44,1.25,22.62,42.64,65.26,135.59,70.33,2.26,2.63,0,5,0,19,7.9,5,161.3,0.53,19.17,0,ortools_multitrip_vrptw*
+unload 1 min (automated discharge),55.0,44,1.25,18.43,42.64,61.07,135.59,74.52,2.21,2.63,0,5,0,19,4.0,5,161.3,0.53,19.17,0,ortools_multitrip_vrptw*
+rent 260 (inner-city top),55.0,44,1.25,22.45,42.64,65.09,135.59,70.5,2.23,2.63,0,5,0,19,5.2,5,161.3,0.53,19.17,0,ortools_multitrip_vrptw*
+rent 110,55.0,44,1.25,19.35,42.64,61.99,135.59,73.6,2.23,2.63,0,5,0,19,5.2,5,161.3,0.53,19.17,0,ortools_multitrip_vrptw*
+off-hours legal 10 % (both sides),55.0,44,1.25,18.58,37.85,56.43,122.49,66.06,2.23,2.63,0,5,0,19,5.2,5,161.3,0.53,19.17,0,ortools_multitrip_vrptw*
+chilled passive covers instead of +20 % vehicle,55.0,44,1.25,19.78,38.29,58.08,135.59,77.51,2.23,2.63,0,5,0,19,5.2,5,161.3,0.53,19.17,0,ortools_multitrip_vrptw*
+vehicles charged full day (no 2nd use),55.0,44,1.25,19.78,48.3,68.08,135.59,67.51,2.23,2.63,0,5,0,19,5.2,5,161.3,0.53,19.17,0,ortools_multitrip_vrptw*
+min driver shift 6 h,55.0,44,1.25,19.78,48.13,67.92,135.59,67.68,2.23,2.63,0,5,0,19,5.2,5,161.3,0.53,19.17,0,ortools_multitrip_vrptw*
+travel time x1.3 (both sides),55.0,44,1.25,20.18,45.74,65.92,175.66,109.74,2.76,2.71,0,4,1,15,5.2,5,123.6,0.47,23.35,0,ortools_multitrip_vrptw
+no e-truck (vans+bikes),55.0,44,1.25,19.78,42.64,62.42,135.59,73.17,2.23,2.63,0,5,0,19,5.2,5,161.3,0.53,19.17,0,ortools_multitrip_vrptw*
+vans only,55.0,44,1.25,19.78,42.64,62.42,135.59,73.17,2.23,2.63,0,5,0,19,5.2,5,161.3,0.53,19.17,0,ortools_multitrip_vrptw
+road = 18 t electric,55.0,44,1.25,19.78,42.64,62.42,130.06,67.64,2.23,2.63,0,5,0,19,5.2,5,161.3,0.53,6.69,0,ortools_multitrip_vrptw*
+main haul 30 km,55.0,44,1.25,19.78,42.64,62.42,100.46,38.04,1.67,2.33,0,5,0,19,5.2,5,161.3,0.53,11.43,0,ortools_multitrip_vrptw*
+main haul 75 km,55.0,44,1.25,19.78,42.64,62.42,200.13,137.71,2.92,2.85,0,5,0,19,5.2,5,161.3,0.53,33.87,0,ortools_multitrip_vrptw*
+no same-address merging,55.0,56,0.98,19.94,45.21,65.15,135.59,70.44,2.72,2.63,2,3,1,25,5.2,6,177.0,0.44,19.17,0,ortools_multitrip_vrptw
+extra put-away move for all chilled,55.0,44,1.25,22.23,42.64,64.87,135.59,70.72,2.23,2.63,0,5,0,19,6.4,5,161.3,0.53,19.17,0,ortools_multitrip_vrptw*
+dispatcher 8 h/day,55.0,44,1.25,23.25,42.64,65.89,135.59,69.7,2.23,2.63,0,5,0,19,5.2,5,161.3,0.53,19.17,0,ortools_multitrip_vrptw*

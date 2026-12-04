@@ -1,0 +1,262 @@
+[
+ {
+  "id": "HUB_ALTSTETTEN",
+  "lat": 47.3893,
+  "lon": 8.483
+ },
+ {
+  "id": "HUB_LEUTSCHENBACH",
+  "lat": 47.415,
+  "lon": 8.558
+ },
+ {
+  "id": "ALT_VULKANSTRASSE_N",
+  "lat": 47.396,
+  "lon": 8.4737
+ },
+ {
+  "id": "REF_GIESSHUEBEL",
+  "lat": 47.361,
+  "lon": 8.522
+ },
+ {
+  "id": "CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse)",
+  "lat": 47.372341,
+  "lon": 8.539018
+ },
+ {
+  "id": "CAFE-02 bakery-cafe shop (K1 Niederdorf)",
+  "lat": 47.373391,
+  "lon": 8.544051
+ },
+ {
+  "id": "CAFE-03 bakery-cafe shop (K4 Langstrasse)",
+  "lat": 47.3786,
+  "lon": 8.52572
+ },
+ {
+  "id": "CAFE-04 bakery-cafe shop (K5 Industriequartier)",
+  "lat": 47.385614,
+  "lon": 8.519732
+ },
+ {
+  "id": "CAFE-05 bakery-cafe shop (K6 Unterstrass)",
+  "lat": 47.388264,
+  "lon": 8.539416
+ },
+ {
+  "id": "CAFE-06 bakery-cafe shop (K8 Seefeld)",
+  "lat": 47.357273,
+  "lon": 8.552623
+ },
+ {
+  "id": "CAFE-07 bakery-cafe shop (K2 Enge)",
+  "lat": 47.364211,
+  "lon": 8.530948
+ },
+ {
+  "id": "CAFE-08 bakery-cafe shop (K3 Wiedikon)",
+  "lat": 47.371335,
+  "lon": 8.516336
+ },
+ {
+  "id": "CAFE-09 bakery-cafe shop (K11 Oerlikon)",
+  "lat": 47.410907,
+  "lon": 8.543729
+ },
+ {
+  "id": "CAFE-10 bakery-cafe shop (K7 Hottingen)",
+  "lat": 47.369619,
+  "lon": 8.555499
+ },
+ {
+  "id": "FV-01 restaurant (K1 Altstadt/Bahnhofstrasse)",
+  "lat": 47.371451,
+  "lon": 8.540148
+ },
+ {
+  "id": "FV-02 restaurant (K1 Altstadt/Bahnhofstrasse)",
+  "lat": 47.372249,
+  "lon": 8.539349
+ },
+ {
+  "id": "FV-03 restaurant (K1 Altstadt/Bahnhofstrasse)",
+  "lat": 47.371932,
+  "lon": 8.540277
+ },
+ {
+  "id": "FV-04 restaurant (K1 Niederdorf)",
+  "lat": 47.373533,
+  "lon": 8.544012
+ },
+ {
+  "id": "FV-05 restaurant (K1 Niederdorf)",
+  "lat": 47.37359,
+  "lon": 8.544135
+ },
+ {
+  "id": "FV-06 restaurant (K2 Enge)",
+  "lat": 47.363861,
+  "lon": 8.531182
+ },
+ {
+  "id": "FV-07 food_shop (K2 Wollishofen)",
+  "lat": 47.338422,
+  "lon": 8.53239
+ },
+ {
+  "id": "FV-08 restaurant (K3 Wiedikon)",
+  "lat": 47.37052,
+  "lon": 8.516875
+ },
+ {
+  "id": "FV-09 restaurant (K3 Friesenberg/Binz)",
+  "lat": 47.364128,
+  "lon": 8.510234
+ },
+ {
+  "id": "FV-10 restaurant (K4 Langstrasse)",
+  "lat": 47.378799,
+  "lon": 8.526566
+ },
+ {
+  "id": "FV-11 restaurant (K4 Langstrasse)",
+  "lat": 47.37894,
+  "lon": 8.526727
+ },
+ {
+  "id": "FV-12 restaurant (K4 Hard)",
+  "lat": 47.382429,
+  "lon": 8.51412
+ },
+ {
+  "id": "FV-13 restaurant (K5 Industriequartier)",
+  "lat": 47.387015,
+  "lon": 8.520188
+ },
+ {
+  "id": "FV-14 restaurant (K5 Escher-Wyss)",
+  "lat": 47.390422,
+  "lon": 8.514473
+ },
+ {
+  "id": "FV-15 restaurant (K6 Unterstrass)",
+  "lat": 47.38654,
+  "lon": 8.54146
+ },
+ {
+  "id": "FV-16 restaurant (K6 Oberstrass)",
+  "lat": 47.384855,
+  "lon": 8.548543
+ },
+ {
+  "id": "FV-17 restaurant (K7 Hottingen)",
+  "lat": 47.369788,
+  "lon": 8.556389
+ },
+ {
+  "id": "FV-18 restaurant (K7 Witikon)",
+  "lat": 47.358848,
+  "lon": 8.580172
+ },
+ {
+  "id": "FV-19 restaurant (K8 Seefeld)",
+  "lat": 47.357179,
+  "lon": 8.553118
+ },
+ {
+  "id": "FV-20 restaurant (K8 Riesbach)",
+  "lat": 47.362328,
+  "lon": 8.547568
+ },
+ {
+  "id": "FV-21 restaurant (K9 Altstetten)",
+  "lat": 47.388219,
+  "lon": 8.487131
+ },
+ {
+  "id": "FV-22 food_shop (K9 Albisrieden)",
+  "lat": 47.378264,
+  "lon": 8.515973
+ },
+ {
+  "id": "FV-23 restaurant (K10 Wipkingen)",
+  "lat": 47.393624,
+  "lon": 8.528719
+ },
+ {
+  "id": "FV-24 restaurant (K10 Hoengg)",
+  "lat": 47.402946,
+  "lon": 8.498046
+ },
+ {
+  "id": "FV-25 restaurant (K11 Oerlikon)",
+  "lat": 47.410872,
+  "lon": 8.543992
+ },
+ {
+  "id": "FV-26 restaurant (K11 Seebach)",
+  "lat": 47.423153,
+  "lon": 8.543082
+ },
+ {
+  "id": "FV-27 restaurant (K11 Affoltern)",
+  "lat": 47.420226,
+  "lon": 8.508576
+ },
+ {
+  "id": "FV-28 restaurant (K12 Schwamendingen)",
+  "lat": 47.405182,
+  "lon": 8.570509
+ },
+ {
+  "id": "FV-29 restaurant (K12 Saatlen)",
+  "lat": 47.409758,
+  "lon": 8.558405
+ },
+ {
+  "id": "FV-30 restaurant (K11 Oerlikon)",
+  "lat": 47.410869,
+  "lon": 8.543606
+ },
+ {
+  "id": "GS-01 restaurant (K1 Niederdorf)",
+  "lat": 47.373487,
+  "lon": 8.543635
+ },
+ {
+  "id": "GS-02 restaurant (K4 Langstrasse)",
+  "lat": 47.378971,
+  "lon": 8.526743
+ },
+ {
+  "id": "GS-03 restaurant (K5 Escher-Wyss)",
+  "lat": 47.390115,
+  "lon": 8.515141
+ },
+ {
+  "id": "GS-04 restaurant (K8 Seefeld)",
+  "lat": 47.35809,
+  "lon": 8.553849
+ },
+ {
+  "id": "GS-05 restaurant (K9 Altstetten)",
+  "lat": 47.388183,
+  "lon": 8.486527
+ },
+ {
+  "id": "GS-06 restaurant (K10 Wipkingen)",
+  "lat": 47.393584,
+  "lon": 8.529676
+ },
+ {
+  "id": "GS-07 restaurant (K11 Oerlikon)",
+  "lat": 47.411547,
+  "lon": 8.544366
+ },
+ {
+  "id": "GS-08 restaurant (K12 Schwamendingen)",
+  "lat": 47.404927,
+  "lon": 8.572119
+ }
+]

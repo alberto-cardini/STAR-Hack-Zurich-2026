@@ -1,0 +1,2096 @@
+{
+ "residential_buildings": [
+  {
+   "dist_m": 88,
+   "id": "way/39675810",
+   "addr:housenumber": "1",
+   "addr:street": "Lagerstrasse",
+   "building": "apartments",
+   "building:levels": "5"
+  },
+  {
+   "dist_m": 127,
+   "id": "way/39675796",
+   "addr:housenumber": "77",
+   "addr:street": "Kasernenstrasse",
+   "building": "apartments",
+   "building:levels": "8"
+  },
+  {
+   "dist_m": 154,
+   "id": "way/339025313",
+   "addr:housenumber": "8",
+   "addr:street": "Militärstrasse",
+   "building": "residential"
+  },
+  {
+   "dist_m": 160,
+   "id": "way/71504810",
+   "addr:street": "Reitergasse",
+   "building": "apartments",
+   "building:levels": "3"
+  },
+  {
+   "dist_m": 175,
+   "id": "way/71504822",
+   "addr:housenumber": "4",
+   "addr:street": "Freischützgasse",
+   "building": "apartments",
+   "building:levels": "4"
+  },
+  {
+   "dist_m": 327,
+   "id": "way/123273720",
+   "addr:housenumber": "12",
+   "addr:street": "Zollstrasse",
+   "building": "apartments",
+   "building:levels": "5"
+  },
+  {
+   "dist_m": 331,
+   "id": "way/70730612",
+   "addr:housenumber": "14",
+   "addr:street": "Zollstrasse",
+   "building": "apartments",
+   "building:levels": "4"
+  },
+  {
+   "dist_m": 332,
+   "id": "way/123229411",
+   "addr:housenumber": "6",
+   "addr:street": "Zollstrasse",
+   "building": "apartments",
+   "building:levels": "6"
+  },
+  {
+   "dist_m": 337,
+   "id": "way/123229410",
+   "addr:housenumber": "3",
+   "addr:street": "Radgasse",
+   "building": "apartments",
+   "building:levels": "4"
+  },
+  {
+   "dist_m": 339,
+   "id": "way/123229407",
+   "addr:housenumber": "1",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "6"
+  },
+  {
+   "dist_m": 343,
+   "id": "way/123229409",
+   "addr:housenumber": "3",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "6"
+  },
+  {
+   "dist_m": 343,
+   "id": "way/123415517",
+   "addr:housenumber": "16",
+   "addr:street": "Zollstrasse",
+   "building": "house",
+   "building:levels": "2"
+  },
+  {
+   "dist_m": 345,
+   "id": "way/70730782",
+   "addr:housenumber": "9",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "4"
+  },
+  {
+   "dist_m": 348,
+   "id": "way/637954775",
+   "addr:housenumber": "37",
+   "addr:street": "Zollstrasse",
+   "building": "apartments",
+   "building:levels": "8"
+  },
+  {
+   "dist_m": 356,
+   "id": "way/123392315",
+   "addr:housenumber": "17",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "3"
+  },
+  {
+   "dist_m": 366,
+   "id": "way/123229408",
+   "addr:housenumber": "2",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "5"
+  },
+  {
+   "dist_m": 367,
+   "id": "way/123392304",
+   "addr:housenumber": "21",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "5"
+  },
+  {
+   "dist_m": 370,
+   "id": "way/123415516",
+   "addr:housenumber": "12",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "5"
+  },
+  {
+   "dist_m": 373,
+   "id": "way/123415519",
+   "addr:housenumber": "23",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "4"
+  },
+  {
+   "dist_m": 376,
+   "id": "way/637954776",
+   "addr:housenumber": "51",
+   "addr:street": "Zollstrasse",
+   "building": "apartments",
+   "building:levels": "8"
+  },
+  {
+   "dist_m": 377,
+   "id": "way/123392312",
+   "addr:housenumber": "14",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "5"
+  },
+  {
+   "dist_m": 378,
+   "id": "way/123415521",
+   "addr:housenumber": "25",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "4"
+  },
+  {
+   "dist_m": 384,
+   "id": "way/123392319",
+   "addr:housenumber": "18",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "5"
+  },
+  {
+   "dist_m": 388,
+   "id": "way/637954777",
+   "addr:housenumber": "53",
+   "addr:street": "Zollstrasse",
+   "building": "apartments",
+   "building:levels": "8"
+  },
+  {
+   "dist_m": 395,
+   "id": "way/70730617",
+   "addr:housenumber": "33",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "7"
+  }
+ ],
+ "schools_education": [
+  {
+   "dist_m": 80,
+   "id": "way/192097005",
+   "building": "school",
+   "building:levels": "8",
+   "name": "Pestalozzianum"
+  },
+  {
+   "dist_m": 101,
+   "id": "way/28955699",
+   "addr:housenumber": "5",
+   "addr:street": "Lagerstrasse",
+   "building": "school",
+   "building:levels": "7",
+   "name": "Sihlhof"
+  },
+  {
+   "dist_m": 318,
+   "id": "way/41018098",
+   "addr:housenumber": "55",
+   "addr:street": "Lagerstrasse",
+   "building": "school",
+   "building:levels": "5"
+  }
+ ],
+ "named_buildings": [
+  {
+   "dist_m": 26,
+   "id": "way/36927540",
+   "building": "commercial",
+   "building:levels": "6",
+   "name": "Sihlpost"
+  },
+  {
+   "dist_m": 55,
+   "id": "way/1534203889",
+   "building": "yes",
+   "building:levels": "8",
+   "name": "PHZH LAA"
+  },
+  {
+   "dist_m": 80,
+   "id": "way/192097005",
+   "building": "school",
+   "building:levels": "8",
+   "name": "Pestalozzianum"
+  },
+  {
+   "dist_m": 88,
+   "id": "way/39675810",
+   "addr:housenumber": "1",
+   "addr:street": "Lagerstrasse",
+   "building": "apartments",
+   "building:levels": "5"
+  },
+  {
+   "dist_m": 99,
+   "id": "way/107080965",
+   "addr:housenumber": "17",
+   "addr:street": "Gessnerallee",
+   "amenity": "bar",
+   "building": "service",
+   "building:levels": "1",
+   "name": "Rio Bar"
+  },
+  {
+   "dist_m": 101,
+   "id": "way/28955699",
+   "addr:housenumber": "5",
+   "addr:street": "Lagerstrasse",
+   "building": "school",
+   "building:levels": "7",
+   "name": "Sihlhof"
+  },
+  {
+   "dist_m": 111,
+   "id": "way/339025312",
+   "addr:housenumber": "77c",
+   "addr:street": "Kasernenstrasse",
+   "building": "yes"
+  },
+  {
+   "dist_m": 127,
+   "id": "way/39675796",
+   "addr:housenumber": "77",
+   "addr:street": "Kasernenstrasse",
+   "building": "apartments",
+   "building:levels": "8"
+  },
+  {
+   "dist_m": 138,
+   "id": "way/71504826",
+   "addr:housenumber": "10",
+   "addr:street": "Militärstrasse",
+   "building": "yes"
+  },
+  {
+   "dist_m": 145,
+   "id": "way/71504805",
+   "addr:housenumber": "6",
+   "addr:street": "Reitergasse",
+   "building": "yes",
+   "building:levels": "4"
+  },
+  {
+   "dist_m": 154,
+   "id": "way/339025313",
+   "addr:housenumber": "8",
+   "addr:street": "Militärstrasse",
+   "building": "residential"
+  },
+  {
+   "dist_m": 156,
+   "id": "way/1467645992",
+   "addr:housenumber": "10",
+   "addr:street": "Freischützgasse",
+   "building": "yes"
+  },
+  {
+   "dist_m": 160,
+   "id": "way/71504810",
+   "addr:street": "Reitergasse",
+   "building": "apartments",
+   "building:levels": "3"
+  },
+  {
+   "dist_m": 171,
+   "id": "way/409968049",
+   "addr:housenumber": "33",
+   "addr:street": "Lagerstrasse",
+   "building": "commercial",
+   "building:levels": "6"
+  },
+  {
+   "dist_m": 175,
+   "id": "way/71504822",
+   "addr:housenumber": "4",
+   "addr:street": "Freischützgasse",
+   "building": "apartments",
+   "building:levels": "4"
+  },
+  {
+   "dist_m": 183,
+   "id": "way/409968052",
+   "addr:housenumber": "3",
+   "addr:street": "Freischützgasse",
+   "building": "office",
+   "building:levels": "5"
+  },
+  {
+   "dist_m": 185,
+   "id": "way/39674949",
+   "addr:housenumber": "15",
+   "addr:street": "Militärstrasse",
+   "building": "service"
+  },
+  {
+   "dist_m": 197,
+   "id": "way/409968051",
+   "addr:housenumber": "41",
+   "addr:street": "Lagerstrasse",
+   "building": "commercial",
+   "building:levels": "7"
+  },
+  {
+   "dist_m": 197,
+   "id": "way/1467645971",
+   "addr:housenumber": "1",
+   "addr:street": "Freischützgasse",
+   "building": "yes"
+  },
+  {
+   "dist_m": 225,
+   "id": "way/409968050",
+   "addr:housenumber": "45",
+   "addr:street": "Lagerstrasse",
+   "building": "commercial",
+   "building:levels": "7"
+  },
+  {
+   "dist_m": 239,
+   "id": "way/71504820",
+   "addr:housenumber": "3",
+   "addr:street": "Jägergasse",
+   "building": "office",
+   "building:levels": "5"
+  },
+  {
+   "dist_m": 250,
+   "id": "way/71504798",
+   "addr:housenumber": "47",
+   "addr:street": "Lagerstrasse",
+   "building": "office",
+   "building:levels": "6"
+  },
+  {
+   "dist_m": 256,
+   "id": "way/530042657",
+   "addr:housenumber": "46",
+   "addr:street": "Militärstrasse",
+   "building": "yes",
+   "building:levels": "4"
+  },
+  {
+   "dist_m": 265,
+   "id": "way/530042656",
+   "addr:housenumber": "48",
+   "addr:street": "Militärstrasse",
+   "building": "yes",
+   "building:levels": "5"
+  },
+  {
+   "dist_m": 271,
+   "id": "way/493253455",
+   "addr:housenumber": "45",
+   "addr:street": "Militärstrasse",
+   "building": "service",
+   "building:levels": "1"
+  },
+  {
+   "dist_m": 279,
+   "id": "way/1467645990",
+   "addr:housenumber": "52",
+   "addr:street": "Militärstrasse",
+   "building": "yes",
+   "building:levels": "3"
+  },
+  {
+   "dist_m": 281,
+   "id": "way/357627447",
+   "addr:housenumber": "5",
+   "addr:street": "Eisgasse",
+   "building": "yes"
+  },
+  {
+   "dist_m": 303,
+   "id": "way/637954773",
+   "addr:housenumber": "11",
+   "addr:street": "Zollstrasse",
+   "building": "office",
+   "building:levels": "7"
+  },
+  {
+   "dist_m": 312,
+   "id": "way/28943763",
+   "building": "yes",
+   "name": "Zeughaus 3"
+  },
+  {
+   "dist_m": 318,
+   "id": "way/41018098",
+   "addr:housenumber": "55",
+   "addr:street": "Lagerstrasse",
+   "building": "school",
+   "building:levels": "5"
+  },
+  {
+   "dist_m": 327,
+   "id": "way/123273720",
+   "addr:housenumber": "12",
+   "addr:street": "Zollstrasse",
+   "building": "apartments",
+   "building:levels": "5"
+  },
+  {
+   "dist_m": 331,
+   "id": "way/70730612",
+   "addr:housenumber": "14",
+   "addr:street": "Zollstrasse",
+   "building": "apartments",
+   "building:levels": "4"
+  },
+  {
+   "dist_m": 332,
+   "id": "way/123229411",
+   "addr:housenumber": "6",
+   "addr:street": "Zollstrasse",
+   "building": "apartments",
+   "building:levels": "6"
+  },
+  {
+   "dist_m": 337,
+   "id": "way/123229410",
+   "addr:housenumber": "3",
+   "addr:street": "Radgasse",
+   "building": "apartments",
+   "building:levels": "4"
+  },
+  {
+   "dist_m": 339,
+   "id": "way/123229407",
+   "addr:housenumber": "1",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "6"
+  },
+  {
+   "dist_m": 342,
+   "id": "way/409968047",
+   "addr:housenumber": "20",
+   "addr:street": "Kanonengasse",
+   "building": "retail",
+   "building:levels": "1",
+   "name": "Zeughaus 2 Hofeinbau"
+  },
+  {
+   "dist_m": 343,
+   "id": "way/123229409",
+   "addr:housenumber": "3",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "6"
+  },
+  {
+   "dist_m": 343,
+   "id": "way/123415517",
+   "addr:housenumber": "16",
+   "addr:street": "Zollstrasse",
+   "building": "house",
+   "building:levels": "2"
+  },
+  {
+   "dist_m": 345,
+   "id": "way/70730782",
+   "addr:housenumber": "9",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "4"
+  },
+  {
+   "dist_m": 346,
+   "id": "way/28943809",
+   "building": "yes",
+   "name": "Zeughaus 2"
+  },
+  {
+   "dist_m": 348,
+   "id": "way/70730616",
+   "addr:housenumber": "13",
+   "addr:street": "Konradstrasse",
+   "building": "hotel",
+   "building:levels": "3"
+  },
+  {
+   "dist_m": 348,
+   "id": "way/123415518",
+   "addr:housenumber": "20",
+   "addr:street": "Zollstrasse",
+   "building": "yes",
+   "building:levels": "6"
+  },
+  {
+   "dist_m": 348,
+   "id": "way/637954775",
+   "addr:housenumber": "37",
+   "addr:street": "Zollstrasse",
+   "building": "apartments",
+   "building:levels": "8"
+  },
+  {
+   "dist_m": 356,
+   "id": "way/123392315",
+   "addr:housenumber": "17",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "3"
+  },
+  {
+   "dist_m": 361,
+   "id": "way/123392321",
+   "addr:housenumber": "19",
+   "addr:street": "Konradstrasse",
+   "building": "yes"
+  },
+  {
+   "dist_m": 362,
+   "id": "way/123415526",
+   "addr:housenumber": "36",
+   "addr:street": "Zollstrasse",
+   "building": "government",
+   "building:levels": "6"
+  },
+  {
+   "dist_m": 366,
+   "id": "way/123229408",
+   "addr:housenumber": "2",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "5"
+  },
+  {
+   "dist_m": 367,
+   "id": "way/123392304",
+   "addr:housenumber": "21",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "5"
+  },
+  {
+   "dist_m": 370,
+   "id": "way/70730593",
+   "addr:housenumber": "6",
+   "addr:street": "Konradstrasse",
+   "building": "office",
+   "building:levels": "4"
+  },
+  {
+   "dist_m": 370,
+   "id": "way/123415516",
+   "addr:housenumber": "12",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "5"
+  },
+  {
+   "dist_m": 373,
+   "id": "way/123415519",
+   "addr:housenumber": "23",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "4"
+  },
+  {
+   "dist_m": 376,
+   "id": "way/123392309",
+   "addr:housenumber": "42",
+   "addr:street": "Zollstrasse",
+   "building": "office",
+   "building:levels": "6"
+  },
+  {
+   "dist_m": 376,
+   "id": "way/637954776",
+   "addr:housenumber": "51",
+   "addr:street": "Zollstrasse",
+   "building": "apartments",
+   "building:levels": "8"
+  },
+  {
+   "dist_m": 377,
+   "id": "way/123392312",
+   "addr:housenumber": "14",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "5"
+  },
+  {
+   "dist_m": 378,
+   "id": "way/123415521",
+   "addr:housenumber": "25",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "4"
+  },
+  {
+   "dist_m": 381,
+   "id": "way/70730742",
+   "addr:housenumber": "5",
+   "addr:street": "Limmatstrasse",
+   "building": "hotel",
+   "building:levels": "5"
+  },
+  {
+   "dist_m": 384,
+   "id": "way/409968048",
+   "building": "office",
+   "building:levels": "2",
+   "name": "Zeughaus 4"
+  },
+  {
+   "dist_m": 384,
+   "id": "way/123392319",
+   "addr:housenumber": "18",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "5"
+  },
+  {
+   "dist_m": 385,
+   "id": "way/70730568",
+   "addr:housenumber": "29",
+   "addr:street": "Konradstrasse",
+   "building": "yes"
+  },
+  {
+   "dist_m": 388,
+   "id": "way/637954777",
+   "addr:housenumber": "53",
+   "addr:street": "Zollstrasse",
+   "building": "apartments",
+   "building:levels": "8"
+  },
+  {
+   "dist_m": 393,
+   "id": "way/123041984",
+   "addr:housenumber": "13",
+   "addr:street": "Josefstrasse",
+   "building": "hotel",
+   "building:levels": "6"
+  },
+  {
+   "dist_m": 395,
+   "id": "way/70730617",
+   "addr:housenumber": "33",
+   "addr:street": "Konradstrasse",
+   "building": "apartments",
+   "building:levels": "7"
+  },
+  {
+   "dist_m": 396,
+   "id": "way/123392325",
+   "addr:housenumber": "20",
+   "addr:street": "Konradstrasse",
+   "building": "office",
+   "building:levels": "3"
+  },
+  {
+   "dist_m": 396,
+   "id": "way/123415515",
+   "addr:housenumber": "10",
+   "addr:street": "Hafnerstrasse",
+   "building": "office",
+   "building:levels": "6"
+  },
+  {
+   "dist_m": 399,
+   "id": "way/70730667",
+   "addr:housenumber": "21",
+   "addr:street": "Limmatstrasse",
+   "building": "commercial",
+   "building:levels": "6"
+  }
+ ],
+ "parking_and_heights": [
+  {
+   "dist_m": 16,
+   "id": "way/1078440121",
+   "amenity": "parking",
+   "parking": "lane"
+  },
+  {
+   "dist_m": 73,
+   "id": "way/1078440123",
+   "amenity": "parking",
+   "parking": "lane"
+  },
+  {
+   "dist_m": 108,
+   "id": "way/1157631777",
+   "amenity": "parking",
+   "parking": "lane"
+  },
+  {
+   "dist_m": 128,
+   "id": "way/1157631778",
+   "amenity": "parking",
+   "parking": "lane"
+  },
+  {
+   "dist_m": 137,
+   "id": "way/1346432031",
+   "access": "private",
+   "amenity": "parking"
+  },
+  {
+   "dist_m": 144,
+   "id": "way/1158952707",
+   "amenity": "parking",
+   "parking": "street_side"
+  },
+  {
+   "dist_m": 147,
+   "id": "way/1158952710",
+   "amenity": "parking",
+   "parking": "lane"
+  },
+  {
+   "dist_m": 150,
+   "id": "way/1157631779",
+   "amenity": "parking",
+   "parking": "lane"
+  },
+  {
+   "dist_m": 155,
+   "id": "node/3628302721",
+   "access": "yes",
+   "amenity": "parking",
+   "layer": "-1",
+   "maxheight": "4.1",
+   "parking": "underground"
+  },
+  {
+   "dist_m": 163,
+   "id": "way/1157631780",
+   "amenity": "parking",
+   "parking": "lane"
+  },
+  {
+   "dist_m": 164,
+   "id": "node/30883051",
+   "access": "yes",
+   "addr:housenumber": "14",
+   "addr:street": "Gessnerallee",
+   "amenity": "parking",
+   "layer": "-1",
+   "maxheight": "2.10",
+   "name": "City Parking",
+   "operator": "City Parkhaus AG",
+   "parking": "underground"
+  },
+  {
+   "dist_m": 164,
+   "id": "way/1157631771",
+   "amenity": "parking",
+   "parking": "lane"
+  },
+  {
+   "dist_m": 200,
+   "id": "way/1157631772",
+   "amenity": "parking",
+   "parking": "lane"
+  },
+  {
+   "dist_m": 204,
+   "id": "way/609627749",
+   "access": "private",
+   "amenity": "parking",
+   "parking": "surface"
+  },
+  {
+   "dist_m": 204,
+   "id": "way/1157631773",
+   "amenity": "parking",
+   "parking": "lane"
+  },
+  {
+   "dist_m": 264,
+   "id": "way/1157631775",
+   "amenity": "parking",
+   "parking": "lane"
+  },
+  {
+   "dist_m": 276,
+   "id": "way/609627756",
+   "access": "private",
+   "amenity": "parking",
+   "parking": "surface"
+  },
+  {
+   "dist_m": 276,
+   "id": "way/1157631776",
+   "amenity": "parking",
+   "parking": "lane"
+  },
+  {
+   "dist_m": 308,
+   "id": "way/1157631774",
+   "amenity": "parking",
+   "parking": "lane"
+  },
+  {
+   "dist_m": 327,
+   "id": "way/609627757",
+   "access": "customers",
+   "amenity": "parking",
+   "parking": "surface"
+  },
+  {
+   "dist_m": 329,
+   "id": "way/1158808443",
+   "access": "yes",
+   "amenity": "parking",
+   "parking": "lane"
+  },
+  {
+   "dist_m": 335,
+   "id": "way/1328418124",
+   "amenity": "parking",
+   "parking": "lane"
+  },
+  {
+   "dist_m": 368,
+   "id": "way/1158808445",
+   "amenity": "parking",
+   "parking": "lane"
+  },
+  {
+   "dist_m": 376,
+   "id": "way/1158808446",
+   "amenity": "parking",
+   "parking": "lane"
+  },
+  {
+   "dist_m": 381,
+   "id": "way/1214451821",
+   "access": "private",
+   "amenity": "parking",
+   "parking": "surface"
+  },
+  {
+   "dist_m": 383,
+   "id": "way/1214451820",
+   "access": "private",
+   "amenity": "parking",
+   "parking": "surface"
+  },
+  {
+   "dist_m": 385,
+   "id": "way/1214451822",
+   "access": "private",
+   "amenity": "parking",
+   "parking": "surface"
+  },
+  {
+   "dist_m": 387,
+   "id": "way/1158808447",
+   "amenity": "parking",
+   "parking": "lane"
+  },
+  {
+   "dist_m": 395,
+   "id": "way/1157636637",
+   "amenity": "parking",
+   "parking": "lane"
+  },
+  {
+   "dist_m": 399,
+   "id": "node/6769845245",
+   "access": "yes",
+   "amenity": "parking",
+   "maxheight": "3",
+   "name": "Zollstrasse 53",
+   "parking": "underground"
+  },
+  {
+   "dist_m": 399,
+   "id": "way/1158808478",
+   "amenity": "parking",
+   "parking": "lane"
+  },
+  {
+   "dist_m": 400,
+   "id": "node/8387042153",
+   "access": "private",
+   "amenity": "parking",
+   "layer": "-1",
+   "parking": "underground"
+  }
+ ],
+ "rail": [
+  {
+   "dist_m": 189,
+   "id": "way/107363816",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 193,
+   "id": "way/211264977",
+   "layer": "-4",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 197,
+   "id": "way/211264979",
+   "layer": "-4",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 197,
+   "id": "way/354946072",
+   "layer": "-4",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 201,
+   "id": "way/107363842",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 209,
+   "id": "way/107363804",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 218,
+   "id": "way/107370180",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 223,
+   "id": "way/107370194",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 231,
+   "id": "way/107370116",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 235,
+   "id": "way/107370133",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 248,
+   "id": "way/1568611129",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 248,
+   "id": "way/1568613880",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 253,
+   "id": "way/1568611130",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 253,
+   "id": "way/1568613881",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 266,
+   "id": "way/107382935",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 271,
+   "id": "way/107382916",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 279,
+   "id": "way/107382907",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 279,
+   "id": "way/107382917",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 282,
+   "id": "way/107363805",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 293,
+   "id": "way/375809134",
+   "layer": "-3",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 295,
+   "id": "way/375809152",
+   "layer": "-3",
+   "operator": "SBB",
+   "railway": "rail",
+   "service": "siding"
+  },
+  {
+   "dist_m": 295,
+   "id": "way/375809153",
+   "layer": "-3",
+   "operator": "SBB",
+   "railway": "rail",
+   "service": "siding"
+  },
+  {
+   "dist_m": 297,
+   "id": "way/375809136",
+   "layer": "-3",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 299,
+   "id": "way/107370225",
+   "operator": "SBB",
+   "railway": "rail",
+   "service": "yard"
+  },
+  {
+   "dist_m": 300,
+   "id": "way/107370184",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 301,
+   "id": "way/107363856",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 302,
+   "id": "way/91315244",
+   "layer": "-3",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 306,
+   "id": "way/31822887",
+   "layer": "-3",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 306,
+   "id": "way/107370222",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 307,
+   "id": "way/107370169",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 313,
+   "id": "way/107363830",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 315,
+   "id": "way/107363809",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 315,
+   "id": "way/107382931",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 317,
+   "id": "way/107329320",
+   "operator": "SBB",
+   "railway": "rail",
+   "service": "yard"
+  },
+  {
+   "dist_m": 317,
+   "id": "way/107382884",
+   "operator": "SBB",
+   "railway": "rail",
+   "service": "yard"
+  },
+  {
+   "dist_m": 319,
+   "id": "way/107363837",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 320,
+   "id": "way/107382908",
+   "layer": "-2",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 325,
+   "id": "way/107423457",
+   "layer": "-2",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 328,
+   "id": "way/11054305",
+   "layer": "1",
+   "oneway": "yes",
+   "operator": "VBZ",
+   "railway": "tram"
+  },
+  {
+   "dist_m": 331,
+   "id": "way/107363832",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 331,
+   "id": "way/107370209",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 333,
+   "id": "way/217436836",
+   "layer": "1",
+   "oneway": "yes",
+   "operator": "VBZ",
+   "railway": "tram"
+  },
+  {
+   "dist_m": 334,
+   "id": "way/107370193",
+   "operator": "SBB",
+   "railway": "rail",
+   "service": "yard"
+  },
+  {
+   "dist_m": 335,
+   "id": "way/107370143",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 335,
+   "id": "way/107382866",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 336,
+   "id": "way/107423448",
+   "layer": "-3",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 337,
+   "id": "way/107363848",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 337,
+   "id": "way/107370147",
+   "operator": "SBB",
+   "railway": "rail",
+   "service": "yard"
+  },
+  {
+   "dist_m": 337,
+   "id": "way/107382887",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 338,
+   "id": "way/107370233",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 339,
+   "id": "way/107363801",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 340,
+   "id": "way/107382906",
+   "operator": "SBB",
+   "railway": "rail",
+   "service": "yard"
+  },
+  {
+   "dist_m": 340,
+   "id": "way/107423453",
+   "layer": "-3",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 341,
+   "id": "way/107382934",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 343,
+   "id": "way/107382873",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 350,
+   "id": "way/107382889",
+   "operator": "SBB",
+   "railway": "rail",
+   "service": "yard"
+  },
+  {
+   "dist_m": 352,
+   "id": "way/107382880",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 352,
+   "id": "way/107423456",
+   "layer": "-2",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 354,
+   "id": "way/107423441",
+   "layer": "-2",
+   "operator": "SBB",
+   "railway": "rail",
+   "service": "crossover"
+  },
+  {
+   "dist_m": 355,
+   "id": "way/107423444",
+   "layer": "-2",
+   "operator": "SBB",
+   "railway": "rail",
+   "service": "crossover"
+  },
+  {
+   "dist_m": 356,
+   "id": "way/107382888",
+   "operator": "SBB",
+   "railway": "rail",
+   "service": "yard"
+  },
+  {
+   "dist_m": 356,
+   "id": "way/107423442",
+   "layer": "-2",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 357,
+   "id": "way/1279973150",
+   "oneway": "yes",
+   "operator": "VBZ",
+   "railway": "tram"
+  },
+  {
+   "dist_m": 358,
+   "id": "way/217574333",
+   "name": "Sihlquai/HB",
+   "railway": "platform"
+  },
+  {
+   "dist_m": 360,
+   "id": "way/217574332",
+   "name": "Sihlquai/HB",
+   "railway": "platform"
+  },
+  {
+   "dist_m": 361,
+   "id": "way/107363840",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 361,
+   "id": "way/107370190",
+   "operator": "SBB",
+   "railway": "rail",
+   "service": "yard"
+  },
+  {
+   "dist_m": 361,
+   "id": "way/107370207",
+   "operator": "SBB",
+   "railway": "rail",
+   "service": "yard"
+  },
+  {
+   "dist_m": 361,
+   "id": "way/107382898",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 363,
+   "id": "way/107382894",
+   "operator": "SBB",
+   "railway": "rail",
+   "service": "yard"
+  },
+  {
+   "dist_m": 364,
+   "id": "way/318723540",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 364,
+   "id": "way/375809135",
+   "layer": "-3",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 366,
+   "id": "way/107370230",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 366,
+   "id": "way/107382885",
+   "operator": "SBB",
+   "railway": "rail",
+   "service": "yard"
+  },
+  {
+   "dist_m": 367,
+   "id": "way/1279973152",
+   "oneway": "yes",
+   "operator": "VBZ",
+   "railway": "tram"
+  },
+  {
+   "dist_m": 368,
+   "id": "way/107382892",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 369,
+   "id": "way/375809137",
+   "layer": "-3",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 370,
+   "id": "way/107382869",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 374,
+   "id": "way/107363841",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 376,
+   "id": "way/107382929",
+   "operator": "SBB",
+   "railway": "rail",
+   "service": "yard"
+  },
+  {
+   "dist_m": 382,
+   "id": "way/107382913",
+   "operator": "SBB",
+   "railway": "rail",
+   "service": "yard"
+  },
+  {
+   "dist_m": 388,
+   "id": "way/107382928",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 389,
+   "id": "way/107382882",
+   "operator": "SBB",
+   "railway": "rail",
+   "service": "yard"
+  },
+  {
+   "dist_m": 397,
+   "id": "way/107382933",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 398,
+   "id": "way/107382871",
+   "operator": "SBB",
+   "railway": "rail"
+  },
+  {
+   "dist_m": 399,
+   "id": "way/107382922",
+   "operator": "SBB",
+   "railway": "rail",
+   "service": "yard"
+  }
+ ],
+ "roads_access": [
+  {
+   "dist_m": 23,
+   "id": "way/1162383511",
+   "highway": "residential",
+   "name": "Kasernenstrasse",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 32,
+   "id": "way/824512236",
+   "highway": "service",
+   "name": "Kasernenstrasse",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 43,
+   "id": "way/25957947",
+   "highway": "residential",
+   "name": "Kasernenstrasse",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 45,
+   "id": "way/824512235",
+   "highway": "service",
+   "name": "Kasernenstrasse",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 48,
+   "id": "way/146977154",
+   "highway": "residential",
+   "name": "Kasernenstrasse",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 62,
+   "id": "way/1297166331",
+   "highway": "service",
+   "name": "Kasernenstrasse",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 69,
+   "id": "way/4310922",
+   "access": "no",
+   "highway": "service",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 70,
+   "id": "way/1297166332",
+   "access": "no",
+   "highway": "service"
+  },
+  {
+   "dist_m": 71,
+   "id": "way/498190095",
+   "access": "no",
+   "highway": "service"
+  },
+  {
+   "dist_m": 72,
+   "id": "way/217451772",
+   "highway": "service",
+   "name": "Kasernenstrasse",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 72,
+   "id": "way/217451773",
+   "highway": "tertiary",
+   "name": "Kasernenstrasse",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 73,
+   "id": "way/1297166330",
+   "access": "no",
+   "highway": "service"
+  },
+  {
+   "dist_m": 77,
+   "id": "way/217451769",
+   "highway": "tertiary",
+   "name": "Gessnerbrücke",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 87,
+   "id": "way/317491762",
+   "access": "no",
+   "highway": "service",
+   "layer": "1"
+  },
+  {
+   "dist_m": 91,
+   "id": "way/4575013",
+   "highway": "tertiary",
+   "layer": "1",
+   "name": "Gessnerbrücke",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 95,
+   "id": "way/182055194",
+   "highway": "pedestrian",
+   "layer": "2"
+  },
+  {
+   "dist_m": 116,
+   "id": "way/429288350",
+   "access": "no",
+   "highway": "service"
+  },
+  {
+   "dist_m": 116,
+   "id": "way/536842076",
+   "highway": "tertiary",
+   "name": "Kasernenstrasse",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 117,
+   "id": "way/1424076351",
+   "highway": "pedestrian",
+   "name": "Postterrasse"
+  },
+  {
+   "dist_m": 120,
+   "id": "way/378128430",
+   "highway": "tertiary",
+   "name": "Kasernenstrasse",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 122,
+   "id": "way/317491763",
+   "access": "no",
+   "highway": "service",
+   "name": "Kasernenstrasse",
+   "oneway": "no"
+  },
+  {
+   "dist_m": 125,
+   "id": "way/31824220",
+   "highway": "pedestrian",
+   "name": "Europaplatz"
+  },
+  {
+   "dist_m": 133,
+   "id": "way/4743830",
+   "highway": "residential",
+   "name": "Reitergasse",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 136,
+   "id": "way/39361310",
+   "highway": "pedestrian",
+   "name": "Sigi-Feigel-Terrasse"
+  },
+  {
+   "dist_m": 136,
+   "id": "way/498190098",
+   "access": "no",
+   "highway": "service",
+   "layer": "2"
+  },
+  {
+   "dist_m": 150,
+   "id": "way/1078440119",
+   "highway": "pedestrian"
+  },
+  {
+   "dist_m": 159,
+   "id": "way/536842077",
+   "highway": "tertiary",
+   "name": "Kasernenstrasse",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 165,
+   "id": "way/41832665",
+   "highway": "pedestrian",
+   "name": "Judith-Gessner-Platz"
+  },
+  {
+   "dist_m": 168,
+   "id": "way/4533226",
+   "highway": "tertiary",
+   "name": "Militärstrasse",
+   "oneway": "no"
+  },
+  {
+   "dist_m": 172,
+   "id": "way/28951462",
+   "highway": "residential",
+   "name": "Freischützgasse",
+   "oneway": "no"
+  },
+  {
+   "dist_m": 181,
+   "id": "way/140717784",
+   "access": "no",
+   "highway": "service",
+   "oneway": "no"
+  },
+  {
+   "dist_m": 185,
+   "id": "way/182060349",
+   "highway": "pedestrian",
+   "name": "Europaallee"
+  },
+  {
+   "dist_m": 197,
+   "id": "way/223418594",
+   "highway": "pedestrian"
+  },
+  {
+   "dist_m": 199,
+   "id": "way/526016665",
+   "highway": "tertiary",
+   "name": "Kasernenstrasse",
+   "oneway": "no"
+  },
+  {
+   "dist_m": 221,
+   "id": "way/92831726",
+   "access": "no",
+   "highway": "service",
+   "name": "Löwenstrasse",
+   "oneway": "no"
+  },
+  {
+   "dist_m": 233,
+   "id": "way/524545839",
+   "highway": "residential",
+   "name": "Jägergasse",
+   "oneway": "no"
+  },
+  {
+   "dist_m": 236,
+   "id": "way/699663268",
+   "highway": "tertiary",
+   "name": "Militärstrasse",
+   "oneway": "no"
+  },
+  {
+   "dist_m": 241,
+   "id": "way/1271959071",
+   "highway": "steps",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 258,
+   "id": "way/1271745149",
+   "highway": "steps",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 269,
+   "id": "way/371344297",
+   "access": "no",
+   "highway": "service",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 270,
+   "id": "way/1322057735",
+   "access": "no",
+   "highway": "service"
+  },
+  {
+   "dist_m": 271,
+   "id": "way/4592590",
+   "highway": "residential",
+   "name": "Eisgasse",
+   "oneway": "no"
+  },
+  {
+   "dist_m": 272,
+   "id": "way/498190100",
+   "access": "no",
+   "highway": "service",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 275,
+   "id": "way/1271724648",
+   "highway": "steps",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 301,
+   "id": "way/838224599",
+   "access": "no",
+   "highway": "service",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 309,
+   "id": "way/141887994",
+   "highway": "pedestrian",
+   "name": "Lintheschergasse"
+  },
+  {
+   "dist_m": 317,
+   "id": "way/1063652638",
+   "highway": "living_street",
+   "name": "Zollstrasse",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 319,
+   "id": "way/434987932",
+   "highway": "living_street",
+   "name": "Zollstrasse"
+  },
+  {
+   "dist_m": 323,
+   "id": "way/34696827",
+   "highway": "tertiary",
+   "name": "Zollbrücke",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 324,
+   "id": "way/15676292",
+   "highway": "residential",
+   "name": "Hornergasse",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 325,
+   "id": "way/387648671",
+   "highway": "service",
+   "name": "Zollstrasse"
+  },
+  {
+   "dist_m": 326,
+   "id": "way/1089995307",
+   "access": "no",
+   "highway": "service",
+   "oneway": "no"
+  },
+  {
+   "dist_m": 330,
+   "id": "way/4310928",
+   "highway": "tertiary",
+   "name": "Sihlquai",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 330,
+   "id": "way/25149048",
+   "highway": "residential",
+   "name": "Zollstrasse",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 331,
+   "id": "way/539455020",
+   "access": "no",
+   "highway": "service",
+   "layer": "1",
+   "name": "Zollbrücke",
+   "oneway": "no"
+  },
+  {
+   "dist_m": 333,
+   "id": "way/539455021",
+   "access": "no",
+   "highway": "service",
+   "oneway": "no"
+  },
+  {
+   "dist_m": 334,
+   "id": "way/34696829",
+   "highway": "tertiary",
+   "name": "Zollbrücke",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 336,
+   "id": "way/25149054",
+   "highway": "living_street",
+   "name": "Radgasse",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 336,
+   "id": "way/145060857",
+   "highway": "tertiary",
+   "layer": "1",
+   "name": "Zollbrücke",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 337,
+   "id": "way/374523195",
+   "access": "no",
+   "highway": "service",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 338,
+   "id": "way/39429064",
+   "highway": "pedestrian",
+   "name": "Gustav-Gull-Platz"
+  },
+  {
+   "dist_m": 340,
+   "id": "way/60505838",
+   "highway": "pedestrian",
+   "name": "Bahnhofstrasse"
+  },
+  {
+   "dist_m": 342,
+   "id": "way/1436853396",
+   "highway": "service",
+   "service": "driveway"
+  },
+  {
+   "dist_m": 350,
+   "id": "way/374528710",
+   "access": "no",
+   "highway": "service",
+   "name": "Bahnhofstrasse",
+   "oneway": "no"
+  },
+  {
+   "dist_m": 352,
+   "id": "way/123415529",
+   "highway": "service",
+   "service": "driveway"
+  },
+  {
+   "dist_m": 353,
+   "id": "way/1121941125",
+   "access": "no",
+   "highway": "service",
+   "name": "Bahnhofstrasse",
+   "oneway": "no"
+  },
+  {
+   "dist_m": 355,
+   "id": "way/1230928878",
+   "highway": "pedestrian",
+   "name": "Bahnhofstrasse"
+  },
+  {
+   "dist_m": 357,
+   "id": "way/25614747",
+   "highway": "pedestrian",
+   "name": "Schützengasse"
+  },
+  {
+   "dist_m": 360,
+   "id": "way/1121941324",
+   "access": "no",
+   "highway": "service",
+   "name": "Bahnhofstrasse",
+   "oneway": "no"
+  },
+  {
+   "dist_m": 368,
+   "id": "way/1063652639",
+   "highway": "living_street",
+   "name": "Zollstrasse",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 375,
+   "id": "way/95474067",
+   "highway": "tertiary",
+   "name": "Sihlquai",
+   "oneway": "no"
+  },
+  {
+   "dist_m": 376,
+   "id": "way/374528541",
+   "access": "no",
+   "highway": "service",
+   "oneway": "no"
+  },
+  {
+   "dist_m": 377,
+   "id": "way/9388981",
+   "highway": "residential",
+   "name": "Radgasse",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 379,
+   "id": "way/25983498",
+   "highway": "pedestrian",
+   "motor_vehicle:conditional": "delivery @ (05:00-11:00)",
+   "name": "Seidengasse",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 379,
+   "id": "way/1214451819",
+   "highway": "service",
+   "service": "driveway"
+  },
+  {
+   "dist_m": 380,
+   "id": "way/595952071",
+   "highway": "pedestrian",
+   "name": "Werdmühlestrasse"
+  },
+  {
+   "dist_m": 380,
+   "id": "way/4799504",
+   "highway": "living_street",
+   "name": "Hafnerstrasse",
+   "oneway": "no"
+  },
+  {
+   "dist_m": 381,
+   "id": "way/1121941326",
+   "access": "no",
+   "highway": "service",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 386,
+   "id": "way/903005848",
+   "highway": "service",
+   "service": "parking_aisle"
+  },
+  {
+   "dist_m": 387,
+   "id": "way/656591304",
+   "highway": "residential",
+   "name": "Konradstrasse",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 390,
+   "id": "way/1126514904",
+   "highway": "living_street",
+   "name": "Hafnerstrasse",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 391,
+   "id": "way/1126514906",
+   "highway": "living_street",
+   "name": "Josefstrasse",
+   "oneway": "yes"
+  },
+  {
+   "dist_m": 395,
+   "id": "way/1173221000",
+   "access": "no",
+   "highway": "service",
+   "service": "emergency_access"
+  },
+  {
+   "dist_m": 395,
+   "id": "way/903005847",
+   "highway": "service"
+  },
+  {
+   "dist_m": 397,
+   "id": "way/374528686",
+   "access": "no",
+   "highway": "service",
+   "oneway": "no"
+  },
+  {
+   "dist_m": 397,
+   "id": "way/123042006",
+   "highway": "service",
+   "service": "driveway"
+  }
+ ]
+}

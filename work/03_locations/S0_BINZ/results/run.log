@@ -1,0 +1,38 @@
+1 shipper 20 EUP | detour 1.3 (model)                        S0   66.3 road  110.6 maxMH   44.3/  11.2 LT 2.46/1.72 veh {'evan': 2} late 0
+1 shipper 20 EUP | detour 1.52 (OSRM)                        S0   72.7 road  111.6 maxMH   38.9/   5.3 LT 3.44/1.74 veh {'etruck75': 2} late 0
+1 shipper 20 EUP | OSRM, roll containers (S0-R)              S0   66.9 road  111.6 maxMH   44.6/  11.1 LT 3.1/1.74 veh {'etruck75': 2} late 0
+2 shippers 51 EUP | detour 1.3 (model)                       S0   51.0 road  106.4 maxMH   55.3/  34.7 LT 3.15/2.39 veh {'etruck75': 3} late 0
+2 shippers 51 EUP | detour 1.52 (OSRM)                       S0   52.4 road  117.4 maxMH   65.0/  34.7 LT 3.19/2.42 veh {'etruck75': 3} late 0
+2 shippers 51 EUP | OSRM, roll containers (S0-R)             S0   45.5 road  117.4 maxMH   71.9/  41.5 LT 3.19/2.42 veh {'etruck75': 3} late 0
+3 shippers 100 EUP | detour 1.3 (model)                      S0   48.4 road   83.8 maxMH   35.4/  23.8 LT 2.99/2.95 veh {'etruck75': 6} late 0
+3 shippers 100 EUP | detour 1.52 (OSRM)                      S0   48.9 road   89.8 maxMH   41.0/  24.4 LT 3.02/2.98 veh {'etruck75': 6} late 0
+3 shippers 100 EUP | OSRM, roll containers (S0-R)            S0   42.4 road   89.8 maxMH   47.5/  30.9 LT 3.02/2.98 veh {'etruck75': 6} late 0
+3 shippers x2 drops (200 EUP) | OSRM                         S0   40.5 road   57.6 maxMH   17.1/  12.3 LT 2.73/2.54 veh {'bike': 3, 'etruck75': 9} late 0
+3 shippers x2 addresses (200 EUP) | OSRM                     S0   51.4 road   70.8 maxMH   19.4/  14.3 LT 4.34/3.02 veh {'etruck18': 10} late 0
+3 shippers x3 drops (300 EUP) | OSRM                         S0   34.1 road   50.2 maxMH   16.1/  13.8 LT 2.68/2.27 veh {'etruck75': 12} late 0
+3 shippers x3 addresses (300 EUP) | OSRM                     S0   49.8 road   68.7 maxMH   18.9/  13.9 LT 3.12/2.96 veh {'etruck75': 21} late 0
+2 shippers 51 EUP | rent 130                                 S0   51.9 road  117.4 maxMH   65.5/  35.1 LT 3.19/2.42 veh {'etruck75': 3} late 0
+2 shippers 51 EUP | rent 180                                 S0   53.0 road  117.4 maxMH   64.3/  34.0 LT 3.19/2.42 veh {'etruck75': 3} late 0
+2 shippers 51 EUP | 30% customers moved to Kreis 6/7         S0   52.5 road  117.8 maxMH   65.4/  34.9 LT 3.21/2.42 veh {'etruck75': 3} late 0
+2 shippers 51 EUP | e-van only (no 7.5 t, no bikes)          S0   62.6 road  117.4 maxMH   54.7/  24.4 LT 2.35/2.42 veh {'evan': 4} late 0
+2 shippers 51 EUP | e-van + bike (no trucks)                 S0   62.6 road  117.4 maxMH   54.7/  24.4 LT 2.35/2.42 veh {'evan': 4} late 0
+2 shippers 51 EUP | e-van only + K6/7 shift                  S0   67.0 road  117.8 maxMH   50.9/  20.4 LT 2.36/2.42 veh {'evan': 4} late 0
+2 shippers 51 EUP | no loading before 06:00 (portal opens 06:00) S0   79.4 road  117.4 maxMH   38.0/   7.6 LT 2.77/2.42 veh {'bike': 1, 'etruck75': 6} late 0
+2 shippers 51 EUP enclosed hall +2.02 CHF/EUP
+2 shippers 51 EUP | +5 min per stop (S0 only)                S0   58.8 road  117.4 maxMH   58.6/  28.2 LT 3.67/2.42 veh {'etruck75': 3} late 0
+2 shippers 51 EUP | +5 min per stop (both chains)            S0   58.8 road  128.2 maxMH   69.4/  37.9 LT 3.67/2.68 veh {'etruck75': 3} late 0
+2 shippers 51 EUP | traffic time x1.25 (both)                S0   55.9 road  140.0 maxMH   84.1/  42.0 LT 3.52/2.64 veh {'etruck75': 3} late 0
+2 shippers 51 EUP | sync slack 30 min (robustness buffer)    S0   52.4 road  117.4 maxMH   65.0/  34.6 LT 3.44/2.42 veh {'etruck75': 3} late 0
+3 shippers 100 EUP | rent 130                                S0   48.4 road   89.8 maxMH   41.4/  24.8 LT 3.02/2.98 veh {'etruck75': 6} late 0
+3 shippers 100 EUP | rent 180                                S0   49.5 road   89.8 maxMH   40.3/  23.8 LT 3.02/2.98 veh {'etruck75': 6} late 0
+3 shippers 100 EUP | 30% customers moved to Kreis 6/7        S0   52.6 road   91.2 maxMH   38.6/  22.0 LT 2.96/3.03 veh {'etruck75': 6, 'bike': 2} late 0
+3 shippers 100 EUP | e-van only (no 7.5 t, no bikes)         S0   65.6 road   89.8 maxMH   24.2/   7.7 LT 2.36/2.98 veh {'evan': 11} late 0
+3 shippers 100 EUP | e-van + bike (no trucks)                S0   65.6 road   89.8 maxMH   24.2/   7.7 LT 2.36/2.98 veh {'evan': 11} late 0
+3 shippers 100 EUP | e-van only + K6/7 shift                 S0   67.6 road   91.2 maxMH   23.6/   7.0 LT 2.39/3.03 veh {'evan': 11} late 0
+3 shippers 100 EUP | no loading before 06:00 (portal opens 06:00) S0   50.9 road   89.8 maxMH   38.9/  22.3 LT 2.85/2.98 veh {'bike': 1, 'etruck75': 6} late 0
+3 shippers 100 EUP enclosed hall +1.81 CHF/EUP
+3 shippers 100 EUP | +5 min per stop (S0 only)               S0   61.2 road   89.8 maxMH   28.7/  12.1 LT 3.48/2.98 veh {'etruck75': 9} late 0
+3 shippers 100 EUP | +5 min per stop (both chains)           S0   61.2 road  103.5 maxMH   42.3/  24.9 LT 3.48/3.08 veh {'etruck75': 9} late 0
+3 shippers 100 EUP | traffic time x1.25 (both)               S0   56.4 road  104.3 maxMH   47.9/  25.4 LT 3.0/3.24 veh {'etruck75': 7, 'bike': 2} late 0
+3 shippers 100 EUP | sync slack 30 min (robustness buffer)   S0   47.9 road   89.8 maxMH   41.9/  25.3 LT 3.27/2.98 veh {'etruck75': 6} late 0
+1 shipper 20 EUP | 30% customers moved to Kreis 6/7          S0   72.6 road   89.5 maxMH   16.9/   4.8 LT 3.47/1.86 veh {'etruck75': 2} late 0

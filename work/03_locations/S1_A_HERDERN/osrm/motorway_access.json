@@ -1,0 +1,72 @@
+{
+ "A_orig->Hardturm": {
+  "km": 2.72,
+  "min": 4.7,
+  "via": [
+   "Herdernstrasse",
+   "Badenerstrasse",
+   "Luggwegstrasse",
+   "Europabr\u00fccke",
+   "W\u00fcrzgrabenstrasse",
+   "Bernerstrasse S\u00fcd"
+  ]
+ },
+ "A_orig->Z\u00fcrich Altstetten": {
+  "km": 18.57,
+  "min": 16.2,
+  "via": [
+   "Herdernstrasse",
+   "Badenerstrasse",
+   "Luggwegstrasse",
+   "Europabr\u00fccke",
+   "H\u00f6nggerrampe",
+   "Bernerstrasse Nord",
+   "Mutschellenstrasse"
+  ]
+ },
+ "A1->Hardturm": {
+  "km": 2.58,
+  "min": 5.2,
+  "via": [
+   "Hardgutstrasse",
+   "Baslerstrasse",
+   "Freihofstrasse",
+   "Badenerstrasse",
+   "Luggwegstrasse",
+   "Europabr\u00fccke",
+   "W\u00fcrzgrabenstrasse",
+   "Bernerstrasse S\u00fcd"
+  ]
+ },
+ "A1->Z\u00fcrich Altstetten": {
+  "km": 18.54,
+  "min": 16.3,
+  "via": [
+   "Hardgutstrasse",
+   "Hohlstrasse",
+   "Duttweilerbr\u00fccke",
+   "Pfingstweidstrasse",
+   "Pfingstweidbr\u00fccke",
+   "Mutschellenstrasse"
+  ]
+ },
+ "A2->Hardturm": {
+  "km": 1.58,
+  "min": 3.4,
+  "via": [
+   "Pfingstweidstrasse",
+   "Aargauerstrasse",
+   "W\u00fcrzgrabenstrasse",
+   "Bernerstrasse S\u00fcd"
+  ]
+ },
+ "A2->Z\u00fcrich Altstetten": {
+  "km": 17.14,
+  "min": 14.2,
+  "via": [
+   "Pfingstweidstrasse",
+   "Pfingstweidbr\u00fccke",
+   "Mutschellenstrasse"
+  ]
+ }
+}

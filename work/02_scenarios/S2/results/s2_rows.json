@@ -1,0 +1,2133 @@
+[
+ {
+  "case": "base|P1_WEST_NORTH",
+  "EUP/d": 62.5,
+  "hub": 25.3,
+  "last_mile": 65.16,
+  "shuttle": 0.0,
+  "chain_excl_MH": 90.46,
+  "road": 104.52,
+  "max_MH": 14.06,
+  "LT_chain_h": 3.25,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 4,
+   "van": 3
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.67,
+  "CO2_lm": 0.701,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P1_WEST_NORTH",
+  "scale": null,
+  "overrides": {}
+ },
+ {
+  "case": "base|P2_EDGE_MICRO",
+  "EUP/d": 62.5,
+  "hub": 26.49,
+  "last_mile": 71.32,
+  "shuttle": 0.0,
+  "chain_excl_MH": 97.81,
+  "road": 104.52,
+  "max_MH": 6.71,
+  "LT_chain_h": 2.93,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 3,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.94,
+  "CO2_lm": 0.803,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P2_EDGE_MICRO",
+  "scale": null,
+  "overrides": {}
+ },
+ {
+  "case": "base|P2_EDGE_MICRO:shuttle",
+  "EUP/d": 62.5,
+  "hub": 25.67,
+  "last_mile": 71.32,
+  "shuttle": 13.81,
+  "chain_excl_MH": 110.8,
+  "road": 104.52,
+  "max_MH": -6.28,
+  "LT_chain_h": 3.57,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 3,
+   "van": 5
+  },
+  "hub_workers": 1.5,
+  "km/EUP": 3.77,
+  "CO2_lm": 1.089,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P2_EDGE_MICRO:shuttle",
+  "scale": null,
+  "overrides": {}
+ },
+ {
+  "case": "base|P3_NORTH_SOUTH",
+  "EUP/d": 62.5,
+  "hub": 28.23,
+  "last_mile": 60.29,
+  "shuttle": 0.0,
+  "chain_excl_MH": 88.52,
+  "road": 104.52,
+  "max_MH": 16.0,
+  "LT_chain_h": 3.17,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 2,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.68,
+  "CO2_lm": 0.458,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {}
+ },
+ {
+  "case": "base|SINGLE_0",
+  "EUP/d": 62.5,
+  "hub": 18.18,
+  "last_mile": 65.28,
+  "shuttle": 0.0,
+  "chain_excl_MH": 83.46,
+  "road": 104.52,
+  "max_MH": 21.06,
+  "LT_chain_h": 3.3,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 4,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 3.1,
+  "CO2_lm": 0.836,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_0",
+  "scale": null,
+  "overrides": {}
+ },
+ {
+  "case": "base|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 18.18,
+  "last_mile": 54.46,
+  "shuttle": 0.0,
+  "chain_excl_MH": 72.63,
+  "road": 104.52,
+  "max_MH": 31.88,
+  "LT_chain_h": 3.28,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 2.73,
+  "CO2_lm": 0.671,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {}
+ },
+ {
+  "case": "bundle|1 shipper (cafe)|P3_NORTH_SOUTH",
+  "EUP/d": 20.0,
+  "hub": 53.45,
+  "last_mile": 66.48,
+  "shuttle": 0.0,
+  "chain_excl_MH": 119.94,
+  "road": 101.93,
+  "max_MH": -18.01,
+  "LT_chain_h": 3.25,
+  "LT_road_h": 1.88,
+  "vehicles": {
+   "van": 2,
+   "truck": 1
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 1.33,
+  "CO2_lm": 0.348,
+  "CO2_road": 17.31,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {
+   "shippers": [
+    "cafe_chain"
+   ]
+  }
+ },
+ {
+  "case": "bundle|1 shipper (cafe)|P1_WEST_NORTH",
+  "EUP/d": 20.0,
+  "hub": 51.98,
+  "last_mile": 59.74,
+  "shuttle": 0.0,
+  "chain_excl_MH": 111.73,
+  "road": 101.93,
+  "max_MH": -9.8,
+  "LT_chain_h": 3.41,
+  "LT_road_h": 1.88,
+  "vehicles": {
+   "truck": 2
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 1.6,
+  "CO2_lm": 0.552,
+  "CO2_road": 17.31,
+  "unserved": 0,
+  "key": "P1_WEST_NORTH",
+  "scale": null,
+  "overrides": {
+   "shippers": [
+    "cafe_chain"
+   ]
+  }
+ },
+ {
+  "case": "bundle|1 shipper (cafe)|P2_EDGE_MICRO",
+  "EUP/d": 20.0,
+  "hub": 50.72,
+  "last_mile": 90.94,
+  "shuttle": 0.0,
+  "chain_excl_MH": 141.66,
+  "road": 101.93,
+  "max_MH": -39.73,
+  "LT_chain_h": 2.68,
+  "LT_road_h": 1.88,
+  "vehicles": {
+   "truck": 1,
+   "van": 3
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.4,
+  "CO2_lm": 0.621,
+  "CO2_road": 17.31,
+  "unserved": 0,
+  "key": "P2_EDGE_MICRO",
+  "scale": null,
+  "overrides": {
+   "shippers": [
+    "cafe_chain"
+   ]
+  }
+ },
+ {
+  "case": "bundle|1 shipper (cafe)|SINGLE_0",
+  "EUP/d": 20.0,
+  "hub": 30.87,
+  "last_mile": 60.38,
+  "shuttle": 0.0,
+  "chain_excl_MH": 91.24,
+  "road": 101.93,
+  "max_MH": 10.69,
+  "LT_chain_h": 3.33,
+  "LT_road_h": 1.88,
+  "vehicles": {
+   "truck": 2
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 1.73,
+  "CO2_lm": 0.597,
+  "CO2_road": 17.31,
+  "unserved": 0,
+  "key": "SINGLE_0",
+  "scale": null,
+  "overrides": {
+   "shippers": [
+    "cafe_chain"
+   ]
+  }
+ },
+ {
+  "case": "bundle|1 shipper (cafe)|SINGLE_1",
+  "EUP/d": 20.0,
+  "hub": 32.26,
+  "last_mile": 67.72,
+  "shuttle": 0.0,
+  "chain_excl_MH": 99.98,
+  "road": 101.93,
+  "max_MH": 1.95,
+  "LT_chain_h": 3.32,
+  "LT_road_h": 1.88,
+  "vehicles": {
+   "truck": 1,
+   "van": 2
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 1.6,
+  "CO2_lm": 0.428,
+  "CO2_road": 17.31,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {
+   "shippers": [
+    "cafe_chain"
+   ]
+  }
+ },
+ {
+  "case": "bundle|2 shippers (+F&V)|P3_NORTH_SOUTH",
+  "EUP/d": 45.0,
+  "hub": 35.55,
+  "last_mile": 71.24,
+  "shuttle": 0.0,
+  "chain_excl_MH": 106.8,
+  "road": 114.7,
+  "max_MH": 7.91,
+  "LT_chain_h": 3.02,
+  "LT_road_h": 2.72,
+  "vehicles": {
+   "bike": 4,
+   "van": 5,
+   "truck": 1
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 3.53,
+  "CO2_lm": 0.435,
+  "CO2_road": 15.47,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {
+   "shippers": [
+    "cafe_chain",
+    "fv_wholesaler"
+   ]
+  }
+ },
+ {
+  "case": "bundle|2 shippers (+F&V)|P1_WEST_NORTH",
+  "EUP/d": 45.0,
+  "hub": 33.52,
+  "last_mile": 72.56,
+  "shuttle": 0.0,
+  "chain_excl_MH": 106.07,
+  "road": 114.7,
+  "max_MH": 8.63,
+  "LT_chain_h": 3.36,
+  "LT_road_h": 2.72,
+  "vehicles": {
+   "bike": 2,
+   "truck": 4,
+   "van": 1
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.74,
+  "CO2_lm": 0.686,
+  "CO2_road": 15.47,
+  "unserved": 0,
+  "key": "P1_WEST_NORTH",
+  "scale": null,
+  "overrides": {
+   "shippers": [
+    "cafe_chain",
+    "fv_wholesaler"
+   ]
+  }
+ },
+ {
+  "case": "bundle|2 shippers (+F&V)|P2_EDGE_MICRO",
+  "EUP/d": 45.0,
+  "hub": 34.62,
+  "last_mile": 86.03,
+  "shuttle": 0.0,
+  "chain_excl_MH": 120.65,
+  "road": 114.7,
+  "max_MH": -5.94,
+  "LT_chain_h": 2.82,
+  "LT_road_h": 2.72,
+  "vehicles": {
+   "bike": 2,
+   "truck": 2,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 3.74,
+  "CO2_lm": 0.853,
+  "CO2_road": 15.47,
+  "unserved": 0,
+  "key": "P2_EDGE_MICRO",
+  "scale": null,
+  "overrides": {
+   "shippers": [
+    "cafe_chain",
+    "fv_wholesaler"
+   ]
+  }
+ },
+ {
+  "case": "bundle|2 shippers (+F&V)|SINGLE_0",
+  "EUP/d": 45.0,
+  "hub": 22.46,
+  "last_mile": 77.26,
+  "shuttle": 0.0,
+  "chain_excl_MH": 99.71,
+  "road": 114.7,
+  "max_MH": 14.99,
+  "LT_chain_h": 3.32,
+  "LT_road_h": 2.72,
+  "vehicles": {
+   "bike": 2,
+   "truck": 4,
+   "van": 1
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 2.95,
+  "CO2_lm": 0.898,
+  "CO2_road": 15.47,
+  "unserved": 0,
+  "key": "SINGLE_0",
+  "scale": null,
+  "overrides": {
+   "shippers": [
+    "cafe_chain",
+    "fv_wholesaler"
+   ]
+  }
+ },
+ {
+  "case": "bundle|2 shippers (+F&V)|SINGLE_1",
+  "EUP/d": 45.0,
+  "hub": 22.62,
+  "last_mile": 69.84,
+  "shuttle": 0.0,
+  "chain_excl_MH": 92.46,
+  "road": 114.7,
+  "max_MH": 22.25,
+  "LT_chain_h": 3.23,
+  "LT_road_h": 2.72,
+  "vehicles": {
+   "bike": 3,
+   "truck": 2,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 3.35,
+  "CO2_lm": 0.622,
+  "CO2_road": 15.47,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {
+   "shippers": [
+    "cafe_chain",
+    "fv_wholesaler"
+   ]
+  }
+ },
+ {
+  "case": "bundle|3 shippers (+gastro)|P3_NORTH_SOUTH",
+  "EUP/d": 62.5,
+  "hub": 28.23,
+  "last_mile": 60.29,
+  "shuttle": 0.0,
+  "chain_excl_MH": 88.52,
+  "road": 104.52,
+  "max_MH": 16.0,
+  "LT_chain_h": 3.17,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 2,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.68,
+  "CO2_lm": 0.458,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {
+   "shippers": [
+    "cafe_chain",
+    "fv_wholesaler",
+    "gastro_supplier"
+   ]
+  }
+ },
+ {
+  "case": "bundle|3 shippers (+gastro)|P1_WEST_NORTH",
+  "EUP/d": 62.5,
+  "hub": 25.3,
+  "last_mile": 65.16,
+  "shuttle": 0.0,
+  "chain_excl_MH": 90.46,
+  "road": 104.52,
+  "max_MH": 14.06,
+  "LT_chain_h": 3.25,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 4,
+   "van": 3
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.67,
+  "CO2_lm": 0.701,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P1_WEST_NORTH",
+  "scale": null,
+  "overrides": {
+   "shippers": [
+    "cafe_chain",
+    "fv_wholesaler",
+    "gastro_supplier"
+   ]
+  }
+ },
+ {
+  "case": "bundle|3 shippers (+gastro)|P2_EDGE_MICRO",
+  "EUP/d": 62.5,
+  "hub": 26.49,
+  "last_mile": 71.32,
+  "shuttle": 0.0,
+  "chain_excl_MH": 97.81,
+  "road": 104.52,
+  "max_MH": 6.71,
+  "LT_chain_h": 2.93,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 3,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.94,
+  "CO2_lm": 0.803,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P2_EDGE_MICRO",
+  "scale": null,
+  "overrides": {
+   "shippers": [
+    "cafe_chain",
+    "fv_wholesaler",
+    "gastro_supplier"
+   ]
+  }
+ },
+ {
+  "case": "bundle|3 shippers (+gastro)|SINGLE_0",
+  "EUP/d": 62.5,
+  "hub": 18.86,
+  "last_mile": 65.51,
+  "shuttle": 0.0,
+  "chain_excl_MH": 84.36,
+  "road": 104.52,
+  "max_MH": 20.16,
+  "LT_chain_h": 3.28,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 4,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 3.02,
+  "CO2_lm": 0.837,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_0",
+  "scale": null,
+  "overrides": {
+   "shippers": [
+    "cafe_chain",
+    "fv_wholesaler",
+    "gastro_supplier"
+   ]
+  }
+ },
+ {
+  "case": "bundle|3 shippers (+gastro)|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 18.18,
+  "last_mile": 54.46,
+  "shuttle": 0.0,
+  "chain_excl_MH": 72.63,
+  "road": 104.52,
+  "max_MH": 31.88,
+  "LT_chain_h": 3.28,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 2.73,
+  "CO2_lm": 0.671,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {
+   "shippers": [
+    "cafe_chain",
+    "fv_wholesaler",
+    "gastro_supplier"
+   ]
+  }
+ },
+ {
+  "case": "volume|100|P1_WEST_NORTH",
+  "EUP/d": 100.0,
+  "hub": 19.37,
+  "last_mile": 60.52,
+  "shuttle": 0.0,
+  "chain_excl_MH": 79.89,
+  "road": 106.25,
+  "max_MH": 26.35,
+  "LT_chain_h": 3.16,
+  "LT_road_h": 3.02,
+  "vehicles": {
+   "bike": 2,
+   "truck": 4,
+   "van": 7
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 3.1,
+  "CO2_lm": 0.721,
+  "CO2_road": 14.6,
+  "unserved": 0,
+  "key": "P1_WEST_NORTH",
+  "scale": 100,
+  "overrides": {}
+ },
+ {
+  "case": "volume|100|P2_EDGE_MICRO",
+  "EUP/d": 100.0,
+  "hub": 20.67,
+  "last_mile": 66.66,
+  "shuttle": 0.0,
+  "chain_excl_MH": 87.33,
+  "road": 106.25,
+  "max_MH": 18.91,
+  "LT_chain_h": 2.92,
+  "LT_road_h": 3.02,
+  "vehicles": {
+   "bike": 5,
+   "truck": 3,
+   "van": 9
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.33,
+  "CO2_lm": 0.549,
+  "CO2_road": 14.6,
+  "unserved": 0,
+  "key": "P2_EDGE_MICRO",
+  "scale": 100,
+  "overrides": {}
+ },
+ {
+  "case": "volume|100|P2_EDGE_MICRO:shuttle",
+  "EUP/d": 100.0,
+  "hub": 23.01,
+  "last_mile": 66.66,
+  "shuttle": 12.09,
+  "chain_excl_MH": 101.77,
+  "road": 106.25,
+  "max_MH": 4.47,
+  "LT_chain_h": 3.61,
+  "LT_road_h": 3.02,
+  "vehicles": {
+   "bike": 5,
+   "truck": 3,
+   "van": 9
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 3.06,
+  "CO2_lm": 0.799,
+  "CO2_road": 14.6,
+  "unserved": 0,
+  "key": "P2_EDGE_MICRO:shuttle",
+  "scale": 100,
+  "overrides": {}
+ },
+ {
+  "case": "volume|100|P3_NORTH_SOUTH",
+  "EUP/d": 100.0,
+  "hub": 21.0,
+  "last_mile": 62.19,
+  "shuttle": 0.0,
+  "chain_excl_MH": 83.19,
+  "road": 106.25,
+  "max_MH": 23.06,
+  "LT_chain_h": 3.03,
+  "LT_road_h": 3.02,
+  "vehicles": {
+   "bike": 4,
+   "truck": 3,
+   "van": 9
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.54,
+  "CO2_lm": 0.418,
+  "CO2_road": 14.6,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": 100,
+  "overrides": {}
+ },
+ {
+  "case": "volume|100|SINGLE_0",
+  "EUP/d": 100.0,
+  "hub": 18.59,
+  "last_mile": 60.96,
+  "shuttle": 0.0,
+  "chain_excl_MH": 79.56,
+  "road": 106.25,
+  "max_MH": 26.69,
+  "LT_chain_h": 2.96,
+  "LT_road_h": 3.02,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 6
+  },
+  "hub_workers": 2,
+  "km/EUP": 4.38,
+  "CO2_lm": 0.932,
+  "CO2_road": 14.6,
+  "unserved": 0,
+  "key": "SINGLE_0",
+  "scale": 100,
+  "overrides": {}
+ },
+ {
+  "case": "volume|100|SINGLE_1",
+  "EUP/d": 100.0,
+  "hub": 17.78,
+  "last_mile": 52.85,
+  "shuttle": 0.0,
+  "chain_excl_MH": 70.62,
+  "road": 106.25,
+  "max_MH": 35.62,
+  "LT_chain_h": 3.19,
+  "LT_road_h": 3.02,
+  "vehicles": {
+   "bike": 3,
+   "truck": 5,
+   "van": 4
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.44,
+  "CO2_lm": 0.513,
+  "CO2_road": 14.6,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": 100,
+  "overrides": {}
+ },
+ {
+  "case": "volume|300|P1_WEST_NORTH",
+  "EUP/d": 300.0,
+  "hub": 17.13,
+  "last_mile": 63.05,
+  "shuttle": 0.0,
+  "chain_excl_MH": 80.17,
+  "road": 104.87,
+  "max_MH": 24.7,
+  "LT_chain_h": 2.92,
+  "LT_road_h": 3.16,
+  "vehicles": {
+   "bike": 10,
+   "truck": 6,
+   "van": 27
+  },
+  "hub_workers": 5.0,
+  "km/EUP": 4.27,
+  "CO2_lm": 0.762,
+  "CO2_road": 14.11,
+  "unserved": 0,
+  "key": "P1_WEST_NORTH",
+  "scale": 300,
+  "overrides": {}
+ },
+ {
+  "case": "volume|300|P2_EDGE_MICRO",
+  "EUP/d": 300.0,
+  "hub": 18.34,
+  "last_mile": 56.96,
+  "shuttle": 0.0,
+  "chain_excl_MH": 75.3,
+  "road": 104.87,
+  "max_MH": 29.57,
+  "LT_chain_h": 2.83,
+  "LT_road_h": 3.16,
+  "vehicles": {
+   "bike": 8,
+   "truck": 6,
+   "van": 24
+  },
+  "hub_workers": 5,
+  "km/EUP": 2.39,
+  "CO2_lm": 0.503,
+  "CO2_road": 14.11,
+  "unserved": 0,
+  "key": "P2_EDGE_MICRO",
+  "scale": 300,
+  "overrides": {}
+ },
+ {
+  "case": "volume|300|P2_EDGE_MICRO:shuttle",
+  "EUP/d": 300.0,
+  "hub": 20.39,
+  "last_mile": 56.96,
+  "shuttle": 9.21,
+  "chain_excl_MH": 86.55,
+  "road": 104.87,
+  "max_MH": 18.32,
+  "LT_chain_h": 3.5,
+  "LT_road_h": 3.16,
+  "vehicles": {
+   "bike": 8,
+   "truck": 6,
+   "van": 24
+  },
+  "hub_workers": 4,
+  "km/EUP": 2.95,
+  "CO2_lm": 0.694,
+  "CO2_road": 14.11,
+  "unserved": 0,
+  "key": "P2_EDGE_MICRO:shuttle",
+  "scale": 300,
+  "overrides": {}
+ },
+ {
+  "case": "volume|300|P3_NORTH_SOUTH",
+  "EUP/d": 300.0,
+  "hub": 17.68,
+  "last_mile": 55.06,
+  "shuttle": 0.0,
+  "chain_excl_MH": 72.75,
+  "road": 104.87,
+  "max_MH": 32.12,
+  "LT_chain_h": 2.81,
+  "LT_road_h": 3.16,
+  "vehicles": {
+   "bike": 10,
+   "truck": 2,
+   "van": 29
+  },
+  "hub_workers": 5.0,
+  "km/EUP": 3.17,
+  "CO2_lm": 0.453,
+  "CO2_road": 14.11,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": 300,
+  "overrides": {}
+ },
+ {
+  "case": "volume|300|SINGLE_0",
+  "EUP/d": 300.0,
+  "hub": 15.98,
+  "last_mile": 60.99,
+  "shuttle": 0.0,
+  "chain_excl_MH": 76.97,
+  "road": 104.87,
+  "max_MH": 27.9,
+  "LT_chain_h": 2.97,
+  "LT_road_h": 3.16,
+  "vehicles": {
+   "bike": 4,
+   "truck": 8,
+   "van": 23
+  },
+  "hub_workers": 4,
+  "km/EUP": 4.01,
+  "CO2_lm": 0.816,
+  "CO2_road": 14.11,
+  "unserved": 0,
+  "key": "SINGLE_0",
+  "scale": 300,
+  "overrides": {}
+ },
+ {
+  "case": "volume|300|SINGLE_1",
+  "EUP/d": 300.0,
+  "hub": 15.76,
+  "last_mile": 60.38,
+  "shuttle": 0.0,
+  "chain_excl_MH": 76.14,
+  "road": 104.87,
+  "max_MH": 28.73,
+  "LT_chain_h": 2.87,
+  "LT_road_h": 3.16,
+  "vehicles": {
+   "bike": 10,
+   "truck": 4,
+   "van": 29
+  },
+  "hub_workers": 4.0,
+  "km/EUP": 3.46,
+  "CO2_lm": 0.571,
+  "CO2_road": 14.11,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": 300,
+  "overrides": {}
+ },
+ {
+  "case": "volume|1000|P1_WEST_NORTH",
+  "EUP/d": 1000.0,
+  "hub": 15.89,
+  "last_mile": 59.85,
+  "shuttle": 0.0,
+  "chain_excl_MH": 75.74,
+  "road": 104.52,
+  "max_MH": 28.78,
+  "LT_chain_h": 2.89,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 29,
+   "truck": 18,
+   "van": 87
+  },
+  "hub_workers": 14,
+  "km/EUP": 3.9,
+  "CO2_lm": 0.649,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P1_WEST_NORTH",
+  "scale": 1000,
+  "overrides": {}
+ },
+ {
+  "case": "volume|1000|P2_EDGE_MICRO",
+  "EUP/d": 1000.0,
+  "hub": 16.26,
+  "last_mile": 56.35,
+  "shuttle": 0.0,
+  "chain_excl_MH": 72.61,
+  "road": 104.52,
+  "max_MH": 31.91,
+  "LT_chain_h": 2.84,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 33,
+   "truck": 18,
+   "van": 79
+  },
+  "hub_workers": 14,
+  "km/EUP": 2.49,
+  "CO2_lm": 0.484,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P2_EDGE_MICRO",
+  "scale": 1000,
+  "overrides": {}
+ },
+ {
+  "case": "volume|1000|P2_EDGE_MICRO:shuttle",
+  "EUP/d": 1000.0,
+  "hub": 19.11,
+  "last_mile": 56.35,
+  "shuttle": 8.11,
+  "chain_excl_MH": 83.59,
+  "road": 104.52,
+  "max_MH": 20.93,
+  "LT_chain_h": 3.43,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 33,
+   "truck": 18,
+   "van": 79
+  },
+  "hub_workers": 14,
+  "km/EUP": 2.98,
+  "CO2_lm": 0.652,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P2_EDGE_MICRO:shuttle",
+  "scale": 1000,
+  "overrides": {}
+ },
+ {
+  "case": "volume|1000|P3_NORTH_SOUTH",
+  "EUP/d": 1000.0,
+  "hub": 15.77,
+  "last_mile": 55.77,
+  "shuttle": 0.0,
+  "chain_excl_MH": 71.54,
+  "road": 104.52,
+  "max_MH": 32.98,
+  "LT_chain_h": 2.77,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 49,
+   "truck": 8,
+   "van": 90
+  },
+  "hub_workers": 14,
+  "km/EUP": 3.2,
+  "CO2_lm": 0.406,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": 1000,
+  "overrides": {}
+ },
+ {
+  "case": "volume|1000|SINGLE_0",
+  "EUP/d": 1000.0,
+  "hub": 15.86,
+  "last_mile": 63.26,
+  "shuttle": 0.0,
+  "chain_excl_MH": 79.12,
+  "road": 104.52,
+  "max_MH": 25.4,
+  "LT_chain_h": 2.91,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 14,
+   "truck": 28,
+   "van": 82
+  },
+  "hub_workers": 14,
+  "km/EUP": 4.53,
+  "CO2_lm": 0.869,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_0",
+  "scale": 1000,
+  "overrides": {}
+ },
+ {
+  "case": "volume|1000|SINGLE_1",
+  "EUP/d": 1000.0,
+  "hub": 16.17,
+  "last_mile": 60.35,
+  "shuttle": 0.0,
+  "chain_excl_MH": 76.51,
+  "road": 104.52,
+  "max_MH": 28.0,
+  "LT_chain_h": 2.88,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 27,
+   "truck": 19,
+   "van": 93
+  },
+  "hub_workers": 14,
+  "km/EUP": 3.38,
+  "CO2_lm": 0.553,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": 1000,
+  "overrides": {}
+ },
+ {
+  "case": "sens|base|P3_NORTH_SOUTH",
+  "EUP/d": 62.5,
+  "hub": 28.23,
+  "last_mile": 60.29,
+  "shuttle": 0.0,
+  "chain_excl_MH": 88.52,
+  "road": 104.52,
+  "max_MH": 16.0,
+  "LT_chain_h": 3.17,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 2,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.68,
+  "CO2_lm": 0.458,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {}
+ },
+ {
+  "case": "sens|base|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 18.18,
+  "last_mile": 54.46,
+  "shuttle": 0.0,
+  "chain_excl_MH": 72.63,
+  "road": 104.52,
+  "max_MH": 31.88,
+  "LT_chain_h": 3.28,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 2.73,
+  "CO2_lm": 0.671,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {}
+ },
+ {
+  "case": "sens|EUP weight 200 kg|P3_NORTH_SOUTH",
+  "EUP/d": 62.5,
+  "hub": 27.54,
+  "last_mile": 51.58,
+  "shuttle": 0.0,
+  "chain_excl_MH": 79.11,
+  "road": 104.52,
+  "max_MH": 25.4,
+  "LT_chain_h": 3.06,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "van": 5,
+   "truck": 1
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.76,
+  "CO2_lm": 0.483,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {
+   "eup_weight_kg": 200.0
+  }
+ },
+ {
+  "case": "sens|EUP weight 200 kg|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 18.57,
+  "last_mile": 53.7,
+  "shuttle": 0.0,
+  "chain_excl_MH": 72.28,
+  "road": 104.52,
+  "max_MH": 32.24,
+  "LT_chain_h": 3.3,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 3,
+   "van": 2
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 2.72,
+  "CO2_lm": 0.658,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {
+   "eup_weight_kg": 200.0
+  }
+ },
+ {
+  "case": "sens|EUP weight 400 kg|P3_NORTH_SOUTH",
+  "EUP/d": 62.5,
+  "hub": 28.15,
+  "last_mile": 61.55,
+  "shuttle": 0.0,
+  "chain_excl_MH": 89.71,
+  "road": 104.52,
+  "max_MH": 14.81,
+  "LT_chain_h": 3.2,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 2,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.65,
+  "CO2_lm": 0.605,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {
+   "eup_weight_kg": 400.0
+  }
+ },
+ {
+  "case": "sens|EUP weight 400 kg|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 19.96,
+  "last_mile": 63.53,
+  "shuttle": 0.0,
+  "chain_excl_MH": 83.49,
+  "road": 104.52,
+  "max_MH": 21.03,
+  "LT_chain_h": 3.42,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 4,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 2.43,
+  "CO2_lm": 0.732,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {
+   "eup_weight_kg": 400.0
+  }
+ },
+ {
+  "case": "sens|min paid 2 h/vehicle-day|P3_NORTH_SOUTH",
+  "EUP/d": 62.5,
+  "hub": 28.23,
+  "last_mile": 49.56,
+  "shuttle": 0.0,
+  "chain_excl_MH": 77.8,
+  "road": 104.52,
+  "max_MH": 26.72,
+  "LT_chain_h": 3.17,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 2,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.68,
+  "CO2_lm": 0.458,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {
+   "min_paid_h": 2.0
+  }
+ },
+ {
+  "case": "sens|min paid 2 h/vehicle-day|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 18.18,
+  "last_mile": 47.13,
+  "shuttle": 0.0,
+  "chain_excl_MH": 65.3,
+  "road": 104.52,
+  "max_MH": 39.22,
+  "LT_chain_h": 3.28,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 2.73,
+  "CO2_lm": 0.671,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {
+   "min_paid_h": 2.0
+  }
+ },
+ {
+  "case": "sens|min paid 6.67 h (full day, no reuse)|P3_NORTH_SOUTH",
+  "EUP/d": 62.5,
+  "hub": 28.23,
+  "last_mile": 82.77,
+  "shuttle": 0.0,
+  "chain_excl_MH": 111.0,
+  "road": 104.52,
+  "max_MH": -6.48,
+  "LT_chain_h": 3.17,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 2,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.68,
+  "CO2_lm": 0.458,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {
+   "min_paid_h": 6.67
+  }
+ },
+ {
+  "case": "sens|min paid 6.67 h (full day, no reuse)|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 18.18,
+  "last_mile": 74.75,
+  "shuttle": 0.0,
+  "chain_excl_MH": 92.93,
+  "road": 104.52,
+  "max_MH": 11.59,
+  "LT_chain_h": 3.28,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 2.73,
+  "CO2_lm": 0.671,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {
+   "min_paid_h": 6.67
+  }
+ },
+ {
+  "case": "sens|off-hours: cost basis 10 % night|P3_NORTH_SOUTH",
+  "EUP/d": 62.5,
+  "hub": 28.23,
+  "last_mile": 54.42,
+  "shuttle": 0.0,
+  "chain_excl_MH": 82.65,
+  "road": 104.52,
+  "max_MH": 21.87,
+  "LT_chain_h": 3.17,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 2,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.68,
+  "CO2_lm": 0.458,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {
+   "off_hours_mode": "cost"
+  }
+ },
+ {
+  "case": "sens|off-hours: cost basis 10 % night|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 18.18,
+  "last_mile": 49.2,
+  "shuttle": 0.0,
+  "chain_excl_MH": 67.37,
+  "road": 104.52,
+  "max_MH": 37.15,
+  "LT_chain_h": 3.28,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 2.73,
+  "CO2_lm": 0.671,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {
+   "off_hours_mode": "cost"
+  }
+ },
+ {
+  "case": "sens|hub staff 29 CHF/h (-20 %)|P3_NORTH_SOUTH",
+  "EUP/d": 62.5,
+  "hub": 26.44,
+  "last_mile": 60.29,
+  "shuttle": 0.0,
+  "chain_excl_MH": 86.72,
+  "road": 104.52,
+  "max_MH": 17.8,
+  "LT_chain_h": 3.17,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 2,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.68,
+  "CO2_lm": 0.458,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {
+   "staff_rate": 29.2
+  }
+ },
+ {
+  "case": "sens|hub staff 29 CHF/h (-20 %)|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 17.44,
+  "last_mile": 54.46,
+  "shuttle": 0.0,
+  "chain_excl_MH": 71.89,
+  "road": 104.52,
+  "max_MH": 32.63,
+  "LT_chain_h": 3.28,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 2.73,
+  "CO2_lm": 0.671,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {
+   "staff_rate": 29.2
+  }
+ },
+ {
+  "case": "sens|hub staff 44 CHF/h (+20 %)|P3_NORTH_SOUTH",
+  "EUP/d": 62.5,
+  "hub": 30.02,
+  "last_mile": 60.29,
+  "shuttle": 0.0,
+  "chain_excl_MH": 90.3,
+  "road": 104.52,
+  "max_MH": 14.22,
+  "LT_chain_h": 3.17,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 2,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.68,
+  "CO2_lm": 0.458,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {
+   "staff_rate": 43.8
+  }
+ },
+ {
+  "case": "sens|hub staff 44 CHF/h (+20 %)|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 18.92,
+  "last_mile": 54.46,
+  "shuttle": 0.0,
+  "chain_excl_MH": 73.37,
+  "road": 104.52,
+  "max_MH": 31.14,
+  "LT_chain_h": 3.28,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 2.73,
+  "CO2_lm": 0.671,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {
+   "staff_rate": 43.8
+  }
+ },
+ {
+  "case": "sens|hub handling level low|P3_NORTH_SOUTH",
+  "EUP/d": 62.5,
+  "hub": 22.73,
+  "last_mile": 60.29,
+  "shuttle": 0.0,
+  "chain_excl_MH": 83.02,
+  "road": 104.52,
+  "max_MH": 21.5,
+  "LT_chain_h": 3.17,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 2,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.68,
+  "CO2_lm": 0.458,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {
+   "level": "low"
+  }
+ },
+ {
+  "case": "sens|hub handling level low|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 13.12,
+  "last_mile": 54.46,
+  "shuttle": 0.0,
+  "chain_excl_MH": 67.58,
+  "road": 104.52,
+  "max_MH": 36.94,
+  "LT_chain_h": 3.28,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 2.73,
+  "CO2_lm": 0.671,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {
+   "level": "low"
+  }
+ },
+ {
+  "case": "sens|hub handling level high|P3_NORTH_SOUTH",
+  "EUP/d": 62.5,
+  "hub": 39.78,
+  "last_mile": 60.29,
+  "shuttle": 0.0,
+  "chain_excl_MH": 100.07,
+  "road": 104.52,
+  "max_MH": 4.45,
+  "LT_chain_h": 3.17,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 2,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.68,
+  "CO2_lm": 0.458,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {
+   "level": "high"
+  }
+ },
+ {
+  "case": "sens|hub handling level high|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 28.81,
+  "last_mile": 54.46,
+  "shuttle": 0.0,
+  "chain_excl_MH": 83.26,
+  "road": 104.52,
+  "max_MH": 21.26,
+  "LT_chain_h": 3.28,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 2.73,
+  "CO2_lm": 0.671,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {
+   "level": "high"
+  }
+ },
+ {
+  "case": "sens|min staff 2 per hub|P3_NORTH_SOUTH",
+  "EUP/d": 62.5,
+  "hub": 38.24,
+  "last_mile": 60.29,
+  "shuttle": 0.0,
+  "chain_excl_MH": 98.52,
+  "road": 104.52,
+  "max_MH": 6.0,
+  "LT_chain_h": 3.17,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 2,
+   "van": 5
+  },
+  "hub_workers": 4.0,
+  "km/EUP": 2.68,
+  "CO2_lm": 0.458,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {
+   "min_staff_per_hub": 2.0
+  }
+ },
+ {
+  "case": "sens|min staff 2 per hub|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 22.34,
+  "last_mile": 54.46,
+  "shuttle": 0.0,
+  "chain_excl_MH": 76.79,
+  "road": 104.52,
+  "max_MH": 27.73,
+  "LT_chain_h": 3.28,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 3
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.73,
+  "CO2_lm": 0.671,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {
+   "min_staff_per_hub": 2.0
+  }
+ },
+ {
+  "case": "sens|site fixed 0|P3_NORTH_SOUTH",
+  "EUP/d": 62.5,
+  "hub": 25.56,
+  "last_mile": 58.81,
+  "shuttle": 0.0,
+  "chain_excl_MH": 84.38,
+  "road": 104.52,
+  "max_MH": 20.14,
+  "LT_chain_h": 3.17,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 2,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.65,
+  "CO2_lm": 0.467,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {
+   "site_fixed_chf_yr": 0.0
+  }
+ },
+ {
+  "case": "sens|site fixed 0|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 16.85,
+  "last_mile": 54.46,
+  "shuttle": 0.0,
+  "chain_excl_MH": 71.3,
+  "road": 104.52,
+  "max_MH": 33.22,
+  "LT_chain_h": 3.28,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 2.73,
+  "CO2_lm": 0.671,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {
+   "site_fixed_chf_yr": 0.0
+  }
+ },
+ {
+  "case": "sens|site fixed 50k/hub|P3_NORTH_SOUTH",
+  "EUP/d": 62.5,
+  "hub": 30.89,
+  "last_mile": 58.81,
+  "shuttle": 0.0,
+  "chain_excl_MH": 89.71,
+  "road": 104.52,
+  "max_MH": 14.81,
+  "LT_chain_h": 3.17,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 2,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.65,
+  "CO2_lm": 0.467,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {
+   "site_fixed_chf_yr": 50000.0
+  }
+ },
+ {
+  "case": "sens|site fixed 50k/hub|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 19.52,
+  "last_mile": 54.46,
+  "shuttle": 0.0,
+  "chain_excl_MH": 73.97,
+  "road": 104.52,
+  "max_MH": 30.55,
+  "LT_chain_h": 3.28,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 2.73,
+  "CO2_lm": 0.671,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {
+   "site_fixed_chf_yr": 50000.0
+  }
+ },
+ {
+  "case": "sens|bike radius 3 km|P3_NORTH_SOUTH",
+  "EUP/d": 62.5,
+  "hub": 28.87,
+  "last_mile": 61.16,
+  "shuttle": 0.0,
+  "chain_excl_MH": 90.02,
+  "road": 104.52,
+  "max_MH": 14.5,
+  "LT_chain_h": 3.17,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 2,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.55,
+  "CO2_lm": 0.54,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {
+   "bike_max_radius_km": 3.0
+  }
+ },
+ {
+  "case": "sens|bike radius 3 km|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 18.64,
+  "last_mile": 55.98,
+  "shuttle": 0.0,
+  "chain_excl_MH": 74.61,
+  "road": 104.52,
+  "max_MH": 29.91,
+  "LT_chain_h": 3.17,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 4
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 2.97,
+  "CO2_lm": 0.682,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {
+   "bike_max_radius_km": 3.0
+  }
+ },
+ {
+  "case": "sens|bike radius 8 km|P3_NORTH_SOUTH",
+  "EUP/d": 62.5,
+  "hub": 28.23,
+  "last_mile": 58.81,
+  "shuttle": 0.0,
+  "chain_excl_MH": 87.04,
+  "road": 104.52,
+  "max_MH": 17.48,
+  "LT_chain_h": 3.17,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 2,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.65,
+  "CO2_lm": 0.467,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {
+   "bike_max_radius_km": 8.0
+  }
+ },
+ {
+  "case": "sens|bike radius 8 km|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 19.22,
+  "last_mile": 58.57,
+  "shuttle": 0.0,
+  "chain_excl_MH": 77.78,
+  "road": 104.52,
+  "max_MH": 26.74,
+  "LT_chain_h": 3.15,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 4
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 3.06,
+  "CO2_lm": 0.704,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {
+   "bike_max_radius_km": 8.0
+  }
+ },
+ {
+  "case": "sens|container unload 1 min (automated)|P3_NORTH_SOUTH",
+  "EUP/d": 62.5,
+  "hub": 28.23,
+  "last_mile": 58.81,
+  "shuttle": 0.0,
+  "chain_excl_MH": 87.04,
+  "road": 104.52,
+  "max_MH": 17.48,
+  "LT_chain_h": 3.16,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 2,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.65,
+  "CO2_lm": 0.467,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {
+   "unload_min": 1.0
+  }
+ },
+ {
+  "case": "sens|container unload 1 min (automated)|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 18.18,
+  "last_mile": 54.46,
+  "shuttle": 0.0,
+  "chain_excl_MH": 72.63,
+  "road": 104.52,
+  "max_MH": 31.88,
+  "LT_chain_h": 3.26,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 2.73,
+  "CO2_lm": 0.671,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {
+   "unload_min": 1.0
+  }
+ },
+ {
+  "case": "sens|container unload 4 min (manual)|P3_NORTH_SOUTH",
+  "EUP/d": 62.5,
+  "hub": 33.75,
+  "last_mile": 60.29,
+  "shuttle": 0.0,
+  "chain_excl_MH": 94.03,
+  "road": 104.52,
+  "max_MH": 10.49,
+  "LT_chain_h": 3.2,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 2,
+   "van": 5
+  },
+  "hub_workers": 3.0,
+  "km/EUP": 2.68,
+  "CO2_lm": 0.458,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {
+   "unload_min": 4.0
+  }
+ },
+ {
+  "case": "sens|container unload 4 min (manual)|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 22.49,
+  "last_mile": 54.46,
+  "shuttle": 0.0,
+  "chain_excl_MH": 76.94,
+  "road": 104.52,
+  "max_MH": 27.58,
+  "LT_chain_h": 3.31,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 3
+  },
+  "hub_workers": 2,
+  "km/EUP": 2.73,
+  "CO2_lm": 0.671,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {
+   "unload_min": 4.0
+  }
+ },
+ {
+  "case": "sens|urban speeds x0.8 (congestion)|P3_NORTH_SOUTH",
+  "EUP/d": 62.5,
+  "hub": 28.61,
+  "last_mile": 66.02,
+  "shuttle": 0.0,
+  "chain_excl_MH": 94.63,
+  "road": 104.52,
+  "max_MH": 9.88,
+  "LT_chain_h": 3.2,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 3,
+   "truck": 2,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.83,
+  "CO2_lm": 0.504,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {
+   "speed_kmh": {
+    "bike": 11.200000000000001,
+    "van": 16.0,
+    "truck": 14.4
+   }
+  }
+ },
+ {
+  "case": "sens|urban speeds x0.8 (congestion)|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 20.16,
+  "last_mile": 59.96,
+  "shuttle": 0.0,
+  "chain_excl_MH": 80.12,
+  "road": 104.52,
+  "max_MH": 24.4,
+  "LT_chain_h": 3.31,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 3
+  },
+  "hub_workers": 1.5,
+  "km/EUP": 2.86,
+  "CO2_lm": 0.703,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {
+   "speed_kmh": {
+    "bike": 11.200000000000001,
+    "van": 16.0,
+    "truck": 14.4
+   }
+  }
+ },
+ {
+  "case": "sens|stop time +5 min|P3_NORTH_SOUTH",
+  "EUP/d": 62.5,
+  "hub": 29.4,
+  "last_mile": 71.35,
+  "shuttle": 0.0,
+  "chain_excl_MH": 100.74,
+  "road": 104.52,
+  "max_MH": 3.78,
+  "LT_chain_h": 3.17,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 4,
+   "truck": 2,
+   "van": 5
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 3.3,
+  "CO2_lm": 0.505,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": null,
+  "overrides": {
+   "stop_fixed_min": {
+    "bike": 10.0,
+    "van": 13.0,
+    "truck": 15.0
+   }
+  }
+ },
+ {
+  "case": "sens|stop time +5 min|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 19.56,
+  "last_mile": 71.6,
+  "shuttle": 0.0,
+  "chain_excl_MH": 91.16,
+  "road": 104.52,
+  "max_MH": 13.36,
+  "LT_chain_h": 3.31,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 4,
+   "van": 3
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 3.27,
+  "CO2_lm": 0.757,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": null,
+  "overrides": {
+   "stop_fixed_min": {
+    "bike": 10.0,
+    "van": 13.0,
+    "truck": 15.0
+   }
+  }
+ },
+ {
+  "case": "sens|drops x2 (bigger drops, same stops)|P3_NORTH_SOUTH",
+  "EUP/d": 125.0,
+  "hub": 18.94,
+  "last_mile": 37.82,
+  "shuttle": 0.0,
+  "chain_excl_MH": 56.76,
+  "road": 61.25,
+  "max_MH": 4.5,
+  "LT_chain_h": 3.29,
+  "LT_road_h": 2.85,
+  "vehicles": {
+   "bike": 3,
+   "truck": 5,
+   "van": 2
+  },
+  "hub_workers": 3.0,
+  "km/EUP": 1.18,
+  "CO2_lm": 0.301,
+  "CO2_road": 8.5,
+  "unserved": 0,
+  "key": "P3_NORTH_SOUTH",
+  "scale": 125.0,
+  "overrides": {}
+ },
+ {
+  "case": "sens|drops x2 (bigger drops, same stops)|SINGLE_1",
+  "EUP/d": 125.0,
+  "hub": 16.76,
+  "last_mile": 34.6,
+  "shuttle": 0.0,
+  "chain_excl_MH": 51.36,
+  "road": 61.25,
+  "max_MH": 9.89,
+  "LT_chain_h": 3.41,
+  "LT_road_h": 2.85,
+  "vehicles": {
+   "bike": 1,
+   "truck": 5,
+   "van": 1
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 1.28,
+  "CO2_lm": 0.394,
+  "CO2_road": 8.5,
+  "unserved": 0,
+  "key": "SINGLE_1",
+  "scale": 125.0,
+  "overrides": {}
+ }
+]

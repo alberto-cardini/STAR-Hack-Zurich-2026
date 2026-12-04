@@ -1,0 +1,548 @@
+[
+ {
+  "cfg": "P3_corr",
+  "vol": 62.5,
+  "rep": 0,
+  "tl": 1.0,
+  "ov": {
+   "stop_fixed_min": {
+    "bike": 10.0,
+    "van": 13.0,
+    "truck": 15.0
+   }
+  },
+  "secs": 6.0,
+  "chain": 98.56,
+  "hub": 27.43,
+  "lm": 71.13,
+  "road": 104.52,
+  "maxMH": 5.96,
+  "lt_chain": 3.15,
+  "lt_chain_max": 4.53,
+  "lt_road": 3.19,
+  "veh": {
+   "bike": 4,
+   "truck": 2,
+   "van": 5
+  },
+  "staff": {
+   "hub_workers": 2.0,
+   "hub_paid_h": 13.3,
+   "drivers_riders": 11,
+   "driver_rider_paid_h": 50.7
+  },
+  "km_eup": 3.81,
+  "split": {
+   "Leutschenbach": 16.0,
+   "Giesshuebel (Manessestr.)": 46.5
+  },
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "trucks_dep_pre05": 0,
+  "motor_altstadt_arr_pre05": 0,
+  "stops_pre05": 1,
+  "shifts_gt5.5h_no15min_break": 0,
+  "max_shift_h": 5.5,
+  "steps": 2.0
+ },
+ {
+  "cfg": "P3_corr",
+  "vol": 62.5,
+  "rep": 0,
+  "tl": 1.0,
+  "ov": {
+   "min_staff_per_hub": 2.0
+  },
+  "secs": 6.0,
+  "chain": 95.73,
+  "hub": 37.9,
+  "lm": 57.83,
+  "road": 104.52,
+  "maxMH": 8.79,
+  "lt_chain": 3.18,
+  "lt_chain_max": 4.5,
+  "lt_road": 3.19,
+  "veh": {
+   "bike": 2,
+   "truck": 2,
+   "van": 4
+  },
+  "staff": {
+   "hub_workers": 4.0,
+   "hub_paid_h": 29.1,
+   "drivers_riders": 8,
+   "driver_rider_paid_h": 37.5
+  },
+  "km_eup": 3.19,
+  "split": {
+   "Leutschenbach": 16.0,
+   "Giesshuebel (Manessestr.)": 46.5
+  },
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "trucks_dep_pre05": 0,
+  "motor_altstadt_arr_pre05": 0,
+  "stops_pre05": 1,
+  "shifts_gt5.5h_no15min_break": 1,
+  "max_shift_h": 6.22,
+  "steps": 2.0
+ },
+ {
+  "cfg": "P3_corr",
+  "vol": 62.5,
+  "rep": 1,
+  "tl": 1.0,
+  "ov": {
+   "stop_fixed_min": {
+    "bike": 10.0,
+    "van": 13.0,
+    "truck": 15.0
+   }
+  },
+  "secs": 6.0,
+  "chain": 98.4,
+  "hub": 27.43,
+  "lm": 70.97,
+  "road": 104.52,
+  "maxMH": 6.12,
+  "lt_chain": 3.14,
+  "lt_chain_max": 4.53,
+  "lt_road": 3.19,
+  "veh": {
+   "bike": 4,
+   "truck": 2,
+   "van": 5
+  },
+  "staff": {
+   "hub_workers": 2.0,
+   "hub_paid_h": 13.3,
+   "drivers_riders": 11,
+   "driver_rider_paid_h": 50.5
+  },
+  "km_eup": 3.78,
+  "split": {
+   "Leutschenbach": 16.0,
+   "Giesshuebel (Manessestr.)": 46.5
+  },
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "trucks_dep_pre05": 0,
+  "motor_altstadt_arr_pre05": 0,
+  "stops_pre05": 1,
+  "shifts_gt5.5h_no15min_break": 0,
+  "max_shift_h": 5.5,
+  "steps": 2.0
+ },
+ {
+  "cfg": "P3_corr",
+  "vol": 62.5,
+  "rep": 1,
+  "tl": 1.0,
+  "ov": {
+   "min_staff_per_hub": 2.0
+  },
+  "secs": 6.0,
+  "chain": 95.73,
+  "hub": 37.9,
+  "lm": 57.83,
+  "road": 104.52,
+  "maxMH": 8.79,
+  "lt_chain": 3.18,
+  "lt_chain_max": 4.5,
+  "lt_road": 3.19,
+  "veh": {
+   "bike": 2,
+   "truck": 2,
+   "van": 4
+  },
+  "staff": {
+   "hub_workers": 4.0,
+   "hub_paid_h": 29.1,
+   "drivers_riders": 8,
+   "driver_rider_paid_h": 37.5
+  },
+  "km_eup": 3.19,
+  "split": {
+   "Leutschenbach": 16.0,
+   "Giesshuebel (Manessestr.)": 46.5
+  },
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "trucks_dep_pre05": 0,
+  "motor_altstadt_arr_pre05": 0,
+  "stops_pre05": 1,
+  "shifts_gt5.5h_no15min_break": 1,
+  "max_shift_h": 6.22,
+  "steps": 2.0
+ },
+ {
+  "cfg": "P3_corr",
+  "vol": 62.5,
+  "rep": 2,
+  "tl": 1.0,
+  "ov": {
+   "stop_fixed_min": {
+    "bike": 10.0,
+    "van": 13.0,
+    "truck": 15.0
+   }
+  },
+  "secs": 6.0,
+  "chain": 98.56,
+  "hub": 27.43,
+  "lm": 71.13,
+  "road": 104.52,
+  "maxMH": 5.96,
+  "lt_chain": 3.15,
+  "lt_chain_max": 4.53,
+  "lt_road": 3.19,
+  "veh": {
+   "bike": 4,
+   "truck": 2,
+   "van": 5
+  },
+  "staff": {
+   "hub_workers": 2.0,
+   "hub_paid_h": 13.3,
+   "drivers_riders": 11,
+   "driver_rider_paid_h": 50.7
+  },
+  "km_eup": 3.81,
+  "split": {
+   "Leutschenbach": 16.0,
+   "Giesshuebel (Manessestr.)": 46.5
+  },
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "trucks_dep_pre05": 0,
+  "motor_altstadt_arr_pre05": 0,
+  "stops_pre05": 1,
+  "shifts_gt5.5h_no15min_break": 0,
+  "max_shift_h": 5.5,
+  "steps": 2.0
+ },
+ {
+  "cfg": "P3_corr",
+  "vol": 62.5,
+  "rep": 2,
+  "tl": 1.0,
+  "ov": {
+   "min_staff_per_hub": 2.0
+  },
+  "secs": 6.0,
+  "chain": 95.73,
+  "hub": 37.9,
+  "lm": 57.83,
+  "road": 104.52,
+  "maxMH": 8.79,
+  "lt_chain": 3.18,
+  "lt_chain_max": 4.5,
+  "lt_road": 3.19,
+  "veh": {
+   "bike": 2,
+   "truck": 2,
+   "van": 4
+  },
+  "staff": {
+   "hub_workers": 4.0,
+   "hub_paid_h": 29.1,
+   "drivers_riders": 8,
+   "driver_rider_paid_h": 37.5
+  },
+  "km_eup": 3.19,
+  "split": {
+   "Leutschenbach": 16.0,
+   "Giesshuebel (Manessestr.)": 46.5
+  },
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "trucks_dep_pre05": 0,
+  "motor_altstadt_arr_pre05": 0,
+  "stops_pre05": 1,
+  "shifts_gt5.5h_no15min_break": 1,
+  "max_shift_h": 6.22,
+  "steps": 2.0
+ },
+ {
+  "cfg": "G1_corr",
+  "vol": 62.5,
+  "rep": 0,
+  "tl": 1.0,
+  "ov": {
+   "stop_fixed_min": {
+    "bike": 10.0,
+    "van": 13.0,
+    "truck": 15.0
+   }
+  },
+  "secs": 3.0,
+  "chain": 98.06,
+  "hub": 20.11,
+  "lm": 77.95,
+  "road": 104.52,
+  "maxMH": 6.46,
+  "lt_chain": 3.3,
+  "lt_chain_max": 4.59,
+  "lt_road": 3.19,
+  "veh": {
+   "bike": 4,
+   "truck": 4,
+   "van": 3
+  },
+  "staff": {
+   "hub_workers": 1.0,
+   "hub_paid_h": 8.0,
+   "drivers_riders": 11,
+   "driver_rider_paid_h": 48.4
+  },
+  "km_eup": 4.11,
+  "split": {
+   "Giesshuebel single": 62.5
+  },
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "trucks_dep_pre05": 0,
+  "motor_altstadt_arr_pre05": 0,
+  "stops_pre05": 0,
+  "shifts_gt5.5h_no15min_break": 0,
+  "max_shift_h": 6.0,
+  "steps": 2.0
+ },
+ {
+  "cfg": "G1_corr",
+  "vol": 62.5,
+  "rep": 0,
+  "tl": 1.0,
+  "ov": {
+   "min_staff_per_hub": 2.0
+  },
+  "secs": 3.0,
+  "chain": 91.28,
+  "hub": 22.65,
+  "lm": 68.63,
+  "road": 104.52,
+  "maxMH": 13.24,
+  "lt_chain": 3.2,
+  "lt_chain_max": 4.42,
+  "lt_road": 3.19,
+  "veh": {
+   "bike": 2,
+   "truck": 3,
+   "van": 5
+  },
+  "staff": {
+   "hub_workers": 2.0,
+   "hub_paid_h": 11.6,
+   "drivers_riders": 10,
+   "driver_rider_paid_h": 42.6
+  },
+  "km_eup": 3.42,
+  "split": {
+   "Giesshuebel single": 62.5
+  },
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "trucks_dep_pre05": 0,
+  "motor_altstadt_arr_pre05": 0,
+  "stops_pre05": 0,
+  "shifts_gt5.5h_no15min_break": 0,
+  "max_shift_h": 5.1,
+  "steps": 2.0
+ },
+ {
+  "cfg": "G1_corr",
+  "vol": 62.5,
+  "rep": 1,
+  "tl": 1.0,
+  "ov": {
+   "stop_fixed_min": {
+    "bike": 10.0,
+    "van": 13.0,
+    "truck": 15.0
+   }
+  },
+  "secs": 3.0,
+  "chain": 98.06,
+  "hub": 20.11,
+  "lm": 77.95,
+  "road": 104.52,
+  "maxMH": 6.46,
+  "lt_chain": 3.3,
+  "lt_chain_max": 4.59,
+  "lt_road": 3.19,
+  "veh": {
+   "bike": 4,
+   "truck": 4,
+   "van": 3
+  },
+  "staff": {
+   "hub_workers": 1.0,
+   "hub_paid_h": 8.0,
+   "drivers_riders": 11,
+   "driver_rider_paid_h": 48.4
+  },
+  "km_eup": 4.11,
+  "split": {
+   "Giesshuebel single": 62.5
+  },
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "trucks_dep_pre05": 0,
+  "motor_altstadt_arr_pre05": 0,
+  "stops_pre05": 0,
+  "shifts_gt5.5h_no15min_break": 0,
+  "max_shift_h": 6.0,
+  "steps": 2.0
+ },
+ {
+  "cfg": "G1_corr",
+  "vol": 62.5,
+  "rep": 1,
+  "tl": 1.0,
+  "ov": {
+   "min_staff_per_hub": 2.0
+  },
+  "secs": 3.0,
+  "chain": 91.28,
+  "hub": 22.65,
+  "lm": 68.63,
+  "road": 104.52,
+  "maxMH": 13.24,
+  "lt_chain": 3.2,
+  "lt_chain_max": 4.42,
+  "lt_road": 3.19,
+  "veh": {
+   "bike": 2,
+   "truck": 3,
+   "van": 5
+  },
+  "staff": {
+   "hub_workers": 2.0,
+   "hub_paid_h": 11.6,
+   "drivers_riders": 10,
+   "driver_rider_paid_h": 42.6
+  },
+  "km_eup": 3.42,
+  "split": {
+   "Giesshuebel single": 62.5
+  },
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "trucks_dep_pre05": 0,
+  "motor_altstadt_arr_pre05": 0,
+  "stops_pre05": 0,
+  "shifts_gt5.5h_no15min_break": 0,
+  "max_shift_h": 5.1,
+  "steps": 2.0
+ },
+ {
+  "cfg": "G1_corr",
+  "vol": 62.5,
+  "rep": 2,
+  "tl": 1.0,
+  "ov": {
+   "stop_fixed_min": {
+    "bike": 10.0,
+    "van": 13.0,
+    "truck": 15.0
+   }
+  },
+  "secs": 3.0,
+  "chain": 98.06,
+  "hub": 20.11,
+  "lm": 77.95,
+  "road": 104.52,
+  "maxMH": 6.46,
+  "lt_chain": 3.3,
+  "lt_chain_max": 4.59,
+  "lt_road": 3.19,
+  "veh": {
+   "bike": 4,
+   "truck": 4,
+   "van": 3
+  },
+  "staff": {
+   "hub_workers": 1.0,
+   "hub_paid_h": 8.0,
+   "drivers_riders": 11,
+   "driver_rider_paid_h": 48.4
+  },
+  "km_eup": 4.11,
+  "split": {
+   "Giesshuebel single": 62.5
+  },
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "trucks_dep_pre05": 0,
+  "motor_altstadt_arr_pre05": 0,
+  "stops_pre05": 0,
+  "shifts_gt5.5h_no15min_break": 0,
+  "max_shift_h": 6.0,
+  "steps": 2.0
+ },
+ {
+  "cfg": "G1_corr",
+  "vol": 62.5,
+  "rep": 2,
+  "tl": 1.0,
+  "ov": {
+   "min_staff_per_hub": 2.0
+  },
+  "secs": 3.0,
+  "chain": 91.28,
+  "hub": 22.65,
+  "lm": 68.63,
+  "road": 104.52,
+  "maxMH": 13.24,
+  "lt_chain": 3.2,
+  "lt_chain_max": 4.42,
+  "lt_road": 3.19,
+  "veh": {
+   "bike": 2,
+   "truck": 3,
+   "van": 5
+  },
+  "staff": {
+   "hub_workers": 2.0,
+   "hub_paid_h": 11.6,
+   "drivers_riders": 10,
+   "driver_rider_paid_h": 42.6
+  },
+  "km_eup": 3.42,
+  "split": {
+   "Giesshuebel single": 62.5
+  },
+  "unserved": 0,
+  "solver": [
+   "ortools"
+  ],
+  "trucks_dep_pre05": 0,
+  "motor_altstadt_arr_pre05": 0,
+  "stops_pre05": 0,
+  "shifts_gt5.5h_no15min_break": 0,
+  "max_shift_h": 5.1,
+  "steps": 2.0
+ }
+]

@@ -1,0 +1,6 @@
+vol20_cafe_only_r1               vol   20.0 total   86.1 hub  35.4 lm  50.6 road  131.4 maxMH   45.4 LT 2.88/1.76 veh {'cargobike': 0, 'evan': 1, 'etruck18': 1} late 0 12.0s
+A_ref_vol20_cafe_only            vol   20.0 total   83.1 hub  35.8 lm  47.4 road  131.4 maxMH   48.3 LT 2.75/1.76 veh {'cargobike': 0, 'evan': 1, 'etruck18': 1} late 0 16.0s
+vol20_cafe_only_r2               vol   20.0 total   86.1 hub  35.4 lm  50.6 road  131.4 maxMH   45.4 LT 2.88/1.76 veh {'cargobike': 0, 'evan': 1, 'etruck18': 1} late 0 20.0s
+A_ref_vol300                     vol  300.0 total   94.8 hub  17.3 lm  77.4 road  129.6 maxMH   34.8 LT 2.24/2.65 veh {'cargobike': 0, 'evan': 65, 'etruck18': 0} late 0 14.9s
+transfer_bay_central_lastmile    vol   55.0 total   72.5 hub  22.2 lm  50.3 road  135.6 maxMH   63.1 LT 2.17/2.63 veh {'cargobike': 1, 'evan': 7, 'etruck18': 0} late 0 8.4s
+vol300_s8                        vol  300.0 total   97.3 hub  16.7 lm  80.6 road  123.9 maxMH   26.6 LT 2.38/2.65 veh {'cargobike': 0, 'evan': 58, 'etruck18': 0} late 0 14.9s

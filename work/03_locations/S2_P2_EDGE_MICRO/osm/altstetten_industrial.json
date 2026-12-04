@@ -1,0 +1,1963 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-05-31T22:37:44Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 8766617,
+  "center": {
+    "lat": 47.3830610,
+    "lon": 8.4934526
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "foot": "use_sidepath",
+    "highway": "unclassified",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Flurstrasse",
+    "sidewalk": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "wikidata": "Q27331371"
+  }
+},
+{
+  "type": "way",
+  "id": 14357048,
+  "center": {
+    "lat": 47.4009248,
+    "lon": 8.4803354
+  },
+  "tags": {
+    "barrier": "fence",
+    "image": "https://commons.wikimedia.org/wiki/File:Kl%C3%A4rwerk_Werdh%C3%B6lzli_Com_FC24-8009-0270_(cropped).jpg",
+    "landuse": "industrial",
+    "man_made": "wastewater_plant",
+    "name": "Klärwerk Werdhölzli",
+    "operator": "ERZ",
+    "wikidata": "Q104897193"
+  }
+},
+{
+  "type": "way",
+  "id": 24444780,
+  "center": {
+    "lat": 47.3878624,
+    "lon": 8.4973572
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "unclassified",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Flurstrasse",
+    "sidewalk": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "wikidata": "Q27331371"
+  }
+},
+{
+  "type": "way",
+  "id": 25578579,
+  "center": {
+    "lat": 47.3951170,
+    "lon": 8.4769815
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "unclassified",
+    "lanes": "1",
+    "lcn": "yes",
+    "lit": "no",
+    "maxspeed": "30",
+    "maxspeed:type": "CH:zone30",
+    "name": "Vulkanstrasse",
+    "oneway": "no",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "asphalt",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "wikidata": "Q27329620"
+  }
+},
+{
+  "type": "way",
+  "id": 25578799,
+  "center": {
+    "lat": 47.3960058,
+    "lon": 8.4737052
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "hgv": "delivery",
+    "highway": "unclassified",
+    "lanes": "1",
+    "lcn": "yes",
+    "lit": "no",
+    "maxspeed": "30",
+    "maxspeed:type": "CH:zone30",
+    "name": "Vulkanstrasse",
+    "oneway": "no",
+    "sidewalk": "no",
+    "surface": "asphalt",
+    "wikidata": "Q27329620"
+  }
+},
+{
+  "type": "way",
+  "id": 26154663,
+  "center": {
+    "lat": 47.3821696,
+    "lon": 8.4884718
+  },
+  "tags": {
+    "cycleway:right": "lane",
+    "destination:lanes:backward": "Altstetten|Höngg;Luzern;Bern;Basel",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Rautistrasse",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "turn:lanes:backward": "through|right",
+    "wikidata": "Q27331368"
+  }
+},
+{
+  "type": "way",
+  "id": 27410981,
+  "center": {
+    "lat": 47.3903295,
+    "lon": 8.4906000
+  },
+  "tags": {
+    "cycleway:both": "lane",
+    "cycleway:both:lane": "advisory",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "sidewalk": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 27410984,
+  "center": {
+    "lat": 47.3911770,
+    "lon": 8.4879103
+  },
+  "tags": {
+    "bus:lanes": "|designated",
+    "cycleway:right": "lane",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lane_markings": "yes",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 28127457,
+  "center": {
+    "lat": 47.3809989,
+    "lon": 8.4920519
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Rautistrasse",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "turn:lanes:backward": "left;through|through;right",
+    "wikidata": "Q27331368"
+  }
+},
+{
+  "type": "way",
+  "id": 28127460,
+  "center": {
+    "lat": 47.3869309,
+    "lon": 8.4968991
+  },
+  "tags": {
+    "foot": "use_sidepath",
+    "highway": "unclassified",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Flurstrasse",
+    "sidewalk": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "wikidata": "Q27331371"
+  }
+},
+{
+  "type": "way",
+  "id": 29199469,
+  "center": {
+    "lat": 47.3800405,
+    "lon": 8.4941613
+  },
+  "tags": {
+    "bus:lanes:forward": "permissive|designated",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "3",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Rautistrasse",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "vehicle:lanes:forward": "yes|no",
+    "wikidata": "Q27331368"
+  }
+},
+{
+  "type": "way",
+  "id": 30442608,
+  "center": {
+    "lat": 47.3870367,
+    "lon": 8.4727606
+  },
+  "tags": {
+    "cycleway:right": "lane",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Rautistrasse",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "wikidata": "Q27331368"
+  }
+},
+{
+  "type": "way",
+  "id": 32858296,
+  "center": {
+    "lat": 47.3843261,
+    "lon": 8.5158523
+  },
+  "tags": {
+    "landuse": "railway"
+  }
+},
+{
+  "type": "way",
+  "id": 33773256,
+  "center": {
+    "lat": 47.3868758,
+    "lon": 8.5023090
+  },
+  "tags": {
+    "cycleway": "lane",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 34945466,
+  "center": {
+    "lat": 47.3797239,
+    "lon": 8.4926896
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 37373464,
+  "center": {
+    "lat": 47.3978737,
+    "lon": 8.4909065
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "16",
+    "addr:postcode": "8064",
+    "addr:street": "Tüffenwies",
+    "email": "sika@sika.ch",
+    "landuse": "industrial",
+    "man_made": "works",
+    "name": "Sika Schweiz",
+    "operator": "Sika Schweiz AG",
+    "phone": "+41 58 436 40 40",
+    "website": "https://che.sika.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 39546052,
+  "center": {
+    "lat": 47.3784749,
+    "lon": 8.4883683
+  },
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "motorcar": "destination",
+    "motorcycle": "destination",
+    "name": "Flurstrasse",
+    "parking:both": "no",
+    "sidewalk:both": "separate",
+    "sidewalk:both:surface": "asphalt",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "wikidata": "Q27331371"
+  }
+},
+{
+  "type": "way",
+  "id": 74165122,
+  "center": {
+    "lat": 47.3913652,
+    "lon": 8.4834036
+  },
+  "tags": {
+    "cycleway:right": "lane",
+    "cycleway:right:lane": "advisory",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 84223375,
+  "center": {
+    "lat": 47.3841958,
+    "lon": 8.4805339
+  },
+  "tags": {
+    "cycleway": "lane",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Rautistrasse",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "wikidata": "Q27331368"
+  }
+},
+{
+  "type": "way",
+  "id": 106524242,
+  "center": {
+    "lat": 47.3902820,
+    "lon": 8.4996795
+  },
+  "tags": {
+    "landuse": "railway",
+    "name": "Abstellanlage Zürich Herdern"
+  }
+},
+{
+  "type": "way",
+  "id": 106567037,
+  "center": {
+    "lat": 47.3803761,
+    "lon": 8.4908104
+  },
+  "tags": {
+    "foot": "use_sidepath",
+    "highway": "unclassified",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Flurstrasse",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q27331371"
+  }
+},
+{
+  "type": "way",
+  "id": 106567084,
+  "center": {
+    "lat": 47.3792827,
+    "lon": 8.4897239
+  },
+  "tags": {
+    "foot": "use_sidepath",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Flurstrasse",
+    "oneway": "no",
+    "sidewalk": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "width": "3",
+    "wikidata": "Q27331371"
+  }
+},
+{
+  "type": "way",
+  "id": 152273177,
+  "center": {
+    "lat": 47.3962809,
+    "lon": 8.4637678
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 158709981,
+  "center": {
+    "lat": 47.3929957,
+    "lon": 8.4851111
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "foot": "use_sidepath",
+    "highway": "residential",
+    "lane_markings": "no",
+    "lcn": "yes",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "CH:zone30",
+    "name": "Vulkanstrasse",
+    "owner": "Gemeinde Zürich",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "wikidata": "Q27329620"
+  }
+},
+{
+  "type": "way",
+  "id": 158713016,
+  "center": {
+    "lat": 47.3970270,
+    "lon": 8.4814681
+  },
+  "tags": {
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 158755909,
+  "center": {
+    "lat": 47.3935710,
+    "lon": 8.4863194
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 158768391,
+  "center": {
+    "lat": 47.3912131,
+    "lon": 8.4874969
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 180127144,
+  "center": {
+    "lat": 47.3829913,
+    "lon": 8.4853818
+  },
+  "tags": {
+    "cycleway:both": "lane",
+    "cycleway:both:lane": "advisory",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Rautistrasse",
+    "parking:condition:right": "disc",
+    "parking:condition:right:maxstay": "1 h",
+    "parking:condition:right:residents": "8048",
+    "parking:lane:left": "no",
+    "parking:lane:right": "parallel",
+    "parking:lane:right:parallel": "painted_area_only",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "wikidata": "Q27331368"
+  }
+},
+{
+  "type": "way",
+  "id": 282639984,
+  "center": {
+    "lat": 47.3900919,
+    "lon": 8.5027166
+  },
+  "tags": {
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 307957331,
+  "center": {
+    "lat": 47.3832888,
+    "lon": 8.4843500
+  },
+  "tags": {
+    "bicycle:lanes:backward": "designated|designated",
+    "cycleway:both": "lane",
+    "cycleway:both:lane": "advisory",
+    "destination:lanes:backward": "Luzern;Affoltern a.A.|",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Rautistrasse",
+    "oneway:conditional": "-1 @ (2025-03-01 to 2025-08-01)",
+    "parking:lane:both": "no_stopping",
+    "sidewalk": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "turn:lanes:backward": "left|through;right",
+    "wikidata": "Q27331368"
+  }
+},
+{
+  "type": "way",
+  "id": 309566430,
+  "center": {
+    "lat": 47.3826589,
+    "lon": 8.4865696
+  },
+  "tags": {
+    "cycleway": "lane",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Rautistrasse",
+    "parking:lane:left": "no_parking",
+    "parking:lane:right": "no_stopping",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "wikidata": "Q27331368"
+  }
+},
+{
+  "type": "way",
+  "id": 309802506,
+  "center": {
+    "lat": 47.3823985,
+    "lon": 8.4875853
+  },
+  "tags": {
+    "cycleway": "lane",
+    "destination:lanes:forward": "Höngg;VBZ-Altstetten|",
+    "destination:symbol:lanes:forward": "motorway;covered_parking|",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "3",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Rautistrasse",
+    "parking:lane:left": "no_parking",
+    "parking:lane:right": "no_stopping",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "turn:lanes:forward": "left|through",
+    "wikidata": "Q27331368"
+  }
+},
+{
+  "type": "way",
+  "id": 342891420,
+  "center": {
+    "lat": 47.3969740,
+    "lon": 8.4700422
+  },
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lane_markings": "no",
+    "lcn": "yes",
+    "lit": "no",
+    "motorcar": "no",
+    "motorcycle": "no",
+    "name": "Vulkanstrasse",
+    "sidewalk": "no",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "wikidata": "Q27329620"
+  }
+},
+{
+  "type": "way",
+  "id": 374392544,
+  "center": {
+    "lat": 47.3910194,
+    "lon": 8.4884286
+  },
+  "tags": {
+    "bus:lanes": "|designated",
+    "cycleway:left": "no",
+    "cycleway:right": "lane",
+    "cycleway:right:lane": "advisory",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lane_markings": "yes",
+    "lanes": "2",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 378416986,
+  "center": {
+    "lat": 47.3937899,
+    "lon": 8.4818638
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "foot": "use_sidepath",
+    "highway": "unclassified",
+    "lane_markings": "no",
+    "lcn": "yes",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "CH:zone30",
+    "name": "Vulkanstrasse",
+    "oneway": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "sidewalk:right:surface": "asphalt",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "wikidata": "Q27329620"
+  }
+},
+{
+  "type": "way",
+  "id": 396766448,
+  "center": {
+    "lat": 47.3886019,
+    "lon": 8.4964530
+  },
+  "tags": {
+    "cycleway:both": "lane",
+    "cycleway:both:lane": "advisory",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "sidewalk": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 396766449,
+  "center": {
+    "lat": 47.3890187,
+    "lon": 8.4950523
+  },
+  "tags": {
+    "cycleway:both": "lane",
+    "cycleway:both:lane": "advisory",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "sidewalk": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 423902072,
+  "center": {
+    "lat": 47.3835034,
+    "lon": 8.4836956
+  },
+  "tags": {
+    "cycleway:left": "lane",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "3",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Rautistrasse",
+    "parking:lane:both": "no",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "turn:lanes:backward": "none",
+    "turn:lanes:forward": "left|through;right",
+    "wikidata": "Q27331368"
+  }
+},
+{
+  "type": "way",
+  "id": 475618318,
+  "center": {
+    "lat": 47.3871182,
+    "lon": 8.4727361
+  },
+  "tags": {
+    "cycleway:right": "lane",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Rautistrasse",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q27331368"
+  }
+},
+{
+  "type": "way",
+  "id": 475618319,
+  "center": {
+    "lat": 47.3851102,
+    "lon": 8.4764733
+  },
+  "tags": {
+    "cycleway": "lane",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Rautistrasse",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "wikidata": "Q27331368"
+  }
+},
+{
+  "type": "way",
+  "id": 500735150,
+  "center": {
+    "lat": 47.3888148,
+    "lon": 8.4700714
+  },
+  "tags": {
+    "cycleway:right": "lane",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Rautistrasse",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "wikidata": "Q27331368"
+  }
+},
+{
+  "type": "way",
+  "id": 500735151,
+  "center": {
+    "lat": 47.3889217,
+    "lon": 8.4700939
+  },
+  "tags": {
+    "cycleway:right": "lane",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Rautistrasse",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "wikidata": "Q27331368"
+  }
+},
+{
+  "type": "way",
+  "id": 530012507,
+  "center": {
+    "lat": 47.3810447,
+    "lon": 8.4914530
+  },
+  "tags": {
+    "foot": "use_sidepath",
+    "highway": "unclassified",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Flurstrasse",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q27331371"
+  }
+},
+{
+  "type": "way",
+  "id": 530507687,
+  "center": {
+    "lat": 47.3895442,
+    "lon": 8.4932782
+  },
+  "tags": {
+    "cycleway:both": "lane",
+    "cycleway:both:lane": "advisory",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "sidewalk": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 537402090,
+  "center": {
+    "lat": 47.3944317,
+    "lon": 8.4840615
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "platform",
+    "kerb": "raised",
+    "kerb:approach_aid": "yes",
+    "kerb:height": "0.22",
+    "lit": "yes",
+    "name": "Vulkanstrasse",
+    "operator": "VBZ",
+    "public_transport": "platform",
+    "shelter": "no",
+    "surface": "paved",
+    "tactile_paving": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 537402093,
+  "center": {
+    "lat": 47.3937435,
+    "lon": 8.4837468
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "platform",
+    "kerb": "raised",
+    "kerb:approach_aid": "yes",
+    "kerb:height": "0.22",
+    "lit": "no",
+    "name": "Vulkanstrasse",
+    "operator": "VBZ",
+    "public_transport": "platform",
+    "shelter": "no",
+    "surface": "paved",
+    "tactile_paving": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 610510628,
+  "center": {
+    "lat": 47.3978185,
+    "lon": 8.4887280
+  },
+  "tags": {
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 610791416,
+  "center": {
+    "lat": 47.3956612,
+    "lon": 8.4850760
+  },
+  "tags": {
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 614730346,
+  "center": {
+    "lat": 47.3957566,
+    "lon": 8.4938785
+  },
+  "tags": {
+    "barrier": "fence",
+    "fence_type": "chain_link",
+    "industrial": "depot",
+    "landuse": "industrial",
+    "name": "Lagerplatz Hardhof",
+    "operator": "Stadt Zürich, TED, Tiefbauamt"
+  }
+},
+{
+  "type": "way",
+  "id": 618557062,
+  "center": {
+    "lat": 47.3911523,
+    "lon": 8.4796393
+  },
+  "tags": {
+    "bicycle:lanes": "|designated||designated",
+    "cycleway:lane:lanes": "|advisory||advisory",
+    "cycleway:lanes": "no|lane|no|lane",
+    "cycleway:right": "lane",
+    "cycleway:right:lane": "advisory",
+    "cycleway:surface:colour:lanes": "|red||",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "trolley_wire": "no",
+    "turn:lanes": "left|left|through|through",
+    "vehicle:lanes": "|no||no",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 698101403,
+  "center": {
+    "lat": 47.3859796,
+    "lon": 8.4945952
+  },
+  "tags": {
+    "landuse": "commercial",
+    "name": "Emil Frey"
+  }
+},
+{
+  "type": "way",
+  "id": 699201477,
+  "center": {
+    "lat": 47.3899948,
+    "lon": 8.4917524
+  },
+  "tags": {
+    "cycleway:both": "lane",
+    "cycleway:both:lane": "advisory",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "below_default",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "sidewalk": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 720164412,
+  "center": {
+    "lat": 47.3909697,
+    "lon": 8.4791966
+  },
+  "tags": {
+    "cycleway:right": "lane",
+    "cycleway:right:lane": "advisory",
+    "foot": "no",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 755835732,
+  "center": {
+    "lat": 47.3838777,
+    "lon": 8.4843703
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "platform",
+    "kerb": "raised",
+    "kerb:approach_aid": "yes",
+    "lit": "yes",
+    "name": "Rautistrasse",
+    "operator": "VBZ",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "surface": "asphalt",
+    "tactile_paving": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 755835733,
+  "center": {
+    "lat": 47.3835738,
+    "lon": 8.4836792
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "platform",
+    "kerb": "raised",
+    "kerb:approach_aid": "yes",
+    "lit": "yes",
+    "name": "Rautistrasse",
+    "operator": "VBZ",
+    "passenger_information_display": "no",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "surface": "paved",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 755835734,
+  "center": {
+    "lat": 47.3828943,
+    "lon": 8.4838899
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "platform",
+    "lit": "yes",
+    "name": "Rautistrasse",
+    "operator": "VBZ",
+    "passenger_information_display": "no",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "surface": "paved",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 789401742,
+  "center": {
+    "lat": 47.3815734,
+    "lon": 8.4884048
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 789401745,
+  "center": {
+    "lat": 47.3856931,
+    "lon": 8.4960681
+  },
+  "tags": {
+    "landuse": "railway"
+  }
+},
+{
+  "type": "way",
+  "id": 789401746,
+  "center": {
+    "lat": 47.3830483,
+    "lon": 8.4936051
+  },
+  "tags": {
+    "landuse": "railway"
+  }
+},
+{
+  "type": "way",
+  "id": 789401747,
+  "center": {
+    "lat": 47.3854316,
+    "lon": 8.4953995
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 789401748,
+  "center": {
+    "lat": 47.3851736,
+    "lon": 8.4964894
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 789401749,
+  "center": {
+    "lat": 47.3805004,
+    "lon": 8.4942191
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 789401750,
+  "center": {
+    "lat": 47.3825274,
+    "lon": 8.4945641
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 789401752,
+  "center": {
+    "lat": 47.3848841,
+    "lon": 8.4945607
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 789401755,
+  "center": {
+    "lat": 47.3840866,
+    "lon": 8.4928015
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 789401756,
+  "center": {
+    "lat": 47.3818703,
+    "lon": 8.4905278
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 789401757,
+  "center": {
+    "lat": 47.3839799,
+    "lon": 8.4908785
+  },
+  "tags": {
+    "landuse": "industrial",
+    "man_made": "works"
+  }
+},
+{
+  "type": "way",
+  "id": 791295850,
+  "center": {
+    "lat": 47.3907753,
+    "lon": 8.4791718
+  },
+  "tags": {
+    "cycleway:right": "lane",
+    "cycleway:right:lane": "advisory",
+    "foot": "no",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 818849823,
+  "center": {
+    "lat": 47.3816225,
+    "lon": 8.4902332
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "destination:lanes:backward": "Altstetten|Höngg;Luzern;Bern;Basel",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Rautistrasse",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "turn:lanes:backward": "through|right",
+    "wikidata": "Q27331368"
+  }
+},
+{
+  "type": "way",
+  "id": 852138916,
+  "center": {
+    "lat": 47.3805769,
+    "lon": 8.4930660
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Rautistrasse",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "wikidata": "Q27331368"
+  }
+},
+{
+  "type": "way",
+  "id": 935015433,
+  "center": {
+    "lat": 47.3925569,
+    "lon": 8.4870064
+  },
+  "tags": {
+    "bus:lanes:backward": "designated",
+    "cycleway:left": "share_busway",
+    "cycleway:left:oneway": "-1",
+    "cycleway:right": "no",
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "lcn": "yes",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "CH:zone30",
+    "motor_vehicle:lanes:backward": "no",
+    "name": "Vulkanstrasse",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "oneway:bus": "no",
+    "oneway:moped": "no",
+    "owner": "Gemeinde Zürich",
+    "sidewalk": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "wikidata": "Q27329620"
+  }
+},
+{
+  "type": "way",
+  "id": 936587954,
+  "center": {
+    "lat": 47.3909061,
+    "lon": 8.4883797
+  },
+  "tags": {
+    "cycleway:left": "no",
+    "cycleway:right": "lane",
+    "cycleway:right:lane": "advisory",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:both": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 946516573,
+  "center": {
+    "lat": 47.3920016,
+    "lon": 8.4827179
+  },
+  "tags": {
+    "bicycle": "optional_sidepath",
+    "cycleway:right": "lane",
+    "cycleway:right:lane": "advisory",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "trolley_wire": "no",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 946516575,
+  "center": {
+    "lat": 47.3910221,
+    "lon": 8.4791363
+  },
+  "tags": {
+    "cycleway:right": "lane",
+    "cycleway:right:lane": "advisory",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 946557398,
+  "center": {
+    "lat": 47.3912222,
+    "lon": 8.4876976
+  },
+  "tags": {
+    "cycleway:right": "lane",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "lanes": "1",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 946557399,
+  "center": {
+    "lat": 47.3907410,
+    "lon": 8.4892657
+  },
+  "tags": {
+    "bus:lanes": "|designated",
+    "cycleway:left": "no",
+    "cycleway:right": "lane",
+    "cycleway:right:lane": "advisory",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 965612298,
+  "center": {
+    "lat": 47.3882110,
+    "lon": 8.4977772
+  },
+  "tags": {
+    "cycleway:right": "lane",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "turn:lanes:backward": "left|through",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 1042688720,
+  "center": {
+    "lat": 47.3908584,
+    "lon": 8.4790684
+  },
+  "tags": {
+    "foot": "no",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 1113565121,
+  "center": {
+    "lat": 47.3857516,
+    "lon": 8.4959660
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "foot": "use_sidepath",
+    "highway": "unclassified",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Flurstrasse",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "wikidata": "Q27331371"
+  }
+},
+{
+  "type": "way",
+  "id": 1119915661,
+  "center": {
+    "lat": 47.3906401,
+    "lon": 8.4894628
+  },
+  "tags": {
+    "cycleway:left": "no",
+    "cycleway:right": "lane",
+    "cycleway:right:lane": "advisory",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:both": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 1148963881,
+  "center": {
+    "lat": 47.3944746,
+    "lon": 8.4793039
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "foot": "use_sidepath",
+    "highway": "unclassified",
+    "lanes": "1",
+    "lcn": "yes",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "CH:zone30",
+    "name": "Vulkanstrasse",
+    "oneway": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "sidewalk:right:surface": "asphalt",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "wikidata": "Q27329620"
+  }
+},
+{
+  "type": "way",
+  "id": 1163088699,
+  "center": {
+    "lat": 47.3785845,
+    "lon": 8.4897526
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 1163557153,
+  "center": {
+    "lat": 47.3880383,
+    "lon": 8.4983674
+  },
+  "tags": {
+    "cycleway:right": "lane",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "3",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "turn:lanes:forward": "|right",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 1163557155,
+  "center": {
+    "lat": 47.3878225,
+    "lon": 8.4990991
+  },
+  "tags": {
+    "cycleway:right": "lane",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "turn:lanes:backward": "left|through",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 1273201030,
+  "center": {
+    "lat": 47.3825381,
+    "lon": 8.4870421
+  },
+  "tags": {
+    "cycleway": "lane",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Rautistrasse",
+    "parking:lane:left": "no_parking",
+    "parking:lane:right": "no_stopping",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "wikidata": "Q27331368"
+  }
+},
+{
+  "type": "way",
+  "id": 1284868424,
+  "center": {
+    "lat": 47.3987746,
+    "lon": 8.4929680
+  },
+  "tags": {
+    "landuse": "railway"
+  }
+},
+{
+  "type": "way",
+  "id": 1285497401,
+  "center": {
+    "lat": 47.3927763,
+    "lon": 8.4769379
+  },
+  "tags": {
+    "barrier": "fence",
+    "contact:city": "Zürich",
+    "contact:housenumber": "780",
+    "contact:phone": "+41 58 586 00 00",
+    "contact:postcode": "8048",
+    "contact:street": "Badenerstrasse",
+    "industrial": "factory",
+    "landuse": "industrial",
+    "name": "Hitachi Energy"
+  }
+},
+{
+  "type": "way",
+  "id": 1286347234,
+  "center": {
+    "lat": 47.3976925,
+    "lon": 8.4967843
+  },
+  "tags": {
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1286543997,
+  "center": {
+    "lat": 47.3970846,
+    "lon": 8.4961883
+  },
+  "tags": {
+    "landuse": "railway"
+  }
+},
+{
+  "type": "way",
+  "id": 1288500600,
+  "center": {
+    "lat": 47.3959769,
+    "lon": 8.4925557
+  },
+  "tags": {
+    "landuse": "railway"
+  }
+},
+{
+  "type": "way",
+  "id": 1305745053,
+  "center": {
+    "lat": 47.3873399,
+    "lon": 8.4971434
+  },
+  "tags": {
+    "landuse": "railway"
+  }
+},
+{
+  "type": "way",
+  "id": 1358431523,
+  "center": {
+    "lat": 47.3876557,
+    "lon": 8.4937896
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 1358431524,
+  "center": {
+    "lat": 47.3869702,
+    "lon": 8.4960923
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 1382957725,
+  "center": {
+    "lat": 47.3916359,
+    "lon": 8.4809548
+  },
+  "tags": {
+    "cycleway:right": "lane",
+    "cycleway:right:lane": "advisory",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "trolley_wire": "no",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 1382957726,
+  "center": {
+    "lat": 47.3916414,
+    "lon": 8.4855393
+  },
+  "tags": {
+    "cycleway:right": "lane",
+    "cycleway:right:lane": "advisory",
+    "foot": "use_sidepath",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lcn": "proposed",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Hohlstrasse",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "trolley_wire": "no",
+    "wikidata": "Q27331376"
+  }
+},
+{
+  "type": "way",
+  "id": 1462321958,
+  "center": {
+    "lat": 47.3924518,
+    "lon": 8.4875482
+  },
+  "tags": {
+    "bus:lanes:backward": "designated",
+    "cycleway:left": "share_busway",
+    "cycleway:left:oneway": "-1",
+    "cycleway:right": "no",
+    "highway": "residential",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "lcn": "yes",
+    "lit": "yes",
+    "maxspeed": "30",
+    "maxspeed:type": "CH:zone30",
+    "motor_vehicle:lanes:backward": "no",
+    "name": "Vulkanstrasse",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "oneway:bus": "no",
+    "oneway:moped": "no",
+    "owner": "Gemeinde Zürich",
+    "parking:both": "no",
+    "sidewalk": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "wikidata": "Q27327196"
+  }
+},
+{
+  "type": "way",
+  "id": 1467643305,
+  "center": {
+    "lat": 47.3849976,
+    "lon": 8.4953630
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "foot": "use_sidepath",
+    "highway": "unclassified",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Flurstrasse",
+    "sidewalk": "separate",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "wikidata": "Q27331371"
+  }
+}
+
+  ]
+}

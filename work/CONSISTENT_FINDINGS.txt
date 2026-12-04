@@ -1,0 +1,101 @@
+CST CASE - START HACK ZURICH 2026
+CONSISTENT FINDINGS (confirmed by more than one agent thread)
+Status: 2026-12-04, interim. Still pending: S1 (one hub) design + its 3 location tests,
+S0 Binz + Muelligen location tests, all 3 validation threads.
+All money in CHF per Euro-pallet (EUP), cost basis (full cost, no margin) unless stated.
+
+======================================================================
+1. DATA PACK FACTS (checked by both spreadsheet threads)
+======================================================================
+- EN and DE workbooks are identical in numbers, formulas and notes. DE adds nothing.
+- Vehicle/truck fixed CHF/h rates ALREADY include the driver. Never add a wage on top.
+- Cost a tour as km x variable rate + hours x fixed rate. The "Total" columns only hold
+  at implied speeds (van 20 km/h, 18 t 26 km/h, 40 t 39 km/h).
+- Vehicle rates are full COST (ASTAG). Citytrans (CHF 7/movement, CHF 94/h staff) and
+  Swiss Post surcharges are MARKET PRICES incl. margin. Chosen basis: COST.
+- Hub staff cost: 58,300 x 1.19 / 1,900 = 36.51 CHF/h (market rate 94 CHF/h).
+- Handling full cost per movement (section A): low 4.05 / mid 6.675 / high 9.30;
+  excl. building/rent: 3.25 / 5.275 / 7.30. Cross-docking = 2 movements.
+- Funicular: 36 km/h = 1.667 min/km -> 50 km takes about 83 min.
+  1,800 EUP/h per direction; 60,000 containers/day whole system.
+- New-build hubs: capital cost about 149 (rural) / 156 (city) CHF/m2/yr before land.
+  Verdict: RENT, don't build.
+- Emission factor warning: data pack value for 3.5-7.5 t trucks (1.191 kg CO2/km) is
+  about 2x mobitool v3.1 (0.57). Do not rely on it without saying so.
+
+======================================================================
+2. ROAD BENCHMARK (direct 18 t diesel truck from consolidation hub ~50 km out)
+======================================================================
+  EUP per stop | daytime CHF/EUP | delivered before 07:00 CHF/EUP
+       1       |      63         |      196
+       2       |      45         |      102
+       4       |      36         |       55
+       8       |      32         |       40
+- Trucks >3.5 t may not drive 22:00-05:00, and the 50 km drive takes ~55 min:
+  only ~3 drops fit before 07:00. This is the CST chain's main opening.
+- About 2/3 of road cost is time (hours x fixed rate).
+- Base-case road benchmark for the 3-shipper mix: about 104-118 CHF/EUP.
+
+======================================================================
+3. CST CHAIN BASICS (agreed across S0, S2 and the location tests)
+======================================================================
+- The hub chain adds about 12 CHF/EUP of handling before any main-haul cost
+  (2 movements: unload CST container + load vehicle).
+- Manual container unloading (~21 EUP/h per point), not the funicular, is the
+  bottleneck at peaks.
+- Rent barely matters: moving across the full rent range changes cost by only
+  ~0.7-2.5 CHF/EUP. Location matters through last-mile km, not rent.
+- Bundling clearly helps: cost per EUP falls as shippers join
+  (S0: 66 -> 51 -> 48; S2 single hub: 100 -> 92 -> 73 for 1 -> 2 -> 3 shippers).
+- The chain wins most clearly before 07:00 with small drops (<= 2 EUP/stop).
+- Lead time: the chain is about equal to road or slower (~3.0-3.5 h vs ~2.4-3.2 h);
+  containers must leave the consolidation hub around 02:45.
+- CO2: about 0.3-0.6 kg/EUP for the electric last mile vs about 14-18 kg/EUP by road.
+- Cargo bikes carry little volume (0-18 %): drops of 1-2 EUP are too big for a bike.
+
+======================================================================
+4. HUB DESIGN VERDICTS SO FAR
+======================================================================
+S0 NO HUB (portal + direct cross-dock, no building):
+- Excl. main haul about 51-54 CHF/EUP vs road 106-118 (2 shippers, ~51 EUP/day).
+  Max allowable main haul about 55-64 vs 18 t truck, ~33-35 vs the cheapest road option.
+- Weak points: no buffer (cafes only 60-80 % on time after a 60-min funicular delay),
+  early cut-off at the consolidation hub.
+
+S2 TWO HUBS: confirmed by all 3 location tests to LOSE to one central hub at pilot volume.
+- At 62.5 EUP/day: best pair max main haul ~13-16 vs ~24-32 for a single central hub.
+- Second hub adds ~10 CHF/EUP of fixed cost.
+- Volume where 2 hubs beat 1: reported 140-300 EUP/day (S2 260, P3 140-150, P1 ~300,
+  P2 ~270) -> validator is reconciling.
+- Extra tunnel/branch stations are not costed and would swamp the gain
+  (P3 north spur: 30-78 CHF/EUP even at 1,000 EUP/day).
+- Satellite micro-hub fed by road shuttle (3rd handling step): never pays.
+
+COMMON RECOMMENDATION (all threads so far):
+- Pilot with ONE central site around Giesshuebel/Binz (Kreis 3).
+- Add a second site only at volume (~150-300 EUP/day) and only if the funicular
+  reaches it anyway.
+
+======================================================================
+5. RISKS / ERRORS FOUND BY SEVERAL THREADS
+======================================================================
+- Several candidate coordinates sit next to housing and must be moved:
+    Altstetten (residential, schools) -> industrial land ~0.4-0.8 km north (~47.3950, 8.4840)
+    HB north (lands on an apartment building) -> SBB yard strip along Sihlquai or underground
+    Giesshuebel (Ruedigerstrasse, residential) -> into the SZU yard or the Binz industrial block
+- Night noise: if outdoor loading is banned before 06:00, the advantage collapses.
+  An ENCLOSED / underground loading bay is mandatory (about +1.3-2 CHF/EUP).
+- Real road distances are longer than assumed: OSRM detour factors 1.38-1.71
+  (models assumed 1.3). City speed matters even more than distance.
+- +5 min per stop costs about 4-12 CHF/EUP: stop time is a key sensitivity.
+- Requiring 2 staff per hub (lone working) eats most of the margin at pilot volume.
+- Route solver (OR-Tools) noise of +-5-10 CHF/EUP between runs: treat gaps < 5 as ties.
+- Zoning not yet checked for any site.
+
+======================================================================
+FILES
+======================================================================
+Data:      work/01_data/README_road.md, README_hub.md
+Designs:   work/02_scenarios/S0/README.md, S2/README.md   (S1 pending)
+Locations: work/03_locations/S2_P1_WEST_NORTH, S2_P2_EDGE_MICRO, S2_P3_NORTH_SOUTH, S0_HB
+Validation (pending): work/04_validation/

@@ -1,0 +1,57 @@
+1sh_20 | model13                                           S0   68.2 road  110.6 MH   42.4/   9.3 LT 2.45/1.72 bike 0.0 veh {"evan": 2} UP 1 late 0
+2sh_51 | model13                                           S0   53.0 road  106.4 MH   53.3/  32.7 LT 3.41/2.39 bike 0.0 veh {"etruck75": 3} UP 2 late 0
+3sh_100 | model13                                          S0   48.4 road   83.8 MH   35.4/  23.8 LT 2.86/2.95 bike 0.04 veh {"etruck75": 5, "bike": 1} UP 4 late 0
+1sh_20 | scalar16                                          S0   75.9 road  111.9 MH   36.0/   2.2 LT 3.48/1.74 bike 0.0 veh {"etruck75": 2} UP 1 late 0
+2sh_51 | scalar16                                          S0   54.7 road  118.0 MH   63.3/  32.8 LT 3.46/2.43 bike 0.0 veh {"etruck75": 3} UP 2 late 0
+3sh_100 | scalar16                                         S0   49.0 road   90.3 MH   41.3/  24.7 LT 2.9/2.99 bike 0.04 veh {"etruck75": 5, "bike": 1} UP 4 late 0
+1sh_20 | osrm                                              S0   76.0 road  111.3 MH   35.4/   1.9 LT 3.51/1.73 bike 0.0 veh {"etruck75": 2} UP 1 late 0
+2sh_51 | osrm                                              S0   54.2 road  118.0 MH   63.7/  33.4 LT 3.48/2.43 bike 0.0 veh {"etruck75": 3} UP 2 late 0
+3sh_100 | osrm                                             S0   50.7 road   91.0 MH   40.4/  23.8 LT 2.96/3.02 bike 0.0 veh {"etruck75": 6} UP 4 late 0
+2sh_51 | osrm + OSRM speeds (ttf 0.65)                     S0   51.5 road   78.1 MH   26.6/  18.4 LT 3.38/2.18 bike 0.0 veh {"etruck75": 3} UP 2 late 0
+3sh_100 | osrm + OSRM speeds (ttf 0.65)                    S0   49.5 road   66.4 MH   16.8/  11.6 LT 3.15/2.68 bike 0.0 veh {"etruck75": 6} UP 3 late 0
+3sh x1.5 drops same addresses (150 EUP) | osrm             S0   43.5 road   67.4 MH   23.9/  18.0 LT 3.06/2.66 bike 0.0 veh {"etruck75": 8} UP 4 late 0
+3sh x2.0 drops same addresses (200 EUP) | osrm             S0   37.5 road   58.1 MH   20.6/  15.8 LT 2.69/2.56 bike 0.0 veh {"etruck75": 8} UP 5 late 0
+3sh x3.0 drops same addresses (300 EUP) | osrm             S0   34.1 road   50.4 MH   16.3/  14.0 LT 2.65/2.28 bike 0.0 veh {"etruck75": 12} UP 8 late 0
+3sh x3 addresses densified (300 EUP) | osrm(+1.6 fallback) S0   47.5 road   69.0 MH   21.4/  16.4 LT 2.97/2.97 bike 0.047 veh {"etruck75": 16, "bike": 5} UP 9 late 0
+2sh_51 | model13 | site BINZ                               S0   51.0 road  106.4 MH   55.3/  34.7 LT 3.15/2.39 bike 0.0 veh {"etruck75": 3} UP 2 late 0
+2sh_51 | scalar16 | site BINZ                              S0   52.8 road  118.0 MH   65.2/  34.7 LT 3.2/2.43 bike 0.0 veh {"etruck75": 3} UP 2 late 0
+2sh_51 | model13 | site MUL                                S0   56.5 road  106.4 MH   49.9/  29.2 LT 3.57/2.39 bike 0.0 veh {"etruck75": 3} UP 2 late 0
+2sh_51 | scalar16 | site MUL                               S0   59.9 road  118.0 MH   58.0/  27.6 LT 3.67/2.43 bike 0.0 veh {"etruck75": 3} UP 2 late 0
+3sh_100 | model13 | site BINZ                              S0   48.4 road   83.8 MH   35.4/  23.8 LT 2.99/2.95 bike 0.0 veh {"etruck75": 6} UP 4 late 0
+3sh_100 | scalar16 | site BINZ                             S0   49.0 road   90.3 MH   41.2/  24.6 LT 3.03/2.99 bike 0.0 veh {"etruck75": 6} UP 4 late 0
+3sh_100 | model13 | site MUL                               S0   58.3 road   83.8 MH   25.5/  13.9 LT 3.23/2.95 bike 0.0 veh {"etruck75": 8} UP 5 late 0
+3sh_100 | scalar16 | site MUL                              S0   59.4 road   90.3 MH   30.9/  14.3 LT 4.0/2.99 bike 0.0 veh {"etruck18": 5} UP 4 late 0
+2sh_51 | SENS base (osrm, rent 230)                        S0   54.2 road  118.0 MH   63.7/  33.4 LT 3.48/2.43 bike 0.0 veh {"etruck75": 3} UP 2 late 0
+2sh_51 | SENS rent 200                                     S0   53.6 road  118.0 MH   64.4/  34.0 LT 3.48/2.43 bike 0.0 veh {"etruck75": 3} UP 2 late 0
+2sh_51 | SENS rent 260                                     S0   54.9 road  118.0 MH   63.0/  32.7 LT 3.48/2.43 bike 0.0 veh {"etruck75": 3} UP 2 late 0
+2sh_51 | SENS transfer 15 min (shaft/lift)                 S0   54.2 road  118.0 MH   63.7/  33.4 LT 3.65/2.43 bike 0.0 veh {"etruck75": 3} UP 2 late 0
+2sh_51 | SENS roll containers (1 step)                     S0   45.6 road  118.0 MH   72.3/  42.0 LT 3.18/2.43 bike 0.0 veh {"etruck75": 3} UP 3 late 0
+2sh_51 | SENS unloading points <=3 (already 2)             S0   54.2 road  118.0 MH   63.7/  33.4 LT 3.48/2.43 bike 0.0 veh {"etruck75": 3} UP 2 late 0
+2sh_51 | SENS no loading before 06:00 (portal opens 06:00) S0   88.0 road  118.0 MH   30.0/  -0.3 LT 2.86/2.43 bike 0.0 veh {"etruck75": 7} UP 3 late 0
+2sh_51 | SENS enclosed indoor bay (rent 260 + enclosure)   S0   56.2 road  118.0 MH   61.8/  31.4 LT 3.48/2.43 bike 0.0 veh {"etruck75": 3} UP 2 late 0
+2sh_51 | SENS +5 min/stop S0 only                          S0   59.6 road  118.0 MH   58.3/  27.9 LT 3.72/2.43 bike 0.0 veh {"etruck75": 3} UP 2 late 0
+2sh_51 | SENS +5 min/stop both chains                      S0   59.6 road  128.8 MH   69.1/  37.7 LT 3.72/2.69 bike 0.0 veh {"etruck75": 3} UP 2 late 0
+2sh_51 | SENS COMBINED rent260+transfer15+enclosed+5min/stop(S0) S0   61.6 road  118.0 MH   56.4/  26.0 LT 3.89/2.43 bike 0.0 veh {"etruck75": 3} UP 2 late 0
+3sh_100 | SENS base (osrm, rent 230)                       S0   50.7 road   91.0 MH   40.4/  23.8 LT 2.96/3.02 bike 0.0 veh {"etruck75": 6} UP 4 late 0
+3sh_100 | SENS rent 200                                    S0   50.0 road   91.0 MH   41.0/  24.4 LT 2.96/3.02 bike 0.0 veh {"etruck75": 6} UP 4 late 0
+3sh_100 | SENS rent 260                                    S0   51.3 road   91.0 MH   39.7/  23.1 LT 2.96/3.02 bike 0.0 veh {"etruck75": 6} UP 4 late 0
+3sh_100 | SENS transfer 15 min (shaft/lift)                S0   50.7 road   91.0 MH   40.4/  23.8 LT 3.13/3.02 bike 0.0 veh {"etruck75": 6} UP 4 late 0
+3sh_100 | SENS roll containers (1 step)                    S0   44.0 road   91.0 MH   47.0/  30.4 LT 2.96/3.02 bike 0.0 veh {"etruck75": 6} UP 4 late 0
+3sh_100 | SENS unloading points <=3 (slack 30 min, portal_staff) S0   49.5 road   91.0 MH   41.5/  25.0 LT 3.21/3.02 bike 0.0 veh {"etruck75": 6} UP 3 late 0
+3sh_100 | SENS no loading before 06:00 (portal opens 06:00) S0   53.8 road   91.0 MH   37.3/  20.7 LT 2.8/3.02 bike 0.0 veh {"etruck75": 7} UP 5 late 0
+3sh_100 | SENS enclosed indoor bay (rent 260 + enclosure)  S0   52.4 road   91.0 MH   38.6/  22.0 LT 2.96/3.02 bike 0.0 veh {"etruck75": 6} UP 4 late 0
+3sh_100 | SENS +5 min/stop S0 only                         S0   63.0 road   91.0 MH   28.0/  11.5 LT 3.44/3.02 bike 0.0 veh {"etruck75": 9} UP 4 late 0
+3sh_100 | SENS +5 min/stop both chains                     S0   63.0 road  104.6 MH   41.7/  24.3 LT 3.44/3.12 bike 0.0 veh {"etruck75": 9} UP 4 late 0
+3sh_100 | SENS COMBINED rent260+transfer15+enclosed+5min/stop(S0) S0   65.5 road   91.0 MH   25.5/   8.9 LT 3.61/3.02 bike 0.0 veh {"etruck75": 9} UP 4 late 0
+3sh_x3_300 | SENS base (osrm, rent 230)                    S0   34.1 road   50.4 MH   16.3/  14.0 LT 2.65/2.28 bike 0.0 veh {"etruck75": 12} UP 8 late 0
+3sh_x3_300 | SENS rent 200                                 S0   33.7 road   50.4 MH   16.7/  14.4 LT 2.65/2.28 bike 0.0 veh {"etruck75": 12} UP 8 late 0
+3sh_x3_300 | SENS rent 260                                 S0   34.6 road   50.4 MH   15.9/  13.6 LT 2.65/2.28 bike 0.0 veh {"etruck75": 12} UP 8 late 0
+3sh_x3_300 | SENS transfer 15 min (shaft/lift)             S0   34.1 road   50.4 MH   16.3/  14.0 LT 2.81/2.28 bike 0.0 veh {"etruck75": 12} UP 8 late 0
+3sh_x3_300 | SENS roll containers (1 step)                 S0   27.8 road   50.4 MH   22.6/  20.3 LT 2.65/2.28 bike 0.0 veh {"etruck75": 12} UP 8 late 0
+3sh_x3_300 | SENS unloading points <=3 NOT reached (slack 120) S0   34.9 road   50.4 MH   15.5/  13.2 LT 4.63/2.28 bike 0.0 veh {"etruck75": 12} UP 4 late 0
+3sh_x3_300 | SENS no loading before 06:00 (portal opens 06:00) S0   34.1 road   50.4 MH   16.4/  14.1 LT 2.59/2.28 bike 0.0 veh {"etruck75": 13} UP 8 late 0
+3sh_x3_300 | SENS enclosed indoor bay (rent 260 + enclosure) S0   35.3 road   50.4 MH   15.1/  12.8 LT 2.65/2.28 bike 0.0 veh {"etruck75": 12} UP 8 late 0
+3sh_x3_300 | SENS +5 min/stop S0 only                      S0   35.9 road   50.4 MH   14.5/  12.2 LT 2.76/2.28 bike 0.0 veh {"etruck75": 13} UP 7 late 0
+3sh_x3_300 | SENS +5 min/stop both chains                  S0   35.9 road   53.5 MH   17.6/  15.3 LT 2.76/2.49 bike 0.0 veh {"etruck75": 13} UP 7 late 0
+3sh_x3_300 | SENS COMBINED rent260+transfer15+enclosed+5min/stop(S0) S0   37.1 road   50.4 MH   13.4/  11.1 LT 2.93/2.28 bike 0.0 veh {"etruck75": 13} UP 7 late 0
+wrote /Users/marco/Desktop/ETH/First Year/Hackaton/STAR-Hack-Zurich-2026/work/03_locations/S0_HB/results

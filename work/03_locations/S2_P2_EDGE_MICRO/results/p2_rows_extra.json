@@ -1,0 +1,849 @@
+[
+ {
+  "case": "extra|300|Altstetten moved to OSM industrial land|a1",
+  "EUP/d": 300.0,
+  "hub": 17.52,
+  "last_mile": 56.29,
+  "shuttle": {
+   "trips": 0,
+   "km": 0.0,
+   "cost": 0.0,
+   "co2_kg": 0.0,
+   "notes": []
+  },
+  "chain_excl_MH": 73.81,
+  "road": 104.87,
+  "max_MH": 31.06,
+  "LT_chain_h": 2.93,
+  "LT_road_h": 3.16,
+  "vehicles": {
+   "bike": 10,
+   "truck": 7,
+   "van": 21
+  },
+  "hub_workers": 5.0,
+  "km/EUP": 2.34,
+  "CO2_lm": 0.527,
+  "CO2_road": 14.11,
+  "unserved": 0,
+  "variant": "a1",
+  "scale": 300,
+  "osrm": true,
+  "overrides": {},
+  "hub_mod": null,
+  "main_mod": {
+   "lat": 47.395,
+   "lon": 8.484
+  },
+  "bike_share_eup": 0.08,
+  "km_day": 703.0,
+  "shuttle_km_day": 0.0,
+  "co2_lm_kg_day": 158.1,
+  "staff": {
+   "hub_workers": 5.0,
+   "hub_paid_h": 39.0,
+   "drivers_riders": 38,
+   "driver_rider_paid_h": 170.0
+  },
+  "solver": [
+   "ortools"
+  ],
+  "lead_max_h": 4.38,
+  "cost_per_eup": {
+   "hub_handling": 6.55,
+   "hub_staff": 4.95,
+   "hub_space": 3.48,
+   "hub_infra_site_fixed": 1.38,
+   "hub_chilled_handling": 1.16,
+   "last_mile_vehicles": 56.29,
+   "shuttle": 0.0,
+   "total_excl_main_haul": 73.81
+  },
+  "steps_extra": 2.0,
+  "satellite": {
+   "eup": 155.5,
+   "n_customers": 111,
+   "workers": 2.0,
+   "area_m2": 371.0,
+   "fleet": {
+    "bike": 7,
+    "van": 16
+   },
+   "bike_eup": 17.0,
+   "hub_cost_day": 2653.3,
+   "lead_avg_h": 2.63,
+   "funicular_km": 54.6,
+   "km": 266.0,
+   "volume_by_wave": {
+    "pre07": 69.0,
+    "early": 78.5,
+    "morning": 8.0
+   }
+  },
+  "main": {
+   "eup": 144.5,
+   "workers": 3,
+   "fleet": {
+    "bike": 3,
+    "truck": 7,
+    "van": 5
+   },
+   "km": 437.1
+  }
+ },
+ {
+  "case": "extra|300|Altstetten moved to OSM industrial land|a2",
+  "EUP/d": 300.0,
+  "hub": 18.81,
+  "last_mile": 56.29,
+  "shuttle": {
+   "trips": 14,
+   "km": 150.752,
+   "cost": 2465.5336086528,
+   "co2_kg": 52.00944,
+   "notes": [
+    "pre07: 69.0 EUP pre-positioned at satellite ~21:00 the day before (night ban), reefer box overnight"
+   ]
+  },
+  "chain_excl_MH": 83.32,
+  "road": 104.87,
+  "max_MH": 21.55,
+  "LT_chain_h": 3.52,
+  "LT_road_h": 3.16,
+  "vehicles": {
+   "bike": 10,
+   "truck": 7,
+   "van": 21
+  },
+  "hub_workers": 4.0,
+  "km/EUP": 2.85,
+  "CO2_lm": 0.7,
+  "CO2_road": 14.11,
+  "unserved": 0,
+  "variant": "a2",
+  "scale": 300,
+  "osrm": true,
+  "overrides": {},
+  "hub_mod": null,
+  "main_mod": {
+   "lat": 47.395,
+   "lon": 8.484
+  },
+  "bike_share_eup": 0.08,
+  "km_day": 853.7,
+  "shuttle_km_day": 150.8,
+  "co2_lm_kg_day": 210.0,
+  "staff": {
+   "hub_workers": 4.0,
+   "hub_paid_h": 28.9,
+   "drivers_riders": 38,
+   "driver_rider_paid_h": 170.0
+  },
+  "solver": [
+   "ortools"
+  ],
+  "lead_max_h": 4.38,
+  "cost_per_eup": {
+   "hub_handling": 9.28,
+   "hub_staff": 3.66,
+   "hub_space": 3.69,
+   "hub_infra_site_fixed": 0.88,
+   "hub_chilled_handling": 1.3,
+   "last_mile_vehicles": 56.29,
+   "shuttle": 8.22,
+   "total_excl_main_haul": 83.32
+  },
+  "steps_extra": 2.52,
+  "satellite": {
+   "eup": 155.5,
+   "n_customers": 111,
+   "workers": 0,
+   "area_m2": null,
+   "fleet": {
+    "bike": 7,
+    "van": 16
+   },
+   "bike_eup": 17.0,
+   "hub_cost_day": 1428.89,
+   "lead_avg_h": 3.77,
+   "funicular_km": 54.6,
+   "km": 266.0,
+   "volume_by_wave": {
+    "pre07": 69.0,
+    "early": 78.5,
+    "morning": 8.0
+   }
+  },
+  "main": {
+   "eup": 144.5,
+   "workers": 4.0,
+   "fleet": {
+    "bike": 3,
+    "truck": 7,
+    "van": 5
+   },
+   "km": 437.1
+  }
+ },
+ {
+  "case": "extra|300|Altstetten moved to OSM industrial land|SINGLE_0",
+  "EUP/d": 300.0,
+  "hub": 15.71,
+  "last_mile": 64.95,
+  "shuttle": {
+   "trips": 0,
+   "km": 0.0,
+   "cost": 0.0,
+   "co2_kg": 0.0,
+   "notes": []
+  },
+  "chain_excl_MH": 80.66,
+  "road": 104.87,
+  "max_MH": 24.21,
+  "LT_chain_h": 3.01,
+  "LT_road_h": 3.16,
+  "vehicles": {
+   "bike": 4,
+   "truck": 9,
+   "van": 24
+  },
+  "hub_workers": 4.0,
+  "km/EUP": 4.33,
+  "CO2_lm": 0.917,
+  "CO2_road": 14.11,
+  "unserved": 0,
+  "variant": "SINGLE_0",
+  "scale": 300,
+  "osrm": true,
+  "overrides": {},
+  "hub_mod": null,
+  "main_mod": {
+   "lat": 47.395,
+   "lon": 8.484
+  },
+  "bike_share_eup": 0.042,
+  "km_day": 1297.5,
+  "shuttle_km_day": 0.0,
+  "co2_lm_kg_day": 275.1,
+  "staff": {
+   "hub_workers": 4.0,
+   "hub_paid_h": 32.0,
+   "drivers_riders": 37,
+   "driver_rider_paid_h": 173.2
+  },
+  "solver": [
+   "ortools"
+  ],
+  "lead_max_h": 4.18,
+  "cost_per_eup": {
+   "hub_handling": 6.55,
+   "hub_staff": 4.08,
+   "hub_space": 2.87,
+   "hub_infra_site_fixed": 1.14,
+   "hub_chilled_handling": 1.07,
+   "last_mile_vehicles": 64.95,
+   "shuttle": 0.0,
+   "total_excl_main_haul": 80.66
+  },
+  "steps_extra": 2.0,
+  "satellite": null,
+  "main": {
+   "eup": 300.0,
+   "workers": 4.0,
+   "fleet": {
+    "bike": 4,
+    "truck": 9,
+    "van": 24
+   },
+   "km": 1297.9
+  }
+ },
+ {
+  "case": "extra|van/bike slots 75 min|a1",
+  "EUP/d": 62.5,
+  "hub": 25.52,
+  "last_mile": 69.52,
+  "shuttle": {
+   "trips": 0,
+   "km": 0.0,
+   "cost": 0.0,
+   "co2_kg": 0.0,
+   "notes": []
+  },
+  "chain_excl_MH": 95.03,
+  "road": 104.52,
+  "max_MH": 9.49,
+  "LT_chain_h": 2.94,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 2,
+   "van": 6
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 3.65,
+  "CO2_lm": 0.91,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "variant": "a1",
+  "scale": null,
+  "osrm": true,
+  "overrides": {
+   "slot_min": {
+    "bike": 75,
+    "van": 75
+   }
+  },
+  "hub_mod": null,
+  "main_mod": null,
+  "bike_share_eup": 0.016,
+  "km_day": 228.0,
+  "shuttle_km_day": 0.0,
+  "co2_lm_kg_day": 56.88,
+  "staff": {
+   "hub_workers": 2.0,
+   "hub_paid_h": 11.5,
+   "drivers_riders": 9,
+   "driver_rider_paid_h": 39.7
+  },
+  "solver": [
+   "ortools"
+  ],
+  "lead_max_h": 4.41,
+  "cost_per_eup": {
+   "hub_handling": 6.55,
+   "hub_staff": 7.13,
+   "hub_space": 6.39,
+   "hub_infra_site_fixed": 4.09,
+   "hub_chilled_handling": 1.36,
+   "last_mile_vehicles": 69.52,
+   "shuttle": 0.0,
+   "total_excl_main_haul": 95.03
+  },
+  "steps_extra": 2.0,
+  "satellite": {
+   "eup": 29.0,
+   "n_customers": 21,
+   "workers": 1.0,
+   "area_m2": 118.0,
+   "fleet": {
+    "van": 4
+   },
+   "bike_eup": 0,
+   "hub_cost_day": 768.15,
+   "lead_avg_h": 2.65,
+   "funicular_km": 54.6,
+   "km": 54.0,
+   "volume_by_wave": {
+    "pre07": 13.0,
+    "early": 14.0,
+    "morning": 2.0
+   }
+  },
+  "main": {
+   "eup": 33.5,
+   "workers": 1.0,
+   "fleet": {
+    "bike": 1,
+    "truck": 2,
+    "van": 2
+   },
+   "km": 174.2
+  }
+ },
+ {
+  "case": "extra|van/bike slots 75 min (moved Altstetten)|a1",
+  "EUP/d": 62.5,
+  "hub": 26.41,
+  "last_mile": 71.03,
+  "shuttle": {
+   "trips": 0,
+   "km": 0.0,
+   "cost": 0.0,
+   "co2_kg": 0.0,
+   "notes": []
+  },
+  "chain_excl_MH": 97.43,
+  "road": 104.52,
+  "max_MH": 7.09,
+  "LT_chain_h": 2.93,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 2,
+   "van": 6
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 3.99,
+  "CO2_lm": 1.001,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "variant": "a1",
+  "scale": null,
+  "osrm": true,
+  "overrides": {
+   "slot_min": {
+    "bike": 75,
+    "van": 75
+   }
+  },
+  "hub_mod": null,
+  "main_mod": {
+   "lat": 47.395,
+   "lon": 8.484
+  },
+  "bike_share_eup": 0.016,
+  "km_day": 249.6,
+  "shuttle_km_day": 0.0,
+  "co2_lm_kg_day": 62.56,
+  "staff": {
+   "hub_workers": 2.0,
+   "hub_paid_h": 12.9,
+   "drivers_riders": 9,
+   "driver_rider_paid_h": 40.4
+  },
+  "solver": [
+   "ortools"
+  ],
+  "lead_max_h": 4.3,
+  "cost_per_eup": {
+   "hub_handling": 6.55,
+   "hub_staff": 7.94,
+   "hub_space": 6.39,
+   "hub_infra_site_fixed": 4.09,
+   "hub_chilled_handling": 1.44,
+   "last_mile_vehicles": 71.03,
+   "shuttle": 0.0,
+   "total_excl_main_haul": 97.43
+  },
+  "steps_extra": 2.0,
+  "satellite": {
+   "eup": 29.0,
+   "n_customers": 21,
+   "workers": 1.0,
+   "area_m2": 118.0,
+   "fleet": {
+    "van": 4
+   },
+   "bike_eup": 0,
+   "hub_cost_day": 768.15,
+   "lead_avg_h": 2.65,
+   "funicular_km": 54.6,
+   "km": 54.0,
+   "volume_by_wave": {
+    "pre07": 13.0,
+    "early": 14.0,
+    "morning": 2.0
+   }
+  },
+  "main": {
+   "eup": 33.5,
+   "workers": 1.0,
+   "fleet": {
+    "bike": 1,
+    "truck": 2,
+    "van": 2
+   },
+   "km": 195.5
+  }
+ },
+ {
+  "case": "extra|van/bike slots 75 min|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 19.05,
+  "last_mile": 66.17,
+  "shuttle": {
+   "trips": 0,
+   "km": 0.0,
+   "cost": 0.0,
+   "co2_kg": 0.0,
+   "notes": []
+  },
+  "chain_excl_MH": 85.21,
+  "road": 104.52,
+  "max_MH": 19.31,
+  "LT_chain_h": 3.12,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 1,
+   "truck": 3,
+   "van": 5
+  },
+  "hub_workers": 1.0,
+  "km/EUP": 4.07,
+  "CO2_lm": 0.857,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "variant": "SINGLE_1",
+  "scale": null,
+  "osrm": true,
+  "overrides": {
+   "slot_min": {
+    "bike": 75,
+    "van": 75
+   }
+  },
+  "hub_mod": null,
+  "main_mod": null,
+  "bike_share_eup": 0.016,
+  "km_day": 254.2,
+  "shuttle_km_day": 0.0,
+  "co2_lm_kg_day": 53.56,
+  "staff": {
+   "hub_workers": 1.0,
+   "hub_paid_h": 6.5,
+   "drivers_riders": 9,
+   "driver_rider_paid_h": 39.0
+  },
+  "solver": [
+   "ortools"
+  ],
+  "lead_max_h": 4.17,
+  "cost_per_eup": {
+   "hub_handling": 6.55,
+   "hub_staff": 3.97,
+   "hub_space": 5.06,
+   "hub_infra_site_fixed": 2.43,
+   "hub_chilled_handling": 1.04,
+   "last_mile_vehicles": 66.17,
+   "shuttle": 0.0,
+   "total_excl_main_haul": 85.21
+  },
+  "steps_extra": 2.0,
+  "satellite": null,
+  "main": {
+   "eup": 62.5,
+   "workers": 1.0,
+   "fleet": {
+    "bike": 1,
+    "truck": 3,
+    "van": 5
+   },
+   "km": 254.2
+  }
+ },
+ {
+  "case": "extra|min paid 6.67 h (no vehicle reuse)|a1",
+  "EUP/d": 62.5,
+  "hub": 26.35,
+  "last_mile": 92.01,
+  "shuttle": {
+   "trips": 0,
+   "km": 0.0,
+   "cost": 0.0,
+   "co2_kg": 0.0,
+   "notes": []
+  },
+  "chain_excl_MH": 118.36,
+  "road": 104.52,
+  "max_MH": -13.84,
+  "LT_chain_h": 3.03,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 3,
+   "van": 4
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 3.17,
+  "CO2_lm": 0.895,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "variant": "a1",
+  "scale": null,
+  "osrm": true,
+  "overrides": {
+   "min_paid_h": 6.67
+  },
+  "hub_mod": null,
+  "main_mod": null,
+  "bike_share_eup": 0.048,
+  "km_day": 198.2,
+  "shuttle_km_day": 0.0,
+  "co2_lm_kg_day": 55.94,
+  "staff": {
+   "hub_workers": 2.0,
+   "hub_paid_h": 13.0,
+   "drivers_riders": 9,
+   "driver_rider_paid_h": 60.0
+  },
+  "solver": [
+   "ortools"
+  ],
+  "lead_max_h": 4.41,
+  "cost_per_eup": {
+   "hub_handling": 6.55,
+   "hub_staff": 7.98,
+   "hub_space": 6.42,
+   "hub_infra_site_fixed": 3.95,
+   "hub_chilled_handling": 1.45,
+   "last_mile_vehicles": 92.01,
+   "shuttle": 0.0,
+   "total_excl_main_haul": 118.36
+  },
+  "steps_extra": 2.0,
+  "satellite": {
+   "eup": 29.0,
+   "n_customers": 21,
+   "workers": 1.0,
+   "area_m2": 118.0,
+   "fleet": {
+    "bike": 1,
+    "van": 4
+   },
+   "bike_eup": 2.0,
+   "hub_cost_day": 830.79,
+   "lead_avg_h": 2.63,
+   "funicular_km": 54.6,
+   "km": 53.5,
+   "volume_by_wave": {
+    "pre07": 13.0,
+    "early": 14.0,
+    "morning": 2.0
+   }
+  },
+  "main": {
+   "eup": 33.5,
+   "workers": 1.0,
+   "fleet": {
+    "bike": 1,
+    "truck": 3
+   },
+   "km": 144.8
+  }
+ },
+ {
+  "case": "extra|min staff 2 per hub|a1",
+  "EUP/d": 62.5,
+  "hub": 35.29,
+  "last_mile": 70.55,
+  "shuttle": {
+   "trips": 0,
+   "km": 0.0,
+   "cost": 0.0,
+   "co2_kg": 0.0,
+   "notes": []
+  },
+  "chain_excl_MH": 105.84,
+  "road": 104.52,
+  "max_MH": -1.32,
+  "LT_chain_h": 3.03,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 3,
+   "van": 4
+  },
+  "hub_workers": 4.0,
+  "km/EUP": 3.17,
+  "CO2_lm": 0.895,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "variant": "a1",
+  "scale": null,
+  "osrm": true,
+  "overrides": {
+   "min_staff_per_hub": 2.0
+  },
+  "hub_mod": null,
+  "main_mod": null,
+  "bike_share_eup": 0.048,
+  "km_day": 198.2,
+  "shuttle_km_day": 0.0,
+  "co2_lm_kg_day": 55.94,
+  "staff": {
+   "hub_workers": 4.0,
+   "hub_paid_h": 26.0,
+   "drivers_riders": 9,
+   "driver_rider_paid_h": 41.6
+  },
+  "solver": [
+   "ortools"
+  ],
+  "lead_max_h": 4.41,
+  "cost_per_eup": {
+   "hub_handling": 6.55,
+   "hub_staff": 15.97,
+   "hub_space": 6.42,
+   "hub_infra_site_fixed": 4.11,
+   "hub_chilled_handling": 2.24,
+   "last_mile_vehicles": 70.55,
+   "shuttle": 0.0,
+   "total_excl_main_haul": 105.84
+  },
+  "steps_extra": 2.0,
+  "satellite": {
+   "eup": 29.0,
+   "n_customers": 21,
+   "workers": 2.0,
+   "area_m2": 118.0,
+   "fleet": {
+    "bike": 1,
+    "van": 4
+   },
+   "bike_eup": 2.0,
+   "hub_cost_day": 1162.32,
+   "lead_avg_h": 2.63,
+   "funicular_km": 54.6,
+   "km": 53.5,
+   "volume_by_wave": {
+    "pre07": 13.0,
+    "early": 14.0,
+    "morning": 2.0
+   }
+  },
+  "main": {
+   "eup": 33.5,
+   "workers": 2.0,
+   "fleet": {
+    "bike": 1,
+    "truck": 3
+   },
+   "km": 144.8
+  }
+ },
+ {
+  "case": "extra|min paid 6.67 h (no vehicle reuse)|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 20.04,
+  "last_mile": 80.46,
+  "shuttle": {
+   "trips": 0,
+   "km": 0.0,
+   "cost": 0.0,
+   "co2_kg": 0.0,
+   "notes": []
+  },
+  "chain_excl_MH": 100.49,
+  "road": 104.52,
+  "max_MH": 4.03,
+  "LT_chain_h": 3.3,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 3,
+   "van": 3
+  },
+  "hub_workers": 1.5,
+  "km/EUP": 2.94,
+  "CO2_lm": 0.761,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "variant": "SINGLE_1",
+  "scale": null,
+  "osrm": true,
+  "overrides": {
+   "min_paid_h": 6.67
+  },
+  "hub_mod": null,
+  "main_mod": null,
+  "bike_share_eup": 0.024,
+  "km_day": 183.5,
+  "shuttle_km_day": 0.0,
+  "co2_lm_kg_day": 47.56,
+  "staff": {
+   "hub_workers": 1.5,
+   "hub_paid_h": 8.6,
+   "drivers_riders": 8,
+   "driver_rider_paid_h": 53.4
+  },
+  "solver": [
+   "ortools"
+  ],
+  "lead_max_h": 4.55,
+  "cost_per_eup": {
+   "hub_handling": 6.55,
+   "hub_staff": 5.3,
+   "hub_space": 4.72,
+   "hub_infra_site_fixed": 2.29,
+   "hub_chilled_handling": 1.18,
+   "last_mile_vehicles": 80.46,
+   "shuttle": 0.0,
+   "total_excl_main_haul": 100.49
+  },
+  "steps_extra": 2.0,
+  "satellite": null,
+  "main": {
+   "eup": 62.5,
+   "workers": 1.5,
+   "fleet": {
+    "bike": 2,
+    "truck": 3,
+    "van": 3
+   },
+   "km": 183.3
+  }
+ },
+ {
+  "case": "extra|min staff 2 per hub|SINGLE_1",
+  "EUP/d": 62.5,
+  "hub": 21.97,
+  "last_mile": 60.4,
+  "shuttle": {
+   "trips": 0,
+   "km": 0.0,
+   "cost": 0.0,
+   "co2_kg": 0.0,
+   "notes": []
+  },
+  "chain_excl_MH": 82.37,
+  "road": 104.52,
+  "max_MH": 22.15,
+  "LT_chain_h": 3.3,
+  "LT_road_h": 3.19,
+  "vehicles": {
+   "bike": 2,
+   "truck": 3,
+   "van": 3
+  },
+  "hub_workers": 2.0,
+  "km/EUP": 2.94,
+  "CO2_lm": 0.761,
+  "CO2_road": 14.02,
+  "unserved": 0,
+  "variant": "SINGLE_1",
+  "scale": null,
+  "osrm": true,
+  "overrides": {
+   "min_staff_per_hub": 2.0
+  },
+  "hub_mod": null,
+  "main_mod": null,
+  "bike_share_eup": 0.024,
+  "km_day": 183.5,
+  "shuttle_km_day": 0.0,
+  "co2_lm_kg_day": 47.56,
+  "staff": {
+   "hub_workers": 2.0,
+   "hub_paid_h": 11.5,
+   "drivers_riders": 8,
+   "driver_rider_paid_h": 35.8
+  },
+  "solver": [
+   "ortools"
+  ],
+  "lead_max_h": 4.55,
+  "cost_per_eup": {
+   "hub_handling": 6.55,
+   "hub_staff": 7.06,
+   "hub_space": 4.72,
+   "hub_infra_site_fixed": 2.29,
+   "hub_chilled_handling": 1.35,
+   "last_mile_vehicles": 60.4,
+   "shuttle": 0.0,
+   "total_excl_main_haul": 82.37
+  },
+  "steps_extra": 2.0,
+  "satellite": null,
+  "main": {
+   "eup": 62.5,
+   "workers": 2.0,
+   "fleet": {
+    "bike": 2,
+    "truck": 3,
+    "van": 3
+   },
+   "km": 183.3
+  }
+ }
+]

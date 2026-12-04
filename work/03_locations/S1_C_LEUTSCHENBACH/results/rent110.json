@@ -1,0 +1,334 @@
+{
+ "case": "rent110",
+ "params": {
+  "rent": 110
+ },
+ "info": {},
+ "secs": 12.1,
+ "total": 71.87,
+ "hub": 20.09,
+ "lastmile": 51.78,
+ "road": 135.59,
+ "max_mh": 63.73,
+ "vol": 55.0,
+ "stops": 44,
+ "lt": {
+  "hub_chain_jit_avg": 3.17,
+  "hub_chain_jit_max": 6.13,
+  "hub_chain_planned_avg": 4.17,
+  "road_avg": 2.63,
+  "latest_cutoff_consolidation_hub_first_wave": "02:53",
+  "funicular_to_vehicle_ready_min": 92.3
+ },
+ "vehicles": {
+  "cargobike": 0,
+  "evan": 3,
+  "etruck18": 2
+ },
+ "trips": {
+  "cargobike": 0,
+  "evan": 9,
+  "etruck18": 2
+ },
+ "drivers": 5,
+ "driver_h": 24.1,
+ "hub_paid_h": 5.2,
+ "km": {
+  "by_type": {
+   "cargobike": 0,
+   "evan": 128.1,
+   "etruck18": 51.9
+  },
+  "total": 180.0
+ },
+ "co2": {
+  "lastmile_kg_per_eup": 0.75,
+  "road_kg_per_eup": 19.17,
+  "note": "main haul (funicular) CO2 not included"
+ },
+ "eup_share": {
+  "evan": 0.509,
+  "etruck18": 0.491
+ },
+ "late_flags": 0,
+ "flags": [],
+ "solver": "ortools_multitrip_vrptw (PARALLEL_CHEAPEST_INSERTION+GLS)",
+ "first_wave": [
+  {
+   "type": "evan",
+   "dep": "04:35",
+   "ret": "05:51",
+   "stops": 2,
+   "eup": 4.0,
+   "km": 17.6,
+   "last_drop": "05:30"
+  },
+  {
+   "type": "evan",
+   "dep": "05:13",
+   "ret": "06:22",
+   "stops": 2,
+   "eup": 4.0,
+   "km": 15.1,
+   "last_drop": "05:00"
+  },
+  {
+   "type": "evan",
+   "dep": "05:39",
+   "ret": "06:56",
+   "stops": 2,
+   "eup": 3.0,
+   "km": 17.9,
+   "last_drop": "06:29"
+  },
+  {
+   "type": "etruck18",
+   "dep": "05:58",
+   "ret": "10:10",
+   "stops": 13,
+   "eup": 15.0,
+   "km": 30.1,
+   "last_drop": "09:57"
+  },
+  {
+   "type": "evan",
+   "dep": "06:06",
+   "ret": "07:12",
+   "stops": 3,
+   "eup": 3.5,
+   "km": 10.6,
+   "last_drop": "07:00"
+  },
+  {
+   "type": "etruck18",
+   "dep": "06:26",
+   "ret": "09:37",
+   "stops": 10,
+   "eup": 12.0,
+   "km": 21.8,
+   "last_drop": "09:24"
+  }
+ ],
+ "full": {
+  "location": {
+   "lat": 47.4142,
+   "lon": 8.5519,
+   "location_type": "city_edge",
+   "rent_chf_m2": 110
+  },
+  "volume_eup_day": 55.0,
+  "n_customers": 56,
+  "n_stops": 44,
+  "avg_eup_per_stop": 1.25,
+  "chilled_share": 0.436,
+  "cost_per_eup": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.57,
+   "hub_staff_bottom_up": 8.79,
+   "hub_space_staging": 2.35,
+   "hub_infra_and_fleet_parking": 1.82,
+   "lastmile_distance": 2.28,
+   "lastmile_time_driver_vehicle": 33.67,
+   "lastmile_chilled_surcharge": 6.08,
+   "lastmile_offhours_or_night": 6.23,
+   "lastmile_congestion": 3.51,
+   "hub_subtotal": 20.09,
+   "lastmile_subtotal": 51.78,
+   "total_excl_main_haul": 71.87
+  },
+  "road": {
+   "chf_per_eup": 135.59,
+   "by_shipper": {
+    "CAFE 05:00-07:00": {
+     "stops": 10,
+     "eup_per_stop": 2.0,
+     "chilled_truck": true,
+     "trucks": 4,
+     "stops_per_truck": 3,
+     "chf_per_eup": 131.42,
+     "lead_time_avg_h": 1.76,
+     "flags": []
+    },
+    "FV 05:00-10:00": {
+     "stops": 26,
+     "eup_per_stop": 0.5,
+     "chilled_truck": true,
+     "trucks": 2,
+     "stops_per_truck": 13,
+     "chf_per_eup": 176.79,
+     "lead_time_avg_h": 3.41,
+     "flags": []
+    },
+    "GASTRO 08:00-11:00": {
+     "stops": 20,
+     "eup_per_stop": 1.0,
+     "chilled_truck": false,
+     "trucks": 3,
+     "stops_per_truck": 9,
+     "chf_per_eup": 96.87,
+     "lead_time_avg_h": 2.82,
+     "flags": []
+    }
+   },
+   "lead_time_avg_h": 2.63,
+   "co2_kg_per_eup": 19.17,
+   "trucks": 9
+  },
+  "road_chf_per_eup": 135.59,
+  "max_main_haul_chf_per_eup": 63.73,
+  "lead_time_h": {
+   "hub_chain_jit_avg": 3.17,
+   "hub_chain_jit_max": 6.13,
+   "hub_chain_planned_avg": 4.17,
+   "road_avg": 2.63,
+   "latest_cutoff_consolidation_hub_first_wave": "02:53",
+   "funicular_to_vehicle_ready_min": 92.3
+  },
+  "vehicles": {
+   "cargobike": 0,
+   "evan": 3,
+   "etruck18": 2
+  },
+  "trips": 11,
+  "trips_by_type": {
+   "cargobike": 0,
+   "evan": 9,
+   "etruck18": 2
+  },
+  "driver_hours": 24.1,
+  "staff": {
+   "hub_work_h": 5.2,
+   "hub_paid_h": 5.2,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 5,
+   "offhours_share": 0.82
+  },
+  "docks": {
+   "unloading_points": 1,
+   "loading_points": 2,
+   "peak_inbound_eup_h": 9.2,
+   "peak_outbound_eup_h": 22.0
+  },
+  "area_m2": {
+   "staging": 260,
+   "fleet": 210
+  },
+  "km": {
+   "by_type": {
+    "cargobike": 0,
+    "evan": 128.1,
+    "etruck18": 51.9
+   },
+   "total": 180.0
+  },
+  "co2": {
+   "lastmile_kg_per_eup": 0.75,
+   "road_kg_per_eup": 19.17,
+   "note": "main haul (funicular) CO2 not included"
+  },
+  "solver": "ortools_multitrip_vrptw (PARALLEL_CHEAPEST_INSERTION+GLS)",
+  "flags": [],
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "04:35",
+    "ret": "05:51",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 17.6,
+    "last_drop": "05:30"
+   },
+   {
+    "type": "evan",
+    "dep": "05:13",
+    "ret": "06:22",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 15.1,
+    "last_drop": "05:00"
+   },
+   {
+    "type": "evan",
+    "dep": "05:39",
+    "ret": "06:56",
+    "stops": 2,
+    "eup": 3.0,
+    "km": 17.9,
+    "last_drop": "06:29"
+   },
+   {
+    "type": "etruck18",
+    "dep": "05:58",
+    "ret": "10:10",
+    "stops": 13,
+    "eup": 15.0,
+    "km": 30.1,
+    "last_drop": "09:57"
+   },
+   {
+    "type": "evan",
+    "dep": "06:06",
+    "ret": "07:12",
+    "stops": 3,
+    "eup": 3.5,
+    "km": 10.6,
+    "last_drop": "07:00"
+   },
+   {
+    "type": "etruck18",
+    "dep": "06:26",
+    "ret": "09:37",
+    "stops": 10,
+    "eup": 12.0,
+    "km": 21.8,
+    "last_drop": "09:24"
+   },
+   {
+    "type": "evan",
+    "dep": "06:37",
+    "ret": "07:46",
+    "stops": 3,
+    "eup": 3.5,
+    "km": 11.3,
+    "last_drop": "07:30"
+   },
+   {
+    "type": "evan",
+    "dep": "07:27",
+    "ret": "08:51",
+    "stops": 3,
+    "eup": 2.5,
+    "km": 16.4,
+    "last_drop": "08:34"
+   },
+   {
+    "type": "evan",
+    "dep": "08:01",
+    "ret": "08:58",
+    "stops": 2,
+    "eup": 2.5,
+    "km": 11.0,
+    "last_drop": "08:42"
+   },
+   {
+    "type": "evan",
+    "dep": "09:06",
+    "ret": "10:20",
+    "stops": 2,
+    "eup": 2.5,
+    "km": 16.6,
+    "last_drop": "09:58"
+   },
+   {
+    "type": "evan",
+    "dep": "09:13",
+    "ret": "10:12",
+    "stops": 2,
+    "eup": 2.5,
+    "km": 11.6,
+    "last_drop": "09:55"
+   }
+  ]
+ }
+}

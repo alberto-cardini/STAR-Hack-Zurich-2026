@@ -1,0 +1,49 @@
+customer,kreis,eup,window,km_from_ALT,km_from_LEU,km_from_ALT_N,km_from_GIE,km_P1,hub_P1,km_P1_reloc
+CAFE-01 bakery-cafe shop (K1 Altstadt/Bahnhofstrasse),1,2.5,pre07,5.89,7.03,6.97,2.61,5.89,ALT,6.97
+CAFE-02 bakery-cafe shop (K1 Niederdorf),1,2.0,pre07,6.26,6.23,7.13,2.98,6.23,LEU,6.23
+CAFE-03 bakery-cafe shop (K4 Langstrasse),4,2.5,pre07,4.65,6.22,5.73,2.6,4.65,ALT,5.73
+CAFE-04 bakery-cafe shop (K5 Industriequartier),5,2.0,pre07,4.21,5.52,4.09,4.29,4.21,ALT,4.09
+CAFE-05 bakery-cafe shop (K6 Unterstrass),6,2.0,pre07,6.39,4.41,6.28,4.39,4.41,LEU,4.41
+CAFE-06 bakery-cafe shop (K8 Seefeld),8,2.5,pre07,8.15,8.51,9.19,3.97,8.15,ALT,8.51
+CAFE-07 bakery-cafe shop (K2 Enge),2,2.0,pre07,5.51,7.78,7.21,1.16,5.51,ALT,7.21
+CAFE-08 bakery-cafe shop (K3 Wiedikon),3,2.0,pre07,4.17,7.49,5.47,1.52,4.17,ALT,5.47
+CAFE-09 bakery-cafe shop (K11 Oerlikon),11,2.5,pre07,7.39,2.14,7.27,7.99,2.14,LEU,2.14
+CAFE-10 bakery-cafe shop (K7 Hottingen),7,2.0,pre07,7.84,7.13,8.34,3.66,7.13,LEU,7.13
+FV-01 restaurant (K1 Altstadt/Bahnhofstrasse),1,2.0,early,5.85,6.99,6.93,2.57,5.85,ALT,6.93
+FV-02 restaurant (K1 Altstadt/Bahnhofstrasse),1,0.5,early,5.87,7.01,6.95,2.59,5.87,ALT,6.95
+FV-03 restaurant (K1 Altstadt/Bahnhofstrasse),1,1.0,early,5.85,6.99,6.93,2.57,5.85,ALT,6.93
+FV-04 restaurant (K1 Niederdorf),1,1.0,early,6.24,6.22,7.11,2.97,6.22,LEU,6.22
+FV-05 restaurant (K1 Niederdorf),1,1.5,early,6.24,6.21,7.11,2.97,6.21,LEU,6.21
+FV-06 restaurant (K2 Enge),2,0.5,early,5.56,7.83,7.25,1.19,5.56,ALT,7.25
+FV-07 food_shop (K2 Wollishofen),2,2.0,early,11.14,11.1,12.84,5.64,11.1,LEU,11.1
+FV-08 restaurant (K3 Wiedikon),3,0.5,early,4.26,7.58,5.55,1.43,4.26,ALT,5.55
+FV-09 restaurant (K3 Friesenberg/Binz),3,2.0,early,4.73,8.5,6.02,2.5,4.73,ALT,6.02
+FV-10 restaurant (K4 Langstrasse),4,0.5,early,4.74,5.82,5.83,2.57,4.74,ALT,5.82
+FV-11 restaurant (K4 Langstrasse),4,1.0,early,4.64,6.0,5.72,2.75,4.64,ALT,5.72
+FV-12 restaurant (K4 Hard),4,1.0,early,3.83,6.14,4.67,3.39,3.83,ALT,4.67
+FV-13 restaurant (K5 Industriequartier),5,1.5,early,4.08,5.39,3.96,3.94,4.08,ALT,3.96
+FV-14 restaurant (K5 Escher-Wyss),5,0.5,early,3.94,5.37,3.83,4.71,3.94,ALT,3.83
+FV-15 restaurant (K6 Unterstrass),6,2.0,early,6.49,4.5,6.37,4.32,4.5,LEU,4.5
+FV-16 restaurant (K6 Oberstrass),6,0.5,early,7.09,4.92,6.98,4.72,4.92,LEU,4.92
+FV-17 restaurant (K7 Hottingen),7,2.0,early,7.88,7.17,8.38,3.7,7.17,LEU,7.17
+FV-18 restaurant (K7 Witikon),7,0.5,early,10.55,9.63,11.05,6.37,9.63,LEU,9.63
+FV-19 restaurant (K8 Seefeld),8,1.0,early,7.9,8.51,8.95,3.72,7.9,ALT,8.51
+FV-20 restaurant (K8 Riesbach),8,1.0,early,7.11,7.87,8.15,2.93,7.11,ALT,7.87
+FV-21 restaurant (K9 Altstetten),9,1.5,early,1.15,8.47,2.92,4.87,1.15,ALT,2.92
+FV-22 food_shop (K9 Albisrieden),9,1.5,early,3.7,7.02,5.5,2.44,3.7,ALT,5.5
+FV-23 restaurant (K10 Wipkingen),10,2.0,early,5.08,4.2,4.97,4.88,4.2,LEU,4.2
+FV-24 restaurant (K10 Hoengg),10,0.5,early,4.86,5.81,5.0,8.06,4.86,ALT,5.0
+FV-25 restaurant (K11 Oerlikon),11,2.0,early,7.5,2.25,7.38,8.1,2.25,LEU,2.25
+FV-26 restaurant (K11 Seebach),11,0.5,early,16.87,2.24,9.37,9.08,2.24,LEU,2.24
+FV-27 restaurant (K11 Affoltern),11,1.0,early,12.74,4.83,7.62,9.44,4.83,LEU,4.83
+FV-28 restaurant (K12 Schwamendingen),12,1.0,early,9.24,2.83,9.13,8.61,2.83,LEU,2.83
+FV-29 restaurant (K12 Saatlen),12,1.5,early,8.07,1.84,7.96,7.67,1.84,LEU,1.84
+FV-30 restaurant (K11 Oerlikon),11,0.5,early,7.39,2.14,7.27,7.99,2.14,LEU,2.14
+GS-01 restaurant (K1 Niederdorf),1,1.0,morning,7.01,7.66,8.14,2.74,7.01,ALT,7.66
+GS-02 restaurant (K4 Langstrasse),4,0.5,morning,4.64,6.0,5.72,2.75,4.64,ALT,5.72
+GS-03 restaurant (K5 Escher-Wyss),5,1.0,morning,3.88,5.8,3.77,4.56,3.88,ALT,3.77
+GS-04 restaurant (K8 Seefeld),8,0.5,morning,7.93,8.48,8.97,3.75,7.93,ALT,8.48
+GS-05 restaurant (K9 Altstetten),9,1.0,morning,1.16,8.46,2.91,4.86,1.16,ALT,2.91
+GS-06 restaurant (K10 Wipkingen),10,0.5,morning,5.15,4.13,5.03,4.95,4.13,LEU,4.13
+GS-07 restaurant (K11 Oerlikon),11,1.0,morning,8.14,1.6,8.03,7.74,1.6,LEU,1.6
+GS-08 restaurant (K12 Schwamendingen),12,0.5,morning,9.19,2.78,9.07,8.56,2.78,LEU,2.78

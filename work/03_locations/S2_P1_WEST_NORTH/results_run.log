@@ -1,0 +1,66 @@
+vol|20|P1|straight 111.73 101.93 -9.8 0
+vol|62.5|P1|straight 85.18 104.52 19.34 0
+vol|100|P1|straight 82.8 106.25 23.44 0
+vol|300|P1|straight 82.99 104.87 21.88 0
+vol|1000|P1|straight 76.86 104.52 27.66 0
+vol|20|P1|osrm 112.38 101.93 -10.45 0
+vol|62.5|P1|osrm 96.64 104.52 7.88 0
+vol|100|P1|osrm 92.33 106.25 13.91 0
+vol|300|P1|osrm 83.45 104.87 21.42 0
+vol|1000|P1|osrm 78.63 104.52 25.88 0
+vol|20|P1_reloc|straight 112.06 101.93 -10.13 0
+vol|62.5|P1_reloc|straight 92.06 104.52 12.46 0
+vol|100|P1_reloc|straight 73.59 106.25 32.66 0
+vol|300|P1_reloc|straight 84.19 104.87 20.68 0
+vol|1000|P1_reloc|straight 77.9 104.52 26.62 0
+vol|20|P1_reloc|osrm 112.53 101.93 -10.6 0
+vol|62.5|P1_reloc|osrm 90.05 104.52 14.47 0
+vol|100|P1_reloc|osrm 87.19 106.25 19.06 0
+vol|300|P1_reloc|osrm 85.78 104.87 19.09 0
+vol|1000|P1_reloc|osrm 79.88 104.52 24.64 0
+vol|20|SINGLE_ALT|straight 102.1 101.93 -0.17 0
+vol|62.5|SINGLE_ALT|straight 79.22 104.52 25.3 0
+vol|100|SINGLE_ALT|straight 88.9 106.25 17.35 0
+vol|300|SINGLE_ALT|straight 81.37 104.87 23.5 0
+vol|1000|SINGLE_ALT|straight 81.08 104.52 23.44 0
+vol|20|SINGLE_ALT|osrm 91.6 101.93 10.33 0
+vol|62.5|SINGLE_ALT|osrm 80.21 104.52 24.31 0
+vol|100|SINGLE_ALT|osrm 85.6 106.25 20.65 0
+vol|300|SINGLE_ALT|osrm 87.04 104.87 17.83 0
+vol|1000|SINGLE_ALT|osrm 79.76 104.52 24.76 0
+vol|20|SINGLE_GIE|straight 99.98 101.93 1.95 0
+vol|62.5|SINGLE_GIE|straight 72.63 104.52 31.88 0
+vol|100|SINGLE_GIE|straight 79.51 106.25 26.73 0
+vol|300|SINGLE_GIE|straight 77.86 104.87 27.01 0
+vol|1000|SINGLE_GIE|straight 76.72 104.52 27.8 0
+vol|20|SINGLE_GIE|osrm 117.42 101.93 -15.49 0
+vol|62.5|SINGLE_GIE|osrm 84.64 104.52 19.88 0
+vol|100|SINGLE_GIE|osrm 88.21 106.25 18.03 0
+vol|300|SINGLE_GIE|osrm 77.47 104.87 27.4 0
+vol|1000|SINGLE_GIE|osrm 77.32 104.52 27.2 0
+sens|rent low 110/110|62.5|P1|osrm 96.09 104.52 8.43 0
+sens|rent low 110/110|300|P1|osrm 83.76 104.87 21.11 0
+sens|rent high 150/150|62.5|P1|osrm 96.97 104.52 7.55 0
+sens|rent high 150/150|300|P1|osrm 84.12 104.87 20.75 0
+sens|stop time +5 min|62.5|P1|osrm 111.37 104.52 -6.85 0
+sens|stop time +5 min|300|P1|osrm 93.01 104.87 11.86 0
+sens|stop time +5 min|62.5|SINGLE_GIE|osrm 100.91 104.52 3.61 0
+sens|stop time +5 min|300|SINGLE_GIE|osrm 89.65 104.87 15.22 0
+sens|skew: north hub 50 %|62.5|P1|osrm 96.64 104.52 7.88 0
+sens|skew: north hub 50 %|300|P1|osrm 83.89 104.87 20.98 0
+sens|skew: north hub 10 %|62.5|P1|osrm 87.22 91.26 4.04 0
+sens|skew: north hub 10 %|300|P1|osrm 70.77 94.34 23.57 0
+sens|noise A: enclosed loading bay (+200 m2, +15k/yr per hub)|62.5|P1|osrm 101.82 104.52 2.7 0
+sens|noise A: enclosed loading bay (+200 m2, +15k/yr per hub)|300|P1|osrm 84.5 104.87 20.37 0
+sens|noise A: enclosed loading bay (+200 m2, +15k/yr per hub)|62.5|SINGLE_GIE|osrm 87.46 104.52 17.06 0
+sens|noise A: enclosed loading bay (+200 m2, +15k/yr per hub)|300|SINGLE_GIE|osrm 77.61 104.87 27.26 0
+sens|noise B: no loading before 06:00 (cafe drops slip to 06-08)|62.5|P1|osrm 107.14 104.52 -2.62 0
+sens|noise B: no loading before 06:00 (cafe drops slip to 06-08)|300|P1|osrm 82.08 104.87 22.79 0
+sens|noise B: no loading before 06:00 (cafe drops slip to 06-08)|62.5|SINGLE_GIE|osrm 89.57 104.52 14.95 0
+sens|noise B: no loading before 06:00 (cafe drops slip to 06-08)|300|SINGLE_GIE|osrm 83.57 104.87 21.3 0
+sens|tunnel factor 1.4 to Leutschenbach (lead time)|62.5|P1|osrm 96.64 104.52 7.88 0
+sens|tunnel factor 1.4 to Leutschenbach (lead time)|300|P1|osrm 83.62 104.87 21.25 0
+sens|min staff 2 per hub (lone-work ban at night)|62.5|P1|osrm 104.82 104.52 -0.3 0
+sens|min staff 2 per hub (lone-work ban at night)|300|P1|osrm 83.21 104.87 21.66 0
+sens|min staff 2 per hub (lone-work ban at night)|62.5|SINGLE_GIE|osrm 89.35 104.52 15.17 0
+sens|min staff 2 per hub (lone-work ban at night)|300|SINGLE_GIE|osrm 77.44 104.87 27.43 0

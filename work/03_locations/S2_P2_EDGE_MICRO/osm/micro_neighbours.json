@@ -1,0 +1,879 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-04T20:41:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 4533222,
+  "center": {
+    "lat": 47.3767158,
+    "lon": 8.5317966
+  },
+  "tags": {
+    "access": "yes",
+    "landuse": "grass",
+    "leisure": "park",
+    "name": "Kasernenwiese"
+  }
+},
+{
+  "type": "way",
+  "id": 10696459,
+  "center": {
+    "lat": 47.3756224,
+    "lon": 8.5326966
+  },
+  "tags": {
+    "building": "public",
+    "building:levels": "4",
+    "roof:levels": "1",
+    "roof:shape": "hipped",
+    "start_date": "1875"
+  }
+},
+{
+  "type": "way",
+  "id": 28943763,
+  "center": {
+    "lat": 47.3771699,
+    "lon": 8.5309512
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Zeughaus 3"
+  }
+},
+{
+  "type": "way",
+  "id": 28943809,
+  "center": {
+    "lat": 47.3778600,
+    "lon": 8.5306490
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Zeughaus 2"
+  }
+},
+{
+  "type": "way",
+  "id": 28955699,
+  "center": {
+    "lat": 47.3767739,
+    "lon": 8.5338448
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "5",
+    "addr:postcode": "8004",
+    "addr:street": "Lagerstrasse",
+    "building": "school",
+    "building:levels": "7",
+    "name": "Sihlhof",
+    "roof:levels": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 36927540,
+  "center": {
+    "lat": 47.3773022,
+    "lon": 8.5352616
+  },
+  "tags": {
+    "building": "commercial",
+    "building:levels": "6",
+    "emergency": "fire_detection_system",
+    "name": "Sihlpost",
+    "owner": "SBB Immobilien",
+    "roof:shape": "hipped",
+    "start_date": "1927..1930",
+    "wikidata": "Q1450275",
+    "wikimedia_commons": "Category:Sihlpost"
+  }
+},
+{
+  "type": "way",
+  "id": 37521300,
+  "center": {
+    "lat": 47.3751266,
+    "lon": 8.5263375
+  },
+  "tags": {
+    "landuse": "residential"
+  }
+},
+{
+  "type": "way",
+  "id": 39674949,
+  "center": {
+    "lat": 47.3763496,
+    "lon": 8.5329035
+  },
+  "tags": {
+    "addr:housenumber": "15",
+    "addr:street": "Militärstrasse",
+    "building": "service"
+  }
+},
+{
+  "type": "way",
+  "id": 39675796,
+  "center": {
+    "lat": 47.3762686,
+    "lon": 8.5339499
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "77",
+    "addr:postcode": "8004",
+    "addr:street": "Kasernenstrasse",
+    "building": "apartments",
+    "building:levels": "8",
+    "roof:levels": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 39675810,
+  "center": {
+    "lat": 47.3765217,
+    "lon": 8.5343114
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "1",
+    "addr:postcode": "8004",
+    "addr:street": "Lagerstrasse",
+    "building": "apartments",
+    "building:levels": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 41018098,
+  "center": {
+    "lat": 47.3783397,
+    "lon": 8.5312875
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "55",
+    "addr:postcode": "8004",
+    "addr:street": "Lagerstrasse",
+    "building": "school",
+    "building:levels": "5",
+    "roof:levels": "2",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 71504797,
+  "center": {
+    "lat": 47.3777803,
+    "lon": 8.5316491
+  },
+  "tags": {
+    "building": "office",
+    "building:levels": "3",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 71504798,
+  "center": {
+    "lat": 47.3779674,
+    "lon": 8.5320305
+  },
+  "tags": {
+    "addr:housenumber": "47",
+    "addr:postcode": "8021",
+    "addr:street": "Lagerstrasse",
+    "building": "office",
+    "building:levels": "6",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 71504805,
+  "center": {
+    "lat": 47.3766670,
+    "lon": 8.5332833
+  },
+  "tags": {
+    "addr:housenumber": "6",
+    "addr:street": "Reitergasse",
+    "building": "yes",
+    "building:levels": "4",
+    "roof:levels": "1",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 71504810,
+  "center": {
+    "lat": 47.3765621,
+    "lon": 8.5331314
+  },
+  "tags": {
+    "addr:street": "Reitergasse",
+    "building": "apartments",
+    "building:levels": "3",
+    "roof:levels": "1",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 71504816,
+  "center": {
+    "lat": 47.3768491,
+    "lon": 8.5330987
+  },
+  "tags": {
+    "building": "office"
+  }
+},
+{
+  "type": "way",
+  "id": 71504820,
+  "center": {
+    "lat": 47.3775684,
+    "lon": 8.5320001
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "3",
+    "addr:postcode": "8004",
+    "addr:street": "Jägergasse",
+    "building": "office",
+    "building:levels": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 71504822,
+  "center": {
+    "lat": 47.3770353,
+    "lon": 8.5327818
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "4",
+    "addr:postcode": "8004",
+    "addr:street": "Freischützgasse",
+    "building": "apartments",
+    "building:levels": "4",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 71504823,
+  "center": {
+    "lat": 47.3764408,
+    "lon": 8.5332542
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 71504826,
+  "center": {
+    "lat": 47.3764529,
+    "lon": 8.5335330
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "10",
+    "addr:postcode": "8004",
+    "addr:street": "Militärstrasse",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 71504834,
+  "center": {
+    "lat": 47.3772801,
+    "lon": 8.5321792
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 192097005,
+  "center": {
+    "lat": 47.3776577,
+    "lon": 8.5344276
+  },
+  "tags": {
+    "building": "school",
+    "building:levels": "8",
+    "description": "Europaallee Baufeld A",
+    "name": "Pestalozzianum",
+    "owner": "SBB Immobilien",
+    "roof:levels": "0",
+    "start_date": "2012",
+    "wikidata": "Q22032294",
+    "wikipedia": "en:Pestalozzianum"
+  }
+},
+{
+  "type": "way",
+  "id": 192097006,
+  "center": {
+    "lat": 47.3786793,
+    "lon": 8.5320507
+  },
+  "tags": {
+    "building": "yes",
+    "description": "Europaallee Baufeld E",
+    "source": "bing",
+    "start_date": "2014"
+  }
+},
+{
+  "type": "way",
+  "id": 192097008,
+  "center": {
+    "lat": 47.3784868,
+    "lon": 8.5332459
+  },
+  "tags": {
+    "building": "office",
+    "building:levels": "8",
+    "old_name": "Geschäftshaus Europaallee",
+    "start_date": "2013"
+  }
+},
+{
+  "type": "way",
+  "id": 192097009,
+  "center": {
+    "lat": 47.3783568,
+    "lon": 8.5326655
+  },
+  "tags": {
+    "building": "office",
+    "building:levels": "8",
+    "old_name": "Geschäftshaus Europaallee",
+    "start_date": "2013"
+  }
+},
+{
+  "type": "way",
+  "id": 192097235,
+  "center": {
+    "lat": 47.3782247,
+    "lon": 8.5336022
+  },
+  "tags": {
+    "building": "office",
+    "building:levels": "8",
+    "old_name": "Geschäftshaus Europaallee",
+    "roof:levels": "0",
+    "start_date": "2013"
+  }
+},
+{
+  "type": "way",
+  "id": 264771608,
+  "center": {
+    "lat": 47.3781209,
+    "lon": 8.5310333
+  },
+  "tags": {
+    "landuse": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 339025312,
+  "center": {
+    "lat": 47.3764460,
+    "lon": 8.5339823
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "77c",
+    "addr:postcode": "8004",
+    "addr:street": "Kasernenstrasse",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 339025313,
+  "center": {
+    "lat": 47.3762460,
+    "lon": 8.5334957
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "8",
+    "addr:postcode": "8004",
+    "addr:street": "Militärstrasse",
+    "building": "residential"
+  }
+},
+{
+  "type": "way",
+  "id": 339025314,
+  "center": {
+    "lat": 47.3770274,
+    "lon": 8.5333086
+  },
+  "tags": {
+    "building": "office",
+    "building:levels": "6",
+    "roof:levels": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 339025315,
+  "center": {
+    "lat": 47.3772692,
+    "lon": 8.5332278
+  },
+  "tags": {
+    "building": "retail"
+  }
+},
+{
+  "type": "way",
+  "id": 339025316,
+  "center": {
+    "lat": 47.3767493,
+    "lon": 8.5329133
+  },
+  "tags": {
+    "building": "office"
+  }
+},
+{
+  "type": "way",
+  "id": 339025317,
+  "center": {
+    "lat": 47.3768760,
+    "lon": 8.5326491
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 339025318,
+  "center": {
+    "lat": 47.3763747,
+    "lon": 8.5333349
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 339025320,
+  "center": {
+    "lat": 47.3771383,
+    "lon": 8.5335574
+  },
+  "tags": {
+    "building": "office",
+    "building:levels": "5",
+    "roof:levels": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 357627447,
+  "center": {
+    "lat": 47.3780218,
+    "lon": 8.5316264
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "5",
+    "addr:postcode": "8004",
+    "addr:street": "Eisgasse",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 409968047,
+  "center": {
+    "lat": 47.3777118,
+    "lon": 8.5306546
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "20",
+    "addr:postcode": "8004",
+    "addr:street": "Kanonengasse",
+    "building": "retail",
+    "building:levels": "1",
+    "name": "Zeughaus 2 Hofeinbau",
+    "roof:levels": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 409968049,
+  "center": {
+    "lat": 47.3774774,
+    "lon": 8.5328983
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "33",
+    "addr:postcode": "8004",
+    "addr:street": "Lagerstrasse",
+    "building": "commercial",
+    "building:levels": "6"
+  }
+},
+{
+  "type": "way",
+  "id": 409968050,
+  "center": {
+    "lat": 47.3778466,
+    "lon": 8.5323247
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "45",
+    "addr:postcode": "8004",
+    "addr:street": "Lagerstrasse",
+    "building": "commercial",
+    "building:levels": "7",
+    "roof:levels": "1",
+    "roof:orientation": "along",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 409968051,
+  "center": {
+    "lat": 47.3776560,
+    "lon": 8.5326194
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "41",
+    "addr:postcode": "8004",
+    "addr:street": "Lagerstrasse",
+    "building": "commercial",
+    "building:levels": "7",
+    "roof:levels": "1",
+    "roof:orientation": "along",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 409968052,
+  "center": {
+    "lat": 47.3773154,
+    "lon": 8.5326902
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "3",
+    "addr:postcode": "8004",
+    "addr:street": "Freischützgasse",
+    "building": "office",
+    "building:levels": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 493253455,
+  "center": {
+    "lat": 47.3774259,
+    "lon": 8.5315289
+  },
+  "tags": {
+    "addr:housenumber": "45",
+    "addr:street": "Militärstrasse",
+    "building": "service",
+    "building:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 494834306,
+  "center": {
+    "lat": 47.3788581,
+    "lon": 8.5337706
+  },
+  "tags": {
+    "building": "commercial",
+    "building:levels": "10",
+    "description": "Europaallee Baufeld B; Hauptmieter: Google",
+    "old_name": "Geschäftshaus D",
+    "owner": "SBB Immobilien",
+    "roof:shape": "flat",
+    "start_date": "2020"
+  }
+},
+{
+  "type": "way",
+  "id": 530042656,
+  "center": {
+    "lat": 47.3775696,
+    "lon": 8.5316550
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "48",
+    "addr:postcode": "8004",
+    "addr:street": "Militärstrasse",
+    "building": "yes",
+    "building:levels": "5",
+    "roof:levels": "1",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 530042657,
+  "center": {
+    "lat": 47.3776764,
+    "lon": 8.5318144
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "46",
+    "addr:postcode": "8004",
+    "addr:street": "Militärstrasse",
+    "building": "yes",
+    "building:levels": "4",
+    "roof:levels": "1",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 530296448,
+  "center": {
+    "lat": 47.3778634,
+    "lon": 8.5312738
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 530296449,
+  "center": {
+    "lat": 47.3779067,
+    "lon": 8.5313338
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 530296450,
+  "center": {
+    "lat": 47.3779366,
+    "lon": 8.5313948
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 530296451,
+  "center": {
+    "lat": 47.3778252,
+    "lon": 8.5312255
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 650457579,
+  "center": {
+    "lat": 47.3786811,
+    "lon": 8.5321372
+  },
+  "tags": {
+    "landuse": "retail"
+  }
+},
+{
+  "type": "way",
+  "id": 894887989,
+  "center": {
+    "lat": 47.3779839,
+    "lon": 8.5330277
+  },
+  "tags": {
+    "building": "office",
+    "building:levels": "8",
+    "old_name": "Geschäftshaus Europaallee",
+    "roof:levels": "0",
+    "start_date": "2013"
+  }
+},
+{
+  "type": "way",
+  "id": 1061110584,
+  "center": {
+    "lat": 47.3785377,
+    "lon": 8.5340953
+  },
+  "tags": {
+    "description:emergency": "ausgewiesene Aufstellfläche für die Feuerwehr",
+    "emergency": "ladder_site",
+    "landuse": "emergency"
+  }
+},
+{
+  "type": "way",
+  "id": 1063169352,
+  "center": {
+    "lat": 47.3786740,
+    "lon": 8.5334540
+  },
+  "tags": {
+    "description:emergency": "ausgewiesene Aufstellfläche für die Feuerwehr",
+    "emergency": "ladder_site",
+    "landuse": "emergency"
+  }
+},
+{
+  "type": "way",
+  "id": 1271783271,
+  "center": {
+    "lat": 47.3787725,
+    "lon": 8.5321128
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1467645971,
+  "center": {
+    "lat": 47.3771456,
+    "lon": 8.5324799
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "1",
+    "addr:postcode": "8004",
+    "addr:street": "Freischützgasse",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1467645978,
+  "center": {
+    "lat": 47.3779538,
+    "lon": 8.5311993
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1467645990,
+  "center": {
+    "lat": 47.3776696,
+    "lon": 8.5314976
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "52",
+    "addr:postcode": "8004",
+    "addr:street": "Militärstrasse",
+    "building": "yes",
+    "building:levels": "3",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1467645992,
+  "center": {
+    "lat": 47.3771771,
+    "lon": 8.5330280
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "10",
+    "addr:postcode": "8004",
+    "addr:street": "Freischützgasse",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1534203889,
+  "center": {
+    "lat": 47.3775599,
+    "lon": 8.5348146
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "8",
+    "building:levels:underground": "3",
+    "name": "PHZH LAA"
+  }
+}
+
+  ]
+}

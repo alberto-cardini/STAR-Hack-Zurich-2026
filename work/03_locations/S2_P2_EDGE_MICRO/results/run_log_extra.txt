@@ -1,0 +1,10 @@
+extra|300|Altstetten moved to OSM industrial land|a1                        chain   73.81 road  104.87 maxMH   31.06 bike 0.08 veh {'bike': 10, 'truck': 7, 'van': 21} sat 155.5
+extra|300|Altstetten moved to OSM industrial land|a2                        chain   83.32 road  104.87 maxMH   21.55 bike 0.08 veh {'bike': 10, 'truck': 7, 'van': 21} sat 155.5
+extra|300|Altstetten moved to OSM industrial land|SINGLE_0                  chain   80.66 road  104.87 maxMH   24.21 bike 0.04 veh {'bike': 4, 'truck': 9, 'van': 24} sat None
+extra|van/bike slots 75 min|a1                                              chain   95.03 road  104.52 maxMH    9.49 bike 0.02 veh {'bike': 1, 'truck': 2, 'van': 6} sat 29.0
+extra|van/bike slots 75 min (moved Altstetten)|a1                           chain   97.43 road  104.52 maxMH    7.09 bike 0.02 veh {'bike': 1, 'truck': 2, 'van': 6} sat 29.0
+extra|van/bike slots 75 min|SINGLE_1                                        chain   85.21 road  104.52 maxMH   19.31 bike 0.02 veh {'bike': 1, 'truck': 3, 'van': 5} sat None
+extra|min paid 6.67 h (no vehicle reuse)|a1                                 chain  118.36 road  104.52 maxMH  -13.84 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 4} sat 29.0
+extra|min staff 2 per hub|a1                                                chain  105.84 road  104.52 maxMH   -1.32 bike 0.05 veh {'bike': 2, 'truck': 3, 'van': 4} sat 29.0
+extra|min paid 6.67 h (no vehicle reuse)|SINGLE_1                           chain  100.49 road  104.52 maxMH    4.03 bike 0.02 veh {'bike': 2, 'truck': 3, 'van': 3} sat None
+extra|min staff 2 per hub|SINGLE_1                                          chain   82.37 road  104.52 maxMH   22.15 bike 0.02 veh {'bike': 2, 'truck': 3, 'van': 3} sat None

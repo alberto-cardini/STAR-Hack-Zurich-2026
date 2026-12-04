@@ -1,0 +1,42 @@
+{
+ "S2 road_benchmark (reproduce)": 104.52,
+ "18t diesel per shipper (base)": {
+  "chf_per_eup": 104.52,
+  "lead_from_loading_h": 3.19,
+  "lead_from_departure_h": 2.69
+ },
+ "18t electric per shipper": {
+  "chf_per_eup": 100.7,
+  "lead_from_loading_h": 3.19,
+  "lead_from_departure_h": 2.69
+ },
+ "18t diesel, multi-shipper bundled per address": {
+  "chf_per_eup": 91.07,
+  "lead_from_loading_h": 2.83,
+  "lead_from_departure_h": 2.31
+ },
+ "18t electric, multi-shipper bundled per address": {
+  "chf_per_eup": 87.58,
+  "lead_from_loading_h": 2.83,
+  "lead_from_departure_h": 2.31
+ },
+ "18t diesel, cost-basis night (10% supplement, no +50% off-hours)": {
+  "chf_per_eup": 93.91,
+  "lead_from_loading_h": 3.19,
+  "lead_from_departure_h": 2.69
+ },
+ "18t diesel, stop time +5 min (15 min)": {
+  "chf_per_eup": 133.04,
+  "lead_from_loading_h": 3.32,
+  "lead_from_departure_h": 2.86
+ },
+ "18t diesel, urban speed x0.8": {
+  "chf_per_eup": 111.63,
+  "lead_from_loading_h": 3.24,
+  "lead_from_departure_h": 2.74
+ },
+ "hand check cafe tour (3 stops x 2 EUP, pre-07)": {
+  "model": 101.93,
+  "hand": 101.93
+ }
+}

@@ -1,0 +1,626 @@
+{
+ "C": {
+  "landuse_within_250m": [
+   [
+    62,
+    "commercial",
+    ""
+   ],
+   [
+    84,
+    "commercial",
+    ""
+   ],
+   [
+    107,
+    "commercial",
+    ""
+   ],
+   [
+    162,
+    "commercial",
+    ""
+   ],
+   [
+    197,
+    "storage",
+    ""
+   ],
+   [
+    216,
+    "residential",
+    ""
+   ],
+   [
+    218,
+    "commercial",
+    ""
+   ],
+   [
+    218,
+    "construction",
+    ""
+   ],
+   [
+    249,
+    "residential",
+    "Tower55"
+   ]
+  ],
+  "residential_buildings": {},
+  "nearest_residential_m": 198,
+  "junctions": [
+   [
+    1251,
+    "Schwamendingen",
+    "3"
+   ],
+   [
+    1360,
+    "Z\u00fcrich Aubrugg",
+    "4"
+   ],
+   [
+    1399,
+    "Z\u00fcrich Unterstrass",
+    "2"
+   ],
+   [
+    1410,
+    "Verzweigung Z\u00fcrich Ost",
+    "5"
+   ],
+   [
+    1595,
+    "Z\u00fcrich Seebach",
+    "62"
+   ],
+   [
+    1637,
+    "Verzweigung Z\u00fcrich Nord",
+    "63"
+   ],
+   [
+    1733,
+    "Verzweigung Z\u00fcrich Nord",
+    "63"
+   ],
+   [
+    1840,
+    "Verzweigung Z\u00fcrich Nord",
+    "63"
+   ],
+   [
+    1880,
+    "Z\u00fcrich Unterstrass",
+    "2"
+   ],
+   [
+    2044,
+    "Z\u00fcrich Seebach",
+    "62"
+   ],
+   [
+    2298,
+    "Opfikon",
+    "9"
+   ],
+   [
+    2780,
+    "Glattbrugg",
+    "8"
+   ],
+   [
+    3045,
+    "Glattbrugg",
+    "8"
+   ],
+   [
+    3140,
+    "Wallisellen",
+    "65"
+   ]
+  ],
+  "named_nonres_buildings_150m": [
+   [
+    17,
+    "yes",
+    "",
+    " "
+   ],
+   [
+    30,
+    "commercial",
+    "",
+    "Thurgauerstrasse 38"
+   ],
+   [
+    50,
+    "commercial",
+    "",
+    "Thurgauerstrasse 36"
+   ],
+   [
+    78,
+    "commercial",
+    "",
+    "Thurgauerstrasse 34"
+   ],
+   [
+    84,
+    "commercial",
+    "Airgate",
+    "Thurgauerstrasse 40"
+   ],
+   [
+    87,
+    "commercial",
+    "Quadro Tower",
+    " "
+   ],
+   [
+    106,
+    "commercial",
+    "",
+    "Thurgauerstrasse 32"
+   ],
+   [
+    108,
+    "commercial",
+    "",
+    "Thurgauerstrasse 30"
+   ],
+   [
+    111,
+    "commercial",
+    "",
+    "Thurgauerstrasse 39"
+   ],
+   [
+    133,
+    "service",
+    "",
+    " "
+   ],
+   [
+    140,
+    "commercial",
+    "Autocity Emil Frey Z\u00fcrich Nord",
+    "Thurgauerstrasse 35"
+   ],
+   [
+    143,
+    "service",
+    "",
+    " "
+   ],
+   [
+    145,
+    "service",
+    "",
+    " "
+   ],
+   [
+    147,
+    "office",
+    "Messeturm",
+    "Hagenholzstrasse 41a"
+   ]
+  ],
+  "residential_buildings_within_m": {
+   "100": 0,
+   "200": 1,
+   "300": 18
+  }
+ },
+ "C2": {
+  "landuse_within_250m": [
+   [
+    60,
+    "construction",
+    ""
+   ],
+   [
+    129,
+    "commercial",
+    ""
+   ],
+   [
+    138,
+    "construction",
+    ""
+   ],
+   [
+    170,
+    "residential",
+    "Wohnsiedlung Leutschenbach"
+   ],
+   [
+    193,
+    "commercial",
+    ""
+   ],
+   [
+    195,
+    "construction",
+    ""
+   ],
+   [
+    214,
+    "industrial",
+    "Busgarage Hagenholz"
+   ],
+   [
+    218,
+    "residential",
+    ""
+   ]
+  ],
+  "residential_buildings": {},
+  "nearest_residential_m": 68,
+  "junctions": [
+   [
+    1023,
+    "Verzweigung Z\u00fcrich Ost",
+    "5"
+   ],
+   [
+    1042,
+    "Z\u00fcrich Aubrugg",
+    "4"
+   ],
+   [
+    1054,
+    "Verzweigung Z\u00fcrich Nord",
+    "63"
+   ],
+   [
+    1122,
+    "Verzweigung Z\u00fcrich Nord",
+    "63"
+   ],
+   [
+    1179,
+    "Verzweigung Z\u00fcrich Nord",
+    "63"
+   ],
+   [
+    1255,
+    "Schwamendingen",
+    "3"
+   ],
+   [
+    1398,
+    "Z\u00fcrich Seebach",
+    "62"
+   ],
+   [
+    1732,
+    "Opfikon",
+    "9"
+   ],
+   [
+    1778,
+    "Z\u00fcrich Unterstrass",
+    "2"
+   ],
+   [
+    2055,
+    "Z\u00fcrich Seebach",
+    "62"
+   ],
+   [
+    2281,
+    "Glattbrugg",
+    "8"
+   ],
+   [
+    2332,
+    "Z\u00fcrich Unterstrass",
+    "2"
+   ],
+   [
+    2585,
+    "Glattbrugg",
+    "8"
+   ],
+   [
+    2639,
+    "Wallisellen",
+    "65"
+   ]
+  ],
+  "named_nonres_buildings_150m": [
+   [
+    13,
+    "commercial",
+    "",
+    "Fernsehstrasse 4"
+   ],
+   [
+    46,
+    "commercial",
+    "",
+    "Fernsehstrasse 14"
+   ],
+   [
+    71,
+    "commercial",
+    "Schweizer Radio und Fernsehen",
+    "Fernsehstrasse 2"
+   ],
+   [
+    88,
+    "industrial",
+    "",
+    "Fernsehstrasse 3"
+   ],
+   [
+    106,
+    "industrial",
+    "",
+    "Fernsehstrasse 1"
+   ],
+   [
+    106,
+    "roof",
+    "",
+    " "
+   ],
+   [
+    114,
+    "office",
+    "",
+    " "
+   ],
+   [
+    123,
+    "kindergarten",
+    "",
+    "Riedgrabenweg 210"
+   ],
+   [
+    143,
+    "office",
+    "BlueWhite Business Center",
+    " "
+   ],
+   [
+    143,
+    "roof",
+    "",
+    " "
+   ],
+   [
+    149,
+    "roof",
+    "",
+    " "
+   ]
+  ],
+  "residential_buildings_within_m": {
+   "100": 4,
+   "200": 14,
+   "300": 48
+  }
+ },
+ "C3": {
+  "landuse_within_250m": [
+   [
+    55,
+    "industrial",
+    "Toggenburger"
+   ],
+   [
+    169,
+    "meadow",
+    ""
+   ],
+   [
+    180,
+    "allotments",
+    ""
+   ],
+   [
+    191,
+    "forest",
+    ""
+   ],
+   [
+    196,
+    "industrial",
+    "H\u00f6here Fachschule f\u00fcr Rettungsberufe"
+   ],
+   [
+    197,
+    "meadow",
+    ""
+   ],
+   [
+    223,
+    "industrial",
+    ""
+   ],
+   [
+    239,
+    "forest",
+    ""
+   ],
+   [
+    240,
+    "industrial",
+    "Kehrichtverwertungsanlage Hagenholz"
+   ]
+  ],
+  "residential_buildings": {},
+  "nearest_residential_m": 316,
+  "junctions": [
+   [
+    824,
+    "Verzweigung Z\u00fcrich Nord",
+    "63"
+   ],
+   [
+    835,
+    "Verzweigung Z\u00fcrich Ost",
+    "5"
+   ],
+   [
+    883,
+    "Verzweigung Z\u00fcrich Nord",
+    "63"
+   ],
+   [
+    901,
+    "Verzweigung Z\u00fcrich Nord",
+    "63"
+   ],
+   [
+    904,
+    "Z\u00fcrich Aubrugg",
+    "4"
+   ],
+   [
+    1298,
+    "Schwamendingen",
+    "3"
+   ],
+   [
+    1528,
+    "Z\u00fcrich Seebach",
+    "62"
+   ],
+   [
+    1541,
+    "Opfikon",
+    "9"
+   ],
+   [
+    1977,
+    "Z\u00fcrich Unterstrass",
+    "2"
+   ],
+   [
+    2142,
+    "Glattbrugg",
+    "8"
+   ],
+   [
+    2256,
+    "Z\u00fcrich Seebach",
+    "62"
+   ],
+   [
+    2311,
+    "Wallisellen",
+    "65"
+   ],
+   [
+    2472,
+    "Glattbrugg",
+    "8"
+   ],
+   [
+    2551,
+    "Z\u00fcrich Unterstrass",
+    "2"
+   ]
+  ],
+  "named_nonres_buildings_150m": [
+   [
+    44,
+    "industrial",
+    "",
+    "Hagenholzstrasse 121"
+   ],
+   [
+    73,
+    "industrial",
+    "",
+    " "
+   ],
+   [
+    98,
+    "roof",
+    "",
+    "Hagenholzstrasse 119.2"
+   ],
+   [
+    116,
+    "commercial",
+    "",
+    "Hagenholzstrasse 116b"
+   ],
+   [
+    122,
+    "commercial",
+    "",
+    "Hagenholzstrasse 119"
+   ],
+   [
+    131,
+    "commercial",
+    "",
+    "Hagenholzstrasse 116a"
+   ],
+   [
+    141,
+    "commercial",
+    "",
+    "Hagenholzstrasse 116"
+   ]
+  ],
+  "residential_buildings_within_m": {
+   "100": 0,
+   "200": 0,
+   "300": 0
+  }
+ },
+ "osrm_detour": {
+  "C": {
+   "km_weighted_out": 1.328,
+   "km_weighted_in": 1.23,
+   "mean_straight_km": 4.87,
+   "mean_road_km_out": 6.46,
+   "mean_road_km_in": 5.98,
+   "mean_freeflow_min_out": 11.9,
+   "median_ratio": 1.316
+  },
+  "C2": {
+   "km_weighted_out": 1.367,
+   "km_weighted_in": 1.428,
+   "mean_straight_km": 5.29,
+   "mean_road_km_out": 7.23,
+   "mean_road_km_in": 7.55,
+   "mean_freeflow_min_out": 13.2,
+   "median_ratio": 1.336
+  },
+  "C3": {
+   "km_weighted_out": 1.362,
+   "km_weighted_in": 1.365,
+   "mean_straight_km": 5.46,
+   "mean_road_km_out": 7.44,
+   "mean_road_km_in": 7.46,
+   "mean_freeflow_min_out": 13.6,
+   "median_ratio": 1.336
+  },
+  "A": {
+   "km_weighted_out": 1.391,
+   "km_weighted_in": 1.424,
+   "mean_straight_km": 2.76,
+   "mean_road_km_out": 3.84,
+   "mean_road_km_in": 3.93,
+   "mean_freeflow_min_out": 7.4,
+   "median_ratio": 1.441
+  },
+  "B": {
+   "km_weighted_out": 1.471,
+   "km_weighted_in": 1.658,
+   "mean_straight_km": 1.84,
+   "mean_road_km_out": 2.7,
+   "mean_road_km_in": 3.05,
+   "mean_freeflow_min_out": 5.4,
+   "median_ratio": 1.345
+  }
+ }
+}

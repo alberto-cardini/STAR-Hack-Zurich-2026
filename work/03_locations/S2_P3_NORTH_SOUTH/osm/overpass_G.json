@@ -1,0 +1,7706 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-04T20:41:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 453882,
+  "lat": 47.3309987,
+  "lon": 8.5279735,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Wollishofen",
+    "ref": "33"
+  }
+},
+{
+  "type": "node",
+  "id": 71324897,
+  "lat": 47.3933897,
+  "lon": 8.4988731,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Hardturm",
+    "ref": "3"
+  }
+},
+{
+  "type": "node",
+  "id": 260747056,
+  "lat": 47.3677619,
+  "lon": 8.5238569,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Wiedikon",
+    "ref": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 261614885,
+  "lat": 47.3538965,
+  "lon": 8.5246879,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Brunau",
+    "ref": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 261617754,
+  "lat": 47.3479649,
+  "lon": 8.5212931,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Verzweigung Zürich Süd",
+    "ref": "32"
+  }
+},
+{
+  "type": "node",
+  "id": 262301456,
+  "lat": 47.3267810,
+  "lon": 8.5310045,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Wollishofen",
+    "ref": "33"
+  }
+},
+{
+  "type": "node",
+  "id": 366131470,
+  "lat": 47.3855520,
+  "lon": 8.5367878,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Letten",
+    "ref": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 1043342322,
+  "lat": 47.3853127,
+  "lon": 8.5371441,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Letten",
+    "ref": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 1261444152,
+  "lat": 47.3628473,
+  "lon": 8.5180854,
+  "tags": {
+    "ele": "421",
+    "name": "Zürich Binz",
+    "network": "ZVV",
+    "operator": "SZU",
+    "public_transport": "station",
+    "railway": "halt",
+    "railway:ref": "ZBZ",
+    "uic_name": "Zürich Binz",
+    "uic_ref": "8503051",
+    "wheelchair": "yes",
+    "wikidata": "Q8076076"
+  }
+},
+{
+  "type": "node",
+  "id": 1264771132,
+  "lat": 47.3626083,
+  "lon": 8.5220149,
+  "tags": {
+    "check_date:wheelchair": "2026-01-20",
+    "ele": "418",
+    "name": "Zürich Giesshübel",
+    "network": "ZVV",
+    "operator": "SZU",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "ZGH",
+    "uic_name": "Zürich Giesshübel",
+    "uic_ref": "8503091",
+    "wheelchair": "yes",
+    "wikidata": "Q801675"
+  }
+},
+{
+  "type": "node",
+  "id": 1264808495,
+  "lat": 47.3580067,
+  "lon": 8.5218339,
+  "tags": {
+    "ele": "420",
+    "name": "Zürich Saalsporthalle",
+    "network": "ZVV",
+    "operator": "SZU",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "ZSAA",
+    "uic_name": "Zürich Saalsporthalle",
+    "uic_ref": "8503087",
+    "wikidata": "Q8076079"
+  }
+},
+{
+  "type": "node",
+  "id": 1270614835,
+  "lat": 47.3641833,
+  "lon": 8.5307605,
+  "tags": {
+    "ele": "409",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "internet_access:operator": "SBB",
+    "name": "Zürich Enge",
+    "network": "ZVV",
+    "operator": "SBB",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "ZEN",
+    "uic_name": "Zürich Enge",
+    "uic_ref": "8503010",
+    "wheelchair": "yes",
+    "wikidata": "Q801676"
+  }
+},
+{
+  "type": "node",
+  "id": 1507924261,
+  "lat": 47.3439135,
+  "lon": 8.5167113,
+  "tags": {
+    "highway": "motorway_junction",
+    "maxspeed": "80",
+    "name": "Verzweigung Zürich Süd",
+    "ref": "32",
+    "traffic_sign": "maxspeed"
+  }
+},
+{
+  "type": "node",
+  "id": 5208180585,
+  "lat": 47.3477111,
+  "lon": 8.5212902,
+  "tags": {
+    "highway": "motorway_junction"
+  }
+},
+{
+  "type": "node",
+  "id": 11249159161,
+  "lat": 47.3388272,
+  "lon": 8.5226433,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Verzweigung Zürich Süd",
+    "ref": "32"
+  }
+},
+{
+  "type": "way",
+  "id": 8008909,
+  "center": {
+    "lat": 47.3631947,
+    "lon": 8.5238269
+  },
+  "tags": {
+    "bicycle": "designated",
+    "class:bicycle": "1",
+    "foot": "designated",
+    "highway": "path",
+    "lit": "yes",
+    "name": "Sihlpromenade",
+    "segregated": "no",
+    "surface": "asphalt",
+    "wikidata": "Q27325773"
+  }
+},
+{
+  "type": "way",
+  "id": 14944432,
+  "center": {
+    "lat": 47.3582428,
+    "lon": 8.5217385
+  },
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "layer": "1",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "103",
+    "railway:etcs": "1",
+    "railway:track_ref": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 14944470,
+  "center": {
+    "lat": 47.3575095,
+    "lon": 8.5221711
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "maxspeed": "55",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "103",
+    "railway:etcs": "1",
+    "railway:track_ref": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 23838300,
+  "center": {
+    "lat": 47.3655867,
+    "lon": 8.5227463
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "1",
+    "railway": "rail",
+    "railway:block": "303",
+    "railway:etcs": "1",
+    "railway:traffic_mode": "freight",
+    "ref": "717",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 23920650,
+  "center": {
+    "lat": 47.3590863,
+    "lon": 8.5166587
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "oneway": "yes",
+    "operator": "VBZ",
+    "railway": "tram",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 24544909,
+  "center": {
+    "lat": 47.3604348,
+    "lon": 8.5244125
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "119",
+    "addr:postcode": "8002",
+    "addr:street": "Bederstrasse",
+    "building": "apartments",
+    "building:levels": "6",
+    "roof:levels": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 24669166,
+  "center": {
+    "lat": 47.3612878,
+    "lon": 8.5219520
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "foot": "use_sidepath",
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Staffelstrasse",
+    "sidewalk:both": "separate",
+    "source:width": "ARCore",
+    "surface": "asphalt",
+    "width": "6.1",
+    "wikidata": "Q27324832"
+  }
+},
+{
+  "type": "way",
+  "id": 24669167,
+  "center": {
+    "lat": 47.3604738,
+    "lon": 8.5223350
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "foot": "use_sidepath",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Ruhestrasse",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q27331495"
+  }
+},
+{
+  "type": "way",
+  "id": 26524624,
+  "center": {
+    "lat": 47.3607399,
+    "lon": 8.5218041
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "foot": "use_sidepath",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Rüdigerstrasse",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "wikidata": "Q27331500"
+  }
+},
+{
+  "type": "way",
+  "id": 26524625,
+  "center": {
+    "lat": 47.3608570,
+    "lon": 8.5210268
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "maxspeed": "30",
+    "name": "Staffelstrasse",
+    "oneway": "yes",
+    "sidewalk:both": "no",
+    "source:width": "ARCore",
+    "surface": "asphalt",
+    "vehicle": "private",
+    "width": "6.1",
+    "wikidata": "Q27324832"
+  }
+},
+{
+  "type": "way",
+  "id": 28860581,
+  "center": {
+    "lat": 47.3627534,
+    "lon": 8.5221047
+  },
+  "tags": {
+    "disused:railway:block": "W6",
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:etcs": "1",
+    "railway:track_ref": "2",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 28860877,
+  "center": {
+    "lat": 47.3603820,
+    "lon": 8.5179252
+  },
+  "tags": {
+    "landuse": "military"
+  }
+},
+{
+  "type": "way",
+  "id": 30611737,
+  "center": {
+    "lat": 47.3588515,
+    "lon": 8.5226141
+  },
+  "tags": {
+    "building": "commercial",
+    "name": "Sihlcity",
+    "operator": "Wincasa",
+    "shop": "mall",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 30612271,
+  "center": {
+    "lat": 47.3578964,
+    "lon": 8.5219817
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "layer": "2",
+    "lit": "yes",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "1",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 30612294,
+  "center": {
+    "lat": 47.3577248,
+    "lon": 8.5219136
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bridge": "yes",
+    "layer": "2",
+    "lit": "yes",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "2",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 30612344,
+  "center": {
+    "lat": 47.3627051,
+    "lon": 8.5220498
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "layer": "1",
+    "lit": "yes",
+    "noname": "yes",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "1",
+    "shelter": "yes",
+    "tactile_paving": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 31896640,
+  "center": {
+    "lat": 47.3618424,
+    "lon": 8.5251113
+  },
+  "tags": {
+    "access": "yes",
+    "description": "Spiel- und Liegewiese",
+    "landuse": "grass",
+    "leisure": "playground",
+    "name": "Klopstockwiese",
+    "operator": "Grün Stadt Zürich",
+    "ref": "77"
+  }
+},
+{
+  "type": "way",
+  "id": 35932592,
+  "center": {
+    "lat": 47.3623254,
+    "lon": 8.5225192
+  },
+  "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 35932596,
+  "center": {
+    "lat": 47.3637724,
+    "lon": 8.5231171
+  },
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "layer": "1",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "22",
+    "railway:etcs": "1",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 38307042,
+  "center": {
+    "lat": 47.3597727,
+    "lon": 8.5224804
+  },
+  "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "lit": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 38527398,
+  "center": {
+    "lat": 47.3607510,
+    "lon": 8.5208875
+  },
+  "tags": {
+    "highway": "footway",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 38527400,
+  "center": {
+    "lat": 47.3607899,
+    "lon": 8.5220776
+  },
+  "tags": {
+    "access": "private",
+    "highway": "service",
+    "maxspeed": "50",
+    "service": "parking_aisle",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 38527402,
+  "center": {
+    "lat": 47.3602341,
+    "lon": 8.5216217
+  },
+  "tags": {
+    "landuse": "residential"
+  }
+},
+{
+  "type": "way",
+  "id": 38527405,
+  "center": {
+    "lat": 47.3610839,
+    "lon": 8.5222027
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "6",
+    "roof:levels": "0",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 42833980,
+  "center": {
+    "lat": 47.3601258,
+    "lon": 8.5208240
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "20",
+    "addr:postcode": "8045",
+    "addr:street": "Edenstrasse",
+    "building": "commercial",
+    "owner": "Intershop Holding",
+    "website": "http://www.edenstrasse20.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 42833981,
+  "center": {
+    "lat": 47.3604110,
+    "lon": 8.5216223
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "15",
+    "addr:postcode": "8045",
+    "addr:street": "Rüdigerstrasse",
+    "building": "commercial",
+    "building:colour": "#fff4e3",
+    "building:levels": "4",
+    "building:material": "plaster",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 42833982,
+  "center": {
+    "lat": 47.3600698,
+    "lon": 8.5215083
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "12",
+    "addr:postcode": "8045",
+    "addr:street": "Edenstrasse",
+    "amenity": "school",
+    "building": "school",
+    "name": "Jüdische Schule Knaben",
+    "operator:type": "private",
+    "religion": "jewish"
+  }
+},
+{
+  "type": "way",
+  "id": 42885290,
+  "center": {
+    "lat": 47.3593897,
+    "lon": 8.5199427
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "1",
+    "addr:postcode": "8045",
+    "addr:street": "Bubenbergstrasse",
+    "building": "industrial",
+    "owner": "Tamedia",
+    "start_date": "1974"
+  }
+},
+{
+  "type": "way",
+  "id": 42885291,
+  "center": {
+    "lat": 47.3596509,
+    "lon": 8.5230916
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "15",
+    "addr:postcode": "8045",
+    "addr:street": "Giesshübelstrasse",
+    "building": "commercial",
+    "building:levels": "6",
+    "roof:levels": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 42945497,
+  "center": {
+    "lat": 47.3593778,
+    "lon": 8.5220429
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "12",
+    "addr:postcode": "8045",
+    "addr:street": "Giesshübelstrasse",
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 42945498,
+  "center": {
+    "lat": 47.3593597,
+    "lon": 8.5217830
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "21",
+    "addr:postcode": "8045",
+    "addr:street": "Lerchenstrasse",
+    "building": "apartments",
+    "building:levels": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 42945499,
+  "center": {
+    "lat": 47.3597787,
+    "lon": 8.5216829
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "9",
+    "addr:postcode": "8045",
+    "addr:street": "Edenstrasse",
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 42945500,
+  "center": {
+    "lat": 47.3606672,
+    "lon": 8.5206547
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housename": "eden7",
+    "addr:housenumber": "13",
+    "addr:postcode": "8045",
+    "addr:street": "Staffelstrasse",
+    "building": "apartments",
+    "building:levels": "7",
+    "note": "Eigentumswohnungen",
+    "owner": "Intershop Holding",
+    "website": "http://www.eden7.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 42945534,
+  "center": {
+    "lat": 47.3597755,
+    "lon": 8.5223687
+  },
+  "tags": {
+    "building": "commercial",
+    "building:levels": "6",
+    "roof:levels": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 43765418,
+  "center": {
+    "lat": 47.3621438,
+    "lon": 8.5215930
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "21",
+    "addr:postcode": "8045",
+    "addr:street": "Wolframplatz",
+    "building": "office"
+  }
+},
+{
+  "type": "way",
+  "id": 43765419,
+  "center": {
+    "lat": 47.3611533,
+    "lon": 8.5209747
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "10",
+    "addr:postcode": "8045",
+    "addr:street": "Staffelstrasse",
+    "building": "commercial",
+    "owner": "Intershop Holding"
+  }
+},
+{
+  "type": "way",
+  "id": 43765420,
+  "center": {
+    "lat": 47.3605283,
+    "lon": 8.5201853
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housename": "edendrei",
+    "addr:housenumber": "14",
+    "addr:postcode": "8045",
+    "addr:street": "Staffelstrasse",
+    "building": "apartments",
+    "note": "Eigentumswohnungen",
+    "owner": "Intershop Holding"
+  }
+},
+{
+  "type": "way",
+  "id": 43765421,
+  "center": {
+    "lat": 47.3594411,
+    "lon": 8.5211880
+  },
+  "tags": {
+    "building": "commercial",
+    "building:levels": "5",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 43765487,
+  "center": {
+    "lat": 47.3605137,
+    "lon": 8.5196122
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "162",
+    "addr:postcode": "8045",
+    "addr:street": "Manessestrasse",
+    "building": "industrial",
+    "building:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 44081208,
+  "center": {
+    "lat": 47.3623904,
+    "lon": 8.5199694
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "27",
+    "addr:postcode": "8045",
+    "addr:street": "Eichstrasse",
+    "building": "commercial",
+    "building:levels": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 44176808,
+  "center": {
+    "lat": 47.3628318,
+    "lon": 8.5218962
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "3",
+    "addr:postcode": "8045",
+    "addr:street": "Eichstrasse",
+    "building": "industrial",
+    "building:levels": "2",
+    "roof:levels": "1",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 44176810,
+  "center": {
+    "lat": 47.3627123,
+    "lon": 8.5214862
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "7",
+    "addr:postcode": "8045",
+    "addr:street": "Eichstrasse",
+    "building": "apartments",
+    "building:levels": "3",
+    "roof:levels": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 44758197,
+  "center": {
+    "lat": 47.3603833,
+    "lon": 8.5226363
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "204",
+    "addr:postcode": "8045",
+    "addr:street": "Manessestrasse",
+    "building": "apartments",
+    "building:levels": "3",
+    "owner": "Swissinvest Immobilien",
+    "roof:levels": "1",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 44758212,
+  "center": {
+    "lat": 47.3598677,
+    "lon": 8.5239760
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "3",
+    "addr:postcode": "8002",
+    "addr:street": "Lessingstrasse",
+    "building": "office",
+    "building:levels": "5",
+    "roof:levels": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 44774431,
+  "center": {
+    "lat": 47.3620403,
+    "lon": 8.5230144
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "layer": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Sihlhochstrasse",
+    "oneway": "yes",
+    "ref": "A3W",
+    "surface": "asphalt",
+    "toll": "yes",
+    "wikidata": "Q105037848"
+  }
+},
+{
+  "type": "way",
+  "id": 52327498,
+  "center": {
+    "lat": 47.3607857,
+    "lon": 8.5215893
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housename": "edeneins Haus B",
+    "addr:housenumber": "5",
+    "addr:postcode": "8045",
+    "addr:street": "Rüdigerstrasse",
+    "building": "apartments",
+    "building:levels": "6",
+    "note": "Eigentumswohnungen",
+    "owner": "Intershop Holding"
+  }
+},
+{
+  "type": "way",
+  "id": 52327499,
+  "center": {
+    "lat": 47.3608253,
+    "lon": 8.5210937
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housename": "edeneins Haus A",
+    "addr:housenumber": "7",
+    "addr:postcode": "8045",
+    "addr:street": "Rüdigerstrasse",
+    "building": "apartments",
+    "building:levels": "6",
+    "note": "Eigentumswohnungen",
+    "owner": "Intershop Holding"
+  }
+},
+{
+  "type": "way",
+  "id": 52327501,
+  "center": {
+    "lat": 47.3602068,
+    "lon": 8.5216392
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "17",
+    "addr:postcode": "8045",
+    "addr:street": "Rüdigerstrasse",
+    "building": "commercial",
+    "building:levels": "5",
+    "roof:levels": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 52327657,
+  "center": {
+    "lat": 47.3610896,
+    "lon": 8.5215026
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housename": "edeneins Haus B",
+    "addr:housenumber": "1",
+    "addr:postcode": "8045",
+    "addr:street": "Rüdigerstrasse",
+    "building": "apartments",
+    "building:levels": "6",
+    "note": "Eigentumswohnungen",
+    "owner": "Intershop Holding"
+  }
+},
+{
+  "type": "way",
+  "id": 52327658,
+  "center": {
+    "lat": 47.3609305,
+    "lon": 8.5215594
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housename": "edeneins Haus B",
+    "addr:housenumber": "3",
+    "addr:postcode": "8045",
+    "addr:street": "Rüdigerstrasse",
+    "building": "apartments",
+    "building:levels": "6",
+    "note": "Eigentumswohnungen",
+    "owner": "Intershop Holding"
+  }
+},
+{
+  "type": "way",
+  "id": 53063210,
+  "center": {
+    "lat": 47.3616896,
+    "lon": 8.5223439
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "170",
+    "addr:postcode": "8045",
+    "addr:street": "Manessestrasse",
+    "building": "commercial",
+    "building:levels": "5",
+    "roof:levels": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 53063211,
+  "center": {
+    "lat": 47.3616572,
+    "lon": 8.5220693
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "172",
+    "addr:postcode": "8045",
+    "addr:street": "Manessestrasse",
+    "building": "commercial",
+    "building:levels": "1",
+    "roof:levels": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 53063213,
+  "center": {
+    "lat": 47.3614271,
+    "lon": 8.5217951
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "6",
+    "addr:postcode": "8045",
+    "addr:street": "Staffelstrasse",
+    "building": "apartments",
+    "building:levels": "4",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 53063214,
+  "center": {
+    "lat": 47.3614107,
+    "lon": 8.5219951
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "4",
+    "addr:postcode": "8045",
+    "addr:street": "Staffelstrasse",
+    "building": "apartments",
+    "building:levels": "4",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 53063215,
+  "center": {
+    "lat": 47.3614234,
+    "lon": 8.5221863
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "2",
+    "addr:postcode": "8045",
+    "addr:street": "Staffelstrasse",
+    "building": "apartments",
+    "building:levels": "5",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 53063217,
+  "center": {
+    "lat": 47.3614577,
+    "lon": 8.5223752
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "186",
+    "addr:postcode": "8045",
+    "addr:street": "Manessestrasse",
+    "building": "apartments",
+    "building:levels": "5",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 53063380,
+  "center": {
+    "lat": 47.3607713,
+    "lon": 8.5221100
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "10",
+    "addr:postcode": "8045",
+    "addr:street": "Rüdigerstrasse",
+    "building": "commercial",
+    "building:levels": "4",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 53063381,
+  "center": {
+    "lat": 47.3607926,
+    "lon": 8.5225326
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "198",
+    "addr:postcode": "8045",
+    "addr:street": "Manessestrasse",
+    "building": "apartments",
+    "building:levels": "5",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 53063383,
+  "center": {
+    "lat": 47.3606223,
+    "lon": 8.5225311
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "200",
+    "addr:postcode": "8045",
+    "addr:street": "Manessestrasse",
+    "building": "apartments",
+    "building:levels": "4",
+    "roof:levels": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 53063385,
+  "center": {
+    "lat": 47.3605926,
+    "lon": 8.5223183
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "2",
+    "addr:postcode": "8045",
+    "addr:street": "Ruhestrasse",
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 53063386,
+  "center": {
+    "lat": 47.3605798,
+    "lon": 8.5221830
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "4",
+    "addr:postcode": "8045",
+    "addr:street": "Ruhestrasse",
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 53063388,
+  "center": {
+    "lat": 47.3606537,
+    "lon": 8.5220092
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "12",
+    "addr:postcode": "8045",
+    "addr:street": "Rüdigerstrasse",
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 53063545,
+  "center": {
+    "lat": 47.3603261,
+    "lon": 8.5222141
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "7",
+    "addr:postcode": "8045",
+    "addr:street": "Ruhestrasse",
+    "building": "apartments",
+    "owner": "Swissinvest Immobilien",
+    "start_date": "1910..1911"
+  }
+},
+{
+  "type": "way",
+  "id": 53063546,
+  "center": {
+    "lat": 47.3600765,
+    "lon": 8.5221159
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "8",
+    "addr:postcode": "8045",
+    "addr:street": "Edenstrasse",
+    "building": "apartments",
+    "building:levels": "5",
+    "roof:levels": "0",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 107459421,
+  "center": {
+    "lat": 47.3625962,
+    "lon": 8.5218440
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "disused",
+    "railway:block": "W7",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110403387,
+  "center": {
+    "lat": 47.3638636,
+    "lon": 8.5231367
+  },
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "layer": "1",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W1",
+    "railway:etcs": "1",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110403397,
+  "center": {
+    "lat": 47.3626511,
+    "lon": 8.5218974
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W4",
+    "railway:etcs": "1",
+    "railway:track_ref": "2",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110403403,
+  "center": {
+    "lat": 47.3638577,
+    "lon": 8.5231157
+  },
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "layer": "1",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W1",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110403410,
+  "center": {
+    "lat": 47.3634134,
+    "lon": 8.5223898
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "1",
+    "railway": "rail",
+    "railway:block": "W5",
+    "railway:etcs": "1",
+    "railway:traffic_mode": "freight",
+    "ref": "717",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110403414,
+  "center": {
+    "lat": 47.3624675,
+    "lon": 8.5216386
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "1",
+    "railway": "rail",
+    "railway:block": "W9",
+    "railway:etcs": "1",
+    "ref": "713",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000",
+    "wikipedia": "de:Uetlibergbahn"
+  }
+},
+{
+  "type": "way",
+  "id": 110403415,
+  "center": {
+    "lat": 47.3623405,
+    "lon": 8.5192906
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "1",
+    "railway": "rail",
+    "railway:block": "410",
+    "railway:etcs": "1",
+    "ref": "713",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000",
+    "wikipedia": "de:Uetlibergbahn"
+  }
+},
+{
+  "type": "way",
+  "id": 110403417,
+  "center": {
+    "lat": 47.3622933,
+    "lon": 8.5202024
+  },
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "razed",
+    "service": "spur",
+    "tracks": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 110466509,
+  "center": {
+    "lat": 47.3628110,
+    "lon": 8.5181216
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "lit": "yes",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "1",
+    "shelter": "yes",
+    "tactile_paving": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 110586531,
+  "center": {
+    "lat": 47.3639827,
+    "lon": 8.5224648
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W3",
+    "service": "spur",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110586532,
+  "center": {
+    "lat": 47.3636942,
+    "lon": 8.5224090
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W5",
+    "service": "spur",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110586533,
+  "center": {
+    "lat": 47.3637593,
+    "lon": 8.5224279
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "1",
+    "railway": "rail",
+    "railway:block": "W3",
+    "railway:etcs": "1",
+    "railway:traffic_mode": "freight",
+    "ref": "717",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676782,
+  "center": {
+    "lat": 47.3622263,
+    "lon": 8.5212524
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676783,
+  "center": {
+    "lat": 47.3615890,
+    "lon": 8.5202868
+  },
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "D2",
+    "service": "yard",
+    "tracks": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 110676784,
+  "center": {
+    "lat": 47.3619920,
+    "lon": 8.5196135
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "D14",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676785,
+  "center": {
+    "lat": 47.3618916,
+    "lon": 8.5207177
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676786,
+  "center": {
+    "lat": 47.3621150,
+    "lon": 8.5211771
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W15",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676787,
+  "center": {
+    "lat": 47.3620325,
+    "lon": 8.5209417
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676788,
+  "center": {
+    "lat": 47.3616662,
+    "lon": 8.5206738
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W31",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676789,
+  "center": {
+    "lat": 47.3623329,
+    "lon": 8.5213898
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W10",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676790,
+  "center": {
+    "lat": 47.3622317,
+    "lon": 8.5214289
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W18",
+    "railway:etcs": "1",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676791,
+  "center": {
+    "lat": 47.3591614,
+    "lon": 8.5209547
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W73",
+    "railway:etcs": "1",
+    "service": "siding",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676792,
+  "center": {
+    "lat": 47.3608845,
+    "lon": 8.5194363
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "6",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676793,
+  "center": {
+    "lat": 47.3616047,
+    "lon": 8.5204981
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W34",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676794,
+  "center": {
+    "lat": 47.3619350,
+    "lon": 8.5197882
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "D11",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676795,
+  "center": {
+    "lat": 47.3620791,
+    "lon": 8.5206009
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "D9",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676796,
+  "center": {
+    "lat": 47.3616006,
+    "lon": 8.5198358
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "71",
+    "addr:postcode": "8045",
+    "addr:street": "Uetlibergstrasse",
+    "building": "industrial",
+    "name": "SZU Werkstätte"
+  }
+},
+{
+  "type": "way",
+  "id": 110676797,
+  "center": {
+    "lat": 47.3620973,
+    "lon": 8.5202859
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676798,
+  "center": {
+    "lat": 47.3619516,
+    "lon": 8.5197753
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "D12",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676799,
+  "center": {
+    "lat": 47.3620775,
+    "lon": 8.5210950
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W15",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676800,
+  "center": {
+    "lat": 47.3618030,
+    "lon": 8.5206660
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W24",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676802,
+  "center": {
+    "lat": 47.3619864,
+    "lon": 8.5207395
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "D6",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676803,
+  "center": {
+    "lat": 47.3622261,
+    "lon": 8.5214409
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W18",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676804,
+  "center": {
+    "lat": 47.3617421,
+    "lon": 8.5204519
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "D3",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676805,
+  "center": {
+    "lat": 47.3619841,
+    "lon": 8.5209916
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W16",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676806,
+  "center": {
+    "lat": 47.3620128,
+    "lon": 8.5210084
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W16",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676807,
+  "center": {
+    "lat": 47.3618631,
+    "lon": 8.5206000
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "D5",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676808,
+  "center": {
+    "lat": 47.3622418,
+    "lon": 8.5213722
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W12",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676809,
+  "center": {
+    "lat": 47.3621352,
+    "lon": 8.5207835
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676810,
+  "center": {
+    "lat": 47.3620900,
+    "lon": 8.5204228
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676812,
+  "center": {
+    "lat": 47.3619748,
+    "lon": 8.5196259
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "D13",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676813,
+  "center": {
+    "lat": 47.3620923,
+    "lon": 8.5207632
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "D8",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676814,
+  "center": {
+    "lat": 47.3618542,
+    "lon": 8.5208921
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W19",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676815,
+  "center": {
+    "lat": 47.3589735,
+    "lon": 8.5211894
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W73",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676816,
+  "center": {
+    "lat": 47.3600906,
+    "lon": 8.5183941
+  },
+  "tags": {
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "razed",
+    "service": "yard",
+    "tracks": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 110676818,
+  "center": {
+    "lat": 47.3622305,
+    "lon": 8.5212502
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676819,
+  "center": {
+    "lat": 47.3619326,
+    "lon": 8.5199639
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "D10",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676820,
+  "center": {
+    "lat": 47.3625110,
+    "lon": 8.5217208
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W7",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676821,
+  "center": {
+    "lat": 47.3623909,
+    "lon": 8.5215156
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W9",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676822,
+  "center": {
+    "lat": 47.3616128,
+    "lon": 8.5203772
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676823,
+  "center": {
+    "lat": 47.3621050,
+    "lon": 8.5205873
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676824,
+  "center": {
+    "lat": 47.3617610,
+    "lon": 8.5204388
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "D4",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676825,
+  "center": {
+    "lat": 47.3622040,
+    "lon": 8.5213326
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W12",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676826,
+  "center": {
+    "lat": 47.3622028,
+    "lon": 8.5210713
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110676828,
+  "center": {
+    "lat": 47.3614055,
+    "lon": 8.5200412
+  },
+  "tags": {
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "razed",
+    "railway:track_ref": "D1",
+    "service": "yard",
+    "tracks": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 110678975,
+  "center": {
+    "lat": 47.3599234,
+    "lon": 8.5184535
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110678976,
+  "center": {
+    "lat": 47.3599597,
+    "lon": 8.5187116
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "70",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110678984,
+  "center": {
+    "lat": 47.3599469,
+    "lon": 8.5186303
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "71",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110678986,
+  "center": {
+    "lat": 47.3612794,
+    "lon": 8.5201649
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W35",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110678988,
+  "center": {
+    "lat": 47.3597456,
+    "lon": 8.5194560
+  },
+  "tags": {
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "spur",
+    "tracks": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 110678989,
+  "center": {
+    "lat": 47.3607121,
+    "lon": 8.5195395
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W45",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110678991,
+  "center": {
+    "lat": 47.3607149,
+    "lon": 8.5195299
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W45",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110678992,
+  "center": {
+    "lat": 47.3599938,
+    "lon": 8.5190683
+  },
+  "tags": {
+    "gauge": "1435",
+    "note": "previous spur (Anschlussgleis), the rails are still in place, but are not connected to the yard anymore",
+    "operator": "SZU",
+    "railway": "disused",
+    "service": "spur",
+    "tracks": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 110678999,
+  "center": {
+    "lat": 47.3608434,
+    "lon": 8.5196929
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W45",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110679006,
+  "center": {
+    "lat": 47.3612673,
+    "lon": 8.5201726
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W35",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110679009,
+  "center": {
+    "lat": 47.3604603,
+    "lon": 8.5192098
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W48",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110679011,
+  "center": {
+    "lat": 47.3599639,
+    "lon": 8.5185828
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "72",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110679013,
+  "center": {
+    "lat": 47.3604828,
+    "lon": 8.5193097
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W47",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110679016,
+  "center": {
+    "lat": 47.3615958,
+    "lon": 8.5205038
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W34",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110679018,
+  "center": {
+    "lat": 47.3606787,
+    "lon": 8.5192501
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "5",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110679019,
+  "center": {
+    "lat": 47.3616705,
+    "lon": 8.5206590
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W31",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110680662,
+  "center": {
+    "lat": 47.3593989,
+    "lon": 8.5206197
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W72",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110680664,
+  "center": {
+    "lat": 47.3581476,
+    "lon": 8.5217130
+  },
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "layer": "1",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "203",
+    "railway:etcs": "1",
+    "railway:track_ref": "2",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110680665,
+  "center": {
+    "lat": 47.3564788,
+    "lon": 8.5227374
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W91",
+    "railway:etcs": "1",
+    "service": "siding",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110680666,
+  "center": {
+    "lat": 47.3574373,
+    "lon": 8.5221468
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "203",
+    "railway:etcs": "1",
+    "railway:track_ref": "2",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 110683212,
+  "center": {
+    "lat": 47.3564776,
+    "lon": 8.5227293
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W91",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 111425579,
+  "center": {
+    "lat": 47.3634260,
+    "lon": 8.5227859
+  },
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "layer": "1",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W2",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 113971000,
+  "center": {
+    "lat": 47.3627658,
+    "lon": 8.5220354
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W4",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 113971008,
+  "center": {
+    "lat": 47.3630683,
+    "lon": 8.5222495
+  },
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "layer": "1",
+    "operator": "SZU",
+    "passenger_lines": "1",
+    "railway": "rail",
+    "railway:etcs": "1",
+    "railway:traffic_mode": "freight",
+    "ref": "717",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 113971031,
+  "center": {
+    "lat": 47.3627738,
+    "lon": 8.5220330
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "1",
+    "railway": "rail",
+    "railway:block": "W4",
+    "railway:etcs": "1",
+    "railway:traffic_mode": "freight",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 146248936,
+  "center": {
+    "lat": 47.3601966,
+    "lon": 8.5244430
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "6",
+    "addr:postcode": "8002",
+    "addr:street": "Engimattstrasse",
+    "building": "construction",
+    "construction": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 146248972,
+  "center": {
+    "lat": 47.3626649,
+    "lon": 8.5253562
+  },
+  "tags": {
+    "landuse": "allotments",
+    "name": "Schülergarten Klopstock",
+    "operator": "GSG"
+  }
+},
+{
+  "type": "way",
+  "id": 165483124,
+  "center": {
+    "lat": 47.3605549,
+    "lon": 8.5210871
+  },
+  "tags": {
+    "highway": "service",
+    "maxspeed": "30",
+    "motorcar": "no",
+    "motorcycle": "no",
+    "noname": "yes",
+    "service": "driveway",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 169817978,
+  "center": {
+    "lat": 47.3623522,
+    "lon": 8.5269376
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "check_date:shelter": "2025-05-30",
+    "lit": "yes",
+    "name": "Waffenplatzstrasse",
+    "operator": "VBZ",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes",
+    "wheelchair": "yes",
+    "wheelchair:description": "Teilerhöhte Kante, dritte Türe nutzbar"
+  }
+},
+{
+  "type": "way",
+  "id": 169817979,
+  "center": {
+    "lat": 47.3610975,
+    "lon": 8.5250925
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "highway": "platform",
+    "lit": "yes",
+    "name": "Waffenplatzstrasse",
+    "operator": "VBZ",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes",
+    "wheelchair": "yes",
+    "wheelchair:description": "Teilerhöhte Kante, dritte Türe nutzbar"
+  }
+},
+{
+  "type": "way",
+  "id": 172611654,
+  "center": {
+    "lat": 47.3608782,
+    "lon": 8.5204720
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "12",
+    "addr:postcode": "8045",
+    "addr:street": "Staffelstrasse",
+    "building": "commercial",
+    "owner": "Intershop Holding"
+  }
+},
+{
+  "type": "way",
+  "id": 172611655,
+  "center": {
+    "lat": 47.3603403,
+    "lon": 8.5201754
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housename": "edendrei",
+    "addr:housenumber": "16",
+    "addr:postcode": "8045",
+    "addr:street": "Staffelstrasse",
+    "building": "apartments",
+    "note": "Eigentumswohnungen",
+    "owner": "Intershop Holding"
+  }
+},
+{
+  "type": "way",
+  "id": 172611656,
+  "center": {
+    "lat": 47.3601703,
+    "lon": 8.5202217
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housename": "edendrei",
+    "addr:housenumber": "18",
+    "addr:postcode": "8045",
+    "addr:street": "Staffelstrasse",
+    "building": "apartments",
+    "note": "Eigentumswohnungen",
+    "owner": "Intershop Holding"
+  }
+},
+{
+  "type": "way",
+  "id": 172611657,
+  "center": {
+    "lat": 47.3600042,
+    "lon": 8.5203003
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housename": "edendrei",
+    "addr:housenumber": "20",
+    "addr:postcode": "8045",
+    "addr:street": "Staffelstrasse",
+    "building": "apartments",
+    "note": "Eigentumswohnungen",
+    "owner": "Intershop Holding"
+  }
+},
+{
+  "type": "way",
+  "id": 172611659,
+  "center": {
+    "lat": 47.3597984,
+    "lon": 8.5204239
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housename": "edendrei",
+    "addr:housenumber": "22",
+    "addr:postcode": "8045",
+    "addr:street": "Staffelstrasse",
+    "building": "apartments",
+    "note": "Eigentumswohnungen",
+    "owner": "Intershop Holding"
+  }
+},
+{
+  "type": "way",
+  "id": 172611662,
+  "center": {
+    "lat": 47.3612891,
+    "lon": 8.5213380
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "8",
+    "addr:postcode": "8045",
+    "addr:street": "Staffelstrasse",
+    "building": "commercial",
+    "owner": "Intershop Holding"
+  }
+},
+{
+  "type": "way",
+  "id": 204029549,
+  "center": {
+    "lat": 47.3613072,
+    "lon": 8.5234915
+  },
+  "tags": {
+    "addr:housenumber": "136",
+    "addr:street": "Bederstrasse",
+    "building": "silo",
+    "man_made": "silo"
+  }
+},
+{
+  "type": "way",
+  "id": 204029551,
+  "center": {
+    "lat": 47.3613292,
+    "lon": 8.5237703
+  },
+  "tags": {
+    "addr:housenumber": "120",
+    "addr:street": "Bederstrasse",
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 204029552,
+  "center": {
+    "lat": 47.3606582,
+    "lon": 8.5239648
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "130",
+    "addr:postcode": "8002",
+    "addr:street": "Bederstrasse",
+    "building": "service"
+  }
+},
+{
+  "type": "way",
+  "id": 204029553,
+  "center": {
+    "lat": 47.3607478,
+    "lon": 8.5235759
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "132",
+    "addr:postcode": "8002",
+    "addr:street": "Bederstrasse",
+    "building": "office"
+  }
+},
+{
+  "type": "way",
+  "id": 204029554,
+  "center": {
+    "lat": 47.3606337,
+    "lon": 8.5238908
+  },
+  "tags": {
+    "addr:housenumber": "130d",
+    "addr:street": "Bederstrasse",
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 204029555,
+  "center": {
+    "lat": 47.3607796,
+    "lon": 8.5238015
+  },
+  "tags": {
+    "addr:housenumber": "130e",
+    "addr:street": "Bederstrasse",
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 204029556,
+  "center": {
+    "lat": 47.3610991,
+    "lon": 8.5235348
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "134",
+    "addr:postcode": "8002",
+    "addr:street": "Bederstrasse",
+    "building": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 204029557,
+  "center": {
+    "lat": 47.3608029,
+    "lon": 8.5239718
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "130a",
+    "addr:postcode": "8002",
+    "addr:street": "Bederstrasse",
+    "building": "service"
+  }
+},
+{
+  "type": "way",
+  "id": 210665210,
+  "center": {
+    "lat": 47.3602123,
+    "lon": 8.5220729
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "18",
+    "addr:postcode": "8045",
+    "addr:street": "Rüdigerstrasse",
+    "building": "apartments",
+    "building:colour": "#ffe9a1",
+    "building:material": "plaster"
+  }
+},
+{
+  "type": "way",
+  "id": 210665211,
+  "center": {
+    "lat": 47.3601441,
+    "lon": 8.5220905
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "20",
+    "addr:postcode": "8045",
+    "addr:street": "Rüdigerstrasse",
+    "building": "apartments",
+    "building:levels": "4",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 210665212,
+  "center": {
+    "lat": 47.3605604,
+    "lon": 8.5220362
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "6",
+    "addr:postcode": "8045",
+    "addr:street": "Ruhestrasse",
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 211002008,
+  "center": {
+    "lat": 47.3652826,
+    "lon": 8.5190839
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "layer": "-2",
+    "operator": "SBB",
+    "railway": "rail",
+    "railway:etcs": "1",
+    "service": "siding",
+    "tracks": "1",
+    "tunnel": "yes",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 214071214,
+  "center": {
+    "lat": 47.3629834,
+    "lon": 8.5222420
+  },
+  "tags": {
+    "access:lanes:forward": "no|yes",
+    "bicycle:forward": "use_sidepath",
+    "bus:lanes:forward": "designated|yes",
+    "cutting": "yes",
+    "cycleway:left": "lane",
+    "cycleway:right": "separate",
+    "foot": "use_sidepath",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "lcn": "yes",
+    "lit": "yes",
+    "maxheight:signed": "no",
+    "maxspeed": "50",
+    "name": "Manessestrasse",
+    "oneway": "no",
+    "ref": "4",
+    "sidewalk:both": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "wikidata": "Q27329553"
+  }
+},
+{
+  "type": "way",
+  "id": 237832434,
+  "center": {
+    "lat": 47.3623822,
+    "lon": 8.5269049
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "oneway": "yes",
+    "operator": "VBZ",
+    "railway": "tram",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 237832435,
+  "center": {
+    "lat": 47.3623420,
+    "lon": 8.5269217
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "oneway": "yes",
+    "operator": "VBZ",
+    "railway": "tram",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 237832436,
+  "center": {
+    "lat": 47.3581592,
+    "lon": 8.5193387
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "oneway": "yes",
+    "operator": "VBZ",
+    "railway": "tram",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 237832437,
+  "center": {
+    "lat": 47.3587103,
+    "lon": 8.5172714
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "oneway": "yes",
+    "operator": "VBZ",
+    "railway": "tram",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 237832438,
+  "center": {
+    "lat": 47.3597789,
+    "lon": 8.5226097
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "check_date:shelter": "2026-11-05",
+    "lit": "yes",
+    "name": "Sihlcity Nord",
+    "old_name": "Utobrücke",
+    "operator": "VBZ",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes",
+    "wheelchair": "yes",
+    "wheelchair:description": "Teilerhöhte Kante, dritte Türe nutzbar"
+  }
+},
+{
+  "type": "way",
+  "id": 237832440,
+  "center": {
+    "lat": 47.3597470,
+    "lon": 8.5226862
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "lit": "yes",
+    "name": "Sihlcity Nord",
+    "old_name": "Utobrücke",
+    "operator": "VBZ",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes",
+    "wheelchair": "yes",
+    "wheelchair:description": "Teilerhöhte Kante, dritte Türe nutzbar"
+  }
+},
+{
+  "type": "way",
+  "id": 237832441,
+  "center": {
+    "lat": 47.3601460,
+    "lon": 8.5233528
+  },
+  "tags": {
+    "bridge": "yes",
+    "bridge:name": "Utobrücke",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "layer": "1",
+    "oneway": "yes",
+    "operator": "VBZ",
+    "railway": "tram",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 237832442,
+  "center": {
+    "lat": 47.3601751,
+    "lon": 8.5233424
+  },
+  "tags": {
+    "bridge": "yes",
+    "bridge:name": "Utobrücke",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "layer": "1",
+    "oneway": "yes",
+    "operator": "VBZ",
+    "railway": "tram",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 237832445,
+  "center": {
+    "lat": 47.3554418,
+    "lon": 8.5121472
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "oneway": "yes",
+    "operator": "VBZ",
+    "railway": "tram",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 237837287,
+  "center": {
+    "lat": 47.3586345,
+    "lon": 8.5175106
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "platform",
+    "lit": "yes",
+    "name": "Laubegg",
+    "operator": "VBZ",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "surface": "asphalt",
+    "tactile_paving": "yes",
+    "tram": "yes",
+    "wheelchair": "yes",
+    "wheelchair:description": "Teilerhöhte Kante, dritte Türe nutzbar"
+  }
+},
+{
+  "type": "way",
+  "id": 237837288,
+  "center": {
+    "lat": 47.3580681,
+    "lon": 8.5195882
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "oneway": "yes",
+    "operator": "VBZ",
+    "railway": "tram",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 238894517,
+  "center": {
+    "lat": 47.3620057,
+    "lon": 8.5221910
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lane_markings": "no",
+    "name": "Wolframplatz",
+    "sidewalk": "no",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "wikidata": "Q27325560"
+  }
+},
+{
+  "type": "way",
+  "id": 238894518,
+  "center": {
+    "lat": 47.3620519,
+    "lon": 8.5217287
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lane_markings": "no",
+    "motor_vehicle": "private",
+    "name": "Wolframplatz",
+    "oneway": "no",
+    "sidewalk": "no",
+    "surface": "asphalt",
+    "wikidata": "Q27325560"
+  }
+},
+{
+  "type": "way",
+  "id": 238894519,
+  "center": {
+    "lat": 47.3615232,
+    "lon": 8.5213735
+  },
+  "tags": {
+    "highway": "service",
+    "service": "driveway"
+  }
+},
+{
+  "type": "way",
+  "id": 238894520,
+  "center": {
+    "lat": 47.3617389,
+    "lon": 8.5216000
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housename": "Gleis 3 Wohnmäander",
+    "addr:housenumber": "11",
+    "addr:postcode": "8045",
+    "addr:street": "Wolframplatz",
+    "building": "apartments",
+    "note": "Eigentumswohnungen"
+  }
+},
+{
+  "type": "way",
+  "id": 238894521,
+  "center": {
+    "lat": 47.3622841,
+    "lon": 8.5221937
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housename": "Züri drü Boardinghouse",
+    "addr:housenumber": "1",
+    "addr:postcode": "8045",
+    "addr:street": "Wolframplatz",
+    "building": "residential",
+    "building:levels": "8",
+    "owner": "Vision Zürich"
+  }
+},
+{
+  "type": "way",
+  "id": 264162256,
+  "center": {
+    "lat": 47.3615880,
+    "lon": 8.5216018
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lane_markings": "no",
+    "lit": "no",
+    "motor_vehicle": "private",
+    "name": "Wolframplatz",
+    "oneway": "no",
+    "sidewalk": "no",
+    "surface": "asphalt",
+    "wikidata": "Q27325560"
+  }
+},
+{
+  "type": "way",
+  "id": 302410140,
+  "center": {
+    "lat": 47.3631074,
+    "lon": 8.5172994
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "1",
+    "railway": "rail",
+    "railway:block": "410",
+    "railway:etcs": "1",
+    "ref": "713",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000",
+    "wikipedia": "de:Uetlibergbahn"
+  }
+},
+{
+  "type": "way",
+  "id": 302411347,
+  "center": {
+    "lat": 47.3636415,
+    "lon": 8.5224223
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "1",
+    "railway": "rail",
+    "railway:block": "W5",
+    "railway:etcs": "1",
+    "railway:traffic_mode": "freight",
+    "ref": "717",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302411348,
+  "center": {
+    "lat": 47.3640366,
+    "lon": 8.5224373
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "1",
+    "railway": "rail",
+    "railway:block": "W3",
+    "railway:etcs": "1",
+    "railway:traffic_mode": "freight",
+    "ref": "717",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302411349,
+  "center": {
+    "lat": 47.3639106,
+    "lon": 8.5223937
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "spur",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302411350,
+  "center": {
+    "lat": 47.3642803,
+    "lon": 8.5225113
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "spur",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302537804,
+  "center": {
+    "lat": 47.3625900,
+    "lon": 8.5218193
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W7",
+    "railway:etcs": "1",
+    "railway:track_ref": "2",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302538265,
+  "center": {
+    "lat": 47.3635906,
+    "lon": 8.5229233
+  },
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "layer": "1",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W2",
+    "railway:etcs": "1",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302538266,
+  "center": {
+    "lat": 47.3632856,
+    "lon": 8.5225661
+  },
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "layer": "1",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:etcs": "1",
+    "railway:track_ref": "13",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302538279,
+  "center": {
+    "lat": 47.3631551,
+    "lon": 8.5225200
+  },
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "layer": "1",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:etcs": "1",
+    "railway:track_ref": "12",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302538388,
+  "center": {
+    "lat": 47.3635798,
+    "lon": 8.5229352
+  },
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "layer": "1",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W2",
+    "railway:etcs": "1",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302538403,
+  "center": {
+    "lat": 47.3626328,
+    "lon": 8.5219572
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:etcs": "1",
+    "railway:track_ref": "2",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302538404,
+  "center": {
+    "lat": 47.3628615,
+    "lon": 8.5222273
+  },
+  "tags": {
+    "bridge": "yes",
+    "disused:railway:block": "W6",
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "layer": "1",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:etcs": "1",
+    "railway:track_ref": "1",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302538425,
+  "center": {
+    "lat": 47.3625162,
+    "lon": 8.5217146
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W7",
+    "railway:etcs": "1",
+    "ref": "713",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000",
+    "wikipedia": "de:Uetlibergbahn"
+  }
+},
+{
+  "type": "way",
+  "id": 302538426,
+  "center": {
+    "lat": 47.3624115,
+    "lon": 8.5215961
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302538471,
+  "center": {
+    "lat": 47.3623702,
+    "lon": 8.5216240
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W18",
+    "railway:etcs": "1",
+    "railway:track_ref": "2",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302538472,
+  "center": {
+    "lat": 47.3619871,
+    "lon": 8.5210803
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W19",
+    "railway:etcs": "1",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302538473,
+  "center": {
+    "lat": 47.3615308,
+    "lon": 8.5206756
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "2",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302538626,
+  "center": {
+    "lat": 47.3618288,
+    "lon": 8.5208591
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W31",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302538627,
+  "center": {
+    "lat": 47.3619858,
+    "lon": 8.5210577
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W19",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302538635,
+  "center": {
+    "lat": 47.3594055,
+    "lon": 8.5206237
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W72",
+    "railway:etcs": "1",
+    "service": "siding",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302538636,
+  "center": {
+    "lat": 47.3591638,
+    "lon": 8.5209766
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W73",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302538637,
+  "center": {
+    "lat": 47.3587514,
+    "lon": 8.5213793
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "103",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302538713,
+  "center": {
+    "lat": 47.3595282,
+    "lon": 8.5204534
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W72",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302538714,
+  "center": {
+    "lat": 47.3591106,
+    "lon": 8.5209606
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "203",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302539327,
+  "center": {
+    "lat": 47.3624277,
+    "lon": 8.5215705
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "1",
+    "railway": "rail",
+    "railway:block": "W9",
+    "railway:etcs": "1",
+    "ref": "713",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000",
+    "wikipedia": "de:Uetlibergbahn"
+  }
+},
+{
+  "type": "way",
+  "id": 302539328,
+  "center": {
+    "lat": 47.3622988,
+    "lon": 8.5213680
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302539359,
+  "center": {
+    "lat": 47.3623540,
+    "lon": 8.5214209
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "1",
+    "railway": "rail",
+    "railway:block": "W10",
+    "railway:etcs": "1",
+    "ref": "713",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000",
+    "wikipedia": "de:Uetlibergbahn"
+  }
+},
+{
+  "type": "way",
+  "id": 302539360,
+  "center": {
+    "lat": 47.3622558,
+    "lon": 8.5212357
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302539372,
+  "center": {
+    "lat": 47.3622255,
+    "lon": 8.5203575
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "1",
+    "railway": "rail",
+    "railway:etcs": "1",
+    "railway:track_ref": "19",
+    "ref": "713",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000",
+    "wikipedia": "de:Uetlibergbahn"
+  }
+},
+{
+  "type": "way",
+  "id": 302540028,
+  "center": {
+    "lat": 47.3621560,
+    "lon": 8.5211393
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302540031,
+  "center": {
+    "lat": 47.3623273,
+    "lon": 8.5214890
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "W12",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302540033,
+  "center": {
+    "lat": 47.3621591,
+    "lon": 8.5212502
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W15",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302540036,
+  "center": {
+    "lat": 47.3624267,
+    "lon": 8.5190633
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "1",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "16.7",
+    "proposed:voltage": "15000",
+    "railway": "rail",
+    "railway:block": "410",
+    "railway:etcs": "1",
+    "ref": "713",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000",
+    "wikipedia": "de:Uetlibergbahn"
+  }
+},
+{
+  "type": "way",
+  "id": 302540038,
+  "center": {
+    "lat": 47.3620401,
+    "lon": 8.5207612
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "D7",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302540194,
+  "center": {
+    "lat": 47.3619769,
+    "lon": 8.5208818
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302540868,
+  "center": {
+    "lat": 47.3617813,
+    "lon": 8.5207227
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W34",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302540869,
+  "center": {
+    "lat": 47.3619045,
+    "lon": 8.5208302
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W24",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302541330,
+  "center": {
+    "lat": 47.3614232,
+    "lon": 8.5203246
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W35",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302541333,
+  "center": {
+    "lat": 47.3606920,
+    "lon": 8.5193450
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302542005,
+  "center": {
+    "lat": 47.3614356,
+    "lon": 8.5203625
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W35",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302542006,
+  "center": {
+    "lat": 47.3607181,
+    "lon": 8.5194573
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302542007,
+  "center": {
+    "lat": 47.3611430,
+    "lon": 8.5200513
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W42",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302542152,
+  "center": {
+    "lat": 47.3612490,
+    "lon": 8.5202652
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 302549284,
+  "center": {
+    "lat": 47.3567238,
+    "lon": 8.5225797
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W91",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 304512027,
+  "center": {
+    "lat": 47.3625186,
+    "lon": 8.5188249
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "1",
+    "railway": "rail",
+    "railway:block": "410",
+    "railway:etcs": "1",
+    "ref": "713",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000",
+    "wikipedia": "de:Uetlibergbahn"
+  }
+},
+{
+  "type": "way",
+  "id": 304512028,
+  "center": {
+    "lat": 47.3629299,
+    "lon": 8.5177587
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "1",
+    "railway": "rail",
+    "railway:block": "410",
+    "railway:etcs": "1",
+    "railway:track_ref": "1",
+    "ref": "713",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000",
+    "wikipedia": "de:Uetlibergbahn"
+  }
+},
+{
+  "type": "way",
+  "id": 304513218,
+  "center": {
+    "lat": 47.3567257,
+    "lon": 8.5226339
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "maxspeed": "55",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "103",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 304513219,
+  "center": {
+    "lat": 47.3585064,
+    "lon": 8.5215737
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "103",
+    "railway:etcs": "1",
+    "railway:track_ref": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 304513220,
+  "center": {
+    "lat": 47.3569584,
+    "lon": 8.5224380
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "203",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 318380982,
+  "center": {
+    "lat": 47.3579543,
+    "lon": 8.5219143
+  },
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "layer": "1",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "103",
+    "railway:etcs": "1",
+    "railway:track_ref": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 318380983,
+  "center": {
+    "lat": 47.3578551,
+    "lon": 8.5218922
+  },
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "layer": "1",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "203",
+    "railway:etcs": "1",
+    "railway:track_ref": "2",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 318381004,
+  "center": {
+    "lat": 47.3624777,
+    "lon": 8.5217607
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:etcs": "1",
+    "railway:track_ref": "2",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 318381249,
+  "center": {
+    "lat": 47.3626869,
+    "lon": 8.5183885
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "1",
+    "railway": "rail",
+    "railway:block": "410",
+    "railway:etcs": "1",
+    "railway:track_ref": "1",
+    "ref": "713",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000",
+    "wikipedia": "de:Uetlibergbahn"
+  }
+},
+{
+  "type": "way",
+  "id": 324969009,
+  "center": {
+    "lat": 47.3596551,
+    "lon": 8.5203079
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "63",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 324969014,
+  "center": {
+    "lat": 47.3595394,
+    "lon": 8.5205285
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "62",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 324969017,
+  "center": {
+    "lat": 47.3586219,
+    "lon": 8.5213897
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "203",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 324969020,
+  "center": {
+    "lat": 47.3603016,
+    "lon": 8.5201017
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "62",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 324980586,
+  "center": {
+    "lat": 47.3649142,
+    "lon": 8.5239576
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "22",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 324980587,
+  "center": {
+    "lat": 47.3647483,
+    "lon": 8.5237253
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "23",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 326218893,
+  "center": {
+    "lat": 47.3609026,
+    "lon": 8.5200433
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "62",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 326229931,
+  "center": {
+    "lat": 47.3645559,
+    "lon": 8.5223633
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "41",
+    "service": "spur",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 326230023,
+  "center": {
+    "lat": 47.3651433,
+    "lon": 8.5225347
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "43",
+    "service": "spur",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 326957182,
+  "center": {
+    "lat": 47.3624618,
+    "lon": 8.5233237
+  },
+  "tags": {
+    "highway": "footway",
+    "lit": "no",
+    "surface": "compacted"
+  }
+},
+{
+  "type": "way",
+  "id": 331552997,
+  "center": {
+    "lat": 47.3600115,
+    "lon": 8.5223364
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "foot": "use_sidepath",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Edenstrasse",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "source:width": "ARCore",
+    "surface": "asphalt",
+    "width": "5.2",
+    "wikidata": "Q27329564"
+  }
+},
+{
+  "type": "way",
+  "id": 331553012,
+  "center": {
+    "lat": 47.3601917,
+    "lon": 8.5228969
+  },
+  "tags": {
+    "footway": "crossing",
+    "highway": "footway",
+    "lit": "yes",
+    "surface": "asphalt",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 331553015,
+  "center": {
+    "lat": 47.3605763,
+    "lon": 8.5216066
+  },
+  "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 331553028,
+  "center": {
+    "lat": 47.3599621,
+    "lon": 8.5228451
+  },
+  "tags": {
+    "footway": "crossing",
+    "highway": "footway",
+    "lit": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 343156503,
+  "center": {
+    "lat": 47.3595141,
+    "lon": 8.5221641
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "10",
+    "addr:postcode": "8045",
+    "addr:street": "Giesshübelstrasse",
+    "building": "apartments",
+    "building:levels": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 343156512,
+  "center": {
+    "lat": 47.3595104,
+    "lon": 8.5217240
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "19",
+    "addr:postcode": "8045",
+    "addr:street": "Lerchenstrasse",
+    "building": "apartments",
+    "building:levels": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 343156513,
+  "center": {
+    "lat": 47.3596435,
+    "lon": 8.5216629
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "17",
+    "addr:postcode": "8045",
+    "addr:street": "Lerchenstrasse",
+    "building": "apartments",
+    "building:levels": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 343156514,
+  "center": {
+    "lat": 47.3598382,
+    "lon": 8.5219763
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "5",
+    "addr:postcode": "8045",
+    "addr:street": "Edenstrasse",
+    "building": "apartments",
+    "building:material": "plaster"
+  }
+},
+{
+  "type": "way",
+  "id": 343156515,
+  "center": {
+    "lat": 47.3592429,
+    "lon": 8.5219193
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "23",
+    "addr:postcode": "8045",
+    "addr:street": "Lerchenstrasse",
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 344163690,
+  "center": {
+    "lat": 47.3624278,
+    "lon": 8.5208188
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "23",
+    "addr:postcode": "8045",
+    "addr:street": "Eichstrasse",
+    "building": "commercial",
+    "building:levels": "4",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 344163691,
+  "center": {
+    "lat": 47.3624080,
+    "lon": 8.5204034
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "25",
+    "addr:postcode": "8045",
+    "addr:street": "Eichstrasse",
+    "building": "commercial",
+    "building:levels": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 344163692,
+  "center": {
+    "lat": 47.3616959,
+    "lon": 8.5213887
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housename": "Gleis 3 Wohnmäander",
+    "addr:housenumber": "12",
+    "addr:postcode": "8045",
+    "addr:street": "Wolframplatz",
+    "building": "apartments",
+    "note": "Eigentumswohnungen"
+  }
+},
+{
+  "type": "way",
+  "id": 344163693,
+  "center": {
+    "lat": 47.3616111,
+    "lon": 8.5209035
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housename": "Gleis 3 Wohnmäander",
+    "addr:housenumber": "14",
+    "addr:postcode": "8045",
+    "addr:street": "Wolframplatz",
+    "building": "apartments",
+    "note": "Eigentumswohnungen"
+  }
+},
+{
+  "type": "way",
+  "id": 344163694,
+  "center": {
+    "lat": 47.3616895,
+    "lon": 8.5211291
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housename": "Gleis 3 Wohnmäander",
+    "addr:housenumber": "13",
+    "addr:postcode": "8045",
+    "addr:street": "Wolframplatz",
+    "building": "apartments",
+    "note": "Eigentumswohnungen"
+  }
+},
+{
+  "type": "way",
+  "id": 344163697,
+  "center": {
+    "lat": 47.3618508,
+    "lon": 8.5218040
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housename": "Gleis 3 Wohnmäander",
+    "addr:housenumber": "10",
+    "addr:postcode": "8045",
+    "addr:street": "Wolframplatz",
+    "building": "apartments",
+    "note": "Eigentumswohnungen"
+  }
+},
+{
+  "type": "way",
+  "id": 344163698,
+  "center": {
+    "lat": 47.3622820,
+    "lon": 8.5217678
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "22",
+    "addr:postcode": "8045",
+    "addr:street": "Wolframplatz",
+    "building": "office"
+  }
+},
+{
+  "type": "way",
+  "id": 344163699,
+  "center": {
+    "lat": 47.3613412,
+    "lon": 8.5206121
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housename": "Gleis 3 Wohnmäander",
+    "addr:postcode": "8045",
+    "addr:street": "Wolframplatz",
+    "building": "apartments",
+    "note": "Eigentumswohnungen"
+  }
+},
+{
+  "type": "way",
+  "id": 344163700,
+  "center": {
+    "lat": 47.3620052,
+    "lon": 8.5214178
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "20",
+    "addr:postcode": "8045",
+    "addr:street": "Wolframplatz",
+    "building": "office"
+  }
+},
+{
+  "type": "way",
+  "id": 345301493,
+  "center": {
+    "lat": 47.3606265,
+    "lon": 8.5195457
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:housenumber": "160",
+    "addr:postcode": "8045",
+    "addr:street": "Manessestrasse",
+    "building": "industrial",
+    "building:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 345301497,
+  "center": {
+    "lat": 47.3603138,
+    "lon": 8.5220720
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "9",
+    "addr:postcode": "8045",
+    "addr:street": "Ruhestrasse",
+    "building": "apartments",
+    "building:colour": "#ffa593",
+    "building:material": "plaster"
+  }
+},
+{
+  "type": "way",
+  "id": 345301498,
+  "center": {
+    "lat": 47.3603700,
+    "lon": 8.5224070
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "3",
+    "addr:postcode": "8045",
+    "addr:street": "Ruhestrasse",
+    "building": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 345301499,
+  "center": {
+    "lat": 47.3603324,
+    "lon": 8.5223135
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "5",
+    "addr:postcode": "8045",
+    "addr:street": "Ruhestrasse",
+    "building": "apartments",
+    "owner": "Swissinvest Immobilien",
+    "start_date": "1910..1911"
+  }
+},
+{
+  "type": "way",
+  "id": 351899126,
+  "center": {
+    "lat": 47.3603655,
+    "lon": 8.5200459
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:block": "63",
+    "railway:etcs": "1",
+    "ref": "712",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 357492531,
+  "center": {
+    "lat": 47.3634178,
+    "lon": 8.5161803
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "passenger_lines": "1",
+    "railway": "rail",
+    "railway:block": "410",
+    "railway:etcs": "1",
+    "ref": "713",
+    "tracks": "1",
+    "usage": "branch",
+    "voltage": "15000",
+    "wikipedia": "de:Uetlibergbahn"
+  }
+},
+{
+  "type": "way",
+  "id": 368402152,
+  "center": {
+    "lat": 47.3610250,
+    "lon": 8.5212680
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "1a",
+    "addr:postcode": "8045",
+    "addr:street": "Rüdigerstrasse",
+    "building": "shed"
+  }
+},
+{
+  "type": "way",
+  "id": 368412909,
+  "center": {
+    "lat": 47.3603056,
+    "lon": 8.5212938
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housename": "eden5",
+    "addr:housenumber": "11",
+    "addr:postcode": "8045",
+    "addr:street": "Rüdigerstrasse",
+    "building": "apartments",
+    "note": "Eigentumswohnungen",
+    "owner": "Intershop Holding"
+  }
+},
+{
+  "type": "way",
+  "id": 368412911,
+  "center": {
+    "lat": 47.3604681,
+    "lon": 8.5212187
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housename": "eden5",
+    "addr:housenumber": "9",
+    "addr:postcode": "8045",
+    "addr:street": "Rüdigerstrasse",
+    "building": "apartments",
+    "note": "Eigentumswohnungen",
+    "owner": "Intershop Holding"
+  }
+},
+{
+  "type": "way",
+  "id": 443993010,
+  "center": {
+    "lat": 47.3387964,
+    "lon": 8.5302910
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "layer": "-2",
+    "maxspeed": "160",
+    "operator": "SBB",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:etcs": "1",
+    "ref": "722",
+    "tracks": "1",
+    "tunnel": "yes",
+    "usage": "main",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 443993011,
+  "center": {
+    "lat": 47.3357814,
+    "lon": 8.5318009
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "layer": "-2",
+    "maxspeed": "160",
+    "operator": "SBB",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:etcs": "1",
+    "ref": "722",
+    "tracks": "1",
+    "tunnel": "yes",
+    "usage": "main",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 443993012,
+  "center": {
+    "lat": 47.3660722,
+    "lon": 8.5189844
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "layer": "-2",
+    "maxspeed": "120",
+    "operator": "SBB",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:etcs": "1",
+    "ref": "722",
+    "tracks": "1",
+    "tunnel": "yes",
+    "usage": "main",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 449607794,
+  "center": {
+    "lat": 47.3631437,
+    "lon": 8.5155859
+  },
+  "tags": {
+    "gauge": "1435",
+    "railway": "disused",
+    "service": "spur",
+    "usage": "freight"
+  }
+},
+{
+  "type": "way",
+  "id": 457324461,
+  "center": {
+    "lat": 47.3602033,
+    "lon": 8.5211818
+  },
+  "tags": {
+    "bicycle": "yes",
+    "highway": "footway",
+    "segregated": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 493760361,
+  "center": {
+    "lat": 47.3591342,
+    "lon": 8.5195324
+  },
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "note": "previous spur (Anschlussgleis), serving the warehouse (Lagerhaus), before it was converted into a commercial building; the loading ramp still exists in it's entirety",
+    "operator": "SZU",
+    "railway": "razed",
+    "service": "spur",
+    "tracks": "1",
+    "usage": "freight"
+  }
+},
+{
+  "type": "way",
+  "id": 493760362,
+  "center": {
+    "lat": 47.3600426,
+    "lon": 8.5185650
+  },
+  "tags": {
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "yard",
+    "tracks": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 493760363,
+  "center": {
+    "lat": 47.3597570,
+    "lon": 8.5181638
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "4",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 493760364,
+  "center": {
+    "lat": 47.3617100,
+    "lon": 8.5205166
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 493760365,
+  "center": {
+    "lat": 47.3614975,
+    "lon": 8.5202190
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 493760366,
+  "center": {
+    "lat": 47.3617776,
+    "lon": 8.5206489
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W24",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 493760367,
+  "center": {
+    "lat": 47.3604560,
+    "lon": 8.5192334
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W48",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 493760368,
+  "center": {
+    "lat": 47.3606124,
+    "lon": 8.5194330
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W47",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 493760369,
+  "center": {
+    "lat": 47.3606153,
+    "lon": 8.5194047
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W48",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 493760370,
+  "center": {
+    "lat": 47.3609967,
+    "lon": 8.5198831
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:block": "W42",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 493760371,
+  "center": {
+    "lat": 47.3608359,
+    "lon": 8.5198148
+  },
+  "tags": {
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "51",
+    "service": "yard",
+    "tracks": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 493760372,
+  "center": {
+    "lat": 47.3612851,
+    "lon": 8.5197071
+  },
+  "tags": {
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "razed",
+    "railway:track_ref": "D1",
+    "service": "yard",
+    "tracks": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 493760373,
+  "center": {
+    "lat": 47.3613888,
+    "lon": 8.5197707
+  },
+  "tags": {
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "D2",
+    "service": "yard",
+    "tracks": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 493760374,
+  "center": {
+    "lat": 47.3615366,
+    "lon": 8.5199339
+  },
+  "tags": {
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "D3",
+    "service": "yard",
+    "tracks": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 493760375,
+  "center": {
+    "lat": 47.3615761,
+    "lon": 8.5199066
+  },
+  "tags": {
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "D4",
+    "service": "yard",
+    "tracks": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 493760376,
+  "center": {
+    "lat": 47.3616569,
+    "lon": 8.5199859
+  },
+  "tags": {
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "D5",
+    "service": "yard",
+    "tracks": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 493760377,
+  "center": {
+    "lat": 47.3617046,
+    "lon": 8.5199531
+  },
+  "tags": {
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "D6",
+    "service": "yard",
+    "tracks": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 493760378,
+  "center": {
+    "lat": 47.3617523,
+    "lon": 8.5199203
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "D7",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 493760379,
+  "center": {
+    "lat": 47.3618024,
+    "lon": 8.5198856
+  },
+  "tags": {
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "D8",
+    "service": "yard",
+    "tracks": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 493760380,
+  "center": {
+    "lat": 47.3618620,
+    "lon": 8.5198445
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "16.7",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "rail",
+    "railway:track_ref": "D9",
+    "service": "yard",
+    "tracks": "1",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 494414975,
+  "center": {
+    "lat": 47.3622854,
+    "lon": 8.5157762
+  },
+  "tags": {
+    "gauge": "1435",
+    "railway": "disused",
+    "service": "spur",
+    "usage": "freight"
+  }
+},
+{
+  "type": "way",
+  "id": 494414978,
+  "center": {
+    "lat": 47.3632634,
+    "lon": 8.5167739
+  },
+  "tags": {
+    "gauge": "1435",
+    "railway": "razed",
+    "service": "spur",
+    "tracks": "1",
+    "usage": "freight"
+  }
+},
+{
+  "type": "way",
+  "id": 494414982,
+  "center": {
+    "lat": 47.3623148,
+    "lon": 8.5159208
+  },
+  "tags": {
+    "gauge": "1435",
+    "railway": "disused",
+    "service": "spur",
+    "usage": "freight"
+  }
+},
+{
+  "type": "way",
+  "id": 494414983,
+  "center": {
+    "lat": 47.3623066,
+    "lon": 8.5160371
+  },
+  "tags": {
+    "gauge": "1435",
+    "railway": "disused",
+    "service": "spur",
+    "usage": "freight"
+  }
+},
+{
+  "type": "way",
+  "id": 494414985,
+  "center": {
+    "lat": 47.3623364,
+    "lon": 8.5162858
+  },
+  "tags": {
+    "gauge": "1435",
+    "railway": "disused",
+    "service": "spur",
+    "usage": "freight"
+  }
+},
+{
+  "type": "way",
+  "id": 494414986,
+  "center": {
+    "lat": 47.3620689,
+    "lon": 8.5157920
+  },
+  "tags": {
+    "gauge": "1435",
+    "railway": "disused",
+    "service": "spur",
+    "usage": "freight"
+  }
+},
+{
+  "type": "way",
+  "id": 494414989,
+  "center": {
+    "lat": 47.3616405,
+    "lon": 8.5157471
+  },
+  "tags": {
+    "gauge": "1435",
+    "railway": "disused",
+    "service": "spur",
+    "usage": "freight"
+  }
+},
+{
+  "type": "way",
+  "id": 496914396,
+  "center": {
+    "lat": 47.3578312,
+    "lon": 8.5205526
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2024-01-26",
+    "highway": "platform",
+    "lit": "yes",
+    "name": "Saalsporthalle",
+    "operator": "VBZ",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "surface": "asphalt",
+    "tactile_paving": "yes",
+    "tram": "yes",
+    "wheelchair": "yes",
+    "wheelchair:description": "Teilerhöhte Kante, dritte Türe nutzbar"
+  }
+},
+{
+  "type": "way",
+  "id": 496914397,
+  "center": {
+    "lat": 47.3577881,
+    "lon": 8.5204988
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2024-01-26",
+    "highway": "platform",
+    "lit": "yes",
+    "name": "Saalsporthalle",
+    "operator": "VBZ",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "surface": "asphalt",
+    "tactile_paving": "yes",
+    "tram": "yes",
+    "wheelchair": "yes",
+    "wheelchair:description": "Teilerhöhte Kante, dritte Türe nutzbar"
+  }
+},
+{
+  "type": "way",
+  "id": 496914398,
+  "center": {
+    "lat": 47.3587802,
+    "lon": 8.5171214
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "oneway": "yes",
+    "operator": "VBZ",
+    "railway": "tram",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 496914399,
+  "center": {
+    "lat": 47.3587002,
+    "lon": 8.5175416
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "platform",
+    "lit": "yes",
+    "name": "Laubegg",
+    "operator": "VBZ",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "surface": "asphalt",
+    "tactile_paving": "yes",
+    "tram": "yes",
+    "wheelchair": "yes",
+    "wheelchair:description": "Teilerhöhte Kante, dritte Türe nutzbar"
+  }
+},
+{
+  "type": "way",
+  "id": 503953335,
+  "center": {
+    "lat": 47.3594606,
+    "lon": 8.5191517
+  },
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "operator": "SZU",
+    "railway": "razed",
+    "service": "spur",
+    "tracks": "1",
+    "usage": "freight"
+  }
+},
+{
+  "type": "way",
+  "id": 521139062,
+  "center": {
+    "lat": 47.3597889,
+    "lon": 8.5209781
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 521139063,
+  "center": {
+    "lat": 47.3611676,
+    "lon": 8.5214692
+  },
+  "tags": {
+    "highway": "service",
+    "incline": "up",
+    "oneway": "yes",
+    "service": "driveway",
+    "sidewalk": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 521139064,
+  "center": {
+    "lat": 47.3610112,
+    "lon": 8.5210615
+  },
+  "tags": {
+    "highway": "service",
+    "incline": "down",
+    "oneway": "yes",
+    "service": "driveway",
+    "sidewalk": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 521139065,
+  "center": {
+    "lat": 47.3617155,
+    "lon": 8.5215253
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lane_markings": "no",
+    "lit": "yes",
+    "maxheight": "default",
+    "motor_vehicle": "private",
+    "name": "Wolframplatz",
+    "oneway": "no",
+    "sidewalk": "no",
+    "surface": "asphalt",
+    "tunnel": "building_passage",
+    "wikidata": "Q27325560"
+  }
+},
+{
+  "type": "way",
+  "id": 521139066,
+  "center": {
+    "lat": 47.3618290,
+    "lon": 8.5212818
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lane_markings": "no",
+    "motor_vehicle": "private",
+    "name": "Wolframplatz",
+    "sidewalk": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 521139076,
+  "center": {
+    "lat": 47.3603035,
+    "lon": 8.5191562
+  },
+  "tags": {
+    "gauge": "1435",
+    "note": "previous spur (Anschlussgleis), not connected to the yard anymore",
+    "operator": "SZU",
+    "railway": "razed",
+    "service": "spur",
+    "tracks": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 524415689,
+  "center": {
+    "lat": 47.3600521,
+    "lon": 8.5226994
+  },
+  "tags": {
+    "footway": "crossing",
+    "highway": "footway",
+    "lit": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 537948560,
+  "center": {
+    "lat": 47.3583217,
+    "lon": 8.5237273
+  },
+  "tags": {
+    "bridge": "yes",
+    "bridge:structure": "beam",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Sihlhochstrasse",
+    "oneway": "yes",
+    "ref": "A3W",
+    "surface": "asphalt",
+    "toll": "yes",
+    "wikidata": "Q105037848"
+  }
+},
+{
+  "type": "way",
+  "id": 537948562,
+  "center": {
+    "lat": 47.3608177,
+    "lon": 8.5232784
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Sihlhochstrasse",
+    "oneway": "yes",
+    "ref": "A3W",
+    "surface": "asphalt",
+    "toll": "yes",
+    "wikidata": "Q105037848"
+  }
+},
+{
+  "type": "way",
+  "id": 554029745,
+  "center": {
+    "lat": 47.3615280,
+    "lon": 8.5225938
+  },
+  "tags": {
+    "access:lanes:forward": "no|yes",
+    "bus:lanes:forward": "designated|yes",
+    "cycleway": "lane",
+    "cycleway:both:lane": "advisory",
+    "foot": "use_sidepath",
+    "highway": "primary",
+    "lanes": "2",
+    "lcn": "yes",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Manessestrasse",
+    "oneway": "no",
+    "ref": "4",
+    "sidewalk:both": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "wikidata": "Q27329553"
+  }
+},
+{
+  "type": "way",
+  "id": 607902212,
+  "center": {
+    "lat": 47.3642926,
+    "lon": 8.5208812
+  },
+  "tags": {
+    "landuse": "residential"
+  }
+},
+{
+  "type": "way",
+  "id": 619779809,
+  "center": {
+    "lat": 47.3613924,
+    "lon": 8.5220680
+  },
+  "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "lit": "yes",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 656681143,
+  "center": {
+    "lat": 47.3620240,
+    "lon": 8.5228367
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Sihlhochstrasse",
+    "oneway": "yes",
+    "ref": "A3W",
+    "surface": "asphalt",
+    "toll": "yes",
+    "wikidata": "Q105037848"
+  }
+},
+{
+  "type": "way",
+  "id": 660563506,
+  "center": {
+    "lat": 47.3626191,
+    "lon": 8.5212369
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "13",
+    "addr:postcode": "8045",
+    "addr:street": "Eichstrasse",
+    "architect": "Felix Oesch",
+    "building": "apartments",
+    "building:levels": "6",
+    "height": "21"
+  }
+},
+{
+  "type": "way",
+  "id": 660563507,
+  "center": {
+    "lat": 47.3627489,
+    "lon": 8.5217172
+  },
+  "tags": {
+    "access": "private",
+    "landuse": "brownfield"
+  }
+},
+{
+  "type": "way",
+  "id": 660679820,
+  "center": {
+    "lat": 47.3609243,
+    "lon": 8.5237854
+  },
+  "tags": {
+    "landuse": "industrial",
+    "name": "Werkhof Bederstrasse",
+    "operator": "Stadt Zürich"
+  }
+},
+{
+  "type": "way",
+  "id": 674663469,
+  "center": {
+    "lat": 47.3607142,
+    "lon": 8.5182089
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Binz111"
+  }
+},
+{
+  "type": "way",
+  "id": 730416758,
+  "center": {
+    "lat": 47.3625282,
+    "lon": 8.5212329
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "15",
+    "addr:postcode": "8045",
+    "addr:street": "Eichstrasse",
+    "building": "apartments",
+    "building:levels": "2",
+    "height": "5.5"
+  }
+},
+{
+  "type": "way",
+  "id": 755835809,
+  "center": {
+    "lat": 47.3604410,
+    "lon": 8.5229041
+  },
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "highway": "platform",
+    "lit": "yes",
+    "name": "Sihlcity Nord",
+    "old_name": "Utobrücke",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "surface": "asphalt",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 791877804,
+  "center": {
+    "lat": 47.3602267,
+    "lon": 8.5223714
+  },
+  "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "lit": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 791877805,
+  "center": {
+    "lat": 47.3599967,
+    "lon": 8.5219417
+  },
+  "tags": {
+    "crossing": "marked",
+    "footway": "crossing",
+    "highway": "footway",
+    "lit": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 791877806,
+  "center": {
+    "lat": 47.3595574,
+    "lon": 8.5220696
+  },
+  "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "lit": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 815788974,
+  "center": {
+    "lat": 47.3624455,
+    "lon": 8.5213029
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "19",
+    "addr:postcode": "8045",
+    "addr:street": "Eichstrasse",
+    "building": "apartments",
+    "building:levels": "2",
+    "height": "5.5"
+  }
+},
+{
+  "type": "way",
+  "id": 815788975,
+  "center": {
+    "lat": 47.3624879,
+    "lon": 8.5212671
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "17",
+    "addr:postcode": "8045",
+    "addr:street": "Eichstrasse",
+    "building": "apartments",
+    "building:levels": "2",
+    "height": "5.5"
+  }
+},
+{
+  "type": "way",
+  "id": 821414822,
+  "center": {
+    "lat": 47.3607338,
+    "lon": 8.5227617
+  },
+  "tags": {
+    "bicycle:lanes:forward": "no|designated|no|designated",
+    "cycleway": "lane",
+    "cycleway:both:lane": "advisory",
+    "cycleway:lanes:forward": "|lane||lane",
+    "foot": "use_sidepath",
+    "highway": "primary",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "lcn": "yes",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Manessestrasse",
+    "ref": "4",
+    "sidewalk:both": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "turn:lanes:forward": "left|through;left|right|right",
+    "vehicle:lanes:forward": "yes|no|yes|no",
+    "wikidata": "Q27329553"
+  }
+},
+{
+  "type": "way",
+  "id": 821414823,
+  "center": {
+    "lat": 47.3602190,
+    "lon": 8.5230768
+  },
+  "tags": {
+    "bridge": "yes",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "highway": "footway",
+    "layer": "1",
+    "lit": "yes",
+    "path": "sidewalk",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 821484874,
+  "center": {
+    "lat": 47.3602860,
+    "lon": 8.5228920
+  },
+  "tags": {
+    "bicycle:lanes:forward": "no|designated|no|designated",
+    "cycleway": "lane",
+    "cycleway:both:lane": "advisory",
+    "cycleway:lanes:forward": "|lane||lane",
+    "foot": "use_sidepath",
+    "highway": "primary",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "lcn": "yes",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Manessestrasse",
+    "ref": "4",
+    "sidewalk:both": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "turn:lanes:forward": "left|through;left|right|right",
+    "vehicle:lanes:forward": "yes|no|yes|no",
+    "wikidata": "Q27329553"
+  }
+},
+{
+  "type": "way",
+  "id": 821484879,
+  "center": {
+    "lat": 47.3611497,
+    "lon": 8.5226739
+  },
+  "tags": {
+    "cycleway": "lane",
+    "cycleway:both:lane": "advisory",
+    "foot": "use_sidepath",
+    "highway": "primary",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "lcn": "yes",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Manessestrasse",
+    "ref": "4",
+    "sidewalk:both": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "turn:lanes:backward": "leftthrough|left;through",
+    "wikidata": "Q27329553"
+  }
+},
+{
+  "type": "way",
+  "id": 821515808,
+  "center": {
+    "lat": 47.3615061,
+    "lon": 8.5216653
+  },
+  "tags": {
+    "highway": "footway",
+    "lit": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 821515809,
+  "center": {
+    "lat": 47.3615743,
+    "lon": 8.5221899
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 821515823,
+  "center": {
+    "lat": 47.3616279,
+    "lon": 8.5182035
+  },
+  "tags": {
+    "landuse": "residential"
+  }
+},
+{
+  "type": "way",
+  "id": 821515831,
+  "center": {
+    "lat": 47.3611850,
+    "lon": 8.5188666
+  },
+  "tags": {
+    "branch": "Zürich Giesshübel",
+    "landuse": "commercial",
+    "man_made": "works",
+    "name": "HG Commerciale",
+    "short_name": "HGC",
+    "website": "https://www.hgc.ch/de/"
+  }
+},
+{
+  "type": "way",
+  "id": 821515835,
+  "center": {
+    "lat": 47.3621988,
+    "lon": 8.5192671
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 821515836,
+  "center": {
+    "lat": 47.3624264,
+    "lon": 8.5200804
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 821515837,
+  "center": {
+    "lat": 47.3605720,
+    "lon": 8.5199892
+  },
+  "tags": {
+    "landuse": "railway"
+  }
+},
+{
+  "type": "way",
+  "id": 824585210,
+  "center": {
+    "lat": 47.3593554,
+    "lon": 8.5231226
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 824585211,
+  "center": {
+    "lat": 47.3596357,
+    "lon": 8.5229586
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 824585213,
+  "center": {
+    "lat": 47.3604975,
+    "lon": 8.5218492
+  },
+  "tags": {
+    "footway": "crossing",
+    "highway": "footway",
+    "lit": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 824585216,
+  "center": {
+    "lat": 47.3595674,
+    "lon": 8.5205692
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "16c",
+    "addr:postcode": "8045",
+    "addr:street": "Lerchenstrasse",
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "handlebar_holder",
+    "building": "roof",
+    "covered": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 824585219,
+  "center": {
+    "lat": 47.3593567,
+    "lon": 8.5209757
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 824585222,
+  "center": {
+    "lat": 47.3605101,
+    "lon": 8.5226914
+  },
+  "tags": {
+    "footway": "crossing",
+    "highway": "footway",
+    "lit": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 824585223,
+  "center": {
+    "lat": 47.3613438,
+    "lon": 8.5225010
+  },
+  "tags": {
+    "footway": "crossing",
+    "highway": "footway",
+    "smoothness": "good",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 824585224,
+  "center": {
+    "lat": 47.3608931,
+    "lon": 8.5222293
+  },
+  "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "lit": "yes",
+    "smoothness": "good",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 828278810,
+  "center": {
+    "lat": 47.3613958,
+    "lon": 8.5217154
+  },
+  "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "lit": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 828278811,
+  "center": {
+    "lat": 47.3614486,
+    "lon": 8.5210557
+  },
+  "tags": {
+    "landuse": "residential"
+  }
+},
+{
+  "type": "way",
+  "id": 828278812,
+  "center": {
+    "lat": 47.3603487,
+    "lon": 8.5212431
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 828278813,
+  "center": {
+    "lat": 47.3597850,
+    "lon": 8.5223395
+  },
+  "tags": {
+    "landuse": "commercial"
+  }
+},
+{
+  "type": "way",
+  "id": 897753922,
+  "center": {
+    "lat": 47.3601130,
+    "lon": 8.5239404
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "125",
+    "addr:postcode": "8002",
+    "addr:street": "Bederstrasse",
+    "building": "shed"
+  }
+},
+{
+  "type": "way",
+  "id": 897753923,
+  "center": {
+    "lat": 47.3602459,
+    "lon": 8.5240503
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "123",
+    "addr:postcode": "8002",
+    "addr:street": "Bederstrasse",
+    "building": "apartments",
+    "building:levels": "6",
+    "roof:levels": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 897753924,
+  "center": {
+    "lat": 47.3603406,
+    "lon": 8.5242321
+  },
+  "tags": {
+    "addr:city": "Zürich",
+    "addr:country": "CH",
+    "addr:housenumber": "121",
+    "addr:postcode": "8002",
+    "addr:street": "Bederstrasse",
+    "building": "apartments",
+    "building:levels": "6",
+    "roof:levels": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 966007340,
+  "center": {
+    "lat": 47.3598207,
+    "lon": 8.5221842
+  },
+  "tags": {
+    "highway": "service",
+    "service": "driveway",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 985526669,
+  "center": {
+    "lat": 47.3595330,
+    "lon": 8.5227475
+  },
+  "tags": {
+    "building": "kiosk",
+    "building:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1003502179,
+  "center": {
+    "lat": 47.3604012,
+    "lon": 8.5209632
+  },
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "down",
+    "ramp": "no",
+    "step_count": "6",
+    "surface": "paving_stones",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1003502180,
+  "center": {
+    "lat": 47.3603891,
+    "lon": 8.5209645
+  },
+  "tags": {
+    "highway": "footway",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1003502181,
+  "center": {
+    "lat": 47.3604327,
+    "lon": 8.5209909
+  },
+  "tags": {
+    "highway": "footway",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1003502182,
+  "center": {
+    "lat": 47.3603419,
+    "lon": 8.5209907
+  },
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "down",
+    "ramp": "no",
+    "step_count": "6",
+    "surface": "paving_stones",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1003502183,
+  "center": {
+    "lat": 47.3603520,
+    "lon": 8.5209824
+  },
+  "tags": {
+    "highway": "footway",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1003502185,
+  "center": {
+    "lat": 47.3603215,
+    "lon": 8.5210395
+  },
+  "tags": {
+    "highway": "footway",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1046663808,
+  "center": {
+    "lat": 47.3596147,
+    "lon": 8.5242985
+  },
+  "tags": {
+    "landuse": "forest",
+    "leaf_type": "mixed"
+  }
+},
+{
+  "type": "way",
+  "id": 1046663809,
+  "center": {
+    "lat": 47.3592424,
+    "lon": 8.5234300
+  },
+  "tags": {
+    "landuse": "forest",
+    "leaf_type": "broadleaved"
+  }
+},
+{
+  "type": "way",
+  "id": 1046663810,
+  "center": {
+    "lat": 47.3580721,
+    "lon": 8.5241137
+  },
+  "tags": {
+    "landuse": "forest",
+    "leaf_type": "broadleaved"
+  }
+},
+{
+  "type": "way",
+  "id": 1046663811,
+  "center": {
+    "lat": 47.3607396,
+    "lon": 8.5234131
+  },
+  "tags": {
+    "landuse": "forest",
+    "leaf_type": "broadleaved"
+  }
+},
+{
+  "type": "way",
+  "id": 1046663812,
+  "center": {
+    "lat": 47.3606912,
+    "lon": 8.5229882
+  },
+  "tags": {
+    "landuse": "forest",
+    "leaf_type": "broadleaved"
+  }
+},
+{
+  "type": "way",
+  "id": 1154551927,
+  "center": {
+    "lat": 47.3620773,
+    "lon": 8.5258675
+  },
+  "tags": {
+    "construction": "residential",
+    "landuse": "construction",
+    "owner": "De Capitani Immobilien"
+  }
+},
+{
+  "type": "way",
+  "id": 1195546943,
+  "center": {
+    "lat": 47.3599153,
+    "lon": 8.5217292
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "foot": "use_sidepath",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Edenstrasse",
+    "sidewalk:both": "separate",
+    "source:width": "ARCore",
+    "surface": "asphalt",
+    "width": "6.1",
+    "wikidata": "Q27329564"
+  }
+},
+{
+  "type": "way",
+  "id": 1276760515,
+  "center": {
+    "lat": 47.3599231,
+    "lon": 8.5225184
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1276763515,
+  "center": {
+    "lat": 47.3605683,
+    "lon": 8.5196123
+  },
+  "tags": {
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1306312073,
+  "center": {
+    "lat": 47.3615188,
+    "lon": 8.5221021
+  },
+  "tags": {
+    "highway": "service",
+    "service": "driveway"
+  }
+},
+{
+  "type": "way",
+  "id": 1306312074,
+  "center": {
+    "lat": 47.3615471,
+    "lon": 8.5224015
+  },
+  "tags": {
+    "highway": "service",
+    "maxheight": "1.9",
+    "service": "driveway",
+    "tunnel": "building_passage"
+  }
+},
+{
+  "type": "way",
+  "id": 1306312075,
+  "center": {
+    "lat": 47.3615591,
+    "lon": 8.5225281
+  },
+  "tags": {
+    "highway": "service",
+    "service": "driveway"
+  }
+},
+{
+  "type": "way",
+  "id": 1330630737,
+  "center": {
+    "lat": 47.3579520,
+    "lon": 8.5230685
+  },
+  "tags": {
+    "contact:city": "Zürich",
+    "contact:email": "info@sihlcity.ch",
+    "contact:facebook": "Sihlcity",
+    "contact:housenumber": "Kalanderplatz",
+    "contact:phone": "+41 44 204 99 99",
+    "contact:postcode": "8045",
+    "contact:street": "1",
+    "contact:website": "https://www.sihlcity.ch/",
+    "landuse": "retail",
+    "name": "Sihlcity",
+    "opening_hours": "Mo-Su 06:15-24:00",
+    "operator": "Wincasa",
+    "smoke_exhaust:de": "MRWA",
+    "toilets": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1346936572,
+  "center": {
+    "lat": 47.3601095,
+    "lon": 8.5222411
+  },
+  "tags": {
+    "highway": "service",
+    "service": "driveway"
+  }
+},
+{
+  "type": "way",
+  "id": 1346936573,
+  "center": {
+    "lat": 47.3601070,
+    "lon": 8.5217528
+  },
+  "tags": {
+    "highway": "service",
+    "service": "driveway"
+  }
+},
+{
+  "type": "way",
+  "id": 1346936574,
+  "center": {
+    "lat": 47.3615185,
+    "lon": 8.5217582
+  },
+  "tags": {
+    "highway": "service",
+    "service": "driveway"
+  }
+},
+{
+  "type": "way",
+  "id": 1366266067,
+  "center": {
+    "lat": 47.3613331,
+    "lon": 8.5224223
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "foot": "use_sidepath",
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Staffelstrasse",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "source:width": "ARCore",
+    "surface": "asphalt",
+    "turn:lanes": "left|right",
+    "width": "6.1",
+    "wikidata": "Q27324832"
+  }
+},
+{
+  "type": "way",
+  "id": 1419154534,
+  "center": {
+    "lat": 47.3601850,
+    "lon": 8.5224982
+  },
+  "tags": {
+    "landuse": "construction",
+    "website": "https://utoplatz.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 1449650693,
+  "center": {
+    "lat": 47.3578886,
+    "lon": 8.5154442
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "oneway": "yes",
+    "operator": "VBZ",
+    "railway": "tram",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 1462341807,
+  "center": {
+    "lat": 47.3602004,
+    "lon": 8.5244592
+  },
+  "tags": {
+    "landuse": "construction"
+  }
+},
+{
+  "type": "way",
+  "id": 1492107052,
+  "center": {
+    "lat": 47.3617411,
+    "lon": 8.5224977
+  },
+  "tags": {
+    "highway": "cycleway",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1492107053,
+  "center": {
+    "lat": 47.3620804,
+    "lon": 8.5223724
+  },
+  "tags": {
+    "bicycle": "designated",
+    "check_date:surface": "2026-10-21",
+    "cycleway:surface": "asphalt",
+    "cycleway:width": "2",
+    "foot": "designated",
+    "footway:surface": "asphalt",
+    "highway": "cycleway",
+    "lit": "yes",
+    "segregated": "yes",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1495857693,
+  "center": {
+    "lat": 47.3580403,
+    "lon": 8.5218140
+  },
+  "tags": {
+    "cutting": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "layer": "-1",
+    "oneway": "yes",
+    "operator": "VBZ",
+    "railway": "tram",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 1495857694,
+  "center": {
+    "lat": 47.3585568,
+    "lon": 8.5218830
+  },
+  "tags": {
+    "cutting": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "oneway": "yes",
+    "operator": "VBZ",
+    "railway": "tram",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 1495857697,
+  "center": {
+    "lat": 47.3581083,
+    "lon": 8.5217713
+  },
+  "tags": {
+    "cutting": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "layer": "-1",
+    "oneway": "yes",
+    "operator": "VBZ",
+    "railway": "tram",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 1495857698,
+  "center": {
+    "lat": 47.3585983,
+    "lon": 8.5218422
+  },
+  "tags": {
+    "cutting": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "oneway": "yes",
+    "operator": "VBZ",
+    "railway": "tram",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 1495857704,
+  "center": {
+    "lat": 47.3577083,
+    "lon": 8.5216144
+  },
+  "tags": {
+    "cutting": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "oneway": "yes",
+    "operator": "VBZ",
+    "railway": "tram",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 1495857705,
+  "center": {
+    "lat": 47.3577578,
+    "lon": 8.5215784
+  },
+  "tags": {
+    "cutting": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "oneway": "yes",
+    "operator": "VBZ",
+    "railway": "tram",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 1495857708,
+  "center": {
+    "lat": 47.3594818,
+    "lon": 8.5225146
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "oneway": "yes",
+    "operator": "VBZ",
+    "railway": "tram",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 1495857709,
+  "center": {
+    "lat": 47.3595041,
+    "lon": 8.5224920
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1000",
+    "oneway": "yes",
+    "operator": "VBZ",
+    "railway": "tram",
+    "tracks": "1",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 1530120006,
+  "center": {
+    "lat": 47.3618028,
+    "lon": 8.5238317
+  },
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1530815249,
+  "center": {
+    "lat": 47.3616337,
+    "lon": 8.5224684
+  },
+  "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "lit": "yes",
+    "oneway:bicycle": "yes",
+    "separated": "yes",
+    "sidewalk": "yes",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1530815250,
+  "center": {
+    "lat": 47.3618027,
+    "lon": 8.5225357
+  },
+  "tags": {
+    "access:lanes:forward": "no|yes",
+    "bicycle:forward": "use_sidepath",
+    "bus:lanes:forward": "designated|yes",
+    "cycleway:both:lane": "advisory",
+    "cycleway:left": "lane",
+    "cycleway:right": "separate",
+    "foot": "use_sidepath",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "lcn": "yes",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Manessestrasse",
+    "oneway": "no",
+    "ref": "4",
+    "sidewalk:both": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "wikidata": "Q27329553"
+  }
+},
+{
+  "type": "way",
+  "id": 1530815252,
+  "center": {
+    "lat": 47.3614972,
+    "lon": 8.5225974
+  },
+  "tags": {
+    "crossing": "traffic_signals",
+    "crossing:markings": "zebra",
+    "crossing:signals": "yes",
+    "cycleway": "crossing",
+    "highway": "cycleway",
+    "oneway:bicycle": "yes",
+    "surface": "asphalt",
+    "width": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 1530815253,
+  "center": {
+    "lat": 47.3614386,
+    "lon": 8.5226612
+  },
+  "tags": {
+    "cycleway": "link",
+    "highway": "cycleway",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1530815254,
+  "center": {
+    "lat": 47.3608448,
+    "lon": 8.5228613
+  },
+  "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1530815255,
+  "center": {
+    "lat": 47.3614834,
+    "lon": 8.5227011
+  },
+  "tags": {
+    "bicycle": "yes",
+    "check_date:surface": "2026-11-16",
+    "cycleway:surface": "asphalt",
+    "cycleway:width": "1.5",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "footway:surface": "asphalt",
+    "highway": "footway",
+    "oneway:bicycle": "yes",
+    "segregated": "yes",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1530815256,
+  "center": {
+    "lat": 47.3600634,
+    "lon": 8.5228397
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "foot": "use_sidepath",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "motor_vehicle": "no",
+    "name": "Edenstrasse",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "source:width": "ARCore",
+    "surface": "asphalt",
+    "width": "5.2",
+    "wikidata": "Q27329564"
+  }
+},
+{
+  "type": "way",
+  "id": 1530815257,
+  "center": {
+    "lat": 47.3600852,
+    "lon": 8.5227037
+  },
+  "tags": {
+    "footway": "crossing",
+    "highway": "footway",
+    "lit": "yes",
+    "surface": "asphalt"
+  }
+}
+
+  ]
+}

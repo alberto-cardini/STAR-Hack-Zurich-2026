@@ -1,0 +1,257 @@
+{
+ "altstetten": [
+  {
+   "landuse": "industrial",
+   "name": "Hitachi Energy",
+   "dist_km": 0.6,
+   "center": [
+    47.39278,
+    8.47694
+   ]
+  },
+  {
+   "landuse": "industrial",
+   "name": null,
+   "dist_km": 0.72,
+   "center": [
+    47.39566,
+    8.48508
+   ]
+  },
+  {
+   "landuse": "industrial",
+   "name": null,
+   "dist_km": 0.84,
+   "center": [
+    47.38398,
+    8.49088
+   ]
+  },
+  {
+   "landuse": "industrial",
+   "name": null,
+   "dist_km": 0.87,
+   "center": [
+    47.39703,
+    8.48147
+   ]
+  },
+  {
+   "landuse": "railway",
+   "name": null,
+   "dist_km": 1.03,
+   "center": [
+    47.39598,
+    8.49256
+   ]
+  },
+  {
+   "landuse": "industrial",
+   "name": null,
+   "dist_km": 1.04,
+   "center": [
+    47.39782,
+    8.48873
+   ]
+  },
+  {
+   "landuse": "railway",
+   "name": null,
+   "dist_km": 1.06,
+   "center": [
+    47.38569,
+    8.49607
+   ]
+  },
+  {
+   "landuse": "railway",
+   "name": null,
+   "dist_km": 1.06,
+   "center": [
+    47.38305,
+    8.49361
+   ]
+  },
+  {
+   "landuse": "industrial",
+   "name": "Lagerplatz Hardhof",
+   "dist_km": 1.09,
+   "center": [
+    47.39576,
+    8.49388
+   ]
+  },
+  {
+   "landuse": "railway",
+   "name": null,
+   "dist_km": 1.09,
+   "center": [
+    47.38734,
+    8.49714
+   ]
+  },
+  {
+   "landuse": "industrial",
+   "name": "Sika Schweiz",
+   "dist_km": 1.12,
+   "center": [
+    47.39787,
+    8.49091
+   ]
+  },
+  {
+   "landuse": "railway",
+   "name": "Abstellanlage Zürich Herdern",
+   "dist_km": 1.26,
+   "center": [
+    47.39028,
+    8.49968
+   ]
+  },
+  {
+   "landuse": "industrial",
+   "name": "Klärwerk Werdhölzli",
+   "dist_km": 1.31,
+   "center": [
+    47.40092,
+    8.48034
+   ]
+  },
+  {
+   "landuse": "industrial",
+   "name": null,
+   "dist_km": 1.49,
+   "center": [
+    47.39009,
+    8.50272
+   ]
+  }
+ ],
+ "leutschenbach": [
+  {
+   "landuse": "industrial",
+   "name": "Busgarage Hagenholz",
+   "dist_km": 0.06,
+   "center": [
+    47.41544,
+    8.55762
+   ]
+  },
+  {
+   "landuse": "industrial",
+   "name": null,
+   "dist_km": 0.14,
+   "center": [
+    47.41478,
+    8.55611
+   ]
+  },
+  {
+   "landuse": "industrial",
+   "name": "Logistikzentrum Schutz & Rettung Zürich",
+   "dist_km": 0.16,
+   "center": [
+    47.41543,
+    8.55594
+   ]
+  },
+  {
+   "landuse": "industrial",
+   "name": "Werkhof Riedgrabenweg",
+   "dist_km": 0.28,
+   "center": [
+    47.41258,
+    8.55925
+   ]
+  },
+  {
+   "landuse": "industrial",
+   "name": "Kehrichtverwertungsanlage Hagenholz",
+   "dist_km": 0.5,
+   "center": [
+    47.41466,
+    8.5646
+   ]
+  },
+  {
+   "landuse": "industrial",
+   "name": "Toggenburger",
+   "dist_km": 0.51,
+   "center": [
+    47.41646,
+    8.56446
+   ]
+  },
+  {
+   "landuse": "industrial",
+   "name": "Höhere Fachschule für Rettungsberufe",
+   "dist_km": 0.73,
+   "center": [
+    47.41824,
+    8.5665
+   ]
+  },
+  {
+   "landuse": "industrial",
+   "name": null,
+   "dist_km": 0.79,
+   "center": [
+    47.41746,
+    8.5678
+   ]
+  },
+  {
+   "landuse": "railway",
+   "name": null,
+   "dist_km": 0.89,
+   "center": [
+    47.40857,
+    8.5509
+   ]
+  },
+  {
+   "landuse": "industrial",
+   "name": "Klärwerk Glatt",
+   "dist_km": 0.91,
+   "center": [
+    47.42049,
+    8.56688
+   ]
+  },
+  {
+   "landuse": "railway",
+   "name": null,
+   "dist_km": 0.96,
+   "center": [
+    47.40955,
+    8.54817
+   ]
+  },
+  {
+   "landuse": "industrial",
+   "name": null,
+   "dist_km": 1.06,
+   "center": [
+    47.41229,
+    8.57147
+   ]
+  }
+ ],
+ "nominatim_vulkanstrasse": [
+  {
+   "lat": "47.3960102",
+   "lon": "8.4737064",
+   "name": "Vulkanstrasse, Altstetten, Kreis 9, Zürich, Bezirk Zürich, Zürich, 8064, Schweiz / Suisse / Svizzera / Svizra"
+  },
+  {
+   "lat": "47.3969551",
+   "lon": "8.4700396",
+   "name": "Vulkanstrasse, Altstetten, Kreis 9, Zürich, Bezirk Zürich, Zürich, 8102, Schweiz / Suisse / Svizzera / Svizra"
+  },
+  {
+   "lat": "47.3929712",
+   "lon": "8.4851054",
+   "name": "Vulkanstrasse, Werdwies, Altstetten, Kreis 9, Zürich, Bezirk Zürich, Zürich, 8064, Schweiz / Suisse / Svizzera / Svizra"
+  }
+ ]
+}

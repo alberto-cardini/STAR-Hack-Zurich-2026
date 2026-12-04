@@ -1,0 +1,69 @@
+{
+  "_meta": {
+    "scenario": "S2 TWO HUBS, city of Zurich (Kreise 1-12)",
+    "tag": "[ASSUMPTION] all sites, rents (inside the CST 3_Hub_Space ranges), floor space and lease minimums are our own labelled assumptions; coordinates approximate (map reading).",
+    "rent_source": "[CST] 3_Hub_Space: city edge 110-150, inner city 150-260, cold >=200 CHF/m2/yr; Zurich upper half recommended in work/01_data/README_hub.md",
+    "funicular": "CST line assumed to enter Zurich from the west (Limmattal, consolidation hub ~50 km out, CST reference) with a city portal at Zurich-Altstetten. funicular_km per hub = 50 km + 1.15 x straight-line distance portal->hub, computed in s2_model.py unless given.",
+    "line_topology_options": {
+      "two_stops_one_line": "Hub 1 is an intermediate station, hub 2 the terminal. Cheapest: one tunnel, one cable loop; containers for hub 2 pass hub 1. Intermediate station must detach/attach containers from a continuous cable (like a detachable ropeway station). Capacity 1,800 containers/h/direction is shared by both hubs (no issue below ~10,000 EUP/day).",
+      "branch": "Trunk splits at a junction into two spurs. Needs a switching station (container routing) and two tunnel spurs; each spur can have its own cycle, but the trunk capacity is still 1,800/h/direction. More tunnel km per EUP served; better geometric coverage (north + south)."
+    }
+  },
+  "pairs": [
+    {
+      "id": "P1_WEST_NORTH",
+      "name": "Altstetten (west edge) + Leutschenbach (north edge): two peer edge hubs, two stops on one line",
+      "line_topology": "two_stops_one_line",
+      "hubs": [
+        {"name": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone", "lat": 47.3893, "lon": 8.4830,
+         "location_type": "city_edge", "rent_range": [110, 150], "rent_chf_m2": 140, "floor_space_m2": 1000, "min_lease_m2": 300,
+         "role": "peer", "feed": "funicular", "allowed_vehicles": ["bike", "van", "truck"],
+         "why": "Logistics/industrial zone beside SBB Altstetten and the Muelligen rail-freight area, motorway A1/Europabruecke access, natural western portal of a line from the Limmattal."},
+        {"name": "Zurich-Leutschenbach/Hagenholz industrial zone (Kreis 11/12)", "lat": 47.4150, "lon": 8.5580,
+         "location_type": "city_edge", "rent_range": [110, 150], "rent_chf_m2": 130, "floor_space_m2": 800, "min_lease_m2": 300,
+         "role": "peer", "feed": "funicular", "allowed_vehicles": ["bike", "van", "truck"],
+         "why": "Existing industrial/logistics belt (Hagenholzstrasse, ERZ Hagenholz, rail sidings Oerlikon-Wallisellen), A1/Hagenholz access, close to the dense north (Oerlikon, Schwamendingen, Seebach)."}
+      ],
+      "rationale": "Splits the city along the Limmat/Kaeferberg: west hub serves Kreise 3,4,5,9,10 and the centre, north hub Kreise 6,11,12 and the north-east. Both rents at city-edge level; both sites have truck access and space for e-vans and bikes.",
+      "what_to_test": "Does halving tour radii for the north (Oerlikon/Schwamendingen) pay for the second set of fixed costs? Which share of drops becomes cargo-bike reachable (<= 5 km)? The east (Kreis 7/8) is still far from both: check van share there."
+    },
+    {
+      "id": "P2_EDGE_MICRO",
+      "name": "Altstetten main hub (city edge) + inner-city micro-hub at Zurich HB/Sihlpost (Kreis 4/1): hub-and-satellite",
+      "line_topology": "two_stops_one_line",
+      "hubs": [
+        {"name": "Zurich-Altstetten, Vulkanstrasse/Hohlstrasse industrial zone", "lat": 47.3893, "lon": 8.4830,
+         "location_type": "city_edge", "rent_range": [110, 150], "rent_chf_m2": 140, "floor_space_m2": 1000, "min_lease_m2": 300,
+         "role": "main", "feed": "funicular", "allowed_vehicles": ["bike", "van", "truck"],
+         "why": "As in P1: full hub with trucks/e-vans for large drops and outer Kreise."},
+        {"name": "Micro-hub Zurich HB / Sihlpost-Lagerstrasse (rail-adjacent, car-park level or rail arch)", "lat": 47.3775, "lon": 8.5330,
+         "location_type": "inner_city", "rent_range": [150, 260], "rent_chf_m2": 230, "floor_space_m2": 250, "min_lease_m2": 100,
+         "role": "satellite", "feed": "funicular", "allowed_vehicles": ["bike", "van"], "satellite_radius_km": 2.5,
+         "why": "Centre of gravity of the dense gastronomy (Kreise 1, 4, 5, 8 within 2.5 km); the rail corridor Altstetten-HB is the natural alignment for a CST tunnel; no trucks: bikes and e-vans only."}
+      ],
+      "rationale": "Main edge hub does the heavy work; a small inner-city satellite puts e-cargo bikes inside the dense core. Two feeding options: (a1) the funicular ends at the micro-hub (terminal stop, 2 handling steps for every EUP) or (a2) the micro-hub is fed by an e-truck shuttle with swap boxes from Altstetten (3 handling steps, + shuttle cost, and pre-07:00 goods must be pre-positioned the evening before because of the 22-05 HGV ban).",
+      "what_to_test": "a1 vs a2: is a funicular station worth it compared with a road shuttle + third handling step? How small can the satellite be (staffing minimum, inner-city rent)? Bike share and km saved in Kreise 1/4/5/8."
+    },
+    {
+      "id": "P3_NORTH_SOUTH",
+      "name": "Leutschenbach (north) + Giesshuebel/Binz (south-west, Kreis 3): two peer hubs on a branched line",
+      "line_topology": "branch",
+      "hubs": [
+        {"name": "Zurich-Leutschenbach/Hagenholz industrial zone (Kreis 11/12)", "lat": 47.4150, "lon": 8.5580,
+         "location_type": "city_edge", "rent_range": [110, 150], "rent_chf_m2": 130, "floor_space_m2": 800, "min_lease_m2": 300,
+         "role": "peer", "feed": "funicular", "allowed_vehicles": ["bike", "van", "truck"],
+         "why": "See P1."},
+        {"name": "Zurich-Giesshuebel/Binz (SZU freight yard Giesshuebel + Binz light-industrial zone, Kreis 3)", "lat": 47.3610, "lon": 8.5220,
+         "location_type": "city_edge", "rent_range": [140, 190], "rent_chf_m2": 165, "floor_space_m2": 700, "min_lease_m2": 300,
+         "role": "peer", "feed": "funicular", "allowed_vehicles": ["bike", "van", "truck"],
+         "why": "Existing rail freight yard (Sihltal line) and commercial zone inside the city, 1.5-2.5 km from Enge, Wiedikon, Kreis 1 and the lake-side Kreise 2/8; rent between edge and inner-city level."}
+      ],
+      "rationale": "Divides the city north/south across the centre rather than east/west, so that each hub sits close to one dense half (Oerlikon/Schwamendingen vs centre/lake). Both hubs are inside the bike radius of most customers; a branch from the western portal feeds both.",
+      "what_to_test": "Best geometric coverage of the three pairs: does it maximise the bike share and minimise km? Costs: two full hubs + branch (longer funicular km to both, so main-haul allowance per EUP must cover more tunnel)."
+    }
+  ],
+  "single_hub_references": [
+    {"name": "S1-like single hub Altstetten (west edge)", "lat": 47.3893, "lon": 8.4830, "location_type": "city_edge", "rent_chf_m2": 140, "min_lease_m2": 300, "role": "single", "feed": "funicular", "allowed_vehicles": ["bike", "van", "truck"]},
+    {"name": "S1-like single hub Giesshuebel/Binz (central-south)", "lat": 47.3610, "lon": 8.5220, "location_type": "city_edge", "rent_chf_m2": 165, "min_lease_m2": 300, "role": "single", "feed": "funicular", "allowed_vehicles": ["bike", "van", "truck"]}
+  ]
+}

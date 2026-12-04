@@ -1,0 +1,599 @@
+{
+ "altstetten": {
+  "coord": [
+   47.3893,
+   8.483
+  ],
+  "landuse_within_400m": {
+   "grass": [
+    {
+     "name": null,
+     "dist_center_km": 0.07
+    },
+    {
+     "name": null,
+     "dist_center_km": 0.239
+    },
+    {
+     "name": null,
+     "dist_center_km": 0.34
+    },
+    {
+     "name": null,
+     "dist_center_km": 0.372
+    },
+    {
+     "name": null,
+     "dist_center_km": 0.391
+    }
+   ],
+   "commercial": [
+    {
+     "name": null,
+     "dist_center_km": 0.4
+    }
+   ],
+   "meadow": [
+    {
+     "name": null,
+     "dist_center_km": 0.352
+    }
+   ],
+   "farmland": [
+    {
+     "name": "Blumen selbst schneiden",
+     "dist_center_km": 0.318
+    }
+   ],
+   "basin": [
+    {
+     "name": null,
+     "dist_center_km": 0.39
+    }
+   ],
+   "construction": [
+    {
+     "name": null,
+     "dist_center_km": 0.236
+    },
+    {
+     "name": "Monolith",
+     "dist_center_km": 0.277
+    },
+    {
+     "name": null,
+     "dist_center_km": 0.305
+    },
+    {
+     "name": null,
+     "dist_center_km": 0.368
+    },
+    {
+     "name": "Lindore",
+     "dist_center_km": 0.386
+    },
+    {
+     "name": null,
+     "dist_center_km": 0.386
+    }
+   ],
+   "emergency": [
+    {
+     "name": null,
+     "dist_center_km": 0.327
+    }
+   ],
+   "railway": [
+    {
+     "name": null,
+     "dist_center_km": 1.788
+    }
+   ],
+   "industrial": [
+    {
+     "name": null,
+     "dist_center_km": 0.389
+    }
+   ],
+   "residential": [
+    {
+     "name": null,
+     "dist_center_km": 0.383
+    }
+   ]
+  },
+  "building_types_250m": {
+   "roof": 12,
+   "school": 5,
+   "yes": 29,
+   "sports_hall": 1,
+   "residential": 91,
+   "apartments": 73,
+   "office": 2,
+   "kindergarten": 3,
+   "commercial": 2,
+   "house": 27,
+   "civic": 1,
+   "garages": 6,
+   "detached": 2,
+   "warehouse": 1,
+   "shed": 2,
+   "garage": 3,
+   "retail": 1
+  },
+  "residential_buildings_250m": [
+   [
+    100,
+    "apartments",
+    "Bachmattstrasse"
+   ],
+   [
+    100,
+    "apartments",
+    "Jakob-Fügli-Strasse"
+   ],
+   [
+    103,
+    "residential",
+    "Bachmattstrasse"
+   ],
+   [
+    104,
+    "residential",
+    "Im Struppen"
+   ],
+   [
+    105,
+    "residential",
+    "Badenerstrasse"
+   ],
+   [
+    108,
+    "residential",
+    "Im Struppen"
+   ],
+   [
+    108,
+    "residential",
+    "Im Struppen"
+   ],
+   [
+    110,
+    "residential",
+    "Im Struppen"
+   ],
+   [
+    110,
+    "residential",
+    "Im Struppen"
+   ],
+   [
+    113,
+    "residential",
+    "Bachmattstrasse"
+   ],
+   [
+    113,
+    "residential",
+    "Im Struppen"
+   ],
+   [
+    115,
+    "residential",
+    "Im Struppen"
+   ],
+   [
+    116,
+    "apartments",
+    "Bachmattstrasse"
+   ],
+   [
+    116,
+    "residential",
+    "Jakob-Fügli-Strasse"
+   ],
+   [
+    117,
+    "house",
+    "Robert-Seidel-Hof"
+   ]
+  ],
+  "roads_300m": [
+   [
+    "service",
+    "Robert-Seidel-Hof",
+    null,
+    null
+   ],
+   [
+    "service",
+    null,
+    null,
+    null
+   ],
+   [
+    "tertiary",
+    "Altstetterstrasse",
+    null,
+    null
+   ],
+   [
+    "tertiary",
+    "Badenerstrasse",
+    null,
+    null
+   ],
+   [
+    "tertiary",
+    "Hohlstrasse",
+    null,
+    null
+   ]
+  ],
+  "motorway_junctions_4km": [
+   [
+    1.05,
+    "Zürich Altstetten",
+    "2"
+   ],
+   [
+    1.28,
+    "Hardturm",
+    "3"
+   ],
+   [
+    1.51,
+    "Zürich Altstetten",
+    "2"
+   ],
+   [
+    3.9,
+    "Zürich Wiedikon",
+    "1"
+   ],
+   [
+    3.98,
+    "Zürich Affoltern",
+    "61"
+   ]
+  ],
+  "rail_600m_min_dist_m": {
+   "siding": 379,
+   "rail": 316,
+   "yard": 417
+  },
+  "stations_1500m": [
+   [
+    527,
+    "Zürich Altstetten"
+   ]
+  ]
+ },
+ "leutschenbach": {
+  "coord": [
+   47.415,
+   8.558
+  ],
+  "landuse_within_400m": {
+   "commercial": [
+    {
+     "name": null,
+     "dist_center_km": 0.322
+    },
+    {
+     "name": null,
+     "dist_center_km": 0.341
+    },
+    {
+     "name": null,
+     "dist_center_km": 0.355
+    },
+    {
+     "name": null,
+     "dist_center_km": 0.366
+    },
+    {
+     "name": null,
+     "dist_center_km": 0.386
+    },
+    {
+     "name": null,
+     "dist_center_km": 0.429
+    }
+   ],
+   "construction": [
+    {
+     "name": null,
+     "dist_center_km": 0.165
+    },
+    {
+     "name": null,
+     "dist_center_km": 0.188
+    },
+    {
+     "name": "55/66 Leutschenbach",
+     "dist_center_km": 0.347
+    },
+    {
+     "name": null,
+     "dist_center_km": 0.391
+    }
+   ],
+   "residential": [
+    {
+     "name": "Andreaspark",
+     "dist_center_km": 0.162
+    },
+    {
+     "name": "Wohnsiedlung Leutschenbach",
+     "dist_center_km": 0.189
+    },
+    {
+     "name": "Tower55",
+     "dist_center_km": 0.22
+    },
+    {
+     "name": "Hunziker Areal",
+     "dist_center_km": 0.237
+    },
+    {
+     "name": "WolkenWerk",
+     "dist_center_km": 0.251
+    },
+    {
+     "name": null,
+     "dist_center_km": 0.298
+    }
+   ],
+   "railway": [
+    {
+     "name": null,
+     "dist_center_km": 0.892
+    }
+   ],
+   "industrial": [
+    {
+     "name": "Busgarage Hagenholz",
+     "dist_center_km": 0.057
+    },
+    {
+     "name": null,
+     "dist_center_km": 0.145
+    },
+    {
+     "name": "Logistikzentrum Schutz & Rettung Zürich",
+     "dist_center_km": 0.162
+    },
+    {
+     "name": "Werkhof Riedgrabenweg",
+     "dist_center_km": 0.285
+    },
+    {
+     "name": "Kehrichtverwertungsanlage Hagenholz",
+     "dist_center_km": 0.498
+    }
+   ],
+   "grass": [
+    {
+     "name": null,
+     "dist_center_km": 0.036
+    },
+    {
+     "name": null,
+     "dist_center_km": 0.062
+    },
+    {
+     "name": null,
+     "dist_center_km": 0.068
+    },
+    {
+     "name": null,
+     "dist_center_km": 0.069
+    },
+    {
+     "name": null,
+     "dist_center_km": 0.07
+    },
+    {
+     "name": null,
+     "dist_center_km": 0.081
+    }
+   ],
+   "emergency": [
+    {
+     "name": null,
+     "dist_center_km": 0.164
+    }
+   ]
+  },
+  "building_types_250m": {
+   "industrial": 1,
+   "warehouse": 3,
+   "yes": 15,
+   "office": 3,
+   "commercial": 4,
+   "apartments": 40,
+   "roof": 9,
+   "retail": 1,
+   "residential": 15,
+   "kindergarten": 1,
+   "construction": 1
+  },
+  "residential_buildings_250m": [
+   [
+    120,
+    "apartments",
+    null
+   ],
+   [
+    137,
+    "residential",
+    "Dialogweg"
+   ],
+   [
+    138,
+    "apartments",
+    "Hagenholzstrasse"
+   ],
+   [
+    155,
+    "residential",
+    "Hagenholzstrasse"
+   ],
+   [
+    158,
+    "apartments",
+    "Leutschenbachstrasse"
+   ],
+   [
+    159,
+    "apartments",
+    "Leutschenbachstrasse"
+   ],
+   [
+    160,
+    "apartments",
+    "Leutschenbachstrasse"
+   ],
+   [
+    162,
+    "apartments",
+    "Leutschenbachstrasse"
+   ],
+   [
+    170,
+    "apartments",
+    "Leutschenbachstrasse"
+   ],
+   [
+    173,
+    "residential",
+    "Hagenholzstrasse"
+   ],
+   [
+    175,
+    "apartments",
+    "Leutschenbachstrasse"
+   ],
+   [
+    176,
+    "apartments",
+    "Leutschenbachstrasse"
+   ],
+   [
+    176,
+    "residential",
+    "Dialogweg"
+   ],
+   [
+    180,
+    "apartments",
+    "Leutschenbachstrasse"
+   ],
+   [
+    186,
+    "apartments",
+    "Riedgrabenweg"
+   ]
+  ],
+  "roads_300m": [
+   [
+    "service",
+    "Dialogweg",
+    null,
+    null
+   ],
+   [
+    "service",
+    "Fernsehstrasse",
+    null,
+    null
+   ],
+   [
+    "service",
+    "Genossenschaftsstrasse",
+    null,
+    null
+   ],
+   [
+    "service",
+    "Kurt-Früh-Weg",
+    null,
+    null
+   ],
+   [
+    "service",
+    null,
+    "16",
+    null
+   ],
+   [
+    "service",
+    null,
+    null,
+    null
+   ],
+   [
+    "tertiary",
+    "Hagenholzstrasse",
+    null,
+    null
+   ]
+  ],
+  "motorway_junctions_4km": [
+   [
+    1.02,
+    "Zürich Aubrugg",
+    "4"
+   ],
+   [
+    1.03,
+    "Verzweigung Zürich Ost",
+    "5"
+   ],
+   [
+    1.12,
+    "Schwamendingen",
+    "3"
+   ],
+   [
+    1.28,
+    "Verzweigung Zürich Nord",
+    "63"
+   ],
+   [
+    1.35,
+    "Verzweigung Zürich Nord",
+    "63"
+   ],
+   [
+    1.38,
+    "Verzweigung Zürich Nord",
+    "63"
+   ],
+   [
+    1.52,
+    "Zürich Seebach",
+    "62"
+   ],
+   [
+    1.57,
+    "Zürich Unterstrass",
+    "2"
+   ]
+  ],
+  "rail_600m_min_dist_m": {
+   "rail": 266
+  },
+  "stations_1500m": [
+   [
+    1111,
+    "Zürich Seebach"
+   ],
+   [
+    1112,
+    "Zürich Oerlikon"
+   ]
+  ]
+ }
+}

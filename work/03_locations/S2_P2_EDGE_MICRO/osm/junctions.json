@@ -1,0 +1,276 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-04T20:38:38Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 455632,
+  "lat": 47.4103728,
+  "lon": 8.4363205,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Limmattaler Kreuz",
+    "ref": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 17284459,
+  "lat": 47.4153536,
+  "lon": 8.4406230,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Weiningen",
+    "ref": "60"
+  }
+},
+{
+  "type": "node",
+  "id": 21546425,
+  "lat": 47.4137040,
+  "lon": 8.4349000,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Limmattaler Kreuz",
+    "ref": "59"
+  }
+},
+{
+  "type": "node",
+  "id": 71324897,
+  "lat": 47.3933897,
+  "lon": 8.4988731,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Hardturm",
+    "ref": "3"
+  }
+},
+{
+  "type": "node",
+  "id": 92279524,
+  "lat": 47.3934983,
+  "lon": 8.4168474,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Urdorf Nord",
+    "ref": "27"
+  }
+},
+{
+  "type": "node",
+  "id": 92280003,
+  "lat": 47.3941428,
+  "lon": 8.4173070,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Urdorf Nord",
+    "ref": "27"
+  }
+},
+{
+  "type": "node",
+  "id": 92280230,
+  "lat": 47.4064073,
+  "lon": 8.4229575,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Limmattaler Kreuz",
+    "ref": "59"
+  }
+},
+{
+  "type": "node",
+  "id": 92998313,
+  "lat": 47.4016215,
+  "lon": 8.5513307,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Unterstrass",
+    "ref": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 93004156,
+  "lat": 47.3977534,
+  "lon": 8.5461136,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Unterstrass",
+    "ref": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 107119006,
+  "lat": 47.4089658,
+  "lon": 8.5682306,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Aubrugg",
+    "ref": "4"
+  }
+},
+{
+  "type": "node",
+  "id": 256057334,
+  "lat": 47.4099464,
+  "lon": 8.5695491,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Verzweigung Zürich Ost",
+    "ref": "5"
+  }
+},
+{
+  "type": "node",
+  "id": 256144793,
+  "lat": 47.4266582,
+  "lon": 8.4958641,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Affoltern",
+    "ref": "61"
+  }
+},
+{
+  "type": "node",
+  "id": 260747056,
+  "lat": 47.3677619,
+  "lon": 8.5238569,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Wiedikon",
+    "ref": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 261614885,
+  "lat": 47.3538965,
+  "lon": 8.5246879,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Brunau",
+    "ref": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 261617754,
+  "lat": 47.3479649,
+  "lon": 8.5212931,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Verzweigung Zürich Süd",
+    "ref": "32"
+  }
+},
+{
+  "type": "node",
+  "id": 366131470,
+  "lat": 47.3855520,
+  "lon": 8.5367878,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Letten",
+    "ref": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 1043342322,
+  "lat": 47.3853127,
+  "lon": 8.5371441,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Letten",
+    "ref": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 1459436723,
+  "lat": 47.4250385,
+  "lon": 8.4859759,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Affoltern",
+    "ref": "61"
+  }
+},
+{
+  "type": "node",
+  "id": 1507924261,
+  "lat": 47.3439135,
+  "lon": 8.5167113,
+  "tags": {
+    "highway": "motorway_junction",
+    "maxspeed": "80",
+    "name": "Verzweigung Zürich Süd",
+    "ref": "32",
+    "traffic_sign": "maxspeed"
+  }
+},
+{
+  "type": "node",
+  "id": 3861631266,
+  "lat": 47.3978671,
+  "lon": 8.4771779,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Altstetten",
+    "ref": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 5208180585,
+  "lat": 47.3477111,
+  "lon": 8.5212902,
+  "tags": {
+    "highway": "motorway_junction"
+  }
+},
+{
+  "type": "node",
+  "id": 6497588875,
+  "lat": 47.4052972,
+  "lon": 8.5620712,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Schwamendingen",
+    "ref": "3"
+  }
+},
+{
+  "type": "node",
+  "id": 9297664055,
+  "lat": 47.4007304,
+  "lon": 8.4722825,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Zürich Altstetten",
+    "ref": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 11249159161,
+  "lat": 47.3388272,
+  "lon": 8.5226433,
+  "tags": {
+    "highway": "motorway_junction",
+    "name": "Verzweigung Zürich Süd",
+    "ref": "32"
+  }
+}
+
+  ]
+}
