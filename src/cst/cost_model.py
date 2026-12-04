@@ -185,18 +185,23 @@ def _catena(p, supplementi, ultimo):
 
 
 # ---------------------------------------------------------------- risultati
-def calcola(p: dict, supplementi: bool = False, eup_fermata_B: float | None = None) -> dict:
+def calcola(p: dict, supplementi: bool = False, eup_fermata_B: float | None = None,
+            costo_lm_B: float | None = None) -> dict:
     """Risultato completo per una vista.
 
     `margine_*` = costo massimo per EUP che la funicolare può avere perché la catena hub
     resti competitiva con il camion diretto. Il margine pesato usa la quota di volume
     verso i micro-hub (D11b): la funicolare è una sola per i due segmenti.
     Con `eup_fermata_B` camion e hub usano la stessa fermata (per il break-even sui pallet per fermata).
+    Con `costo_lm_B` l'ultimo miglio B usa il costo per EUP dei giri reali (routing.risolvi) invece della stima analitica.
     """
     road_A = camion_diretto_A(p, supplementi)
     road_B = camion_diretto_B_corrieri(p, supplementi, eup_fermata_B)
     hub_A = _catena(p, supplementi, ultimo_miglio_A(p, supplementi))
-    hub_B = _catena(p, supplementi, ultimo_miglio_B(p, supplementi, eup_fermata_B))
+    lm_B = ultimo_miglio_B(p, supplementi, eup_fermata_B)
+    if costo_lm_B is not None:
+        lm_B = {**lm_B, "costo_eup": costo_lm_B, "veicolo": "giri OR-Tools"}
+    hub_B = _catena(p, supplementi, lm_B)
     mA, mB = road_A["costo_eup"] - hub_A["costo_eup"], road_B["costo_eup"] - hub_B["costo_eup"]
     q = p["D11b"]
     return dict(
