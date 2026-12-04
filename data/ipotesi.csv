@@ -85,7 +85,7 @@ R01,,Hub bordo città: coordinate,47.3915;8.4790,,,lat;lon,nostra,proposta,area 
 R02,,Hub urbano: coordinate,47.3870;8.5180,,,lat;lon,nostra,proposta,"Zürich-West, Kreis 5 (nostra scelta)",
 R03,,Fattore di deviazione (se manca la matrice OSRM),1.35,1.2,1.5,x distanza in linea d'aria,nostra,proposta,valore tipico per reti urbane,
 R04,,Tempo di calcolo VRP,5,2,30,s,nostra,proposta,"OR-Tools, ricerca locale guidata",
-R05,,Camion 18 t elettrici disponibili,4,1,8,mezzi,nostra,proposta,nostra stima,
+R05,,Camion 18 t elettrici disponibili,5,1,8,mezzi,nostra,proposta,con 4 corrieri e hub al bordo città 4 non bastano (fase 5),
 R06,,Furgoni elettrici disponibili,8,0,16,mezzi,nostra,proposta,nostra stima,
 R07,,Bici cargo disponibili,6,0,12,mezzi,nostra,proposta,nostra stima,
 R08,,Viaggi per mezzo nella finestra,3,1,5,viaggi,nostra,proposta,multi-viaggio: ogni mezzo torna all'hub e riparte,

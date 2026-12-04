@@ -6,7 +6,8 @@ Distanze stradali reali: `data/raw/osrm_tabella.json` (OSRM su dati OpenStreetMa
 ## Il problema
 **VRPTW eterogeneo multi-viaggio** dall'hub di distribuzione ai 16 micro-hub (segmento B), per una giornata tipo.
 - **Domanda:** roll container per micro-hub = quota di popolazione × volume verso i micro-hub (tutti i corrieri aderenti).
-- **Mezzi:** camion 18 t elettrico (4 disponibili), furgone elettrico (8), bici cargo (6); capacità in roll container × riempimento 85%.
+- **Mezzi:** camion 18 t elettrico (5 disponibili), furgone elettrico (8), bici cargo (6); capacità in roll container × riempimento 85%.
+- **Divieto notturno:** i camion oltre 3,5 t partono non prima delle 05:00; furgoni e bici possono partire dalle 04:00.
 - **Finestra:** consegne ai micro-hub tra le 04:00 e le 08:00 (D10c). Ogni mezzo può fare fino a 3 viaggi,
   e il viaggio successivo parte solo dopo il rientro del precedente.
 - **Costo di ogni arco:** km × tariffa variabile + ore × tariffa fissa. È la stessa funzione del modello dei costi,
@@ -23,16 +24,17 @@ Il segmento A (depositi) non ha bisogno di un VRP: sono navette piene a 1 fermat
 ## Risultati (costo pieno, CHF per EUP)
 | Scenario | Ultimo miglio: giri reali | Stima analitica | Margine pesato con i giri reali |
 |---|---|---|---|
-| Bordo città, solo Posta | 18,7 (7 viaggi, 112 km, 4 camion) | 18,9 | −3,2 |
-| Bordo città, 4 corrieri | 17,7 (9 viaggi, 135 km) | 16,4 | +0,9 |
-| Urbano, solo Posta | 16,4 (7 viaggi, 82 km) | 13,8 → **16,4 dopo la calibrazione** | −0,6 |
+| Bordo città, solo Posta | 18,8 (7 viaggi, 112 km, 4 camion) | 18,9 | −3,2 |
+| Bordo città, 4 corrieri | 17,7 (5 camion) | 16,4 | +0,9 |
+| Urbano, solo Posta | 16,4 (7 viaggi, 83 km) | 13,8 → **16,4 dopo la calibrazione** | −0,6 |
 | **Urbano, 4 corrieri** | 15,3 (9 viaggi, 96 km) | 12,4 | **+3,7** (+4,4 con supplementi) |
 
 ## Cosa abbiamo imparato
 1. **La stima analitica regge per l'hub al bordo città** (18,9 contro 18,7), ma era **troppo ottimista per l'hub urbano**:
    la distanza media dall'hub all'area dei micro-hub era 2 km, quella reale è circa 4. L'ho corretta nel registro (L02b = 4 km).
    Il vantaggio dell'hub urbano resta, ma è più piccolo: margine pesato −0,6 invece di +0,1 con la sola Posta.
-2. **Bastano 4 camion elettrici** per servire tutti i 16 micro-hub tra le 4 e le 8, con 2 viaggi a testa.
+2. **Bastano 4–5 camion elettrici** per servire tutti i 16 micro-hub tra le 05:00 (fine del divieto notturno) e le 08:00, con circa 2 viaggi a testa.
+   Con l'hub al bordo città e 4 corrieri, 4 camion non bastano: un micro-hub resta senza consegna. Per questo il default è 5 (R05).
 3. **Furgoni e bici non vengono mai scelti.** Ogni micro-hub riceve 2–14 roll container al giorno, più di quanti ne porti un furgone (3,4).
    Il loro posto è nella consegna finale dei corrieri a partire dai micro-hub, non nell'ultimo miglio di CST.
 4. **Il risultato del modello dei costi non cambia nella sostanza:** il margine pesato diventa positivo con hub urbano e 3–4 corrieri.

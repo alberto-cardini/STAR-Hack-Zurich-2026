@@ -83,7 +83,7 @@ def _mezzi(p: dict, supplementi: bool) -> list[dict]:
         for mezzo in range(n):
             for viaggio in range(int(p["R08"])):
                 out.append(dict(tipo=nome, mezzo=mezzo, viaggio=viaggio, cap=int(cap * p["D06c"] * SCALA),
-                                var=var_eff, tariffa=tariffa_eff, vel=vel))
+                                var=var_eff, tariffa=tariffa_eff, vel=vel, pesante=nome.startswith("camion")))
     return out
 
 
@@ -138,6 +138,12 @@ def risolvi(p: dict, supplementi: bool = False, posizione: str | None = None, se
         routing.AddDisjunction([manager.NodeToIndex(k)], 10**7)  # consegna saltata = penalità alta, segnalata
 
     # i viaggi dello stesso mezzo non si sovrappongono: il viaggio v+1 parte dopo il ritorno del viaggio v
+    # divieto notturno per i mezzi oltre 3,5 t (22:00–05:00, foglio 1): i camion partono non prima della fine del divieto
+    fine_divieto = 5 * 60 - t0
+    for v, m in enumerate(mezzi):
+        if m["pesante"] and fine_divieto > 0:
+            tempo_dim.CumulVar(routing.Start(v)).SetMin(fine_divieto)
+
     solver = routing.solver()
     for v in range(1, len(mezzi)):
         a, b = mezzi[v - 1], mezzi[v]
