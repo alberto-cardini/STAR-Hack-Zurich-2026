@@ -10,6 +10,7 @@ Case CST (Cargo sous terrain): ultimo miglio dal distribution hub, competitivo p
 - [`docs/02_scenario.md`](docs/02_scenario.md): scenario, benchmark del camion diretto.
 - [`docs/03_volumi_e_ipotesi.md`](docs/03_volumi_e_ipotesi.md): destinazioni, volumi, ipotesi.
 - [`docs/04_modello_costi.md`](docs/04_modello_costi.md): modello dei costi, risultati, domande ai mentor.
+- [`docs/05_giri.md`](docs/05_giri.md): giri reali con OR-Tools su distanze stradali.
 - [`data/ipotesi.csv`](data/ipotesi.csv): registro unico di dati CST e nostre ipotesi.
 - [`HANDOVER.md`](HANDOVER.md): stato corrente.
 
