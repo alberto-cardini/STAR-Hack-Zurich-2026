@@ -15,7 +15,7 @@ micro-hub e punti di ritiro in città. La consegna pacco per pacco resta ai corr
 | D2 | Prodotto | **pacchi multi-corriere** in roll container (da `docs/01`) | criteri di `docs/01 §4` | deciso dal team |
 | — | Hub di consolidamento | **Härkingen (SO)** | ci sono il centro pacchi nazionale della Posta e l'estremo ovest del primo tratto CST | proposta, da confermare con i mentor |
 | D3 | Hub di distribuzione | **due varianti**: (a) bordo città, Altstetten/Schlieren vicino all'A1; (b) urbano, Zürich-West (Kreis 5) | il case chiede di confrontarle; caso base = bordo città | proposta |
-| D4 | Distanza consolidamento → città | **50 km** nel caso base (riferimento CST); sensibilità su **~65 km**, la distanza stradale reale Härkingen–Zurigo | confrontabile con gli altri team, ma onesto sulla geografia | **da decidere** |
+| D4 | Distanza consolidamento → città | **65 km** nel caso base, la distanza stradale reale Härkingen–Zurigo; sensibilità su **50 km**, il riferimento CST | onesto sulla geografia; il valore a 50 km resta confrontabile con gli altri team | deciso dal team |
 | D8 | Unità di carico | roll container, 2 per container CST | è già lo standard dei pacchi | proposta |
 | D13 | Destinazioni dell'ultimo miglio | depositi urbani dei corrieri + micro-hub e punti di ritiro | definiscono i giri del VRPTW | elenco e coordinate in fase 2 |
 

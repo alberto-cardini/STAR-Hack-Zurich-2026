@@ -22,7 +22,7 @@ D00,,Hub di consolidamento,Härkingen (SO),,,,nostra,proposta,centro pacchi Post
 D01,D1,Città e area servita,Zurigo città; pilota Kreis 4-5-9,,,,nostra,proposta,docs/02_scenario.md,
 D02,D2,Gruppo di prodotto,pacchi multi-corriere,,,,nostra,decisa,docs/01 §4,
 D03,D3,Posizione hub (caso base),bordo città (Altstetten/Schlieren); variante urbana Zürich-West,,,,nostra,proposta,docs/02_scenario.md,
-D04,D4,Distanza hub di consolidamento -> città,50,50,65,km,nostra,aperta,50 = riferimento CST; 65 = strada Härkingen-Zurigo (docs/02),
+D04,D4,Distanza hub di consolidamento -> città,65,50,65,km,nostra,decisa,65 = strada Härkingen-Zurigo (caso base); 50 = riferimento CST (sensibilità),
 D05,D5,Base di costo,costo pieno,,,,nostra,proposta,docs/01 §5 (prezzi solo per la WTP),
 D06,D6,Camion diretto: EUP per giro,,,,EUP,nostra,aperta,docs/02: camion pieno Härkingen -> deposito con 1-2 fermate,
 D06b,D6,Camion diretto: fermate per giro,,,,fermate,nostra,aperta,da fissare,
