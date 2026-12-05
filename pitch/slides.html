@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Funicular or truck? · slides</title>
+<link rel="stylesheet" href="slides.css">
+<script src="vendor/plotly.min.js"></script>
+<script src="data.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#1">CST <span>×</span> Zurich</a>
+  <div class="chapter" id="chapter"></div>
+  <div class="count" id="count"></div>
+  <div class="progress"><div id="bar"></div></div>
+</header>
+
+<!-- one light map shared by the "two ways into the city" slides -->
+<div id="mapStage"><div id="storyMap"></div><div class="maplegend" id="mapLegend"></div></div>
+
+<main id="deck">
+
+  <!-- 1 · title -->
+  <section class="slide dark" data-chapter="" data-enter="hero">
+    <div id="heroMap" class="bgmap"></div>
+    <div class="shade"></div>
+    <div class="titlebox">
+      <p class="kicker" data-a>START Hack Zurich 2026 · CST case</p>
+      <h1 data-a>Funicular or truck?</h1>
+      <p class="lede" data-a>How an underground freight line could deliver Zurich's pharmacies, and what it is worth.</p>
+      <p class="hint" data-a>→ &nbsp;use the arrow keys, scroll or click</p>
+    </div>
+  </section>
+
+  <!-- 2 · problem -->
+  <section class="slide" data-chapter="Problem">
+    <div class="center">
+      <p class="kicker" data-a>Every morning</p>
+      <div class="bignums">
+        <div data-a><div class="n" data-count="stops">0</div><div class="l">pharmacies in Zurich</div></div>
+        <div data-a><div class="n"><span data-count="km">0</span><small>km</small></div><div class="l">from the wholesalers on the A1</div></div>
+        <div data-a><div class="n"><span data-k="window"></span><small>h</small></div><div class="l">delivery window, before opening</div></div>
+      </div>
+      <p class="say" data-a>Today diesel trucks bring the medicines into the city, temperature controlled, one per round.
+        <b>How much could CST charge per pallet and still beat the truck?</b></p>
+    </div>
+  </section>
+
+  <!-- 3–6 · map story -->
+  <section class="slide onmap" data-chapter="Two ways into the city" data-map="0">
+    <div class="card" data-a><span class="tag">01 · Demand</span>
+      <h2><span data-k="stops"></span> pharmacies</h2>
+      <p>From OpenStreetMap. Each needs half a pallet between <b data-k="win0"></b> and <b data-k="win1"></b>.</p></div>
+  </section>
+  <section class="slide onmap" data-chapter="Two ways into the city" data-map="1">
+    <div class="card" data-a><span class="tag truck">02 · Today</span>
+      <h2><span data-k="truckN"></span> diesel trucks</h2>
+      <p>18 t, from the consolidation hub <b data-k="km"></b> km out, into the city at Altstetten.</p>
+      <div class="pill truck"><b data-k="truckKm"></b> km a day</div></div>
+  </section>
+  <section class="slide onmap" data-chapter="Two ways into the city" data-map="2">
+    <div class="card" data-a><span class="tag cst">03 · CST</span>
+      <h2>Underground to a city hub</h2>
+      <p>Pallets travel at 36 km/h to <b data-k="hubName"></b>, chosen among 100 industrial plots for rent and a fair
+        distance to every pharmacy.</p></div>
+  </section>
+  <section class="slide onmap" data-chapter="Two ways into the city" data-map="3">
+    <div class="card" data-a><span class="tag cst">04 · Last mile</span>
+      <h2><span data-k="cstN"></span> electric trucks</h2>
+      <p>Short rounds from the hub. No diesel in the city.</p>
+      <div class="pill cst"><b data-k="cstKm"></b> km a day</div></div>
+  </section>
+
+  <!-- 7 · chain -->
+  <section class="slide" data-chapter="The CST chain" data-enter="flow">
+    <div class="center wide">
+      <p class="kicker" data-a>The CST chain</p>
+      <h2 class="h" data-a>One container, one pallet, from the A1 to the pharmacy</h2>
+      <div class="flow" id="flow">
+        <div class="node"><span class="k">Wholesaler</span><span class="s">A1 corridor</span></div>
+        <div class="arrow"><span>pallets</span></div>
+        <div class="node"><span class="k">Consolidation hub</span><span class="s">50 km out</span></div>
+        <div class="arrow cst"><span>funicular<br>36 km/h</span></div>
+        <div class="node hi"><span class="k">City hub</span><span class="s" data-k="hubName"></span></div>
+        <div class="arrow cst"><span>e-trucks</span></div>
+        <div class="node"><span class="k">Pharmacy</span><span class="s">06:00–08:00</span></div>
+      </div>
+      <p class="caption" data-a>The hub unloads, sorts and loads the electric trucks. Trucks over 3.5 t may not leave
+        before 05:00 (night ban).</p>
+    </div>
+  </section>
+
+  <!-- 8 · waterfall -->
+  <section class="slide" data-chapter="Money" data-enter="waterfall">
+    <div class="split">
+      <div class="side">
+        <p class="kicker" data-a>How much is the funicular worth?</p>
+        <div class="hero-n pos" data-a><span data-count="max" data-sign="1" data-dec="1">0</span><small>CHF / pallet</small></div>
+        <p class="say" data-a>The truck costs <b data-k="truck"></b> CHF per pallet. CST's city part costs
+          <b data-k="cst"></b>. The rest is the highest price CST can charge for the trip underground.</p>
+        <p class="caption" data-a><b data-k="marginDay"></b> CHF a day for <b data-k="eupDay"></b> pallets.</p>
+      </div>
+      <div class="visual" data-a><div class="figtitle">CHF per pallet, full cost basis</div><div id="waterfall" class="chart"></div></div>
+    </div>
+  </section>
+
+  <!-- 9 · distance -->
+  <section class="slide" data-chapter="Money" data-enter="curve">
+    <div class="split">
+      <div class="side">
+        <p class="kicker" data-a>Distance decides</p>
+        <div class="hero-n" data-a><span data-k="breakeven"></span><small>km to break even</small></div>
+        <p class="say" data-a>The city part of CST does not change with distance; the truck pays for every kilometre.
+          At 100 km the funicular is worth more than twice as much.</p>
+        <p class="caption" data-a>With 2 or 3 wholesalers sharing the road the price falls to <b data-k="sh2"></b> and
+          <b data-k="sh3"></b> CHF. Still positive.</p>
+      </div>
+      <div class="visual" data-a><div class="figtitle">Max funicular price by distance to the consolidation hub</div><div id="curve" class="chart"></div></div>
+    </div>
+  </section>
+
+  <!-- 10 · twin -->
+  <section class="slide dark" data-chapter="A morning at the hub" data-enter="twin" data-leave="twinStop">
+    <div id="twinMap" class="bgmap"></div>
+    <div class="clock" data-a><div class="kicker light">Digital twin · one morning</div>
+      <div class="time" id="clock">03:00</div><div class="sub" id="clockSub"></div></div>
+    <div class="crewswitch" id="crewSwitch" data-a>
+      <button data-crew="crew1">1 person</button><button data-crew="crew2" class="on">2 people</button>
+      <button id="replay" title="Play again">↻</button>
+    </div>
+    <div class="twinbar"><div id="twinFill"></div></div>
+  </section>
+
+  <!-- 11 · stress -->
+  <section class="slide" data-chapter="A morning at the hub" data-enter="stress">
+    <div class="center wide">
+      <p class="kicker" data-a>Stress test · 2 people at the hub</p>
+      <h2 class="h" data-a>The hub absorbs incidents. Traffic is the risk.</h2>
+      <div class="stress" id="stress"></div>
+      <p class="caption" data-a>With one person (the engine default) only <b data-k="c1"></b> of <b data-k="stops"></b>
+        pharmacies are served on time: the twin says we need two.</p>
+    </div>
+  </section>
+
+  <!-- 12 · climate -->
+  <section class="slide" data-chapter="Climate" data-enter="climate">
+    <div class="split">
+      <div class="side">
+        <p class="kicker" data-a>What the air notices</p>
+        <div class="hero-n pos" data-a><span data-count="co2Road">0</span><small>→</small><span data-count="co2Hub">0</span><small>kg CO₂ a day</small></div>
+        <p class="say" data-a>About <b data-k="co2Year"></b> t a year. The long haul runs underground, the city rounds are
+          electric on Zurich's ewz power mix.</p>
+        <p class="caption" data-a>Vehicle life cycle, mobitool v3.1. Not counted: the funicular's own electricity and the
+          hub building (no data in the Data Pack).</p>
+      </div>
+      <div class="visual" data-a>
+        <div class="figtitle">CO₂ per day, kg</div><div id="co2" class="chart half"></div>
+        <div class="figtitle">CO₂ per km by vehicle, kg</div><div id="co2km" class="chart half"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 13 · scale -->
+  <section class="slide" data-chapter="Scale" data-enter="scale">
+    <div class="split even">
+      <div class="visual" data-a><div class="figtitle">Same-day restocks: extra profit per day, CHF</div><div id="restocks" class="chart"></div>
+        <p class="caption">Deliveries that do not exist today: no truck drives 50 km for one roll container.</p></div>
+      <div class="visual" data-a><div class="figtitle">More goods through the same hub: margin per day, CHF</div><div id="grid" class="chart"></div>
+        <p class="caption">Team model grid (solver 4 s), 50 km: <b data-k="gridEup"></b> pallets a day,
+          <b data-k="gridShare"></b> of the line's capacity.</p></div>
+    </div>
+  </section>
+
+  <!-- 14 · close -->
+  <section class="slide dark" data-chapter="" data-enter="close">
+    <div class="center">
+      <p class="kicker light" data-a>In one sentence</p>
+      <h2 class="closing" data-a>The funicular can charge up to <span class="pos" data-k="max"></span> CHF per pallet and
+        still beat the truck, while the city rounds go electric.</h2>
+      <div class="stats" id="closeStats"></div>
+      <p class="caption light" data-a>Every number generated from the team model (model/) · interactive demo for any
+        other input.</p>
+    </div>
+  </section>
+
+</main>
+
+<nav class="dots" id="dots"></nav>
+<button class="navbtn prev" id="prev" aria-label="Previous slide">←</button>
+<button class="navbtn next" id="next" aria-label="Next slide">→</button>
+
+<script src="slides.js"></script>
+</body>
+</html>

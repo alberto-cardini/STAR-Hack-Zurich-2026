@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Funicular or truck? · CST for Zurich's pharmacies</title>
+<link rel="stylesheet" href="style.css">
+<script src="vendor/plotly.min.js"></script>
+<script src="data.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#start">CST <span>×</span> Zurich</a>
+    <nav>
+      <a href="#problem">Problem</a><a href="#idea">Idea</a><a href="#money">Money</a>
+      <a href="#morning">Morning</a><a href="#climate">Climate</a><a href="#scale">Scale</a><a href="#method">Method</a>
+    </nav>
+  </div>
+  <div class="progress"><div id="bar"></div></div>
+</header>
+
+<main id="start">
+  <section class="wrap hero">
+    <h1>Funicular or truck?</h1>
+    <p class="lede">How an underground freight line could deliver Zurich's pharmacies, and what it is worth.</p>
+    <p class="meta"><span>START Hack Zurich 2026</span><span>CST case · 5 December 2026</span></p>
+  </section>
+
+  <figure class="wide dark heroframe">
+    <div id="heroMap" class="map tall"></div>
+    <div class="herostats" id="heroStats"></div>
+  </figure>
+
+  <!-- ============================================================ PROBLEM -->
+  <section class="wrap prose" id="problem">
+    <p class="big">Every morning, <b data-k="stops"></b> pharmacies in Zurich wait for their medicines before they open.
+      The pallets come from wholesalers along the A1, about <b data-k="km"></b> km out of town.</p>
+    <p>Today, diesel trucks drive into the city at night and in the early morning, one per round. They share the streets
+      with every other delivery, and medicines need a temperature-controlled truck. Cargo Sous Terrain (CST) proposes a
+      different route: an automated freight line underground, then electric vehicles for the last few kilometres.</p>
+    <p>We asked one question, with real pharmacies, real streets and the rates in the CST Data Pack:
+      <i>how much could CST charge per pallet and still beat the truck?</i></p>
+  </section>
+
+  <!-- ============================================================ IDEA (scrolly map) -->
+  <section class="wrap prose" id="idea">
+    <h2>Two ways into the city</h2>
+    <p>Scroll to compare the two delivery chains on the same morning, same pharmacies, same delivery window.</p>
+  </section>
+
+  <section class="scrolly wide" id="scrollyMap">
+    <div class="sticky"><div class="frame"><div id="storyMap" class="map full"></div>
+      <div class="maplegend" id="mapLegend"></div></div></div>
+    <div class="steps">
+      <div class="step" data-step="0"><span class="tag">01 · Demand</span>
+        <p><b data-k="stops"></b> pharmacies from OpenStreetMap. Each needs half a pallet between
+          <b data-k="win0"></b> and <b data-k="win1"></b>.</p></div>
+      <div class="step" data-step="1"><span class="tag truck">02 · Today</span>
+        <p><b data-k="truckN"></b> diesel trucks (18 t) leave the consolidation hub, drive <b data-k="km"></b> km on the
+          motorway and enter at Altstetten. Together they drive <b data-k="truckKm"></b> km a day.</p></div>
+      <div class="step" data-step="2"><span class="tag cst">03 · CST</span>
+        <p>The pallets travel underground at 36 km/h to a city hub at <b data-k="hubName"></b>, chosen among 100 industrial
+          plots for rent and fair distance to every pharmacy.</p></div>
+      <div class="step" data-step="3"><span class="tag cst">04 · Last mile</span>
+        <p>From the hub, <b data-k="cstN"></b> electric trucks drive short rounds: <b data-k="cstKm"></b> km a day in
+          total, no diesel at all.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="flow" id="flow">
+      <div class="node"><span class="k">Wholesaler</span><span class="s">A1 corridor</span></div>
+      <div class="arrow"><span>pallets</span></div>
+      <div class="node"><span class="k">Consolidation hub</span><span class="s">50 km out</span></div>
+      <div class="arrow cst"><span>funicular · 36 km/h</span></div>
+      <div class="node hi"><span class="k">City hub</span><span class="s" data-k="hubName"></span></div>
+      <div class="arrow cst"><span>e-trucks</span></div>
+      <div class="node"><span class="k">Pharmacy</span><span class="s">06:00–08:00</span></div>
+    </div>
+    <p class="caption"><b>The CST chain.</b> One container carries one pallet (EUP). The city hub unloads, sorts and loads
+      the electric trucks; trucks over 3.5 t may not leave before 05:00 (night ban).</p>
+  </section>
+
+  <!-- ============================================================ MONEY -->
+  <section class="wrap prose" id="money">
+    <h2>How much is the funicular worth?</h2>
+    <p>Start from what a pallet costs by truck today. Subtract everything CST still needs in the city: the electric
+      rounds, the hub, its space and crew. What is left is the highest price CST can charge for the trip underground
+      and still be cheaper.</p>
+  </section>
+  <figure class="wide card">
+    <div class="figtitle">CHF per pallet, full cost basis</div>
+    <div id="waterfall" class="chart" style="height:420px"></div>
+    <figcaption><b>Max funicular price: <span data-k="max"></span> CHF per pallet.</b> The truck costs
+      <span data-k="truck"></span> CHF per pallet; CST's city part costs <span data-k="cst"></span>. That is
+      <span data-k="marginDay"></span> CHF a day for <span data-k="eupDay"></span> pallets.</figcaption>
+  </figure>
+
+  <section class="wrap prose">
+    <p>The longer the truck has to drive, the more the funicular is worth. The city part of CST does not change with
+      distance; the truck's cost grows with every kilometre.</p>
+  </section>
+  <figure class="wide card">
+    <div class="figtitle">Max funicular price by distance to the consolidation hub</div>
+    <div id="curve" class="chart" style="height:380px"></div>
+    <figcaption><b>CST pays off beyond about <span data-k="breakeven"></span> km.</b> At 50 km (the case) it leaves
+      <span data-k="max"></span> CHF per pallet for the funicular; at 100 km more than twice as much.</figcaption>
+  </figure>
+
+  <section class="wrap prose">
+    <p class="note"><b>An honest caveat.</b> If several wholesalers each send their own trucks, today's chain gets cheaper
+      per pallet too (fuller trucks). With 2 or 3 wholesalers the funicular price falls to
+      <span data-k="sh2"></span> and <span data-k="sh3"></span> CHF. It stays positive.</p>
+  </section>
+
+  <!-- ============================================================ MORNING (scroll-driven twin) -->
+  <section class="wrap prose" id="morning">
+    <h2>A morning at the city hub</h2>
+    <p>Containers arrive from 03:00. The night crew unloads them, sorts the totes and loads each truck before it leaves.
+      We built a digital twin that plays this morning minute by minute. Scroll to run the clock.</p>
+  </section>
+
+  <section class="scrubber wide" id="twinScroll">
+    <div class="sticky"><div class="frame dark">
+      <div id="twinMap" class="map full"></div>
+      <div class="clock"><div class="time" id="clock">03:00</div><div class="sub" id="clockSub"></div></div>
+      <div class="crewswitch" id="crewSwitch">
+        <button data-crew="crew1">1 person</button><button data-crew="crew2" class="on">2 people</button>
+      </div>
+      <div class="twinbar"><div id="twinFill"></div></div>
+    </div></div>
+  </section>
+
+  <section class="wrap prose">
+    <p>With the engine's default of one person at the hub, the loading falls behind:
+      <b data-k="c1"></b> pharmacies are served on time. With two people, all <b data-k="stops"></b> are.
+      The cost model counts the crew; the twin tells us how many people we need.</p>
+  </section>
+  <figure class="wide card">
+    <div class="figtitle">Stress test: pharmacies served on time (of <span data-k="stops"></span>), 2 people at the hub</div>
+    <div class="stress" id="stress"></div>
+    <figcaption><b>The hub absorbs the incidents; traffic is the risk.</b> A 60-minute funicular stop or 40 % more volume
+      still arrives on time. Slower streets push the last rounds past 08:00, and more crew does not help.</figcaption>
+  </figure>
+
+  <!-- ============================================================ CLIMATE -->
+  <section class="wrap prose" id="climate">
+    <h2>What the air notices</h2>
+    <p>The truck burns diesel for the whole trip, motorway included. With CST the long haul runs underground and the
+      city rounds are electric, charged on Zurich's ewz power mix.</p>
+  </section>
+  <figure class="wide card">
+    <div class="split">
+      <div><div class="figtitle">CO₂ per day, kg (vehicle life cycle)</div><div id="co2" class="chart" style="height:320px"></div></div>
+      <div><div class="figtitle">CO₂ per km by vehicle, kg</div><div id="co2km" class="chart" style="height:320px"></div></div>
+    </div>
+    <figcaption><b><span data-k="co2Road"></span> → <span data-k="co2Hub"></span> kg CO₂ a day, about
+      <span data-k="co2Year"></span> t a year.</b> Life-cycle factors from mobitool v3.1. Not counted, because the Data
+      Pack has no consumption data: the funicular's own electricity and the hub building.</figcaption>
+  </figure>
+
+  <!-- ============================================================ SCALE -->
+  <section class="wrap prose" id="scale">
+    <h2>Pharmacies are only the start</h2>
+    <p>The morning round fills a small share of the line. Two things grow it. <b>Restocks</b>: same-day deliveries that do
+      not exist today, because no truck drives 50 km for one roll container. And <b>other goods</b> through the same
+      hub.</p>
+  </section>
+  <figure class="wide card">
+    <div class="split">
+      <div><div class="figtitle">Same-day restocks: extra profit per day, CHF</div><div id="restocks" class="chart" style="height:320px"></div></div>
+      <div><div class="figtitle">More goods through the hub: margin per day, CHF</div><div id="grid" class="chart" style="height:320px"></div></div>
+    </div>
+    <figcaption><b>From the second restock wave on, same-day deliveries pay for themselves.</b> Right: the team model's
+      grid (solver 4 s) with fresh food, Swiss Post, construction parts, auto parts and gastronomy at 50 km:
+      <span data-k="gridEup"></span> pallets a day, <span data-k="gridShare"></span> of the line's capacity.</figcaption>
+  </figure>
+
+  <!-- ============================================================ METHOD -->
+  <section class="wrap prose" id="method">
+    <h2>How we got these numbers</h2>
+    <div class="method">
+      <div><span class="tag">Places</span><p>101 pharmacies, 174 food stores, 100 industrial plots for the hub: OpenStreetMap.</p></div>
+      <div><span class="tag">Routes</span><p>Vehicle routing with time windows (OR-Tools), same rules for both chains: windows, 9-hour shifts, night ban for trucks over 3.5 t.</p></div>
+      <div><span class="tag">Costs</span><p>Vehicle, handling, rent and staff rates from the CST Data Pack; every assumption is labelled and can be moved in the live demo.</p></div>
+      <div><span class="tag">Twin</span><p>Discrete-event simulation (SimPy) of the hub morning: arrivals, unloading, loading, departures, streets.</p></div>
+    </div>
+    <p class="note"><b>Limits.</b> Road distance is straight line × 1.3; one round per vehicle per morning; volumes per
+      pharmacy are assumed; the solver varies by about ±4 CHF per pallet. CST is slower door to door
+      (<span data-k="leadCst"></span> against <span data-k="leadTruck"></span> minutes), but it still arrives inside the window.</p>
+    <p class="end">Every figure on this page is generated from the team model (<code>model/</code>) by
+      <code>pitch/build.py</code>. The interactive demo lets you change every input.</p>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
