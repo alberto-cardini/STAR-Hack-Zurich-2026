@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CST Zurich – what if the assumptions change</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* stile ispirato a pi.website: carta, serif nei titoli, mono nelle etichette, riquadri a bordo nero con ombra netta */
+.viz-root {
+  color-scheme: light;
+  --bg: #f5f4ef; --bg-hover: #ebeae5; --muted: #e5e4dc; --border: #403e37;
+  --text-primary: #111; --text-secondary: #686868; --link: #595959;
+  --serif: "Newsreader", "Signifier", Georgia, serif;
+  --sans: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  /* palette dei grafici del sito */
+  --p-gastro: #80aeca; --p-food: #df9f8f; --p-pharmacy: #87aa88; --p-restock: #fbd45b;
+  --p-parcels: #b9a9d6; --p-construction: #9cbe70; --p-auto_parts: #c9c2ae;
+  --pos: #80aeca; --neg: #aa5c48; --neg-fill: #df9f8f; --accent: #111;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f4ef; font: 400 17px/1.7 "Source Sans 3", "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+.viz-root { background: var(--bg); color: var(--text-primary); min-height: 100vh; padding: 40px 32px 64px; max-width: 1280px; margin: 0 auto; }
+.site { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 64px; }
+.site .brand { font-family: var(--serif); font-size: 30px; }
+.site .nav { font-family: var(--mono); font-size: 13px; letter-spacing: .02em; border-bottom: 1px solid var(--text-primary); }
+h1 { font-family: var(--serif); font-size: 56px; font-weight: 400; line-height: 1.12; letter-spacing: -0.01em; margin: 0 0 28px; max-width: 900px; text-wrap: balance; }
+.meta { display: grid; grid-template-columns: 140px 1fr; font: 13px/1.75 var(--mono); margin: 0 0 48px; }
+.meta dt { color: var(--text-primary); }
+.meta dd { margin: 0; }
+.layout { display: grid; grid-template-columns: 360px 1fr; gap: 28px; align-items: start; }
+@media (max-width: 1000px) { .layout { grid-template-columns: 1fr; } h1 { font-size: 38px; } .site { margin-bottom: 36px; } }
+@media (max-width: 600px) { .viz-root { padding: 24px 16px 48px; } .meta { grid-template-columns: 110px 1fr; } }
+.box { background: var(--bg); border: 1px solid #000; box-shadow: 3px 3px 0 #000; }
+.panel { position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow: auto; padding: 4px 18px 14px; }
+.panel-head { display: flex; justify-content: space-between; align-items: center; position: sticky; top: -4px;
+  background: var(--bg); padding: 12px 0 8px; z-index: 2; }
+h2 { font-family: var(--serif); font-size: 21px; font-weight: 500; line-height: 1.25; margin: 0; }
+details { border-top: 1px solid var(--muted); padding: 8px 0 2px; }
+summary { cursor: pointer; font: 700 11.5px/1.6 var(--mono); text-transform: uppercase; letter-spacing: .06em; list-style: none; padding: 2px 0 8px; }
+summary::before { content: "›"; display: inline-block; width: 14px; transition: transform .2s; }
+details[open] summary::before { transform: rotate(90deg); }
+.ctl { margin: 0 0 12px; }
+.ctl .top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 14.5px; line-height: 1.4; }
+.ctl output { font: 12.5px var(--mono); white-space: nowrap; }
+.ctl.changed output { background: var(--p-restock); padding: 0 4px; }
+.ctl.changed .name::after { content: " •"; }
+.track { position: relative; height: 22px; }
+.track .base { position: absolute; top: 5px; width: 1px; height: 12px; background: var(--text-secondary); pointer-events: none; }
+input[type=range] { -webkit-appearance: none; appearance: none; position: absolute; inset: 0; width: 100%; height: 22px; margin: 0;
+  background: transparent; cursor: pointer; }
+input[type=range]::-webkit-slider-runnable-track { height: 2px;
+  background: linear-gradient(to right, var(--accent) 0 var(--p, 50%), var(--muted) var(--p, 50%) 100%); }
+input[type=range]::-moz-range-track { height: 2px; background: var(--muted); }
+input[type=range]::-moz-range-progress { height: 2px; background: var(--accent); }
+input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 12px; height: 12px; margin-top: -5px;
+  background: var(--bg); border: 1px solid #000; box-shadow: 2px 2px 0 #000; transition: transform .15s; }
+input[type=range]::-moz-range-thumb { width: 10px; height: 10px; border-radius: 0; background: var(--bg); border: 1px solid #000; box-shadow: 2px 2px 0 #000; }
+input[type=range]:active::-webkit-slider-thumb { transform: translate(1px, 1px); box-shadow: 1px 1px 0 #000; }
+input[type=range]:focus-visible { outline: 1px dashed #000; outline-offset: 2px; }
+.ctl .ends { display: flex; justify-content: space-between; font: 11px var(--mono); color: var(--text-secondary); }
+.check { display: flex; gap: 8px; align-items: center; font-size: 14.5px; margin: 4px 0; cursor: pointer; }
+.check input { accent-color: var(--accent); }
+.sw { width: 12px; height: 12px; display: inline-block; border: 1px solid #000; box-shadow: 2px 2px 0 #000; }
+button { font: 12.5px var(--mono); letter-spacing: .02em; padding: 5px 10px; border: 1px solid #000; border-radius: 0;
+  background: var(--bg); color: var(--text-primary); cursor: pointer; box-shadow: 2px 2px 0 #000; transition: transform .1s, box-shadow .1s; }
+button:hover { background: var(--bg-hover); }
+button:active { transform: translate(1px, 1px); box-shadow: 1px 1px 0 #000; }
+button.on { background: #111; color: var(--bg); }
+.tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-bottom: 24px; }
+.tile { padding: 14px 18px 16px; }
+.tile .k { font: 700 11px/1.5 var(--mono); text-transform: uppercase; letter-spacing: .06em; }
+.tile .v { font-family: var(--serif); font-size: 38px; line-height: 1.15; font-variant-numeric: tabular-nums; margin: 6px 0 4px; }
+.tile .d { font: 12px/1.5 var(--mono); color: var(--text-secondary); }
+.chip { display: inline-block; padding: 0 5px; font: 12px var(--mono); background: var(--p-restock); border: 1px solid #e2b21f; color: var(--text-primary); }
+.card { padding: 16px 20px 16px; margin-bottom: 24px; }
+.card p { margin: 2px 0 14px; color: var(--text-secondary); font-size: 14.5px; line-height: 1.5; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 24px; }
+@media (max-width: 600px) { .grid2, .tiles { grid-template-columns: 1fr; } .row { grid-template-columns: 110px 1fr 64px !important; } }
+.row { display: grid; grid-template-columns: 160px 1fr 80px; gap: 12px; align-items: center; height: 32px; font-size: 14.5px; }
+.row .lab { text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.row .val { font: 13px var(--mono); }
+.lane { position: relative; height: 20px; }
+.lane .zero { position: absolute; top: -6px; bottom: -6px; width: 1px; background: #000; }
+.bar { position: absolute; top: 2px; height: 16px; border: 1px solid rgba(0,0,0,.3); border-radius: 3px;
+  transition: left .4s ease, width .4s ease, background-color .4s; }
+.neg { color: var(--neg); }
+.maphead { /* testata card hub */ display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
+.hubs { display: flex; flex-wrap: wrap; gap: 8px; }
+.hubs button small { opacity: .65; }
+.hubs button span { margin-left: 6px; font-weight: 700; }
+.tip { position: fixed; pointer-events: none; background: var(--bg); color: var(--text-primary); border: 1px solid #000;
+  padding: 6px 9px; font: 12px/1.5 var(--mono); box-shadow: 3px 3px 0 #000; display: none; z-index: 1000; white-space: nowrap; }
+.note { color: var(--text-secondary); font-size: 14px; margin-top: 8px; line-height: 1.6; max-width: 780px; }
+/* ?embed: dentro story.html (sezione 2) senza intestazione e senza CO2, che sta nella sezione 5 */
+.embed .site, .embed h1, .embed .meta, .embed .co2 { display: none; }
+.embed .viz-root { padding: 8px 6px 8px; min-height: 0; }
+/* pannello alto quanto la colonna dei grafici, si scorre con la rotella; assunzioni piu' compatte */
+.embed .layout { grid-template-columns: 300px 1fr; align-items: stretch; }
+.embed .panel { position: static; height: 0; min-height: 100%; max-height: none; overflow-y: auto; overflow-x: hidden; padding: 0 14px 10px; }
+.embed .panel-head { top: 0; padding: 10px 0 6px; }
+.embed .panel-head h2 { font-size: 17px; }
+.embed .ctl { margin-bottom: 8px; }
+.embed .ctl .top { font-size: 12.5px; }
+.embed .ctl output, .embed .ctl .ends { font-size: 10.5px; }
+.embed summary { font-size: 10.5px; padding-bottom: 4px; }
+.embed .check { font-size: 12.5px; margin: 2px 0; }
+@media (max-width: 1000px) { .embed .panel { height: auto; max-height: 480px; } }
+</style>
+<style>
+/* ===== tema del pitch (pitch/style.css, design/theme.css): solo grafica, i dati non cambiano ===== */
+:root, .viz-root {
+  --bg: #f5f4ef; --bg-hover: #efede6; --muted: #e4e2da; --card: #fbfaf7; --line: #dedcd3;
+  --text: #161616; --text-primary: #161616; --text-2: #5f5f5f; --text-secondary: #5f5f5f; --link: #1f6cc4;
+  --good: #0a7d32; --bad: #c62828; --neg: #c62828; --pos: #257de0; --neg-fill: #f3a49a; --accent: #257de0;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --p-gastro: #00a3c4; --p-food: #ee7fac; --p-pharmacy: #00b894; --p-parcels: #6a4ce2;
+  --p-construction: #008a17; --p-auto_parts: #a05a2c; --p-restock: #f6c445;
+}
+body { font-family: var(--serif); color: var(--text-primary); }
+b, strong { font-weight: 600; }
+h1 { font-family: var(--serif); font-weight: 400; letter-spacing: -.015em; line-height: 1.05; }
+h2, h3 { font-family: var(--serif); font-weight: 400; }
+.brand, .site .brand { font-family: var(--serif); }
+.box { background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 6px 24px rgba(0, 0, 0, .05); }
+.tile.box { background: #121212; color: #fff; border: 0; border-radius: 12px; box-shadow: none; }
+.tile .k { font: 400 11.5px/1.5 var(--mono); color: #bdbdbd; text-transform: uppercase; letter-spacing: .06em; }
+.tile .v { font-family: var(--serif); font-weight: 400; letter-spacing: -.01em; color: #fff; }
+.tile .d { font-family: var(--mono); color: #bdbdbd; }
+.tile .good, .tile .v.good { color: #6fd38e; } .tile .bad, .tile .v.bad { color: #ff8a80; }
+.tile .chip { background: var(--p-restock); border: 0; color: #161616; border-radius: 4px; }
+button { font-family: var(--mono); border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--text-primary);
+  box-shadow: none; padding: 6px 13px; transition: background .15s, border-color .15s, color .15s; }
+button:hover { background: var(--bg-hover); border-color: #c9c6bb; }
+button:active { transform: none; box-shadow: none; }
+button.on { background: #161616; border-color: #161616; color: #fff; }
+button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.sw { border: 0; border-radius: 3px; box-shadow: none; }
+input[type=range]::-webkit-slider-thumb { width: 15px; height: 15px; margin-top: -6.5px; border-radius: 50%; background: #fff;
+  border: 2px solid var(--accent); box-shadow: 0 1px 3px rgba(0, 0, 0, .15); }
+input[type=range]::-moz-range-thumb { width: 11px; height: 11px; border-radius: 50%; background: #fff; border: 2px solid var(--accent); box-shadow: none; }
+input[type=range]:active::-webkit-slider-thumb { transform: scale(1.1); box-shadow: 0 1px 4px rgba(0, 0, 0, .2); }
+.tip { background: var(--card); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 28px rgba(0, 0, 0, .12); font-family: var(--mono); }
+svg text { font-family: var(--mono); }
+svg .grid { stroke: var(--muted); }
+.legend { font-family: var(--mono); }
+.check input { accent-color: var(--accent); }
+
+.site .nav { border-bottom-color: #c9c6bb; }
+.meta { color: var(--text-2); } .meta dt { color: var(--text-primary); }
+.panel-head { background: var(--card); }
+h2 { font-weight: 400; }
+summary { font-weight: 400; color: var(--text-2); }
+details { border-top-color: var(--muted); }
+.ctl.changed output { border-radius: 4px; }
+.card p { font-size: 15px; }
+.bar { border: 0; border-radius: 4px; }
+.lane .zero { background: #161616; }
+.chip { border: 0; border-radius: 4px; }
+
+/* intestazione: etichetta mono piccola e grigia, valore serif nero, righe separate */
+.meta { display: grid; grid-template-columns: 150px 1fr; font: inherit; margin: 0 0 56px; border-bottom: 1px solid var(--line); }
+.meta dt, .meta dd { border-top: 1px solid var(--line); padding: 10px 0; margin: 0; }
+.meta dt { font: 400 11.5px/1.9 var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--text-2); padding-top: 13px; }
+.meta dd { font: 18px/1.5 var(--serif); color: var(--text-primary); }
+@media (max-width: 600px) { .meta { grid-template-columns: 105px 1fr; } }
+
+/* pannello delle assunzioni: scorre, con sfumatura e invito in fondo, niente slider tagliati a meta' */
+.embed .panel { padding-bottom: 0; }
+.embed .panel::after { content: "scroll for more assumptions ↓"; position: sticky; bottom: 0; display: flex; align-items: flex-end;
+  justify-content: center; height: 64px; margin: 0 -14px; padding-bottom: 10px; pointer-events: none;
+  background: linear-gradient(to bottom, rgba(251, 250, 247, 0), var(--card) 70%);
+  font: 10.5px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+</style>
+</head>
+<body>
+<div class="viz-root">
+  <header class="site"><span class="brand">CST Zurich</span><span class="nav">What-if</span></header>
+  <h1>What happens if the assumptions change</h1>
+  <dl class="meta"><dt>Consolidation</dt><dd id="sub"></dd><dt>Base</dt><dd>full costs · margin = the most the funicular can cost</dd>
+    <dt>Estimate</dt><dd>effects of single assumptions interpolated from the sensitivities and added up, no interactions</dd></dl>
+  <div class="layout">
+    <div class="panel box">
+      <div class="panel-head"><h2>Assumptions</h2><button id="reset">Reset to base</button></div>
+      <div id="sliders"></div>
+      <details open><summary>Products</summary><div id="checks"></div></details>
+    </div>
+    <div>
+      <div class="tiles">
+        <div class="tile box"><div class="k">Maximum margin per day</div><div class="v" id="t-day"></div><div class="d" id="t-day-d"></div></div>
+        <div class="tile box"><div class="k">Maximum margin per year</div><div class="v" id="t-year"></div><div class="d" id="t-year-d"></div></div>
+        <div class="tile box co2"><div class="k">CO₂ per day, truck → CST</div><div class="v" id="t-co2"></div><div class="d" id="t-co2-d"></div></div>
+        <div class="tile box co2"><div class="k">CO₂ avoided per year</div><div class="v" id="t-co2y"></div><div class="d" id="t-co2y-d"></div></div>
+      </div>
+      <div class="card box"><div class="maphead"><div><h2>Hub site</h2><p style="margin:0">Base computed with the full model for each site</p></div>
+        <div class="hubs" id="hubs"></div></div></div>
+      <div class="grid2">
+        <div class="card box"><h2>Margin per day by product</h2>
+          <p>CHF per day, estimate with the chosen hub and assumptions</p>
+          <div id="c-prod"></div></div>
+        <div class="card box"><h2>What moves the margin</h2>
+          <p>Contribution of each assumption against the base, CHF per day</p>
+          <div id="c-contrib"></div></div>
+      </div>
+      <p class="note">Each assumption has 2–3 points computed with the full model (OR-Tools VRPTW, one assumption at a time, on the Schlachthofareal hub). Between two points the effect follows a straight line, and effects add up; for the other two hubs the base comes from the full model and the changes are those of Schlachthofareal. Moving two strong assumptions together, the sum overstates. Margin = the most the funicular can cost and still compete with the direct truck, base at full costs. CO₂: life cycle (mobitool), funicular excluded. Confidential CST data: do not publish.</p>
+    </div>
+  </div>
+  <div class="tip" id="tip"></div>
+</div>
+<script>
+const D = {"base": {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, "sliders": [{"id": "s4", "group": "Mercato e rete", "label": "Costo reale del camion diretto", "base": 1.0, "disp": {"t": "pct"}, "xs": [0.8, 1.0, 1.2], "v": [{"pharmacy": [965.1882737257195, 50.5, 932.3686736517462, 26.65345870892746], "food": [-1512.4469108868775, 348.0, 2796.430747939407, 59.29314212785019], "parcels": [1115.7960302844554, 738.0, 5931.335157474192, 100.45894963184612], "construction": [-312.00797241300694, 168.0, 1496.396527351922, 40.52826565874831], "auto_parts": [1162.5588811753287, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [885.7547829817979, 275.5, 3626.731704188571, 116.02418091663534], "restock": [1175.1193246477092, 101.5, 0.0, 114.09543354784859]}, {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [3599.570569282986, 50.5, 932.3686736517462, 26.65345870892746], "food": [7366.058243386542, 348.0, 2796.430747939407, 57.525874618504474], "parcels": [12930.024360903657, 738.0, 5931.335157474192, 100.45894963184612], "construction": [4050.144909334515, 168.0, 1502.3056170530724, 40.52826565874831], "auto_parts": [4068.4396218295906, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [13191.609655416676, 275.5, 3627.22929865712, 115.94339771558666], "restock": [1157.1728131651548, 101.5, 0.0, 113.11711083548649]}]}, {"id": "s5", "group": "Mercato e rete", "label": "Distanza stazione di partenza", "base": 50.0, "disp": {"t": "abs", "unit": "km", "dec": 0}, "xs": [30.0, 50.0, 70.0], "v": [{"pharmacy": [1084.5471174337745, 50.5, 617.365960253524, 26.65345870892746], "food": [-824.1665337733145, 348.0, 1807.6755379463464, 57.39638492950098], "parcels": [402.2781954873862, 738.0, 3794.0151574741913, 100.45894963184612], "construction": [194.82781748143827, 168.0, 981.5510195747014, 40.52826565874831], "auto_parts": [1240.5183943723998, 47.0, 878.5496441482273, 46.18142901606391], "gastro": [1512.1454660035665, 275.5, 2272.3561670816903, 116.02139719284065], "restock": [1716.6720053577858, 101.5, 0.0, 105.06599806203698]}, {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [3759.3634011286485, 50.5, 1300.7966650369406, 26.65345870892746], "food": [6794.169274127265, 348.0, 3786.6755379463466, 57.446619321016556], "parcels": [13642.955202371979, 738.0, 8068.541938710527, 100.45894963184612], "construction": [3491.055743818989, 168.0, 2010.4306946324057, 40.52826565874831], "auto_parts": [4510.797535622541, 47.0, 1904.7184104267371, 46.18142901606391], "gastro": [13503.463263116917, 275.5, 5184.012563691365, 116.02418091663534], "restock": [-2044.9627149323167, 96.0, 0.0, 132.4995564872841]}]}, {"id": "s17", "group": "Mercato e rete", "label": "Costo flotta elettrica dell'hub", "base": 1.0, "disp": {"t": "pct"}, "xs": [0.8, 1.0, 1.2], "v": [{"pharmacy": [2947.4885896970277, 50.5, 932.3686736517462, 26.65345870892746], "food": [5313.884248174987, 348.0, 2797.1755379463466, 57.589754861556656], "parcels": [9400.25633494274, 738.0, 5931.335157474192, 100.45894963184612], "construction": [3134.355879478309, 168.0, 1496.2963828512998, 40.52826565874831], "auto_parts": [3319.5784294238338, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [10638.54799037458, 275.5, 3627.22929865712, 115.99910777771609], "restock": [2954.6925953475156, 101.5, 0.0, 111.95445467209068]}, {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [1624.9896776687103, 50.5, 932.3686736517462, 26.617164959634437], "food": [616.8400079116032, 348.0, 2797.1755379463466, 57.56309612392454], "parcels": [4645.564056245373, 738.0, 5931.335157474192, 100.45894963184612], "construction": [564.692503331167, 168.0, 1496.5859782973553, 40.52823216839486], "auto_parts": [1921.4200735810837, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [3437.720625788257, 275.5, 3626.731704188571, 115.98928563091431], "restock": [-576.6192277474635, 101.5, 0.0, 113.93328058534955]}]}, {"id": "s6", "group": "Mercato e rete", "label": "Velocit\u00e0 in citt\u00e0", "base": 20.0, "disp": {"t": "abs", "unit": "km/h", "dec": 0}, "xs": [15.0, 20.0, 25.0], "v": [{"pharmacy": [2454.874028370073, 50.5, 972.1137158769628, 27.681394566583798], "food": [3010.535224658344, 348.0, 2797.1755379463466, 58.41525931096107], "parcels": [7219.482489998507, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1914.7668537659692, 168.0, 1502.9036620734207, 41.43384336040304], "auto_parts": [2915.670859132478, 47.0, 1390.0288023927187, 49.11205640896066], "gastro": [8868.344396339278, 275.5, 3921.7131675275136, 113.21971010526818], "restock": [-313.80710003869046, 101.5, 0.0, 118.98289908099085]}, {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [2102.956287960708, 50.5, 860.0143310003295, 25.038823048777274], "food": [2896.174273514479, 348.0, 2797.1755379463466, 58.1063335090918], "parcels": [6915.277113554068, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1393.3984123768673, 168.0, 1392.5647179183802, 40.62205666620282], "auto_parts": [2335.583580684981, 47.0, 1200.3119439325812, 42.03034633814185], "gastro": [6307.708419196719, 275.5, 3463.9852044530053, 112.76586404128369], "restock": [1860.5104034856543, 101.5, 0.0, 111.13777462471002]}]}, {"id": "s13", "group": "Mercato e rete", "label": "Velocit\u00e0 del camion in autostrada", "base": 70.0, "disp": {"t": "abs", "unit": "km/h", "dec": 0}, "xs": [60.0, 70.0, 80.0], "v": [{"pharmacy": [2500.234527363839, 50.5, 929.1605716401366, 26.65345870892746], "food": [3770.9452614548672, 348.0, 2797.1755379463466, 57.526802374631515], "parcels": [8370.625235327381, 738.0, 5931.335157474192, 100.45894963184612], "construction": [2196.7132640729037, 168.0, 1496.1258679152875, 40.52826565874831], "auto_parts": [3124.5713017073704, 47.0, 1353.7372086033115, 46.18142901606391], "gastro": [8198.455867643745, 275.5, 3688.223084807447, 115.96602859757127], "restock": [1169.4670758752086, 101.5, 0.0, 112.70918070424149]}, {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [2087.2800323436577, 50.5, 932.3257477273104, 26.65345870892746], "food": [2393.466378212818, 348.0, 2797.1755379463466, 57.25094582027316], "parcels": [6012.342275327378, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1570.4027542512874, 168.0, 1494.4922742285626, 40.52826565874831], "auto_parts": [2354.1001091942762, 47.0, 1313.9028506281052, 46.18142901606391], "gastro": [5702.181834494886, 275.5, 3501.801962329827, 115.85346970871205], "restock": [1169.4670758752086, 101.5, 0.0, 112.70918070424149]}]}, {"id": "s12", "group": "Mercato e rete", "label": "Tortuosit\u00e0 delle strade", "base": 1.3, "disp": {"t": "abs", "unit": "", "dec": 2}, "xs": [1.2, 1.3, 1.4], "v": [{"pharmacy": [2259.344439080732, 50.5, 923.2233951781108, 24.99105361022165], "food": [2852.236254925389, 348.0, 2771.609151944068, 54.990967548463196], "parcels": [6955.072332548381, 738.0, 5886.10168382233, 92.73133812170411], "construction": [1437.666552519899, 168.0, 1381.259532586655, 37.4106758477491], "auto_parts": [2723.5580061262076, 47.0, 1298.593232721564, 40.375578769590454], "gastro": [6888.602877930687, 275.5, 3464.8120997655246, 100.95310964477142], "restock": [1439.813614848503, 101.5, 0.0, 104.29420506247453]}, {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [2351.8013347754677, 50.5, 953.8138951411971, 29.698812075693287], "food": [3038.9532782970173, 348.0, 2822.1877908953256, 61.16373524034182], "parcels": [7091.3361008832935, 738.0, 5976.568631126052, 108.18656114198814], "construction": [1867.9402631806593, 168.0, 1517.395582509166, 44.48693554990124], "auto_parts": [2928.9396356828397, 47.0, 1377.4544591581457, 49.177122209739565], "gastro": [7227.187251446087, 275.5, 3732.491764358394, 125.70789722291812], "restock": [513.8176052063113, 101.5, 0.0, 123.39468625721332]}]}, {"id": "s14", "group": "Mercato e rete", "label": "Preparazione veicolo per giro", "base": 0.75, "disp": {"t": "abs", "unit": "h", "dec": 2}, "xs": [0.5, 0.75, 1.0], "v": [{"pharmacy": [2282.3201587843537, 50.5, 932.3686736517462, 26.65345870892746], "food": [2893.635116992469, 348.0, 2797.1755379463466, 57.526802374631515], "parcels": [7022.576842794061, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1836.87618134077, 168.0, 1495.6719785534503, 40.52826565874831], "auto_parts": [2590.7404787822725, 47.0, 1320.362355726109, 45.96088407734804], "gastro": [6948.4824750774915, 275.5, 3626.701892382892, 115.94339771558666], "restock": [2318.41226650893, 101.5, 0.0, 112.23724764085614]}, {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [2274.105350891019, 50.5, 932.3686736517462, 26.65345870892746], "food": [3041.861381278783, 348.0, 2797.1755379463466, 57.4810399591876], "parcels": [7023.243548394059, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1848.1237880659344, 168.0, 1496.2991965180177, 40.52826565874831], "auto_parts": [2635.5671567024588, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7110.7100172099945, 275.5, 3626.731704188571, 115.96602859757127], "restock": [104.07729603960377, 101.5, 0.0, 113.03896674830183]}]}, {"id": "s1", "group": "Domanda", "label": "Pallet per fermata", "base": 1.0, "disp": {"t": "pct"}, "xs": [0.5, 1.0, 1.5], "v": [{"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [3506.143091278265, 174.0, 2034.8875718051092, 45.69052670944387], "parcels": [6395.899280092097, 360.0, 3936.6868750530925, 63.129253487892456], "construction": [2308.9551592620146, 84.0, 1280.6937490936198, 37.228842588768664], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [6984.698365646958, 234.5, 3428.9078502475904, 112.0844484202935], "restock": [1169.4670758752086, 101.5, 0.0, 112.70918070424149]}, {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [2453.1939386115655, 101.0, 1151.4753725569265, 28.864783227732413], "food": [3433.015748124911, 522.0, 3882.7528186690884, 73.15339687309077], "parcels": [9911.50763927194, 1116.0, 8576.165971088683, 142.61037052074232], "construction": [1609.550139134833, 252.0, 1939.7085817428242, 54.223753830062996], "auto_parts": [2649.578687230141, 94.0, 1534.0482457710127, 48.81245571168773], "gastro": [6366.6764080209305, 510.0, 4536.568733630441, 127.42519112472016], "restock": [1169.4670758752086, 101.5, 0.0, 112.70918070424149]}]}, {"id": "s2", "group": "Domanda", "label": "Volume giornaliero", "base": 1.0, "disp": {"t": "pct"}, "xs": [0.5, 1.0, 1.5], "v": [{"pharmacy": [1174.9863861741358, 25.0, 505.4993139475254, 16.206058025933864], "food": [1663.4374497258802, 174.0, 1460.5518019905835, 34.32284414878365], "parcels": [3518.6570720048953, 369.0, 2953.75440305419, 47.42878218664675], "construction": [1102.857004415111, 84.0, 817.8594540560155, 23.624499510936722], "auto_parts": [1312.8215285690978, 23.5, 699.3958671188115, 28.60772963127877], "gastro": [3960.8585186927107, 138.0, 1986.9904836110513, 72.09509668312882], "restock": [1169.4670758752086, 101.5, 0.0, 112.70918070424149]}, {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [2481.5444625344417, 101.0, 1151.4753725569265, 28.256563268392018], "food": [3422.5546336830844, 522.0, 3882.7528186690884, 73.28046215891847], "parcels": [9911.50763927194, 1116.0, 8576.165971088683, 142.61037052074232], "construction": [1956.4436313417013, 253.0, 2081.6499169680433, 62.35382435678485], "auto_parts": [3221.1466980348528, 58.5, 1562.4315453082017, 51.39181123193084], "gastro": [8252.914140064693, 413.0, 4662.870842926115, 140.05916248407834], "restock": [1169.4670758752086, 101.5, 0.0, 112.70918070424149]}]}, {"id": "s10", "group": "Domanda", "label": "Mittenti negli stessi giri", "base": 1.0, "disp": {"t": "abs", "unit": "", "dec": 1}, "xs": [1.0, 2.0, 3.0], "v": [{"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [2481.5444625344417, 101.0, 1151.4753725569265, 28.256563268392018], "food": [8467.167351759826, 696.0, 6382.981660187898, 112.4892207866322], "parcels": [14083.018028289758, 1476.0, 11810.060625159276, 189.38776046367735], "construction": [2415.632688777329, 336.0, 2709.3706026267914, 69.68899539047558], "auto_parts": [2649.578687230141, 94.0, 1534.0482457710127, 48.81245571168773], "gastro": [5889.9787359215115, 551.0, 4713.21700176514, 135.45916860970024], "restock": [1169.4670758752086, 101.5, 0.0, 112.70918070424149]}, {"pharmacy": [2133.6649114391134, 151.5, 1265.2353595169866, 30.685747422365548], "food": [12401.969039721425, 1044.0, 9528.161302493718, 161.60493032762662], "parcels": [19135.92344469917, 2214.0, 16549.09650246659, 269.3511911418543], "construction": [2489.7132933996213, 504.0, 3797.201080459143, 99.44607780086835], "auto_parts": [2797.7189517776687, 141.0, 1751.7076862428592, 51.276334498106756], "gastro": [6414.751499107985, 826.5, 6441.270714195295, 167.1518334798493], "restock": [1169.4670758752086, 101.5, 0.0, 112.70918070424149]}]}, {"id": "s7", "group": "Hub e manipolazioni", "label": "Manipolazione alla stazione di partenza", "base": 0.0, "disp": {"t": "abs", "unit": "min", "dec": 1}, "xs": [0.0, 3.0], "v": [{"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [1996.131234991195, 50.5, 932.3686736517462, 26.65345870892746], "food": [645.4652800156316, 348.0, 2797.1755379463466, 57.526802374631515], "parcels": [2921.742235067735, 738.0, 5931.335157474192, 100.45894963184612], "construction": [945.2207443390838, 168.0, 1495.6719785534503, 40.52826565874831], "auto_parts": [2354.313758081406, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [5322.2812032831225, 275.5, 3625.9745015717535, 115.8583638950401], "restock": [646.9502895594189, 101.5, 0.0, 112.70918070424149]}]}, {"id": "s8", "group": "Hub e manipolazioni", "label": "Minuti per movimento in hub", "base": 3.0, "disp": {"t": "abs", "unit": "min", "dec": 1}, "xs": [2.0, 3.0, 6.0], "v": [{"pharmacy": [2283.147741350844, 50.5, 932.3686736517462, 26.65345870892746], "food": [3283.799806331421, 348.0, 2797.1755379463466, 57.526802374631515], "parcels": [7584.316182436156, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1963.0588415245954, 168.0, 1496.2963828512998, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7269.269999626389, 275.5, 3626.103838000042, 115.8602191554971], "restock": [1170.0391318401194, 101.5, 0.0, 112.70918070424149]}, {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [2182.7032338947038, 50.5, 932.3686736517462, 26.65345870892746], "food": [2035.8272877581146, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [5338.692235067735, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1490.2400804201798, 168.0, 1494.9196877771806, 40.52826565874831], "auto_parts": [2539.4279795726343, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [6327.221866298118, 275.5, 3626.1041318344796, 115.8583638950401], "restock": [1130.0195571032768, 101.5, 0.0, 112.70918070424149]}]}, {"id": "s15", "group": "Hub e manipolazioni", "label": "Minuti per scaricare un container", "base": 2.0, "disp": {"t": "abs", "unit": "min", "dec": 1}, "xs": [1.0, 2.0, 4.0], "v": [{"pharmacy": [2283.147741350844, 50.5, 932.3686736517462, 26.65345870892746], "food": [3314.7399130893696, 348.0, 2797.1755379463466, 57.25094582027316], "parcels": [7584.316182436156, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1933.4956933873364, 168.0, 1493.5905109627886, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7276.037062525254, 275.5, 3625.9801921941116, 115.80000749896047], "restock": [1170.0391318401194, 101.5, 0.0, 112.70918070424149]}, {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [2221.8875460657564, 50.5, 932.3686736517462, 26.65345870892746], "food": [2353.5009193370624, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [5900.0982219098405, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1588.1412307145774, 168.0, 1493.598075681235, 40.52826565874831], "auto_parts": [2575.1814773796514, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [6563.407708481178, 275.5, 3626.103838000042, 115.80693652187537], "restock": [1168.3229639453825, 101.5, 0.0, 112.70918070424149]}]}, {"id": "s16", "group": "Hub e manipolazioni", "label": "Costi di manipolazione non di personale", "base": 0.5, "disp": {"t": "map", "parts": [{"ys": [1.75, 3.275, 4.8], "unit": "CHF a movimento", "dec": 2}]}, "xs": [0.0, 0.5, 1.0], "v": [{"pharmacy": [2439.484921504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [4262.528182494957, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [9273.81019559405, 738.0, 5931.335157474192, 100.45894963184612], "construction": [2345.201124393734, 168.0, 1493.8326562604875, 40.52826565874831], "auto_parts": [2758.8492515024586, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7979.6328151555335, 275.5, 3625.9411886594, 115.80693652187537], "restock": [1481.9090758752075, 101.5, 0.0, 112.70918070424149]}, {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [2125.273921504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [1715.1681824949571, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [4772.010195594052, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1328.080033812768, 168.0, 1495.6719785534503, 40.52826565874831], "auto_parts": [2472.149251502459, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [6087.181245949874, 275.5, 3626.1125424010424, 115.8583638950401], "restock": [857.0250758752086, 101.5, 0.0, 112.70918070424149]}]}, {"id": "s3", "group": "Hub e manipolazioni", "label": "Salario orario hub", "base": 36.52, "disp": {"t": "abs", "unit": "CHF/h", "dec": 2}, "xs": [25.56, 36.52, 47.48], "v": [{"pharmacy": [2346.54233155244, 50.5, 932.3686736517462, 26.65345870892746], "food": [3458.722446815287, 348.0, 2797.1755379463466, 57.424077348763035], "parcels": [7865.326627109588, 738.0, 5931.335157474192, 100.45894963184612], "construction": [2020.6317131162257, 168.0, 1496.2963828512998, 40.52826565874831], "auto_parts": [2678.50926101419, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7384.290669795168, 275.5, 3626.699825619864, 115.8602191554971], "restock": [1307.3037546534786, 101.5, 0.0, 112.70918070424149]}, {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [2218.216511456266, 50.5, 932.3686736517462, 26.65345870892746], "food": [2505.3536072464867, 348.0, 2797.1755379463466, 57.424077348763035], "parcels": [6180.493764078517, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1675.4464436171772, 168.0, 1496.2963828512998, 40.52826565874831], "auto_parts": [2552.4892419907274, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [6677.852650895251, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1031.6303970969361, 101.5, 0.0, 112.70918070424149]}]}, {"id": "s21", "group": "Hub e manipolazioni", "label": "Personale minimo in hub", "base": 1.0, "disp": {"t": "abs", "unit": "persone", "dec": 1}, "xs": [1.0, 2.0], "v": [{"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [2072.4227109780372, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1838.4322037794018, 168.0, 1495.371784168208, 40.52826565874831], "auto_parts": [2405.542540976143, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [6929.0184216312955, 275.5, 3625.988392238104, 115.8602191554971], "restock": [713.0394442962604, 101.5, 0.0, 112.70918070424149]}]}, {"id": "s9", "group": "Hub e manipolazioni", "label": "Affitto e spazio hub", "base": 0.5, "disp": {"t": "map", "parts": [{"ys": [110, 130, 150], "unit": "CHF/m\u00b2", "dec": 0}, {"ys": [4, 5, 8], "unit": "m\u00b2 a pallet", "dec": 1}]}, "xs": [0.0, 0.5, 1.0], "v": [{"pharmacy": [2336.7610881710198, 50.5, 932.3686736517462, 26.65345870892746], "food": [3229.066281510421, 348.0, 2797.1755379463466, 57.25094582027316], "parcels": [7683.510195594051, 738.0, 5931.335157474192, 100.45894963184612], "construction": [2016.7401612654937, 168.0, 1494.737092522883, 40.52826565874831], "auto_parts": [2690.1792515024586, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7255.792653907556, 275.5, 3625.924845199802, 115.83045718519978], "restock": [1169.4670758752086, 101.5, 0.0, 112.70918070424149]}, {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [2169.754421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2301.066281510421, 348.0, 2797.1755379463466, 57.25094582027316], "parcels": [5525.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1405.087922628853, 168.0, 1493.2753465695018, 40.52826565874831], "auto_parts": [2476.899251502459, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [6474.5605516604755, 275.5, 3626.103838000042, 115.76139880373691], "restock": [1169.4670758752086, 101.5, 0.0, 112.70918070424149]}]}, {"id": "s20", "group": "Hub e manipolazioni", "label": "Parcheggi e ricarica per veicolo", "base": 0.5, "disp": {"t": "map", "parts": [{"ys": [30, 40, 60], "unit": "m\u00b2 a veicolo", "dec": 0}, {"ys": [1500, 2500, 5000], "unit": "CHF/anno ricarica", "dec": 0}]}, "xs": [0.0, 0.5, 1.0], "v": [{"pharmacy": [2368.912754837686, 50.5, 932.3686736517462, 26.65345870892746], "food": [3211.2453954248726, 348.0, 2797.1755379463466, 57.446619321016556], "parcels": [7436.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1936.5621656305489, 168.0, 1493.370130644095, 40.52826565874831], "auto_parts": [2756.6992515024585, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7295.303105504473, 275.5, 3626.1041318344796, 115.83045718519978], "restock": [1169.4670758752086, 101.5, 0.0, 112.70918070424149]}, {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [2084.3127548376865, 50.5, 932.3686736517462, 26.65345870892746], "food": [2498.7329481770876, 348.0, 2797.1755379463466, 57.25094582027316], "parcels": [6104.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1567.6011243937337, 168.0, 1493.8326562604875, 40.52826565874831], "auto_parts": [2291.0992515024586, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [6463.9742919961245, 275.5, 3625.9411886594, 115.81671342897133], "restock": [1169.4670758752086, 101.5, 0.0, 112.70918070424149]}]}, {"id": "s18", "group": "Catena del freddo", "label": "Supplemento veicolo refrigerato", "base": 20.0, "disp": {"t": "abs", "unit": "%", "dec": 0}, "xs": [10.0, 20.0, 30.0], "v": [{"pharmacy": [2015.9071462930992, 50.5, 932.3686736517462, 26.65345870892746], "food": [2489.0275006203706, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1848.0390783667015, 168.0, 1496.2963828512998, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [6144.44485714447, 275.5, 3626.103838000042, 115.81671342897133], "restock": [1478.0328690253996, 101.5, 0.0, 112.70918070424149]}, {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [2548.851696715609, 50.5, 932.3686736517462, 26.65345870892746], "food": [3464.053355981845, 348.0, 2797.1755379463466, 57.526802374631515], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1848.0390783667015, 168.0, 1496.2963828512998, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7929.070028928183, 275.5, 3625.988392238104, 115.85346970871205], "restock": [860.9012827250158, 101.5, 0.0, 112.70918070424149]}]}, {"id": "s19", "group": "Catena del freddo", "label": "Costo box isotermici", "base": 1.0, "disp": {"t": "pct"}, "xs": [0.5, 1.0, 2.0], "v": [{"pharmacy": [2302.579421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [3515.0015070767404, 348.0, 2797.1755379463466, 57.33703401914384], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1835.2993698938642, 168.0, 1494.9196877771806, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7451.774815155533, 275.5, 3625.9411886594, 115.80693652187537], "restock": [1188.2670758752088, 101.5, 0.0, 112.70918070424149]}, {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [2241.9794215043526, 50.5, 932.3686736517462, 26.65345870892746], "food": [1944.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1840.480033812768, 168.0, 1495.6719785534503, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [6205.073719556366, 275.5, 3626.1041318344796, 115.85346970871205], "restock": [1131.8670758752082, 101.5, 0.0, 112.70918070424149]}]}, {"id": "s11", "group": "Restock", "label": "Domanda e ricavo dei restock", "base": 0.5, "disp": {"t": "map", "parts": [{"ys": [15, 30, 45], "unit": "% richieste", "dec": 0}, {"ys": [30, 50, 70], "unit": "CHF a consegna", "dec": 0}]}, "xs": [0.0, 0.5, 1.0], "v": [{"pharmacy": [2290.712754837686, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1848.0390783667015, 168.0, 1496.2963828512998, 40.52826565874831], "auto_parts": [2645.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7027.844688408015, 275.5, 3626.701892382892, 115.83045718519978], "restock": [-1804.6005259143194, 56.0, 0.0, 60.95781368171086]}, {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [2249.0460881710196, 50.5, 932.3686736517462, 26.65345870892746], "food": [2981.723889209501, 348.0, 2797.1755379463466, 57.05096890395471], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1816.0646890079458, 168.0, 1493.2447074470447, 40.52826565874831], "auto_parts": [2625.4992515024583, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7019.6380605381755, 275.5, 3625.7265779164554, 115.7295393296342], "restock": [8668.786853118476, 156.5, 0.0, 162.15238014819397]}]}, {"id": "s22", "group": "Restock", "label": "Sosta in hub prima del giro", "base": 30.0, "disp": {"t": "abs", "unit": "min", "dec": 0}, "xs": [15.0, 30.0, 60.0], "v": [{"pharmacy": [2299.0460881710196, 50.5, 932.3686736517462, 26.65345870892746], "food": [2990.5119780254013, 348.0, 2797.1755379463466, 57.35010823036882], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1818.4759302294417, 168.0, 1493.5905109627886, 40.52826565874831], "auto_parts": [2645.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7023.160321431937, 275.5, 3625.698899587851, 115.72101472376457], "restock": [1457.541163333339, 101.5, 0.0, 110.68844112177788]}, {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [2215.712754837686, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.222419462668, 348.0, 2797.1755379463466, 57.144454499968504], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1818.1831569080693, 168.0, 1493.5995903303417, 40.52826565874831], "auto_parts": [2565.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7004.565878892403, 275.5, 3625.6396768907607, 115.76139880373691], "restock": [-1288.0208187162757, 96.5, 0.0, 125.27724452937876]}]}, {"id": "s23", "group": "Restock", "label": "Tempo massimo di consegna", "base": 3.0, "disp": {"t": "abs", "unit": "h", "dec": 1}, "xs": [2.0, 3.0, 4.0], "v": [{"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1820.9346032765404, 168.0, 1493.7751475626967, 40.52826565874831], "auto_parts": [2625.4992515024583, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7022.923719519647, 275.5, 3625.6638568276585, 115.80693652187537], "restock": [-1064.985905285924, 21.0, 0.0, 10.414026840384052]}, {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [2324.0460881710196, 50.5, 932.3686736517462, 26.65345870892746], "food": [2997.503840171991, 348.0, 2797.1755379463466, 57.18331360577159], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1820.9346032765404, 168.0, 1493.7751475626967, 40.52826565874831], "auto_parts": [2705.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7005.670763314969, 275.5, 3625.6396768907607, 115.7295393296342], "restock": [2332.6905452427427, 101.5, 0.0, 101.81112119588148]}]}, {"id": "s24", "group": "Restock", "label": "Apertura hub dopo l'ultima richiesta", "base": 2.0, "disp": {"t": "abs", "unit": "h", "dec": 1}, "xs": [1.0, 2.0, 3.0], "v": [{"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2997.105648977655, 348.0, 2797.1755379463466, 57.194842547318004], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7003.981489104523, 275.5, 3625.6152992471934, 115.75981787165668], "restock": [1205.9812864015241, 101.5, 0.0, 112.70918070424149]}, {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1830.764242552673, 168.0, 1493.9344400574519, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7030.069472180392, 275.5, 3626.103838000042, 115.94339771558666], "restock": [1198.0413148825287, 101.5, 0.0, 113.39004213437804]}, {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2988.848182494956, 348.0, 2797.1755379463466, 57.39638492950098], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1832.8011243937337, 168.0, 1493.8326562604875, 40.52826565874831], "auto_parts": [2615.4992515024587, 47.0, 1320.362355726109, 46.18142901606391], "gastro": [7003.981489104523, 275.5, 3625.6152992471934, 115.75981787165668], "restock": [1132.9528653488926, 101.5, 0.0, 112.70918070424149]}]}], "hubs": [{"label": "Schlachthofareal (city edge, scelto)", "name": "Schlachthofareal", "zone": "city edge", "lat": 47.384677037500005, "lon": 8.507167366666666, "rent_m2": 130.0, "site_m2": 55125, "d_max_km": 13.974007221090579, "base": {"pharmacy": [2282.379421504353, 50.5, 932.3686736517462, 26.65345870892746], "food": [2987.300153410079, 348.0, 2796.8924705121153, 56.97178463139019], "parcels": [7022.9101955940505, 738.0, 5931.335157474192, 100.45894963184612], "construction": [1817.6280975672087, 168.0, 1493.0736573924469, 40.419555185770896], "auto_parts": [2641.146349794021, 47.0, 1320.362355726109, 45.37963027645707], "gastro": [7009.6227157322355, 275.5, 3624.034010478923, 115.53380404558857], "restock": [1207.2692530895667, 101.5, 0.0, 113.08586848171001]}}, {"label": "Swissmill (centro)", "name": "Swissmill", "zone": "inner city", "lat": 47.38877598888889, "lon": 8.527192537037037, "rent_m2": 205.0, "site_m2": 21646, "d_max_km": 12.775279135491333, "base": {"pharmacy": [2228.5339082349547, 50.5, 932.3686736517462, 24.45199789383781], "food": [3134.4004995304285, 348.0, 2797.1755379463466, 52.62509832822582], "parcels": [6003.245840509617, 738.0, 5931.335157474192, 86.43699379299794], "construction": [1336.8400113470814, 168.0, 1493.0736573924469, 38.6654613627272], "auto_parts": [2607.076282970849, 47.0, 1320.362355726109, 41.97993552202784], "gastro": [7062.793334899891, 275.5, 3624.6172962385745, 108.06324314924419], "restock": [1609.2382543229353, 101.5, 0.0, 104.61737455121616]}}, {"label": "Periferia ovest (Dietikon)", "name": "way/159322174", "zone": "periphery", "lat": 47.413931445, "lon": 8.418141325, "rent_m2": 90.0, "site_m2": 140796, "d_max_km": 23.6023721278011, "base": {"pharmacy": [1241.2796089092074, 50.5, 932.3686736517462, 54.285956273139085], "food": [-305.2833528385407, 348.0, 2797.1755379463466, 140.10597761048092], "parcels": [1859.3181551573791, 738.0, 5931.335157474192, 295.3426599302559], "construction": [636.39832358394, 168.0, 1493.0736573924469, 84.16907011948564], "auto_parts": [1844.6967994050408, 47.0, 1320.362355726109, 74.30530043475093], "gastro": [3869.473732668936, 275.5, 3624.6487758904304, 204.8136224262438], "restock": [-4999.40155795011, 97.5, 0.0, 250.54066868348434]}}], "restock": [[0.0, 0.0, 0.0, 0.0], [84.00632452472053, 34.5, 0.0, 39.425340082583034], [834.7556837314054, 69.5, 0.0, 75.21520990187008], [1226.0768147619867, 101.5, 0.0, 111.59040002745095], [2242.8944410505774, 141.5, 0.0, 148.75129608524173], [2882.965498166561, 170.0, 0.0, 171.11459064552474], [3178.687548409338, 190.0, 0.0, 200.0447586390731], [3565.1098234431747, 236.0, 0.0, 250.56057089559204], [4160.978239222555, 270.5, 0.0, 284.17658310612546]], "restock_base": 3, "days": {"pharmacy": 300, "food": 300, "parcels": 300, "construction": 250, "auto_parts": 250, "gastro": 300, "restock": 300}, "prods": ["pharmacy", "food", "parcels", "construction", "auto_parts", "gastro", "restock"], "optional": ["food", "parcels", "construction", "auto_parts", "gastro"], "hub": "Schlachthofareal", "km": 50};
+
+// English labels: only the texts shown change, the numbers in D stay as they are
+{
+  const T = { "Catena del freddo": "Cold chain", "Domanda": "Demand", "Hub e manipolazioni": "Hub and handling",
+    "Mercato e rete": "Market and network", "Restock": "Restock",
+    "Costo reale del camion diretto": "Real cost of the direct truck", "Distanza stazione di partenza": "Distance of the origin station",
+    "Costo flotta elettrica dell'hub": "Cost of the hub's electric fleet", "Velocità in città": "Speed in the city",
+    "Velocità del camion in autostrada": "Truck speed on the motorway", "Tortuosità delle strade": "Street detour factor",
+    "Preparazione veicolo per giro": "Vehicle preparation per round", "Pallet per fermata": "Pallets per stop",
+    "Volume giornaliero": "Daily volume", "Mittenti negli stessi giri": "Shippers sharing the same rounds",
+    "Manipolazione alla stazione di partenza": "Handling at the origin station", "Minuti per movimento in hub": "Minutes per move in the hub",
+    "Minuti per scaricare un container": "Minutes to unload a container", "Costi di manipolazione non di personale": "Non-staff handling costs",
+    "Salario orario hub": "Hourly wage in the hub", "Personale minimo in hub": "Minimum hub crew", "Affitto e spazio hub": "Hub rent and space",
+    "Parcheggi e ricarica per veicolo": "Parking and charging per vehicle", "Supplemento veicolo refrigerato": "Refrigerated vehicle premium",
+    "Costo box isotermici": "Cost of insulated boxes", "Domanda e ricavo dei restock": "Restock demand and revenue",
+    "Sosta in hub prima del giro": "Dwell in the hub before the round", "Tempo massimo di consegna": "Maximum delivery time",
+    "Apertura hub dopo l'ultima richiesta": "Hub open after the last request",
+    "CHF a movimento": "CHF per move", "persone": "people", "m² a pallet": "m² per pallet", "m² a veicolo": "m² per vehicle",
+    "CHF/anno ricarica": "CHF/yr charging", "% richieste": "% requested", "CHF a consegna": "CHF per delivery",
+    "Schlachthofareal (city edge, scelto)": "Schlachthofareal (city edge, chosen)", "Swissmill (centro)": "Swissmill (city centre)",
+    "Periferia ovest (Dietikon)": "West periphery (Dietikon)" };
+  const tr = x => T[x] ?? x;
+  D.sliders.forEach(s => { s.label = tr(s.label); s.group = tr(s.group);
+    if (s.disp.unit) s.disp.unit = tr(s.disp.unit); (s.disp.parts || []).forEach(p => p.unit = tr(p.unit)); });
+  D.hubs.forEach(h => h.label = tr(h.label));
+}
+const $ = id => document.getElementById(id);
+const fmt = (x, d = 0) => x.toLocaleString("de-CH", { maximumFractionDigits: d, minimumFractionDigits: d });
+const chf = x => (x < 0 ? "−" : "") + "CHF " + fmt(Math.abs(x));
+const sgn = (x, d = 0) => (x < 0 ? "−" : "+") + fmt(Math.abs(x), d);
+const NAME = { pharmacy: "Pharmacies", restock: "Extra restock", food: "Fresh food", parcels: "Post",
+  construction: "Construction", auto_parts: "Auto parts", gastro: "Food service" };
+const COL = k => `var(--p-${k})`;
+const HEX = Object.fromEntries(Object.keys(NAME).map(k => [k, getComputedStyle(document.querySelector(".viz-root")).getPropertyValue("--p-" + k).trim()]));
+const ORDER = ["pharmacy", "restock", "food", "parcels", "construction", "auto_parts", "gastro"];
+let hubSel = 0;
+
+function lerp(xs, vs, x) {
+  let i = 0; while (i < xs.length - 2 && x > xs[i + 1]) i++;
+  const t = (x - xs[i]) / (xs[i + 1] - xs[i]);
+  return vs[i].map((a, j) => a + t * (vs[i + 1][j] - a));
+}
+
+// ---- slider: il valore mostrato e' il numero reale (o la variazione %), non un fattore
+const RS = { id: "rs", group: "Restock", label: "Extra restocks per day", base: D.restock_base,
+  disp: { t: "abs", unit: "per day", dec: 1 }, xs: D.restock.map((_, i) => i) };
+const ALL = [...D.sliders, RS];
+ALL.forEach(s => s.step = (s.xs.at(-1) - s.xs[0]) / 500);
+const val = s => { const x = +$(s.id).value; return Math.abs(x - s.base) <= s.step * 0.51 ? s.base : x; };
+function show(s, x) {
+  const d = s.disp;
+  if (d.t === "pct") { const p = (x - 1) * 100; return Math.abs(p) < 0.5 ? "base" : sgn(p) + "%"; }
+  if (d.t === "abs") return fmt(x, d.dec) + (d.unit ? " " + d.unit : "");
+  return d.parts.map(p => fmt(lerp([0, 0.5, 1], p.ys.map(y => [y]), x)[0], p.dec) + " " + p.unit).join(" · ");
+}
+const groups = [...new Set(ALL.map(s => s.group))];
+$("sliders").innerHTML = groups.map(g => `<details open><summary>${g}</summary>` + ALL.filter(s => s.group === g).map(s => {
+  const lo = s.xs[0], hi = s.xs.at(-1), bp = (s.base - lo) / (hi - lo) * 100;
+  return `<div class="ctl" id="${s.id}-c"><div class="top"><span class="name">${s.label}</span><output id="${s.id}-o"></output></div>
+    <div class="track"><span class="base" style="left:calc(8px + ${bp}% - ${bp * 0.16}px)"></span>
+    <input type="range" id="${s.id}" min="${lo}" max="${hi}" step="${s.step}" value="${s.base}"></div>
+    <div class="ends"><span>${show(s, lo)}</span><span>${show(s, hi)}</span></div></div>`;
+}).join("") + `</details>`).join("");
+$("checks").innerHTML = D.optional.map(k => `<label class="check"><input type="checkbox" id="on-${k}" checked><span class="sw" style="background:${COL(k)}"></span>${NAME[k]}</label>`).join("")
+  + `<div class="note">Pharmacies and restocks are always on.</div>`;
+const onList = () => ["pharmacy", "restock", ...D.optional.filter(k => $("on-" + k).checked)];
+
+function compute() {
+  const H = D.hubs[hubSel].base, n = val(RS), f = { restock: n / D.restock_base };
+  const on = onList(), est = {}, base = {};
+  on.forEach(k => { est[k] = [...H[k]]; base[k] = [...H[k]]; });
+  // restock: griglia esatta (Schlachthofareal) + scarto dell'hub selezionato, scalato col numero di restock
+  const g3 = D.restock[D.restock_base];
+  est.restock = lerp(RS.xs, D.restock, n).map((a, j) => a + (H.restock[j] - g3[j]) * f.restock);
+  const contrib = [{ label: RS.label, d: est.restock[0] - base.restock[0] }];
+  D.sliders.forEach(s => {
+    const x = val(s); let d = 0;
+    if (x !== s.base) on.forEach(k => {
+      const v = lerp(s.xs, s.v.map(p => p[k]), x), w = f[k] ?? 1;
+      v.forEach((a, j) => { const dj = (a - D.base[k][j]) * w; est[k][j] += dj; if (j === 0) d += dj; });
+    });
+    contrib.push({ label: s.label, d });
+  });
+  on.forEach(k => { for (let j = 1; j < 4; j++) est[k][j] = Math.max(0, est[k][j]); });
+  return { on, est, base, contrib };
+}
+
+// ---- numeri che scorrono
+const shown = {}, target = {};
+function tween(id, v, render) { target[id] = { v, render }; if (shown[id] === undefined) shown[id] = v; }
+
+// ---- barre HTML con transizioni
+function domain(vals) {
+  const lo = Math.min(0, ...vals), hi = Math.max(0, ...vals), pad = (hi - lo) * 0.04 || 1;
+  return [lo - (lo < 0 ? pad : 0), hi + pad];
+}
+const pos = (v, [lo, hi]) => (v - lo) / (hi - lo) * 100;
+function bars(host, rows, dom) {
+  const keys = rows.map(r => r.key).join();
+  if (host.dataset.keys !== keys) {
+    host.dataset.keys = keys;
+    host.innerHTML = rows.map(() => `<div class="row"><div class="lab"></div><div class="lane"><div class="zero"></div><div class="bar"></div></div><div class="val"></div></div>`).join("");
+  }
+  rows.forEach((r, i) => {
+    const row = host.children[i], a = pos(Math.min(0, r.v), dom), b = pos(Math.max(0, r.v), dom);
+    row.querySelector(".lab").textContent = r.label;
+    row.querySelector(".zero").style.left = pos(0, dom) + "%";
+    const bar = row.querySelector(".bar");
+    bar.style.left = a + "%"; bar.style.width = Math.max(0.6, b - a) + "%"; bar.style.background = r.color;
+    const v = row.querySelector(".val"); v.textContent = r.txt; v.className = "val" + (r.v < 0 ? " neg" : "");
+    row.dataset.tip = r.tip;
+  });
+}
+const tip = $("tip");
+document.addEventListener("mousemove", e => {
+  const t = e.target.closest("[data-tip]");
+  if (!t) { tip.style.display = "none"; return; }
+  tip.innerHTML = t.dataset.tip; tip.style.display = "block";
+  tip.style.left = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8) + "px"; tip.style.top = (e.clientY + 14) + "px";
+});
+
+const hubDay = (i, on) => on.reduce((a, k) => a + D.hubs[i].base[k][0], 0);
+function update() {
+  ALL.forEach(s => {
+    const el = $(s.id), x = val(s);
+    el.style.setProperty("--p", (x - s.xs[0]) / (s.xs.at(-1) - s.xs[0]) * 100 + "%");
+    $(s.id + "-o").textContent = show(s, x);
+    $(s.id + "-c").classList.toggle("changed", x !== s.base);
+  });
+  const { on, est, base, contrib } = compute();
+  const sum = (o, j) => on.reduce((a, k) => a + o[k][j], 0);
+  const year = (o, j) => on.reduce((a, k) => a + o[k][j] * D.days[k], 0);
+  const day = sum(est, 0), day0 = sum(base, 0), y = year(est, 0), y0 = year(base, 0);
+  const road = sum(est, 2), cst = sum(est, 3), saved = (year(est, 2) - year(est, 3)) / 1000, saved0 = (year(base, 2) - year(base, 3)) / 1000;
+  tween("day", day, v => { $("t-day").textContent = chf(v); $("t-day").className = "v" + (v < 0 ? " neg" : ""); });
+  $("t-day-d").innerHTML = `base ${chf(day0)} <span class="chip">${sgn(100 * (day - day0) / Math.abs(day0))}%</span>`;
+  tween("year", y, v => { $("t-year").textContent = (v < 0 ? "−" : "") + "CHF " + fmt(Math.abs(v) / 1e6, 2) + " M"; });
+  $("t-year-d").textContent = `base CHF ${fmt(y0 / 1e6, 2)} M · 250-300 days per product`;
+  tween("road", road, () => { $("t-co2").textContent = `${fmt(shown.road / 1000, 1)} → ${fmt(shown.cst / 1000, 2)} t`; });
+  tween("cst", cst, () => {});
+  $("t-co2-d").innerHTML = `<span class="chip">−${fmt(100 * (1 - cst / Math.max(1, road)))}%</span> vs the direct truck`;
+  tween("saved", saved, v => { $("t-co2y").textContent = fmt(v) + " t"; });
+  $("t-co2y-d").textContent = `base ${fmt(saved0)} t · CO₂-eq`;
+
+  const prods = ORDER.filter(k => on.includes(k));
+  bars($("c-prod"), prods.map(k => ({ key: k, label: NAME[k], v: est[k][0], color: COL(k), txt: sgn(est[k][0]),
+    tip: `<b>${NAME[k]}</b><br>estimate ${chf(est[k][0])}/day · base ${chf(base[k][0])}/day<br>${fmt(est[k][1])} pallets per day` })),
+    domain(prods.map(k => est[k][0])));
+  const cs = contrib.filter(c => Math.abs(c.d) >= 1).sort((a, b) => Math.abs(b.d) - Math.abs(a.d)).slice(0, 8);
+  const host = $("c-contrib");
+  if (!cs.length) { host.dataset.keys = ""; host.innerHTML = `<p style="margin:8px 0">No assumption changed: this is the base case. Move a slider.</p>`; }
+  else { const m = Math.max(...cs.map(c => Math.abs(c.d)));
+    bars(host, cs.map(c => ({ key: c.label, label: c.label, v: c.d, color: c.d < 0 ? "var(--neg-fill)" : "var(--pos)", txt: sgn(c.d),
+      tip: `<b>${c.label}</b><br>${sgn(c.d)} CHF per day` })), [-m * 1.05, m * 1.05]); }
+  document.querySelectorAll("#hubs button").forEach((b, i) => b.querySelector("span").textContent = chf(hubDay(i, on)));
+}
+
+function selectHub(i) {
+  hubSel = i;
+  document.querySelectorAll("#hubs button").forEach((b, j) => b.classList.toggle("on", j === i));
+  update();
+}
+$("hubs").innerHTML = D.hubs.map((h, i) => { const [nm, zn] = h.label.split(" (");
+  return `<button class="${i === 0 ? "on" : ""}">${nm} <small>${zn.replace(/[,)].*$/, "")}</small><span></span></button>`; }).join("");
+document.querySelectorAll("#hubs button").forEach((b, i) => b.onclick = () => selectHub(i));
+
+$("sub").textContent = `hub ${D.km} km from the city`;
+$("reset").onclick = () => { ALL.forEach(s => $(s.id).value = s.base); D.optional.forEach(k => $("on-" + k).checked = true); update(); };
+let pending = false;
+document.querySelectorAll(".panel input").forEach(i => i.addEventListener("input", () => {
+  if (!pending) { pending = true; requestAnimationFrame(() => { pending = false; update(); }); } }));
+update();
+if (new URLSearchParams(location.search).has("embed")) {
+  document.documentElement.classList.add("embed");
+  // l'altezza va alla pagina che incorpora l'iframe, cosi' non c'e' una seconda barra di scorrimento
+  const root = document.querySelector(".viz-root");   // non documentElement: in un iframe non scende sotto l'altezza attuale
+  new ResizeObserver(() => parent.postMessage({ whatifHeight: Math.ceil(root.getBoundingClientRect().height) }, "*")).observe(root);
+}
+(function frame() {
+  for (const id in target) {
+    const t = target[id]; shown[id] += (t.v - shown[id]) * 0.2;
+    if (Math.abs(t.v - shown[id]) < 0.5) shown[id] = t.v;
+    t.render(shown[id]);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
