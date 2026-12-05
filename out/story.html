@@ -38,8 +38,8 @@
   --good: #4f7a50; --bad: #aa5c48;
   --serif: "Newsreader", "Signifier", Georgia, serif;
   --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
-  --p-gastro: #80aeca; --p-food: #df9f8f; --p-pharmacy: #87aa88; --p-parcels: #b9a9d6;
-  --p-construction: #9cbe70; --p-auto_parts: #c9c2ae; --p-restock: #fbd45b;
+  --p-gastro: #80aeca; --p-food: #df9f8f; --p-pharmacy: #257de0; --p-parcels: #b9a9d6;
+  --p-construction: #9cbe70; --p-auto_parts: #c9c2ae; --p-restock: #f6c445;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 400 18px/1.7 "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
@@ -98,7 +98,7 @@ input[type=range]::-moz-range-track { height: 2px; background: #111; }
 input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 13px; height: 13px; margin-top: -6px; background: var(--bg);
   border: 1px solid #000; box-shadow: 2px 2px 0 #000; }
 input[type=range]::-moz-range-thumb { width: 11px; height: 11px; border-radius: 0; background: var(--bg); border: 1px solid #000; box-shadow: 2px 2px 0 #000; }
-.out { background: #fbd45b; padding: 0 5px; border: 1px solid #e2b21f; justify-self: start; }
+.out { background: #f6c445; padding: 0 5px; border: 1px solid #d9a520; justify-self: start; }
 /* catena */
 .chain { display: flex; align-items: stretch; flex-wrap: wrap; }
 .node { flex: 1 1 150px; padding: 12px 14px; font-size: 14.5px; line-height: 1.4; }
@@ -144,6 +144,94 @@ td.ok { font: 12px var(--mono); white-space: nowrap; }
 </style>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<style>
+/* ===== tema del pitch (pitch/style.css, design/theme.css): solo grafica, i dati non cambiano ===== */
+:root, .viz-root {
+  --bg: #f5f4ef; --bg-hover: #efede6; --muted: #e4e2da; --card: #fbfaf7; --line: #dedcd3;
+  --text: #161616; --text-primary: #161616; --text-2: #5f5f5f; --text-secondary: #5f5f5f; --link: #1f6cc4;
+  --good: #0a7d32; --bad: #c62828; --neg: #c62828; --pos: #257de0; --neg-fill: #f3a49a; --accent: #257de0;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --p-gastro: #00a3c4; --p-food: #ee7fac; --p-pharmacy: #00b894; --p-parcels: #6a4ce2;
+  --p-construction: #008a17; --p-auto_parts: #a05a2c; --p-restock: #f6c445;
+}
+body { font-family: var(--serif); color: var(--text-primary); }
+b, strong { font-weight: 600; }
+h1 { font-family: var(--serif); font-weight: 400; letter-spacing: -.015em; line-height: 1.05; }
+h2, h3 { font-family: var(--serif); font-weight: 400; }
+.brand, .site .brand { font-family: var(--serif); }
+.box { background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 6px 24px rgba(0, 0, 0, .05); }
+.tile.box { background: #121212; color: #fff; border: 0; border-radius: 12px; box-shadow: none; }
+.tile .k { font: 400 11.5px/1.5 var(--mono); color: #bdbdbd; text-transform: uppercase; letter-spacing: .06em; }
+.tile .v { font-family: var(--serif); font-weight: 400; letter-spacing: -.01em; color: #fff; }
+.tile .d { font-family: var(--mono); color: #bdbdbd; }
+.tile .good, .tile .v.good { color: #6fd38e; } .tile .bad, .tile .v.bad { color: #ff8a80; }
+.tile .chip { background: var(--p-restock); border: 0; color: #161616; border-radius: 4px; }
+button { font-family: var(--mono); border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--text-primary);
+  box-shadow: none; padding: 6px 13px; transition: background .15s, border-color .15s, color .15s; }
+button:hover { background: var(--bg-hover); border-color: #c9c6bb; }
+button:active { transform: none; box-shadow: none; }
+button.on { background: #161616; border-color: #161616; color: #fff; }
+button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.sw { border: 0; border-radius: 3px; box-shadow: none; }
+input[type=range]::-webkit-slider-thumb { width: 15px; height: 15px; margin-top: -6.5px; border-radius: 50%; background: #fff;
+  border: 2px solid var(--accent); box-shadow: 0 1px 3px rgba(0, 0, 0, .15); }
+input[type=range]::-moz-range-thumb { width: 11px; height: 11px; border-radius: 50%; background: #fff; border: 2px solid var(--accent); box-shadow: none; }
+input[type=range]:active::-webkit-slider-thumb { transform: scale(1.1); box-shadow: 0 1px 4px rgba(0, 0, 0, .2); }
+.tip { background: var(--card); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 28px rgba(0, 0, 0, .12); font-family: var(--mono); }
+svg text { font-family: var(--mono); }
+svg .grid { stroke: var(--muted); }
+.legend { font-family: var(--mono); }
+.check input { accent-color: var(--accent); }
+
+.nav a { border-bottom-color: #c9c6bb; }
+.nav a:hover { border-bottom-color: var(--text-primary); }
+.meta { color: var(--text-2); } .meta dt { color: var(--text-primary); }
+.q { font-weight: 400; font-size: 13px; color: var(--text-2); letter-spacing: .08em; }
+.answer { border-left: 3px solid var(--accent); font-weight: 600; }
+.lab, .sub, th, .k { font-weight: 400; color: var(--text-2); }
+figcaption { font-family: var(--mono); font-size: 12.5px; line-height: 1.65; }
+input[type=range]::-webkit-slider-runnable-track { height: 3px; border-radius: 2px; background: #cfccc1; }
+input[type=range]::-moz-range-track { height: 3px; border-radius: 2px; background: #cfccc1; }
+.out { background: var(--p-restock); border: 0; border-radius: 4px; padding: 0 6px; }
+.seg { border: 0; border-right: 2px solid var(--card); border-radius: 3px; }
+.chain .node { background: #fff; border: 1px solid #cfccc1; border-radius: 10px; margin: 4px 0; }
+.chain .node:nth-child(3), .chain .node:nth-child(5) { background: #fff8e1; border-color: #e7c766; }
+.chain .node b { font-weight: 400; }
+.arrow { color: var(--accent); font-weight: 700; }
+.road { border: 1.5px dashed #c9c6bb; border-radius: 10px; background: #fff; }
+.road b { color: #f47230; }
+.wide > .box:has(> iframe.whatif) { background: transparent; border: 0; box-shadow: none; }
+td { border-bottom-color: var(--muted); }
+th { border-bottom-color: #161616; }
+.verdict .v { font-weight: 400; }
+.partner .how { border-top-color: var(--muted); }
+svg rect[data-tip][stroke-width=".5"] { stroke: rgba(255, 255, 255, .85); }
+
+/* intestazione: etichetta mono piccola e grigia, valore serif nero, righe separate */
+.meta { display: grid; grid-template-columns: 150px 1fr; font: inherit; margin: 0 0 56px; border-bottom: 1px solid var(--line); }
+.meta dt, .meta dd { border-top: 1px solid var(--line); padding: 10px 0; margin: 0; }
+.meta dt { font: 400 11.5px/1.9 var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--text-2); padding-top: 13px; }
+.meta dd { font: 18px/1.5 var(--serif); color: var(--text-primary); }
+@media (max-width: 600px) { .meta { grid-template-columns: 105px 1fr; } }
+
+/* emissioni: diesel antracite, CST verde oliva */
+#co2-bars .val { color: var(--text-2); }
+#co2-bars .val.good { color: #55701f; font-weight: 600; }
+#co2-tiles .tile:nth-child(2) .v, #co2-tiles .tile:nth-child(3) .v { color: #b9d27a; }
+/* mappa dei giri: aspetto del kit (design/tourmap.css) */
+.cst-tourmap { font-family: Inter, -apple-system, "Segoe UI", sans-serif; }
+.cst-tourmap .tm-map { border: 1px solid #e6e8eb; border-radius: 12px; }
+.cst-tourmap .tm-tour { border-radius: 10px; }
+.cst-tourmap .tm-switch { border-radius: 10px; }
+.cst-tourmap .tm-switch button { border: 0; border-radius: 8px; background: none; box-shadow: none; padding: 6px 12px; font-family: inherit; }
+.cst-tourmap .tm-switch button.on { background: #eef4fd; color: #191919; font-weight: 650; }
+.cst-tourmap .tm-all { border-radius: 999px; box-shadow: none; padding: 3px 10px; font-family: inherit; }
+.cst-tourmap .tm-head { font-family: inherit; }
+.leaflet-tooltip.tm-tip { border: 1px solid #d6d9dd; border-radius: 8px; box-shadow: 0 6px 20px rgba(0, 0, 0, .12);
+  font: 13px/1.45 Inter, -apple-system, "Segoe UI", sans-serif; }
+.leaflet-tooltip.tm-hub { border: 0; border-radius: 6px; box-shadow: 0 2px 8px rgba(0, 0, 0, .12); font: 600 13px Inter, -apple-system, sans-serif; }
+</style>
 </head>
 <body>
 <div class="col">
@@ -249,7 +337,7 @@ td.ok { font: 12px var(--mono); white-space: nowrap; }
   <div class="tiles" id="co2-tiles"></div>
   <div class="sub">CO₂ al giorno per prodotto, camion diretto contro catena CST (kg CO₂-eq)</div>
   <div id="co2-bars"></div>
-  <div class="legend"><span><span class="sw" style="background:#5a5a55"></span>Camion diesel diretto</span><span><span class="sw" style="background:#87aa88"></span>Catena CST (ultimo miglio elettrico)</span></div>
+  <div class="legend"><span><span class="sw" style="background:#4f5559"></span>Camion diesel diretto</span><span><span class="sw" style="background:#7a9a2e"></span>Catena CST (ultimo miglio elettrico)</span></div>
   <figcaption>Ciclo di vita completo (mobitool v3.1), elettricità del mix ewz di Zurigo. Esclusi l'energia della
   funicolare e dell'edificio dell'hub, perché il Data Pack non dà i consumi: il confronto è favorevole a CST per quanto valgono.</figcaption>
 </figure></div>
@@ -423,7 +511,7 @@ const HS = [
 const SCEN = { base: {}, opt: { move: 2, unload: 1, wage: 25.5, level: 0 }, pes: { move: 6, unload: 4, wage: 47.5, level: 1 }, origin: { origin: 3 } };
 $("ha-sliders").innerHTML = HS.map(s => `<div class="range"><label for="h-${s.id}">${s.label}</label>
   <input type="range" id="h-${s.id}" min="${s.min}" max="${s.max}" step="${s.step}" value="${s.base}"><span class="out" id="h-${s.id}-v"></span></div>`).join("");
-const HPARTS = [["staff", "#fbd45b", "Personale"], ["night", "#e2b21f", "Supplemento notturno"], ["other", "#c9c2ae", "Altre voci CST"],
+const HPARTS = [["staff", "#f6c445", "Personale"], ["night", "#d9a520", "Supplemento notturno"], ["other", "#c9c2ae", "Altre voci CST"],
   ["cold", "#80aeca", "Supplemento freddo"]];
 legend($("ha-leg"), HPARTS.map(([, c, l]) => [c, l]));
 function handling(k, v) {
@@ -463,8 +551,8 @@ haRender();
 // ================= 4 TEMPI
 const kmCases = D.cases.slice().sort((a, b) => a.x - b.x);
 const TP = ["pharmacy", "food", "parcels", "construction", "auto_parts", "horeca", "institutions"];
-const TPARTS = { hw: ["#5a5a55", "Autostrada (camion)"], city: ["#a8a8a0", "Città (camion)"], funi: ["#df9f8f", "Funicolare"],
-  wait: ["#fbd45b", "Coda di scarico + sosta in hub"], lm: ["#87aa88", "Ultimo miglio elettrico"] };
+const TPARTS = { hw: ["#f47230", "Autostrada (camion)"], city: ["#f9b48f", "Città (camion)"], funi: ["#f6c445", "Funicolare"],
+  wait: ["#c9c6bb", "Coda di scarico + sosta in hub"], lm: ["#257de0", "Ultimo miglio elettrico"] };
 legend($("ti-leg"), Object.values(TPARTS));
 function times(c, k) {
   const r = c.res[k], hw = c.x / 70 * 60, q = r.eup / K.per_hour * 60 / 2;
@@ -521,8 +609,8 @@ $("rules").innerHTML = `<tr><th>Regola</th><th>Base legale</th><th>Come la rispe
   ].map(([k, v, d]) => `<div class="tile box"><div class="k">${k}</div><div class="v">${v}</div><div class="d">${d}</div></div>`).join("");
   const max = Math.max(...PRODS.map(k => B[k].co2[0])) * 1.05;
   hbars($("co2-bars"), PRODS.flatMap(k => [
-    { label: NAME[k], val: `${fmt(B[k].co2[0])} kg`, h: 14, segs: [{ v: B[k].co2[0], color: "#5a5a55", tip: `<b>${NAME[k]}</b> · camion diretto<br>${fmt(B[k].co2[0])} kg CO₂ al giorno<br>${B[k].trucks} veicoli diesel` }] },
-    { label: "", val: `${fmt(B[k].co2[1])} kg`, cls: "good", h: 14, segs: [{ v: B[k].co2[1], color: "#87aa88", tip: `<b>${NAME[k]}</b> · CST<br>${fmt(B[k].co2[1])} kg CO₂ al giorno (−${fmt(100 * (1 - B[k].co2[1] / B[k].co2[0]))}%)` }] },
+    { label: NAME[k], val: `${fmt(B[k].co2[0])} kg`, h: 14, segs: [{ v: B[k].co2[0], color: "#4f5559", tip: `<b>${NAME[k]}</b> · camion diretto<br>${fmt(B[k].co2[0])} kg CO₂ al giorno<br>${B[k].trucks} veicoli diesel` }] },
+    { label: "", val: `${fmt(B[k].co2[1])} kg`, cls: "good", h: 14, segs: [{ v: B[k].co2[1], color: "#7a9a2e", tip: `<b>${NAME[k]}</b> · CST<br>${fmt(B[k].co2[1])} kg CO₂ al giorno (−${fmt(100 * (1 - B[k].co2[1] / B[k].co2[0]))}%)` }] },
   ]).map((r, i) => ({ ...r, style: PAIR(i) })), max);
 }
 
@@ -533,7 +621,7 @@ const CREW = [["Hub · mattino", K.morning_ops[0], K.morning_ops[1]],
   ["Hub · restock", Math.min(...RH.map(r => r[0])), Math.max(...RH.map(r => r[1])) + K.ops_extra_h]];
 let shMode = "routes_cst";
 function shRender() {
-  const host = $("sh-gantt"), W = Math.max(320, host.clientWidth), m = { l: 124, r: 10, t: 24, b: 28 }, rh = 6, gap = 10;
+  const host = $("sh-gantt"), W = Math.max(320, host.clientWidth), m = { l: 176, r: 10, t: 24, b: 28 }, rh = 6, gap = 10;
   const groups = SP.map(k => ({ k, r: B[k][shMode].slice().sort((a, b) => a[1] - b[1]) }));
   const crew = shMode === "routes_cst" ? CREW : [];
   const n = groups.reduce((a, g) => a + g.r.length, 0), H = m.t + n * rh + groups.length * gap + crew.length * 20 + m.b;
@@ -555,13 +643,13 @@ function shRender() {
     y += gap;
   });
   crew.forEach(([l, a, b]) => {
-    g += `<text x="${m.l - 8}" y="${y + 12}" text-anchor="end" style="fill:#111">${l}</text><rect data-tip="<b>${l}</b><br>${hh(a)}–${hh(b)} · almeno ${K.hub_min_crew} persona" x="${sx(a)}" y="${y + 3}" width="${sx(b) - sx(a)}" height="12" fill="#fbd45b" stroke="#000"/>`;
+    g += `<text x="${m.l - 8}" y="${y + 12}" text-anchor="end" style="fill:#111">${l}</text><rect data-tip="<b>${l}</b><br>${hh(a)}–${hh(b)} · almeno ${K.hub_min_crew} persona" x="${sx(a)}" y="${y + 3}" width="${sx(b) - sx(a)}" height="12" fill="#f6c445" stroke="#000"/>`;
     y += 20;
   });
   host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="turni dei veicoli e del personale"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#c9c2ae" stroke-width="2"/></pattern></defs>${g}</svg>`;
 }
 pills($("sh-mode"), [["routes_cst", "Catena CST"], ["routes_road", "Camion diretto"]], shMode, k => { shMode = k; shRender(); });
-legend($("sh-leg"), [["#e5e4dc", "Divieto > 3.5 t"], ["#fbd45b", "Personale in hub"], ...PRODS.map(k => [COL(k), NAME[k]])]);
+legend($("sh-leg"), [["#e5e4dc", "Divieto > 3.5 t"], ["#f6c445", "Personale in hub"], ...PRODS.map(k => [COL(k), NAME[k]])]);
 shRender();
 {
   const count = (k, key) => { const c = {}; B[k][key].forEach(([v]) => c[v] = (c[v] || 0) + 1); return c; };
