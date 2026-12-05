@@ -24,6 +24,14 @@ QUERIES = {
     # cantieri: aree in costruzione + edifici in costruzione
     "construction": f'[out:json][timeout:180];{ZURICH}(nwr["landuse"="construction"](area.z);'
                     f'nwr["building"="construction"](area.z););out center tags;',
+    # officine e garage (clienti dei grossisti di ricambi) nel comune di Zurigo
+    "garages": '[out:json][timeout:90];nwr["shop"="car_repair"](47.32,8.44,47.44,8.63);out center tags;',  # bbox citta': l'area e' lenta
+    # gastronomia: ristoranti, caffe', bar, pub, fast food
+    "horeca": '[out:json][timeout:90];nwr["amenity"~"^(restaurant|cafe|bar|pub|fast_food|biergarten)$"]'
+              '(47.32,8.44,47.44,8.63);out center tags;',  # bbox citta': l'area va in 504
+    # ospedali, case di cura, mense
+    "institutions": '[out:json][timeout:90];(nwr["amenity"~"^(hospital|nursing_home|canteen)$"](47.32,8.44,47.44,8.63);'
+                    'nwr["social_facility"="nursing_home"](47.32,8.44,47.44,8.63););out center tags;',
     # siti candidati hub: aree industriali di Zurigo e prima cintura (geometria per calcolare la superficie)
     "industrial": '[out:json][timeout:180];way["landuse"="industrial"](47.33,8.42,47.45,8.65);out geom tags;',
 }

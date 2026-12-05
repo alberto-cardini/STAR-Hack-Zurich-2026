@@ -1,0 +1,494 @@
+[
+ {
+  "id": "node/845207315",
+  "name": "Quartieraltersheim Aussersihl",
+  "lat": 47.3769007,
+  "lon": 8.523788
+ },
+ {
+  "id": "node/925637003",
+  "name": "Stiftung Emilienheim",
+  "lat": 47.3288669,
+  "lon": 8.5377885
+ },
+ {
+  "id": "node/1501669606",
+  "name": "Wohnpflegeheim Häuptli",
+  "lat": 47.403909,
+  "lon": 8.5752179
+ },
+ {
+  "id": "node/2335063551",
+  "name": "Pflegeheim Schörli Für Menschen mit Demenz",
+  "lat": 47.4068623,
+  "lon": 8.5624212
+ },
+ {
+  "id": "node/3246946609",
+  "name": "Alters- und Pflegezentrum Herrenbergli",
+  "lat": 47.3911655,
+  "lon": 8.4685815
+ },
+ {
+  "id": "node/5280368590",
+  "name": "Pflegewohngruppe Hausäcker",
+  "lat": 47.3901674,
+  "lon": 8.4774753
+ },
+ {
+  "id": "node/5280368591",
+  "name": "Pflegewohngruppe LieniHof",
+  "lat": 47.336001,
+  "lon": 8.5309621
+ },
+ {
+  "id": "node/5280368592",
+  "name": "Pflegewohngruppe Sunnige Hof",
+  "lat": 47.3772089,
+  "lon": 8.4873103
+ },
+ {
+  "id": "node/5280368593",
+  "name": "Pflegewohngruppe Triemlipark I",
+  "lat": 47.368125,
+  "lon": 8.5012307
+ },
+ {
+  "id": "node/5280368594",
+  "name": "Pflegewohngruppe Triemlipark II",
+  "lat": 47.3677327,
+  "lon": 8.5007758
+ },
+ {
+  "id": "node/5280368595",
+  "name": "Pflegewohngruppe Grünmatt",
+  "lat": 47.36244,
+  "lon": 8.5034897
+ },
+ {
+  "id": "node/5621880417",
+  "name": "Seniorenresidenz Spirgarten",
+  "lat": 47.3878777,
+  "lon": 8.4846395
+ },
+ {
+  "id": "node/6722838930",
+  "name": "Pflegewohngruppe Wolfswinkel",
+  "lat": 47.4240545,
+  "lon": 8.5144495
+ },
+ {
+  "id": "node/6722848261",
+  "name": "Pflegewohngruppe Köschenrüti",
+  "lat": 47.4288599,
+  "lon": 8.5382297
+ },
+ {
+  "id": "node/6722848262",
+  "name": "Pflegewohngruppe Felsenrain",
+  "lat": 47.4176617,
+  "lon": 8.5441946
+ },
+ {
+  "id": "node/6722848263",
+  "name": "Pflegewohngruppen Brunnenpark 1 & 2",
+  "lat": 47.4054804,
+  "lon": 8.5336991
+ },
+ {
+  "id": "node/8496132944",
+  "name": "Villa Sonnenberg",
+  "lat": 47.4147484,
+  "lon": 8.4595169
+ },
+ {
+  "id": "node/8556545650",
+  "name": "Gerontopsychiatrische Pflegewohnung Chürzi",
+  "lat": 47.3882512,
+  "lon": 8.6189257
+ },
+ {
+  "id": "node/10026900205",
+  "name": "Tageszentrum Entlisberg Haus B",
+  "lat": 47.3336122,
+  "lon": 8.5279999
+ },
+ {
+  "id": "node/10749461905",
+  "name": "",
+  "lat": 47.4337527,
+  "lon": 8.5700337
+ },
+ {
+  "id": "node/13437827163",
+  "name": "Derma Medical Clinic AG",
+  "lat": 47.3576161,
+  "lon": 8.5230804
+ },
+ {
+  "id": "node/13708629595",
+  "name": "Derma Medical Clinic",
+  "lat": 47.3569508,
+  "lon": 8.5235519
+ },
+ {
+  "id": "way/24773183",
+  "name": "Gesundheitszentrum für das Alter Gehrenholz",
+  "lat": 47.364041,
+  "lon": 8.5104963
+ },
+ {
+  "id": "way/31649166",
+  "name": "Almacasa",
+  "lat": 47.406652,
+  "lon": 8.4710023
+ },
+ {
+  "id": "way/33806997",
+  "name": "Careum Hochhaus",
+  "lat": 47.3744134,
+  "lon": 8.5521327
+ },
+ {
+  "id": "way/34572244",
+  "name": "Tertianum Residenz Zürich Enge",
+  "lat": 47.3662523,
+  "lon": 8.5262425
+ },
+ {
+  "id": "way/36388084",
+  "name": "Altersheim im Ris",
+  "lat": 47.3223287,
+  "lon": 8.5137139
+ },
+ {
+  "id": "way/42156983",
+  "name": "Fachspital Sune-Egge",
+  "lat": 47.4149478,
+  "lon": 8.5174371
+ },
+ {
+  "id": "way/52975821",
+  "name": "Gesundheitszentrum für das Alter Bachwiesen",
+  "lat": 47.378337,
+  "lon": 8.4868476
+ },
+ {
+  "id": "way/53016124",
+  "name": "Wohnstätten Zwyssig",
+  "lat": 47.3846447,
+  "lon": 8.4856653
+ },
+ {
+  "id": "way/54369216",
+  "name": "Krankenstation Friesenberg",
+  "lat": 47.3611577,
+  "lon": 8.5050962
+ },
+ {
+  "id": "way/55700720",
+  "name": "Gesundheitszentrum für das Alter Balderen",
+  "lat": 47.3265232,
+  "lon": 8.5127854
+ },
+ {
+  "id": "way/67603613",
+  "name": "Alterswohnheim Wangensbach",
+  "lat": 47.3215779,
+  "lon": 8.5826822
+ },
+ {
+  "id": "way/89530478",
+  "name": "Pflegezentrum Gorwiden, Haus Gorwiden",
+  "lat": 47.4039733,
+  "lon": 8.550838
+ },
+ {
+  "id": "way/97003718",
+  "name": "Alters- und Pflegeheim Birkenrain",
+  "lat": 47.3536529,
+  "lon": 8.5310121
+ },
+ {
+  "id": "way/114025487",
+  "name": "Pflege-Wohn-Heim Smaily",
+  "lat": 47.3962815,
+  "lon": 8.4434557
+ },
+ {
+  "id": "way/122942384",
+  "name": "",
+  "lat": 47.3681178,
+  "lon": 8.5592227
+ },
+ {
+  "id": "way/122942385",
+  "name": "",
+  "lat": 47.3678594,
+  "lon": 8.5589849
+ },
+ {
+  "id": "way/125417739",
+  "name": "Gesundheitszentrum für das Alter Riesbach",
+  "lat": 47.3524592,
+  "lon": 8.5768397
+ },
+ {
+  "id": "way/125417750",
+  "name": "Pflegeheim Rehalp",
+  "lat": 47.3515881,
+  "lon": 8.5778678
+ },
+ {
+  "id": "way/125667230",
+  "name": "Hirslanden Herzzentrum",
+  "lat": 47.351893,
+  "lon": 8.5761561
+ },
+ {
+  "id": "way/126139466",
+  "name": "Arkadia Alters- & Pflegeresidenz",
+  "lat": 47.3543241,
+  "lon": 8.5629997
+ },
+ {
+  "id": "way/152035275",
+  "name": "Aula",
+  "lat": 47.3655972,
+  "lon": 8.5273778
+ },
+ {
+  "id": "way/152514383",
+  "name": "Alterszentrum Gibeleich",
+  "lat": 47.4289325,
+  "lon": 8.5649745
+ },
+ {
+  "id": "way/153869675",
+  "name": "Wiesliacher Oekas Oekumenisches Alterswohnheim",
+  "lat": 47.3544278,
+  "lon": 8.5986457
+ },
+ {
+  "id": "way/175713225",
+  "name": "Altersheim- und Pflegeheim Furttal",
+  "lat": 47.4338973,
+  "lon": 8.4673579
+ },
+ {
+  "id": "way/183425080",
+  "name": "Pflegezentrum Rotacher",
+  "lat": 47.4195518,
+  "lon": 8.6132386
+ },
+ {
+  "id": "way/183425082",
+  "name": "",
+  "lat": 47.4189175,
+  "lon": 8.6133653
+ },
+ {
+  "id": "way/222100895",
+  "name": "Residenz Küsnacht",
+  "lat": 47.3320439,
+  "lon": 8.603578
+ },
+ {
+  "id": "way/274635094",
+  "name": "",
+  "lat": 47.3525943,
+  "lon": 8.5773847
+ },
+ {
+  "id": "way/274635096",
+  "name": "",
+  "lat": 47.3524171,
+  "lon": 8.5774956
+ },
+ {
+  "id": "way/274635097",
+  "name": "",
+  "lat": 47.3527815,
+  "lon": 8.5772907
+ },
+ {
+  "id": "way/328826995",
+  "name": "Senevita",
+  "lat": 47.4085946,
+  "lon": 8.53993
+ },
+ {
+  "id": "way/385906351",
+  "name": "Gesundheitszentrum Bombach - Haus B",
+  "lat": 47.4037718,
+  "lon": 8.4847374
+ },
+ {
+  "id": "way/385906370",
+  "name": "Gesundheitszentrum für das Alter Bombach",
+  "lat": 47.4042001,
+  "lon": 8.4836146
+ },
+ {
+  "id": "way/444785642",
+  "name": "Wohn- und Pflegezentrum Blumenrain",
+  "lat": 47.347192,
+  "lon": 8.5724758
+ },
+ {
+  "id": "way/555945140",
+  "name": "Stadtspital Triemli",
+  "lat": 47.3664766,
+  "lon": 8.4974544
+ },
+ {
+  "id": "way/558245721",
+  "name": "Privatklinik Bethanien",
+  "lat": 47.3808281,
+  "lon": 8.5575179
+ },
+ {
+  "id": "way/607913050",
+  "name": "Pflegeheim Kull Für Menschen mit psychischer Beeinträchtigung",
+  "lat": 47.4038048,
+  "lon": 8.5723749
+ },
+ {
+  "id": "way/609537142",
+  "name": "Stadtspital Waid",
+  "lat": 47.3984054,
+  "lon": 8.5204274
+ },
+ {
+  "id": "way/612288154",
+  "name": "Universitätsspital Zürich",
+  "lat": 47.3777156,
+  "lon": 8.5507671
+ },
+ {
+  "id": "way/615547121",
+  "name": "Gesundheitszentrum Käferberg",
+  "lat": 47.3988511,
+  "lon": 8.5162226
+ },
+ {
+  "id": "way/615550945",
+  "name": "Gesundheitszentrum für das Alter Mattenhof",
+  "lat": 47.3999081,
+  "lon": 8.5941979
+ },
+ {
+  "id": "way/671786976",
+  "name": "Gesundheitszentrum für das Alter Witikon",
+  "lat": 47.3550391,
+  "lon": 8.6019274
+ },
+ {
+  "id": "way/675191947",
+  "name": "Spital Zollikerberg",
+  "lat": 47.3486971,
+  "lon": 8.5989214
+ },
+ {
+  "id": "way/692245777",
+  "name": "AVENTIN - Leben im Alter",
+  "lat": 47.3626414,
+  "lon": 8.559428
+ },
+ {
+  "id": "way/761643641",
+  "name": "IMWIL Alters- und Spitexzentrum Dübendorf",
+  "lat": 47.3874313,
+  "lon": 8.6198518
+ },
+ {
+  "id": "way/783688385",
+  "name": "Pflegeheim Casa Vivimus",
+  "lat": 47.376674,
+  "lon": 8.4879618
+ },
+ {
+  "id": "way/802396130",
+  "name": "Gesundheitszentrum für das Alter Eichrain",
+  "lat": 47.4285898,
+  "lon": 8.5468419
+ },
+ {
+  "id": "way/1100556525",
+  "name": "Almacasa",
+  "lat": 47.4323878,
+  "lon": 8.469294
+ },
+ {
+  "id": "way/1100556528",
+  "name": "Senevita Stockenhof",
+  "lat": 47.4325215,
+  "lon": 8.4705894
+ },
+ {
+  "id": "way/1100832765",
+  "name": "Altersheim Gibeleich",
+  "lat": 47.4287388,
+  "lon": 8.5644829
+ },
+ {
+  "id": "way/1159855951",
+  "name": "Altersheim im Ris",
+  "lat": 47.3224355,
+  "lon": 8.5137127
+ },
+ {
+  "id": "way/1181357934",
+  "name": "Tertianum Giessenturm",
+  "lat": 47.4006207,
+  "lon": 8.6140286
+ },
+ {
+  "id": "way/1301704185",
+  "name": "Wägelwiesen Alters- und Pflegezentrum",
+  "lat": 47.417649,
+  "lon": 8.5964306
+ },
+ {
+  "id": "way/1411081618",
+  "name": "Alterszentrum Hofwiesen",
+  "lat": 47.4252046,
+  "lon": 8.6194255
+ },
+ {
+  "id": "way/1534203891",
+  "name": "",
+  "lat": 47.3775941,
+  "lon": 8.5348146
+ },
+ {
+  "id": "way/1536525146",
+  "name": "Altersheim Hochweid",
+  "lat": 47.3198429,
+  "lon": 8.5401939
+ },
+ {
+  "id": "way/1547477479",
+  "name": "Gesundheitszentrum für das Alter Entlisberg",
+  "lat": 47.3343455,
+  "lon": 8.5270879
+ },
+ {
+  "id": "way/1567546815",
+  "name": "Römerhof Residenz",
+  "lat": 47.367925,
+  "lon": 8.5591168
+ },
+ {
+  "id": "relation/2833848",
+  "name": "Seniorenzentrum SIKNA",
+  "lat": 47.3691407,
+  "lon": 8.498278
+ },
+ {
+  "id": "relation/18241258",
+  "name": "Universitäts-Kinderspital Zürich",
+  "lat": 47.3523955,
+  "lon": 8.571234
+ }
+]

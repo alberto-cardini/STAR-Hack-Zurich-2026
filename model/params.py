@@ -77,35 +77,113 @@ EWZ_KG_KWH = 0.017
 
 # ---------------------------------------------------------------- prodotti, tutto [ASS] salvo dove indicato
 PRODUCTS = {
+    # Pacchi e lettere della Posta: dalla funicolare all'hub, dall'hub agli uffici postali di Zurigo (i centri di
+    # distribuzione della Posta non sono in OpenStreetMap). Mercato postale svizzero 2024: 2.6 mrd invii, di cui
+    # 1.6 mrd lettere [PostCom, Rapporto annuale 2024]; il resto (1.0 mrd) = pacchi/CEP + giornali.
+    # [ASS] quota citta' di Zurigo 5% (popolazione), 300 giorni; ripartizione del miliardo: 300 mio CEP (tutti gli
+    # operatori, import incluso) + 700 mio giornali/riviste. Per roll container (RC = 0.5 EUP): 40 pacchi,
+    # 8'000 lettere, 600 giornali. Al giorno: lettere 266'700 -> 17 EUP, pacchi 50'000 -> 625 EUP,
+    # giornali 116'700 -> 97 EUP. Totale ~739 EUP/giorno su 36 uffici = ~20.5 EUP per ufficio.
     "parcels": dict(
         osm="post_offices",
-        eup_per_stop=4.0,         # 8 roll container per ufficio/giorno (1 EUP = 2 RC [CST 5])
-        unit_eup=0.5,             # si carica a roll container
-        t_per_eup=0.40,           # 2 RC da ~200 kg (50 pacchi x 4 kg)
-        window=(4.5, 7.5),        # prima dell'apertura degli sportelli
+        eup_per_stop=20.5,
+        unit_eup=0.5,             # roll container di pacchi o di vaschette di lettere
+        t_per_eup=0.40,           # RC da ~200 kg
+        window=(5.0, 7.0),        # prima della partenza dei postini
         service_fixed_min=5, service_min_per_eup=2,
         active_share=1.0, days_per_year=300,
-        hub_fleet=["e-cargo bike", "e-van 3.5t", "e-truck 18t"],
+        hub_fleet=["e-van 3.5t", "e-truck 18t"],
         road_fleet=["diesel truck 18t"],   # 40 t: solo sensitivita', non entra negli uffici di quartiere
         chilled_share=0.0, dangerous_share=0.0, pallet_exchange=False, floor_share=0.0, picks_per_eup=0,
-        services=["by_0800", "slot_booking"],          # cosa compra oggi il mittente sul road
-        hub_night_share=1.0,      # smistamento in hub 02:00-04:30: tutto notturno
+        services=[],              # logistica interna della Posta: nessun supplemento orario
+        hub_night_share=1.0,      # smistamento in hub di notte
+        night_ban_exempt=False,   # pacchi e lettere non sono esenti dal divieto notturno (da verificare)
     ),
+    # Edilizia, SOLO componenti minori: niente cemento, inerti, laterizi, acciaio (sfusi o troppo pesanti per i
+    # container). Ferramenta e fissaggi, materiale elettrico, idraulica e sanitari, isolanti in rotoli, sigillanti,
+    # vernici, attrezzi e consumabili, DPI: oggi arrivano dai fornitori (Würth, Debrunner Acifer, Sanitas Troesch...)
+    # con furgoni o camion leggeri. Tutto [ASS].
     "construction": dict(
         osm="construction",
-        eup_per_stop=3.0,
-        unit_eup=1.0,             # un pallet da cantiere non si divide
-        t_per_eup=0.80,           # il peso, non la superficie, limita i camion
-        window=(6.5, 10.0),       # i cantieri aprono alle 07:00
-        service_fixed_min=10, service_min_per_eup=4,   # scarico con gru o muletto
-        active_share=0.30, days_per_year=250,
-        hub_fleet=["e-truck 18t"],                     # e-van e bici esclusi: 0.85 t = 1 pallet
-        road_fleet=["diesel truck 18t"],   # 40 t: solo sensitivita', accesso ai cantieri urbani limitato
+        eup_per_stop=1.0,         # 2 roll container o mezzi pallet di componenti per cantiere servito al giorno
+        unit_eup=0.5,
+        t_per_eup=0.50,           # merce densa (viti, raccordi, cavi): ~250 kg per RC
+        window=(6.5, 10.0),       # i cantieri aprono alle 07:00, la merce serve entro la mattinata
+        service_fixed_min=10, service_min_per_eup=4,   # scarico a mano o con transpallet, firma del capocantiere
+        active_share=0.30, days_per_year=250,          # 30% dei 337 cantieri OSM riceve merce in un giorno, lun-ven
+        hub_fleet=["e-van 3.5t", "e-truck 18t"],
+        road_fleet=["diesel van 3.5t", "diesel truck 18t"],   # oggi furgoni e camion leggeri dei fornitori
         chilled_share=0.0,
-        dangerous_share=0.10,     # vernici, solventi, bombole
-        pallet_exchange=True, floor_share=0.0, picks_per_eup=0,
+        dangerous_share=0.10,     # vernici, solventi, bombole (ADR quantita' limitate)
+        pallet_exchange=False, floor_share=0.0, picks_per_eup=0,
         services=["by_1000", "advance_notice"],
         hub_night_share=0.5,      # carico 05:00-07:00
+        night_ban_exempt=False,
+    ),
+    # Ricambi auto per officine e garage: filtri, freni, batterie, olio, pneumatici esclusi (troppo voluminosi).
+    # Oggi i grossisti (ESA, Technomag, Derendinger) consegnano con furgoni piu' volte al giorno; qui modelliamo
+    # solo la consegna del mattino. Tutto [ASS].
+    "auto_parts": dict(
+        osm="garages",
+        eup_per_stop=0.5,         # 1 roll container di vaschette per officina
+        unit_eup=0.5,
+        t_per_eup=0.50,           # batterie e olio: ~250 kg per RC
+        window=(6.0, 7.5),        # prima dell'apertura dell'officina
+        service_fixed_min=5, service_min_per_eup=4,
+        active_share=0.80, days_per_year=250,          # 80% delle 117 officine OSM ordina ogni giorno, lun-ven
+        hub_fleet=["e-van 3.5t", "e-truck 18t"],
+        road_fleet=["diesel van 3.5t", "diesel truck 18t"],
+        chilled_share=0.0,
+        dangerous_share=0.15,     # batterie, oli, spray
+        pallet_exchange=False, floor_share=0.0, picks_per_eup=0,
+        services=["by_0800"],
+        hub_night_share=1.0,
+        night_ban_exempt=False,
+        restock_hours=(7.5, 17.0),   # [ASS] le officine aprono presto e chiedono pezzi dopo aver smontato l'auto
+        restock_fee_chf=60.0,     # [ASS] consegna urgente in giornata: un'auto ferma in officina vale piu' dei 50 CHF base
+    ),
+    # Gastronomia (HoReCa): ristoranti, caffe', bar, pub, fast food. Fresco, surgelato e secco dai grossisti
+    # food-service (Transgourmet/Prodega, Saviva, Pistor); bevande ESCLUSE (distributori propri, casse pesanti).
+    # Carico misto fresco + surgelato + secco: il secco e il surgelato durano piu' di 30 giorni -> non esente dal
+    # divieto notturno (VRV 91a lett. g vale solo per i freschi). Tutto [ASS].
+    "horeca": dict(
+        osm="horeca",
+        eup_per_stop=0.5,         # 1 roll container (~150-200 kg) per consegna
+        unit_eup=0.5,
+        t_per_eup=0.40,
+        window=(6.0, 10.0),       # prima della mise en place, cucine aperte dalle 09-10
+        service_fixed_min=8, service_min_per_eup=4,    # accesso dal retro, cantina, controllo merce
+        # 15% dei 2'580 locali OSM (bbox di Zurigo) servito al giorno via CST: ~40% riceve un grossista in un giorno (2-3 volte a
+        # settimana) x ~40% dei volumi dei grossisti che aderisce a CST
+        active_share=0.15, days_per_year=300,
+        hub_fleet=["e-van 3.5t", "e-truck 18t"],
+        road_fleet=["diesel van 3.5t", "diesel truck 18t"],
+        chilled_share=0.60,       # fresco 2-8 gradi + surgelato -18: cella fredda in hub, handling +20%
+        temp_vehicle=True,        # veicoli multi-temperatura +20% [CST 1]
+        cool_box_chf_eup=5.0,     # box isotermici in funicolare: piastre -18 per il surgelato, piu' care dei 3 CHF dei freschi
+        dangerous_share=0.0, pallet_exchange=False, floor_share=0.0, picks_per_eup=0,
+        services=["by_1000"],
+        hub_night_share=1.0,
+        night_ban_exempt=False,
+    ),
+    # Ospedali, case di cura e mense: stessi grossisti, consegna quotidiana piu' grossa e presto (colazione).
+    # OSM (bbox di Zurigo): 82 strutture fra ospedali, case di cura e mense (le mense aziendali e scolastiche in OSM mancano quasi tutte).
+    # Tutto [ASS].
+    "institutions": dict(
+        osm="institutions",
+        eup_per_stop=1.0,         # media: ospedale ~4 EUP, casa di cura ~0.5 -> ~1 EUP con ~1 ospedale ogni 6 strutture
+        unit_eup=0.5,
+        t_per_eup=0.40,
+        window=(5.5, 8.0),        # la cucina riceve prima della colazione
+        service_fixed_min=10, service_min_per_eup=4,   # baia di carico, controllo HACCP
+        active_share=1.0, days_per_year=300,           # consegna lun-sab
+        hub_fleet=["e-van 3.5t", "e-truck 18t"],
+        road_fleet=["diesel van 3.5t", "diesel truck 18t"],
+        chilled_share=0.60, temp_vehicle=True, cool_box_chf_eup=5.0,
+        dangerous_share=0.0, pallet_exchange=False, floor_share=0.0, picks_per_eup=0,
+        services=["by_0800"],
+        hub_night_share=1.0,
+        night_ban_exempt=False,   # carico misto, come la gastronomia
     ),
     # Farmacie: rifornite dai grossisti (Galexis Niederbipp, Amedis, Voigt) lungo l'asse A1, cioe' a monte del
     # consolidation hub: la merce nasce fuori citta'. Arriva in vaschette (tote) su roll container.
@@ -149,6 +227,7 @@ PRODUCTS = {
         services=["by_0800"],
         hub_night_share=1.0,
         shared_with="pharmacy",   # puo' viaggiare sui veicoli delle farmacie (vano multi-temperatura) se c'e' posto
+        night_ban_exempt=True,    # VRV art. 91a cpv. 1 lett. g: freschi con data di consumo <= 30 giorni
     ),
 }
 for _cfg in PRODUCTS.values():  # pacchi e cantieri: nessuna catena del freddo

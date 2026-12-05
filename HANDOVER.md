@@ -30,9 +30,41 @@
     alimenti +21.3 CHF/EUP, funicolare 50 → ~398 EUP/g. Output `out/food.csv`. Default run = pharmacy,food.
     Hub ricalcolato su farmacie + alimenti (275 punti, ~3'100 m²): resta Busgarage Hardau (Schlachthofareal a
     +1k CHF/anno). L'utente ha confermato: non cambiarlo.
-  - **Demo con slider:** `python model/demo_data.py` (griglia 10-50 km × 0-5 restock × alimenti sì/no, solver 4 s,
+  - **Divieto notturno (VRV art. 91a, verificato 2026-12-05):** esenti i freschi (lett. g, data di consumo <= 30 g;
+    lett. i, deperibili entro 24 h, dal 1.7.2026). Nel modello `night_ban_exempt=True` solo per `food` (camion diretto
+    e flotta dedicata); farmaci, Posta e carichi misti sulla flotta farmacie restano sotto divieto (`chain.night_ban_h`).
+    Effetto a 50 km: road alimenti 75.3 -> 63.4 CHF/EUP, max MH alimenti 21.3 -> 8.6, camion evitati 33 -> 25.
+  - **Posta (pacchi + lettere + giornali), prodotto `parcels`:** funicolare -> hub -> 36 uffici postali OSM (i centri di
+    distribuzione Posta non sono in OSM). Volumi dal mercato postale CH 2024 (PostCom: 2.6 mrd invii, 1.6 mrd lettere),
+    quota Zurigo 5%, split CEP 300 mio / giornali 700 mio e invii per RC [ASS] -> ~739 EUP/g (20.5 per ufficio).
+    A 50 km: road 40.0, CST 30.5, max MH 9.5 CHF/EUP (fermate grandi = camion diretto efficiente).
+  - **Hub ricalcolato con la Posta (richiesta utente 2026-12-05):** Schlachthofareal (city edge, lotto 55'125 m2),
+    superficie richiesta 8'802 m2. Prima era Busgarage Hardau (farmacie + alimenti).
+  - **Griglia demo 2026-12-05 (120 scenari, hub Schlachthofareal, tutto attivo, 0 restock):** margine/g 10 km -10'949,
+    20 km -4'946, 30 km +723, 40 km +6'689, 50 km +12'367 (13'403 con 5 restock). 1'136 EUP/g, magazzino 7'652 m2
+    (stoccaggio 4'252 + parcheggi 3'400), 87 camion evitati. Prossimo passo richiesto: guardare i dati ed estendere ad altri prodotti.
+  - **Edilizia (solo componenti minori) e ricambi auto (`auto_parts`, OSM `garages` = shop=car_repair, 117)** aggiunti
+    2026-12-05; assunzioni in `params.py` e `docs/fonti.md`. Quick 50 km: edilizia road 65.0 vs CST 54.3 (max 11/EUP,
+    ~101 EUP/g), ricambi 154.6 vs 96.8 (max 58/EUP, ~47 EUP/g). Hub resta Schlachthofareal, superficie 10'022 m2.
+    Demo ora generica: prodotti opzionali `OPTIONAL` in demo_data.py, distanze solo 30 e 50 km (richiesta utente).
+  - **Restock extra anche per i ricambi auto** (stesso meccanismo farmacie: 30% officine, 1 RC, 50 CHF/consegna,
+    stesso slider). Crew in hub condivisa con le farmacie (non si somma). Esito: in perdita con 50 CHF/consegna
+    (1/3/5 restock: -451/-553/-231 CHF/g prima della crew condivisa): van pieni a 3 RC per il peso (0.5 t/EUP), officine sparse.
+  - **Ricavo restock ricambi = 60 CHF** (`restock_fee_chf` per prodotto in params, richiesta utente). Griglia finale
+    192 scenari (30/50 km). Tutto attivo, 0/5 restock: 30 km 2'236 / 5'464 CHF/g; 50 km 16'333 / 18'901 CHF/g.
+    Restock farmacie+ricambi con 5/g: +3'228 (30 km), +2'568 (50 km). 1'284-1'454 EUP/g, ~9'000 m2, 106 camion evitati.
+  - **Gastronomia** (richiesta utente): due prodotti in params, `horeca` (2'580 locali OSM, 15%/g, 0.5 EUP) e
+    `institutions` (82 ospedali/case di cura/mense, 1 EUP/g); query OSM su bbox (l'area va in 504). Nella demo una sola
+    voce "gastro" (somma; costi per pallet pesati). Totale nel grafico margine ora in inchiostro neutro, gastro = series-1.
+    Singoli: 30 km horeca +685 / ist. +908 CHF/g; 50 km +3'790 / +3'303. Griglia demo 768 scenari.
+  - **Restock officine 7:30-17** (`restock_hours` per prodotto, confermato dall'utente); prob 30% e 3 h restano globali.
+    Crew restock condivisa sull'unione delle fasce (7:30-20) in demo_data. Self-check ok.
+  - **`docs/overview.md`**: spiegazione completa per stage con tutte le assunzioni. Sezione 10 (risultati) da
+    riempire con la griglia da 768 scenari, che girava in background (`python model/demo_data.py`) a fine sessione.
+  - **Fonti:** `docs/fonti.md` (CST / EXT / ASS) — aggiornarlo a ogni nuovo dato o assunzione.
+  - **Demo con slider:** `python model/demo_data.py` (griglia 10-50 km × 0-5 restock × alimenti sì/no × Posta sì/no, solver 4 s,
     ~10 min; `--quick` = 10/50 km × 0/2 restock) → `out/demo.html` autonomo e offline (template `model/demo_template.html`).
-    KPI: margine/g vs strada (+ grafico per distanza), incasso CST con slider prezzo funicolare, pallet/g in funicolare,
+    KPI: margine MASSIMO/g vs strada (+ grafico per distanza; niente prezzo funicolare: lo decide CST), pallet/g in funicolare,
     magazzino usato/libero nella giornata, arrivi funicolare ora per ora, camion evitati. Non pubblicare (dati CST).
     Griglia completa generata (60 scenari). Margine/g con alimenti, 0 restock: 10 km -4608, 20 km -1568,
     30 km +1810, 40 km +5541, 50 km +9587 CHF. Pareggio ~27 km (farmacie ~11 km, alimenti ~29 km).
