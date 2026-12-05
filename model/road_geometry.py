@@ -51,6 +51,13 @@ def tours(data):
         for key_, depot in (("routes_cst", hub), ("routes_road", exit_)):
             for route in r.get(key_, []) if isinstance(r, dict) else []:
                 yield [depot, *[(s[0], s[1]) for s in route[5]], depot]
+    for r in (data.get("twin") or {}).get("res", {}).values():   # digital twin: picco di domanda dallo stesso hub
+        for route in r["routes_cst"]:
+            yield [hub, *[(s[0], s[1]) for s in route[5]], hub]
+    for h in data.get("hub_tours", []):   # gli altri due hub della mappa: solo giri CST
+        for r in h["res"].values():
+            for route in r["routes_cst"]:
+                yield [(h["lat"], h["lon"]), *[(s[0], s[1]) for s in route[5]], (h["lat"], h["lon"])]
 
 
 def main():

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CST Zurigo – digital twin dell'ultimo miglio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<style>
+/* stesso stile di story.html (pi.website) */
+:root { color-scheme: light; --bg: #f5f4ef; --bg-hover: #ebeae5; --text: #111; --text-2: #686868; --good: #4f7a50; --bad: #aa5c48;
+  --serif: "Newsreader", Georgia, serif; --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 17px/1.6 "Source Sans 3", "Helvetica Neue", Arial, sans-serif; }
+.wrap { max-width: 1280px; margin: 0 auto; padding: 0 24px 48px; }
+header.site { display: flex; justify-content: space-between; align-items: baseline; padding-top: 32px; margin-bottom: 36px; gap: 16px; flex-wrap: wrap; }
+.brand { font-family: var(--serif); font-size: 28px; }
+a { color: var(--text); }
+h1 { font-family: var(--serif); font-size: 46px; font-weight: 400; line-height: 1.1; margin: 0 0 12px; }
+.intro { max-width: 800px; margin: 0 0 24px; }
+.lab, th { font: 700 11px/1.6 var(--mono); text-transform: uppercase; letter-spacing: .06em; }
+.box { background: var(--bg); border: 1px solid #000; box-shadow: 3px 3px 0 #000; }
+.ctrls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+.ctrls .lab { margin-right: 4px; }
+button { font: 12.5px var(--mono); padding: 5px 10px; border: 1px solid #000; border-radius: 0; background: var(--bg); color: var(--text);
+  cursor: pointer; box-shadow: 2px 2px 0 #000; }
+button:hover { background: var(--bg-hover); }
+button.on { background: #111; color: var(--bg); }
+button:focus-visible, input:focus-visible { outline: 1px dashed #000; outline-offset: 3px; }
+input[type=range] { flex: 1; min-width: 200px; accent-color: #111; }
+.layout { display: grid; grid-template-columns: 1fr 360px; gap: 18px; align-items: start; }
+#map { height: 640px; }
+.leaflet-container { font: 12px/1.5 var(--mono); background: #f2f2f0; }
+.leaflet-tooltip.tip { border: 1px solid #000; border-radius: 0; box-shadow: 3px 3px 0 #000; font: 12px/1.5 var(--mono); }
+.leaflet-tooltip.hub { background: #fff; border: 1px solid #000; border-radius: 0; box-shadow: none; font: 600 13px "Source Sans 3", sans-serif; }
+.side { padding: 14px 16px; display: flex; flex-direction: column; gap: 14px; }
+#clock { font: 500 52px/1 var(--serif); }
+.tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.tile { border: 1px solid #000; padding: 6px 8px; }
+.tile b { display: block; font: 500 26px/1.2 var(--serif); }
+.tile.bad b { color: var(--bad); }
+table { border-collapse: collapse; width: 100%; font: 12px/1.6 var(--mono); }
+td, th { padding: 2px 4px; text-align: right; border-bottom: 1px solid #d8d7cf; }
+td:first-child, th:first-child { text-align: left; }
+.sw { width: 10px; height: 10px; display: inline-block; border: 1px solid #000; margin-right: 6px; vertical-align: -1px; }
+#log { font: 12px/1.5 var(--mono); max-height: 190px; overflow-y: auto; margin: 0; padding: 0; list-style: none; }
+#log li { border-bottom: 1px solid #d8d7cf; padding: 2px 0; }
+#log .bad { color: var(--bad); }
+.note { font-size: 14.5px; color: var(--text-2); margin-top: 12px; max-width: 900px; }
+@media (max-width: 1000px) { .layout { grid-template-columns: 1fr; } #map { height: 480px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="site"><div class="brand">CST Zurigo</div><a href="story.html" class="lab">← il modello</a></header>
+  <h1>Digital twin dell'ultimo miglio</h1>
+  <p class="intro">I giri del mattino calcolati dal modello (VRP con finestre orarie) partono dall'hub e consegnano fermata per fermata,
+    sulle strade vere. Scegli uno scenario e guarda cosa cambia: mezzi in strada, consegne, ritardi.</p>
+  <div class="ctrls"><span class="lab">Scenario</span><span id="scen"></span></div>
+  <div class="ctrls"><button id="play">▶ Avvia</button><span class="lab">Velocità</span><span id="speed"></span>
+    <input id="t" type="range" step="0.01" aria-label="Ora del giorno"></div>
+  <div class="layout">
+    <div id="map" class="box"></div>
+    <div class="side box">
+      <div><div class="lab" id="scen-name"></div><div id="clock">--:--</div></div>
+      <div class="tiles">
+        <div class="tile"><span class="lab">Mezzi in strada</span><b id="k-road">0</b></div>
+        <div class="tile"><span class="lab">Consegne fatte</span><b id="k-done">0</b></div>
+        <div class="tile" id="t-late"><span class="lab">In ritardo</span><b id="k-late">0</b></div>
+        <div class="tile" id="t-miss"><span class="lab">Non servite</span><b id="k-miss">0</b></div>
+      </div>
+      <table><thead><tr><th>Prodotto</th><th>Giri</th><th>Fatte</th><th>Ritardo</th></tr></thead><tbody id="prod"></tbody></table>
+      <div><div class="lab">Eventi</div><ul id="log"></ul></div>
+    </div>
+  </div>
+  <p class="note" id="note"></p>
+</div>
+<script>
+const D = /*DATA*/null;
+const $ = id => document.getElementById(id);
+const fmt = (x, d = 0) => x.toLocaleString("de-CH", { maximumFractionDigits: d, minimumFractionDigits: d });
+const hh = h => { const m = Math.round(h * 60); return `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`; };
+const esc = x => String(x == null ? "" : x).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const K = D.consts, HUB = [D.hub.lat, D.hub.lon], ENTRY = K.city_entry;
+const PRODS = { pharmacy: ["Farmacie", "#87aa88"], food: ["Alimentari", "#df9f8f"], parcels: ["Pacchi", "#b9a9d6"],
+  construction: ["Edilizia", "#9cbe70"], auto_parts: ["Ricambi auto", "#a39a7e"], horeca: ["Ristoranti", "#80aeca"],
+  institutions: ["Case di cura", "#4f7fa0"] };
+const V_M_H = K.v_urban * 1000;                 // metri all'ora in citta', come nel modello
+const SPARE_TRANSFER_H = 0.25;                   // [ASS] trasbordo del carico sul mezzo di riserva
+const DETOUR = 1.3;                              // [ASS] strada / linea d'aria per il viaggio del mezzo di riserva
+const m = (a, b) => Math.hypot((a[0] - b[0]) * 111000, (a[1] - b[1]) * 111000 * Math.cos(a[0] * Math.PI / 180));
+
+// ---------- giri -> tratte temporizzate
+function cum(path) { const c = [0]; for (let i = 1; i < path.length; i++) c.push(c[i - 1] + m(path[i - 1], path[i])); return c; }
+function at(leg, f) {   // punto a frazione f della lunghezza della tratta
+  const d = f * leg.len, c = leg.cum; let i = 1;
+  while (i < c.length - 1 && c[i] < d) i++;
+  const a = leg.path[i - 1], b = leg.path[i] || a, s = c[i] > c[i - 1] ? (d - c[i - 1]) / (c[i] - c[i - 1]) : 0;
+  return [a[0] + (b[0] - a[0]) * Math.min(1, Math.max(0, s)), a[1] + (b[1] - a[1]) * Math.min(1, Math.max(0, s))];
+}
+function mkLeg(path, from, to, last) {   // il mezzo va a v_urban: parte all'ultimo per arrivare in orario, al rientro parte subito
+  const c = cum(path), len = c[c.length - 1], d = Math.min(len / V_M_H, Math.max(0, to - from));
+  return { path, cum: c, len, t0: last ? from : to - d, t1: last ? from + d : to };
+}
+let splitWarn = 0;
+function split(path, stops) {   // vertice piu' vicino a ogni fermata, cercando solo in avanti (strade fatte avanti e indietro)
+  const idx = []; let from = 0;
+  stops.forEach(s => {
+    let best = from, bd = Infinity;
+    for (let j = from; j < path.length; j++) {
+      const d = m(path[j], s);
+      if (d < bd) { bd = d; best = j; } else if (bd < 150 && d > bd + 800) break;
+    }
+    if (bd > 300) splitWarn++;
+    idx.push(best); from = best;
+  });
+  return idx;
+}
+function tour(k, r, depot) {
+  const [vehicle, start, span, eup, km, st, road] = r, end = start + span;
+  const stops = st.map(([lat, lon, name, arr, dep]) => ({ k, lat, lon, name, arr, dep }));
+  const path = road || [depot, ...stops.map(s => [s.lat, s.lon]), depot];
+  const idx = [0, ...split(path, stops.map(s => [s.lat, s.lon])), path.length - 1];
+  const legs = idx.slice(1).map((b, i) => mkLeg(path.slice(idx[i], b + 1), i ? stops[i - 1].dep : start,
+    i < stops.length ? stops[i].arr : end, i === stops.length));
+  return { k, vehicle, start, end, eup, km, path, stops, legs };
+}
+function pos(t, tr) {   // posizione al tempo t, null se il mezzo non e' in giro
+  const L0 = tr.legs[0], Ln = tr.legs[tr.legs.length - 1];
+  if (t < L0.t0 || t > Ln.t1) return null;
+  for (let i = 0; i < tr.legs.length; i++) {
+    const g = tr.legs[i];
+    if (t <= g.t1) return t >= g.t0 ? at(g, g.t1 > g.t0 ? (t - g.t0) / (g.t1 - g.t0) : 1) : g.path[0];
+  }
+  return Ln.path[Ln.path.length - 1];
+}
+const late = s => s.arr > D.products[s.k].window[1] + 1e-6;
+
+// ---------- scenari
+function chain(res, key, depot) {
+  return Object.keys(PRODS).flatMap(k => res[k][key].map(r => tour(k, r, depot)));
+}
+function breakdown() {
+  // stima, non un nuovo VRP: il giro con piu' fermate si ferma a meta' strada; un mezzo uguale parte dall'hub dopo la
+  // preparazione, raggiunge il guasto, trasborda e finisce lo stesso giro in ritardo
+  const trs = chain(D.base, "routes_cst", HUB);
+  const v = trs.reduce((a, b) => b.stops.length > a.stops.length ? b : a);
+  const i = Math.floor(v.stops.length / 2), g = v.legs[i], T = (g.t0 + g.t1) / 2, P = at(g, 0.5);
+  const leave = T + K.prep_h, reach = leave + m(HUB, P) * DETOUR / V_M_H, shift = reach + SPARE_TRANSFER_H - T;
+  const cut = g.cum.findIndex(c => c >= g.len / 2);
+  const before = { ...g, path: [...g.path.slice(0, cut), P] }, after = [P, ...g.path.slice(cut)];
+  const broken = { ...v, broken: true, legs: [...v.legs.slice(0, i), mkLeg(before.path, g.t0, T, false), mkLeg([P, P], T, reach + SPARE_TRANSFER_H, true)],
+    stops: v.stops.slice(0, i) };
+  broken.legs[broken.legs.length - 1].t1 = reach + SPARE_TRANSFER_H;   // resta fermo finche' il carico non e' passato
+  const moved = v.stops.slice(i).map(s => ({ ...s, arr: s.arr + shift, dep: s.dep + shift }));
+  const sl = [mkLeg([HUB, P], leave, reach, true), mkLeg(after, reach + SPARE_TRANSFER_H, moved[0].arr, false),
+    ...v.legs.slice(i + 1).map(x => ({ ...x, t0: x.t0 + shift, t1: x.t1 + shift }))];
+  const spare = { ...v, spare: true, stops: moved, legs: sl, start: leave, end: v.end + shift };
+  const ev = [[T, `Guasto: ${v.vehicle} (${PRODS[v.k][0]}) fermo a metà del giro, ${v.stops.length - i} fermate ancora da fare`, true],
+    [leave, `Parte il mezzo di riserva dall'hub (${fmt(K.prep_h * 60)} min di preparazione)`],
+    [reach + SPARE_TRANSFER_H, `Carico trasbordato, il giro riprende con ${fmt(shift * 60)} min di ritardo`, true]];
+  return { tours: trs.map(t => t === v ? broken : t).concat(spare), ev, shift };
+}
+const nTours = res => Object.keys(PRODS).reduce((a, k) => a + res[k].routes_cst.length, 0);
+const SC = {
+  base: { label: "Normale", build: () => ({ tours: chain(D.base, "routes_cst", HUB), ev: [] }), miss: k => D.base[k].unserved,
+    note: "Il giro del mattino del modello: hub Schlachthofareal, flotta elettrica, finestre orarie di ogni prodotto." },
+  peak: { label: `Picco di domanda +${fmt((D.twin.factor - 1) * 100)}%`, build: () => ({ tours: chain(D.twin.res, "routes_cst", HUB), ev: [] }),
+    miss: k => D.twin.res[k].unserved,
+    note: `Volume × ${fmt(D.twin.factor, 1)}: più punti serviti e più pallet per punto. I giri sono risolti di nuovo dal VRP con gli stessi vincoli (finestre, turno massimo ${fmt(K.max_shift_h)} h); servono ${nTours(D.twin.res)} giri invece di ${nTours(D.base)}${Object.keys(PRODS).some(k => D.twin.res[k].unserved) ? "; le consegne che non ci stanno restano non servite" : ": il modello copre il picco con più mezzi, non lascia consegne indietro"}.` },
+  fault: { label: "Guasto di un mezzo", build: breakdown, miss: k => D.base[k].unserved,
+    note: `Stima, non un nuovo calcolo del VRP: il mezzo con il giro più lungo si ferma a metà; un mezzo di riserva uguale parte dall'hub dopo ${fmt(K.prep_h * 60)} min di preparazione, viaggia a ${fmt(K.v_urban)} km/h (strada = linea d'aria × ${DETOUR}), trasborda in ${fmt(SPARE_TRANSFER_H * 60)} min e finisce il giro. Gli altri giri non cambiano.` },
+  cst: { label: "Blocco CST", build: () => ({ tours: chain(D.base, "routes_road", ENTRY), ev: [] }), miss: k => 0,
+    note: "La funicolare è ferma: la merce torna su camion e furgoni diesel che arrivano dall'autostrada (ingresso in città sulla A1) e fanno i giri come oggi. Orari e mezzi sono quelli del giro diretto del modello." },
+};
+
+// ---------- mappa
+let map, routeLayer, stopLayer, carLayer, S, cars = [], stopDots = [], events = [];
+function setup() {
+  map = L.map("map", { preferCanvas: true }).setView(HUB, 12);
+  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+    { maxZoom: 16, attribution: "Tiles © Esri — Esri, HERE, Garmin, © OpenStreetMap contributors" }).addTo(map);
+  routeLayer = L.layerGroup().addTo(map); stopLayer = L.layerGroup().addTo(map); carLayer = L.layerGroup().addTo(map);
+}
+function load(key) {
+  S = { key, ...SC[key], ...SC[key].build() };
+  [routeLayer, stopLayer, carLayer].forEach(l => l.clearLayers());
+  splitWarn = 0;
+  const depot = key === "cst" ? ENTRY : HUB;
+  S.tours.forEach(tr => L.polyline(tr.path, { color: PRODS[tr.k][1], weight: tr.spare ? 3 : 1.5, opacity: tr.spare ? .9 : .35,
+    dashArray: tr.spare ? "6 5" : null, interactive: false }).addTo(routeLayer));
+  stopDots = S.tours.flatMap(tr => tr.stops.map(s => {
+    const c = L.circleMarker([s.lat, s.lon], { radius: 3.5, color: "#fff", weight: 1, fillColor: "#c9c8c0", fillOpacity: 1 })
+      .bindTooltip(`<b>${esc(s.name) || PRODS[s.k][0]}</b><br>${PRODS[s.k][0]} · arrivo ${hh(s.arr)}<br>finestra fino alle ${hh(D.products[s.k].window[1])}`, { className: "tip" })
+      .addTo(stopLayer);
+    return { s, c, st: "" };
+  }));
+  L.circleMarker(depot, { radius: 8, stroke: false, fillColor: "#191919", fillOpacity: 1 })
+    .bindTooltip(key === "cst" ? "Ingresso A1 (dall'autostrada)" : `Hub ${esc(D.hub.name)}`, { permanent: true, direction: "right", offset: [10, 0], className: "hub" })
+    .addTo(carLayer);
+  cars = S.tours.map(tr => ({ tr, c: L.circleMarker(HUB, { radius: tr.broken || tr.spare ? 8 : 6, color: tr.broken ? "#aa5c48" : "#000",
+    weight: tr.broken ? 3 : 1.5, fillColor: PRODS[tr.k][1], fillOpacity: 1 })
+    .bindTooltip(`${esc(tr.vehicle)}${tr.spare ? " di riserva" : ""} · ${PRODS[tr.k][0]}<br>${hh(tr.start)} → ${hh(tr.end)} · ${tr.stops.length} fermate`, { className: "tip" }) }));
+  events = [...S.ev, ...S.tours.flatMap(tr => tr.stops.filter(late).map(s =>
+    [s.arr, `${PRODS[s.k][0]} · ${s.name || "fermata"}: ${fmt((s.arr - D.products[s.k].window[1]) * 60)} min oltre la finestra`, true]))]
+    .sort((a, b) => a[0] - b[0]);
+  const t0 = Math.min(...S.tours.map(t => t.legs[0].t0)), t1 = Math.max(...S.tours.map(t => t.legs[t.legs.length - 1].t1));
+  Object.assign($("t"), { min: Math.floor(t0 * 4) / 4, max: Math.ceil(t1 * 4) / 4 });
+  $("scen-name").textContent = S.label; $("note").textContent = S.note;
+  document.body.dataset.splitWarn = splitWarn;   // fermate lontane piu' di 300 m dal percorso: controllo della geometria
+  if (splitWarn) console.warn(`${splitWarn} fermate a più di 300 m dal percorso su strada`);
+  S.miss = Object.keys(PRODS).reduce((a, k) => a + SC[key].miss(k), 0);
+}
+function draw(t) {
+  $("t").value = t; $("clock").textContent = hh(t);
+  let road = 0;
+  cars.forEach(({ tr, c }) => {
+    const p = pos(t, tr);
+    if (p) { c.setLatLng(p); if (!carLayer.hasLayer(c)) c.addTo(carLayer); road++; } else if (carLayer.hasLayer(c)) c.remove();
+  });
+  const per = {}; let done = 0, nl = 0;
+  Object.keys(PRODS).forEach(k => per[k] = { n: 0, done: 0, late: 0, tours: 0 });
+  S.tours.forEach(tr => { if (!tr.spare) per[tr.k].tours++; });
+  stopDots.forEach(d => {
+    const ok = t >= d.s.arr, bad = ok && late(d.s), st = bad ? "late" : ok ? "done" : "";
+    per[d.s.k].n++; if (ok) { per[d.s.k].done++; done++; } if (bad) { per[d.s.k].late++; nl++; }
+    if (st !== d.st) { d.st = st; d.c.setStyle({ fillColor: bad ? "#aa5c48" : ok ? PRODS[d.s.k][1] : "#c9c8c0", radius: ok ? 4.5 : 3.5 }); }
+  });
+  $("k-road").textContent = road; $("k-done").textContent = `${done}/${stopDots.length}`;
+  $("k-late").textContent = nl; $("k-miss").textContent = S.miss;
+  $("t-late").classList.toggle("bad", nl > 0); $("t-miss").classList.toggle("bad", S.miss > 0);
+  $("prod").innerHTML = Object.entries(PRODS).map(([k, [n, c]]) => `<tr><td><span class="sw" style="background:${c}"></span>${n}</td>` +
+    `<td>${per[k].tours}</td><td>${per[k].done}/${per[k].n}</td><td>${per[k].late || ""}</td></tr>`).join("");
+  $("log").innerHTML = events.filter(e => e[0] <= t).reverse().map(([h, txt, bad]) => `<li class="${bad ? "bad" : ""}">${hh(h)} ${esc(txt)}</li>`).join("")
+    || "<li>Nessun evento finora</li>";
+}
+
+// ---------- controlli
+let t = 3, speed = 5, playing = false, last = 0;
+function pills(host, items, on, cb) {
+  host.innerHTML = items.map(([k, l]) => `<button data-k="${k}" class="${k == on ? "on" : ""}">${l}</button>`).join(" ");
+  host.querySelectorAll("button").forEach(b => b.onclick = () => { host.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); cb(b.dataset.k); });
+}
+function frame(ms) {
+  if (!playing) return;
+  if (last) t += (ms - last) / 1000 * speed / 60;   // speed = minuti simulati al secondo
+  last = ms;
+  if (t >= +$("t").max) { t = +$("t").max; toggle(false); }
+  draw(t); requestAnimationFrame(frame);
+}
+function toggle(on) { playing = on; last = 0; $("play").textContent = on ? "❚❚ Pausa" : "▶ Avvia"; if (on) requestAnimationFrame(frame); }
+const q = new URLSearchParams(location.search), first = SC[q.get("s")] ? q.get("s") : "base";
+if (typeof L === "undefined") { $("map").innerHTML = "<p style='padding:20px'>Mappa non disponibile: serve internet per caricare Leaflet.</p>"; }
+else {
+  setup(); load(first); t = q.has("t") ? +q.get("t") : +$("t").min; draw(t);
+  pills($("scen"), Object.entries(SC).map(([k, s]) => [k, s.label]), first, k => { load(k); t = Math.max(+$("t").min, Math.min(t, +$("t").max)); draw(t); });
+  pills($("speed"), [[1, "1 min/s"], [5, "5 min/s"], [15, "15 min/s"]], 5, v => speed = +v);
+  $("play").onclick = () => { if (!playing && t >= +$("t").max) t = +$("t").min; toggle(!playing); };
+  $("t").oninput = e => { t = +e.target.value; draw(t); };
+}
+</script>
+</body>
+</html>
