@@ -12,6 +12,7 @@ Case CST (Cargo sous terrain): ultimo miglio dal distribution hub, competitivo p
 - [`docs/04_modello_costi.md`](docs/04_modello_costi.md): modello dei costi, risultati, domande ai mentor.
 - [`docs/05_giri.md`](docs/05_giri.md): giri reali con OR-Tools su distanze stradali.
 - [`docs/06_simulazione_twin.md`](docs/06_simulazione_twin.md): simulazione della notte all'hub, scenari e digital twin.
+- [`docs/07_business.md`](docs/07_business.md): beneficio pubblico, disponibilità a pagare, ricavi aggiuntivi, pilota.
 - [`data/ipotesi.csv`](data/ipotesi.csv): registro unico di dati CST e nostre ipotesi.
 - [`HANDOVER.md`](HANDOVER.md): stato corrente.
 
@@ -22,6 +23,7 @@ src/cst/params.py      lettura del registro delle ipotesi
 src/cst/cost_model.py  livello A: costi per EUP, max funicolare, break-even
 src/cst/routing.py     livello B: VRPTW con OR-Tools
 src/cst/simulation.py  SimPy, scenari e registro eventi per il twin
+src/cst/business.py    beneficio pubblico, ricavi aggiuntivi, pilota
 data/ipotesi.csv       parametri (dati CST + nostre ipotesi)
 ```
 
