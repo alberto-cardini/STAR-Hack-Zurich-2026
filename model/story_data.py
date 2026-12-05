@@ -14,6 +14,7 @@ from chain import active_stops, compare, food_on_shared_fleet, funicular_min
 from demo_data import GASTRO, OUT
 from hub import locate
 from road_geometry import key as road_key
+from sensitivity import scale_volume
 from params import HANDLING_A, NIGHT_SUPPLEMENT_COST, SURCHARGES, SYSTEM, STAFF_COST_H, VEHICLES, Params
 
 PRODS = ["pharmacy", "food", "parcels", "construction", "auto_parts", "gastro"]
@@ -22,12 +23,14 @@ FIELDS = ["road", "lastmile", "handling", "space", "cool", "crew"]   # voci del 
 CASES = [("base", 50)] + [("km", x) for x in (20, 30, 40, 60, 70)]
 # altri due siti della sezione 2 (hubs.py), per la mappa: solo i giri CST, il camion diretto non cambia
 HUBS = ["Swissmill", "way/159322174"]
+PEAK = 1.5   # digital twin: picco di domanda, il massimo della sensitivita' sul volume (sensitivity.py)
 
 
 def routes(chain, names):
-    """Giri per turni e mappa: [veicolo, partenza h, durata h, EUP, km, [[lat, lon, nome, arrivo h], ...]]."""
+    """Giri per turni e mappa: [veicolo, partenza h, durata h, EUP, km, [[lat, lon, nome, arrivo h, ripartenza h], ...]]."""
     return [[r["vehicle"], r["start_s"] / 3600, r["span_h"], r["eup"], r["km"],
-             [[*chain["xy"][nd], names.get(chain["xy"][nd], ""), a / 3600] for nd, a in zip(r["nodes"], r["arrivals_s"])]]
+             [[*chain["xy"][nd], names.get(chain["xy"][nd], ""), a / 3600, (a + 60 * s) / 3600]
+              for nd, a, s in zip(r["nodes"], r["arrivals_s"], r["service_min"])]]
             for r in chain["routes"]]
 
 
@@ -38,7 +41,7 @@ def row(r, h=None, rd=None, names=None):
                road_vehicles=r["road_vehicles"], co2=[r["road_co2_kg_day"], r["hub_co2_kg_day"]],
                lead=[r["road_lead_min"], r["hub_lead_min"]], staff_fte=r["hub_staff_fte"])
     if h is not None:
-        out.update(routes_cst=routes(h, names), routes_road=routes(rd, names))
+        out.update(routes_cst=routes(h, names), routes_road=routes(rd, names), unserved_cst=h["unserved"])
     return out
 
 
@@ -111,6 +114,19 @@ def run_hub(x):
     return dict(name=h["name"] or h["id"], zone=h["zone"], rent=h["rent_m2"], lat=h["lat"], lon=h["lon"], res=res)
 
 
+def run_twin(f=PEAK):
+    """Digital twin (out/twin.html): giri CST del mattino con il volume x f, risolti di nuovo dal VRP, hub del caso base."""
+    p, pts = scale_volume(_W["base"], f), _W["pts"]
+    names = {(q["lat"], q["lon"]): q.get("name") or "" for v in pts.values() for q in v}
+    res = {}
+    for k in [*OWN, "food"]:
+        h = compare(p, k, pts[k], _W["hub"])[1]
+        res[k] = dict(routes_cst=routes(h, names), unserved=h["unserved"], stops=len(active_stops(p, k, pts[k])))
+    print("twin x" + str(f) + ": " + " ".join(f"{k[:5]} {len(r['routes_cst'])}/{r['unserved']}" for k, r in res.items()),
+          flush=True)
+    return dict(factor=f, res=res)
+
+
 def handling_check(p, cfg, handling_eup):
     """La formula che la pagina usa per gli slider deve dare lo stesso handling del modello."""
     night, chill = cfg["hub_night_share"], 1 + SURCHARGES["chilled"] * cfg["chilled_share"]
@@ -126,9 +142,11 @@ def root_geom():
 
 def main(html_only=False, hubs_only=False):
     old = json.loads((OUT / "story_data.json").read_text(encoding="utf-8")) if html_only or hubs_only else {}
-    with ProcessPoolExecutor(len(CASES) + len(HUBS), initializer=_init) as ex:
+    with ProcessPoolExecutor(len(CASES) + len(HUBS) + 1, initializer=_init) as ex:
+        twin = None if html_only else ex.submit(run_twin)
         cases = old["cases"] if old else list(ex.map(run_case, CASES))
         hub_tours = old["hub_tours"] if html_only else list(ex.map(run_hub, HUBS))
+        twin = old["twin"] if html_only else twin.result()
     p = Params(restocks=0)
     B = cases[0]["res"]
     for k in OWN:
@@ -144,19 +162,19 @@ def main(html_only=False, hubs_only=False):
                   eup_per_container=SYSTEM["eup_per_container"], dwell_min=p.hub_dwell_min,
                   per_hour=SYSTEM["per_hour_dir"], morning_ops=p.morning_ops_h, restock_hours=p.restock_hours,
                   ops_extra_h=p.restock_ops_extra_h, deadline_h=p.restock_deadline_h, max_shift_h=p.max_shift_h,
-                  prep_h=p.vehicle_prep_h, city_entry=list(p.city_entry), heavy_earliest_h=p.heavy_earliest_h, hub_min_crew=p.hub_min_crew,
+                  prep_h=p.vehicle_prep_h, v_urban=p.v_urban_kmh, city_entry=list(p.city_entry), heavy_earliest_h=p.heavy_earliest_h, hub_min_crew=p.hub_min_crew,
                   vehicles={k: dict(heavy=v["heavy"], diesel=v["diesel"], co2_km=v["co2_km"]) for k, v in VEHICLES.items()})
     # percorsi sulle strade (model/road_geometry.py): settimo elemento di ogni giro, se gia' scaricato
     roads = root_geom()
     hub, exit_ = (cases[0]["hub"]["lat"], cases[0]["hub"]["lon"]), tuple(p.city_entry)
-    chains = [(B, hub, exit_)] + [(h["res"], (h["lat"], h["lon"]), None) for h in hub_tours]
+    chains = [(B, hub, exit_), (twin["res"], hub, None)] + [(h["res"], (h["lat"], h["lon"]), None) for h in hub_tours]
     for res, hub_xy, exit_xy in chains:
         for r in res.values():
             for key_, depot in (("routes_cst", hub_xy), ("routes_road", exit_xy)):
                 for route in r.get(key_, []) if isinstance(r, dict) else []:
                     seq = [depot, *[(s[0], s[1]) for s in route[5]], depot]
                     route[6:] = [roads.get(road_key(seq))]
-    data = dict(cases=cases, hub_tours=hub_tours, products=products, consts=consts)
+    data = dict(cases=cases, hub_tours=hub_tours, twin=twin, products=products, consts=consts)
     (OUT / "story_data.json").write_text(json.dumps(data), encoding="utf-8")
     root = Path(__file__).resolve().parent.parent
     html = (Path(__file__).parent / "story_template.html").read_text(encoding="utf-8")
@@ -164,7 +182,13 @@ def main(html_only=False, hubs_only=False):
     for mark, path in (("/*TOURMAP_CSS*/", "design/tourmap.css"),):
         html = html.replace(mark, (root / path).read_text(encoding="utf-8").replace("</script>", "<\\/script>"))
     (OUT / "story.html").write_text(html.replace("/*DATA*/null", json.dumps(data)), encoding="utf-8")
-    print(f"Scritto {OUT / 'story.html'}")
+    # digital twin: solo i dati che anima (caso base, picco, giri su strada per il blocco CST)
+    tw = dict(hub=cases[0]["hub"], twin=twin, products=products, consts=consts,
+              base={k: dict(routes_cst=B[k]["routes_cst"], routes_road=B[k]["routes_road"],
+                                   unserved=B[k]["unserved_cst"], stops=B[k]["stops"]) for k in [*OWN, "food"]})
+    html = (Path(__file__).parent / "twin_template.html").read_text(encoding="utf-8")
+    (OUT / "twin.html").write_text(html.replace("/*DATA*/null", json.dumps(tw)), encoding="utf-8")
+    print(f"Scritto {OUT / 'story.html'}, {OUT / 'twin.html'}")
 
 
 if __name__ == "__main__":

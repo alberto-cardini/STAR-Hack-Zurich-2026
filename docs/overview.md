@@ -624,6 +624,21 @@ tempi di trasporto, norme ed emissioni, veicoli e turni, partner e tecnologie. I
 `model/story_data.py`: caso base a 50 km con i giri, gli orari e i restock, più le distanze 20–70 km per i tempi.
 Il calcolatore dell'handling usa la stessa formula di `chain.compare`, verificata con un assert.
 
+### Digital twin (`out/twin.html`)
+
+Anima i giri CST del mattino dall'hub del caso base: un orologio (03:00 → rientro dell'ultimo mezzo) muove i mezzi
+sulle strade (geometria OSRM) e colora le fermate consegnate, in ritardo (arrivo oltre la finestra del prodotto).
+Quattro scenari:
+- **Normale**: i giri del caso base.
+- **Picco di domanda +50%**: volume × 1.5 (`sensitivity.scale_volume`, il massimo della sensitività), giri risolti
+  di nuovo dal VRP con gli stessi vincoli (`story_data.run_twin`).
+- **Guasto di un mezzo**: stima, non un nuovo VRP. Il giro con più fermate si ferma a metà; un mezzo di riserva parte
+  dall'hub dopo la preparazione (45 min), raggiunge il guasto (linea d'aria × 1.3 a 20 km/h), trasborda in 15 min
+  [ASS] e finisce il giro in ritardo.
+- **Blocco CST**: la funicolare è ferma, la merce arriva sui camion diesel del giro diretto (dall'ingresso A1).
+Il mezzo viaggia a 20 km/h sulla geometria della strada e arriva in orario alla fermata; il modello dà arrivi e
+ripartenze (arrivo + tempo di servizio). `?s=peak&t=6.5` apre uno scenario a un'ora precisa.
+
 ---
 
 ## 11. Limiti noti e cosa validare con i mentor

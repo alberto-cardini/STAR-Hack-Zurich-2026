@@ -1,6 +1,15 @@
 # HANDOVER
 
 ## Stato (2026-12-05)
+- **Digital twin (5 dic, ultimo lavoro, non committato)**: `out/twin.html` da `model/twin_template.html`, scritto da
+  `story_data.py` insieme a story.html. Scenari Normale / Picco +50% (VRP rifatto, `run_twin`, chiave `twin` in
+  story_data.json) / Guasto mezzo (stima JS) / Blocco CST (giri road). `routes()` ora mette anche la ripartenza
+  (arrivo + servizio) come 5° campo di ogni fermata. Picco: 0 non servite, 191 giri invece di 140 (flotta illimitata).
+  Geometria dei giri del picco scaricata con `road_geometry.py` (poi `story_data.py --html`). Link "Digital twin" nel
+  menu di story.html. Verifica: screenshot headless con `?s=<base|peak|fault|cst>&t=<ora>`.
+  Verificato: base 0 fermate >300 m dal percorso (data-split-warn=0); guasto -> 7 consegne in ritardo; blocco CST 0.
+  Geometria completa (716 giri, nessun giro senza strada); picco verificato (1415 consegne, 0 ritardi).
+  Non committato: chiedere all'utente prima di commit/push. Da fare a mano: provare clic e play in un browser vero.
 - Repo privata (origin alberto-cardini/STAR-Hack-Zurich-2026). CST_Data_Pack riservato: non pubblicare.
 - Analisi e decisioni D1–D13: `docs/01_analisi_e_decisioni.md`.
 - **Focus attuale (5 dic, richiesta utente): solo FARMACIE** (101 farmacie OSM a Zurigo). `run.py` di default
