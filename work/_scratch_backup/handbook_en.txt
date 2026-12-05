@@ -1,0 +1,311 @@
+CST Case Handbook – START Hack Zurich 
+2026
+ Nov 18, 2026  ·  @Stefan Burlet
+1. The case in brief
+Your job: design the last mile from an urban distribution hub so that a tiered city logistics
+chain becomes competitive per pallet with today's direct truck delivery, in cost and in
+time.
+Lead question: How must last-mile distribution from the urban hub be organized so that
+the entire chain stays competitive per pallet, in cost and in time, with today's direct road
+logistics?
+Cargo sous terrain (CST) is developing a tiered logistics chain for Swiss cities. Every extra
+transfer in that chain costs time and labor and adds damage risk. Today, the chain often
+loses to the direct truck. The last mile is where it wins or loses.
+This handbook tells you what the system looks like, which data you get, which rules apply
+and what the jury expects. Read it before you start modeling.
+Tab 1
+Page 1 of 8
+2. The system
+The CST chain adds two handling steps compared with a direct truck; your last mile has to
+earn them back.
+Goods are bundled at a consolidation hub on the periphery, carried by a cable-pulled
+freight funicular to a distribution hub at the city edge or within the urban area, and
+delivered from there to B2B customers. The freight funicular is a continuous cable-hauled
+conveyor system between the consolidation hub and the distribution hubs. It moves a
+container with 1 Euro-pallet or 2 roll containers every 2 seconds at 10 m/s (36 km/h): 1,800
+containers per hour in each direction and up to 60,000 containers per day for the whole
+system. You get no figures for the main haul; you derive what it may cost at most.
+3. Your task
+Each team picks its own scenario, answers six business questions and delivers four
+components plus a working prototype.
+Your scenario. Choose a service area in a Swiss city, one or more product groups and your
+target customer segments. Justify why the chosen product groups suit the hub model.
+Product groups to consider: temperature-controlled groceries, high-value electronics,
+construction materials, parcels, gastronomy supplies.
+Example: a café and bakery chain with 10 shops in Zurich needs about 2 pallets per shop
+before 7am every morning. Which vehicles, how many tours, how many staff, and at what
+cost per pallet compared with its current truck delivery? Step 2: a fruit and vegetable
+wholesaler joins, supplying restaurants and shops in the same neighborhood, partly at the
+same addresses. How do drop size, tours and cost per pallet change when both flows are
+bundled, and what does it take to combine chilled and ambient goods on one tour?
+today's direct truck vs. the CST tiered chain
+Tab 1
+Page 2 of 8
+The business questions your model must answer:
+Also show additional revenue streams (returns, empty container and load-carrier
+management, hub space rental, services for municipalities) and the public benefit in
+figures cities can use (fewer trucks, less noise, fewer emissions).
+Deliverables:
+1. Cost comparison: a transparent TCO per pallet, hub model vs. direct road logistics,
+including the maximum allowable main-haul cost per pallet, plus a lead time
+comparison.
+2. Operational concept: vehicles (e.g. e-cargo bikes, e-vans, trucks), delivery intervals,
+tours, staffing and shifts over one typical day.
+3. Revenue hypotheses: a willingness-to-pay matrix per customer segment, plus
+additional revenue streams.
+4. Pilot proposal: a Minimum Viable Pilot in a real neighborhood: where, how long, at
+what cost, with which KPIs and with which partners (shippers, carriers, city).
+5. Prototype: see section 6.
+Topic Question
+Break-even Under which conditions (pallets per stop,
+maximum distance between stops, daily volume) is
+the extra handling offset?
+Main haul Up to which main-haul cost per pallet does your
+last-mile concept keep the whole chain
+competitive?
+Bundling effect How does cost per pallet change when more
+shippers join the same tours?
+Hub position How do the last-mile setup and cost per pallet
+differ between a hub at the city edge and one
+within the urban area?
+Load carriers Which load carrier do you use on the last mile
+(Euro-pallet, roll container, micro-hub box), and
+what does the transfer from the CST container
+cost?
+Willingness to pay Which customers pay a premium for narrow time
+slots, emission-free delivery, night delivery or no
+more in-city storage? Distinguish shippers, who
+usually pay, from receivers, who benefit.
+Tab 1
+Page 3 of 8
+4. Data provided by CST
+CST provides public or non-critical data only, as flat files at the start of the Hack. No API
+access or scraping is needed. There are no CST figures for the main haul: you treat it as a
+variable.
+Dataset Content Unit / form Source
+Road baseline Truck cost rates (18 t, 40
+t; diesel and electric)
+and surcharges:
+congestion, fuel, time
+windows, notice,
+waiting time. You
+calculate cost and lead
+time per pallet
+yourselves.
+CHF per km, CHF
+per hour, % or CHF
+per shipment
+Based on the ASTAG
+cost model; ASTAG
+fuel table; Swiss Post
+Cargo conditions
+Vehicle costs Cost rates for delivery
+vans and trucks (diesel
+and electric); e-cargo
+bikes are your own
+assumption
+Rates, e.g. per km,
+per hour, per year
+CST cost estimates
+Hub
+infrastructure
+Docks, equipment and
+charging infrastructure
+at the hubs: not
+provided, use your own
+labeled assumptions
+Your assumption Your team
+Space costs by
+location
+Market rent ranges for
+inner city, city edge,
+periphery and cold
+storage; new-build
+costs of two reference
+hubs (rural, city):
+investment, floor area,
+share of
+complementary use,
+annual capital cost per
+m²
+Per m² and year Derived from JLL
+market data 2026;
+CST rough cost
+estimates (±25%)
+Tab 1
+Page 4 of 8
+Public sources you can add yourselves:
+Swiss Federal Statistical Office (BFS): goods transport statistics
+Dataset Content Unit / form Source
+Handling Cost per handling type
+where published: pallet
+movement, cross-
+docking, goods receipt,
+piece picking.
+Unloading the CST
+container, chilled
+handling and all
+handling times are your
+own assumptions
+CHF per EUP or per
+item
+Swiss market prices
+(Citytrans,
+Fulfillment Service)
+and a full-cost
+estimate
+System
+specifications
+Container load: 1 EUP or
+2 roll containers, cycle
+time 2 s, speed 10 m/s,
+1,800 containers per
+hour per direction,
+60,000 containers per
+day. Hub operating
+hours and transfer
+times are your
+assumptions
+Dimensions,
+minutes, units per
+hour
+CST
+Reference
+distribution hub
+Not provided: choose
+your own service area
+and hub location
+Your assumption Your team
+Volumes Not provided: derive
+volumes and delivery
+profiles from public
+data (e.g.
+OpenStreetMap, BFS)
+and label them
+Pallets per day Your team
+Staff and
+emissions
+Hub staff cost per hour
+(Zurich median wage
+plus social
+contributions);
+emission factors for
+vans, trucks and
+electricity
+CHF per hour; kg
+CO2-eq per km or
+kWh
+lohncheck.ch;
+mobitool (PSI); ewz
+Tab 1
+Page 5 of 8
+opendata.swiss and Open Data Zürich: traffic, business locations, city data
+OpenStreetMap: road network, buildings, shops and restaurants to model demand
+Cost benchmarks: heavy vehicle fee (LSVA), wages for cargo bike riders, prices of e-
+vans and e-cargo bikes
+5. Rules and definitions
+These rules make results comparable across teams. The jury checks them.
+1. All figures per pallet. The reference unit is the Euro-pallet (1200 × 800 mm).
+2. CST container. One CST container carries 1 EUP or 2 roll containers.
+3. System boundary. Both chains start at the consolidation hub. Road: direct truck from
+there to the customer. Hub model: consolidation hub, freight funicular, distribution
+hub, last mile. Pre-carriage is excluded. Choose and justify the distance between the
+consolidation hub and the city; CST uses about 50 km as a reference.
+4. Main haul as a variable. No CST figures are provided for the freight funicular. Show
+the maximum allowable main-haul cost per pallet at which your chain stays
+competitive with direct road logistics.
+5. Every transfer counts. Each handling step uses the rate for its handling type from the
+CST data. Unloading the CST container for the last mile is a separate handling step.
+6. Data vs. assumptions. Keep CST data and your own assumptions clearly separated,
+and label every assumption with its source or reasoning. Some CST data are costs,
+some are market prices including a margin: use one basis consistently and state
+which.
+7. Sensitivity. Show how your result changes when key assumptions change (e.g. pallets
+per stop, hourly wage, daily volume).
+8. Today's vehicles and rules. Your concept must work with vehicles available today and
+under current Swiss labor law and driving rules: driver working hours, night and
+Sunday driving restrictions for heavy vehicles, delivery windows set by cities.
+6. Prototype and technology
+Every team builds a working digital prototype; no special hardware or CST software is
+needed.
+Tab 1
+Page 6 of 8
+7. Pitch and judging
+You pitch with slides, demo the prototype live and answer the jury's questions. In the
+demo, the jury changes an assumption (e.g. pallets per stop) and watches the cost per
+pallet react.
+Your pitch covers:
+the chosen scenario: service area, product groups, customer segments
+TCO per pallet, hub model vs. direct road logistics, including the maximum allowable
+main-haul cost per pallet; lead time per pallet, hub model vs. road
+the bundling effect: how cost per pallet changes when more shippers join the same
+tours
+the operational concept: vehicles, tours, staffing, one typical day
+the willingness-to-pay matrix and additional revenue streams
+the Minimum Viable Pilot: where, how long, at what cost, with which KPIs and partners
+Judging criteria:
+Part What it must do Suggested tools
+Cost model (required) TCO per pallet, hub model
+vs. road. The jury changes an
+assumption (e.g. pallets per
+stop, hourly wage) and sees
+the impact at once.
+Spreadsheet or Python
+Route optimization (one
+of two required)
+Optimal tours from the
+distribution hub with time
+windows and vehicle
+capacities
+Google OR-Tools,
+OpenRouteService,
+OpenStreetMap
+Simulation (one of two
+required)
+Flows, waiting times,
+bottlenecks and staffing
+over a typical day at the hub
+and on the last mile
+SimPy, AnyLogic Personal
+Learning Edition
+Digital twin (optional
+bonus)
+Hub and last mile shown live;
+scenarios such as a demand
+peak or a funicular
+breakdown
+Python with Streamlit
+Tab 1
+Page 7 of 8
+8. Mentors and data use
+CST mentors are with you on site or online throughout the Hack; ask early rather than
+guess.
+Using CST data. Use the CST files only for this Hack. Do not publish them, for example in a
+public code repository, and delete them after the event. Rights to your results follow the
+START Hack terms and conditions.
+Criterion Weight What the jury asks
+Economic validity 35% Is the calculation plausible? Are handling costs
+realistic? Are assumptions transparent and tested
+with a sensitivity analysis? Is the maximum
+allowable main-haul cost per pallet clearly derived?
+Is the lead time per pallet compared with road?
+Practical feasibility 25% Does it work in today's urban traffic and under
+Swiss labor law and driving rules? Are vehicles,
+staffing and shifts realistic?
+Prototype quality 15% Does the prototype work live? Can the jury change
+key assumptions and see the impact at once? Is
+the logic traceable?
+Degree of innovation 15% Are new business models, partnerships or
+technologies cleverly combined?
+Pilot quality 10% How fast, cost-effective and meaningful is the test
+phase? Are KPIs and success criteria clear?
+Name Role at CST Ask about
+Christian
+Späth
+CEO The CST system, business model,
+partners
+Stefan Burlet Head of Market and
+Operations
+Last mile, operations, customers, data
+Tab 1
+Page 8 of 8

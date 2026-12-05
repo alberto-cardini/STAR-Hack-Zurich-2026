@@ -1,0 +1,153 @@
+=== Candidates, base scenario (2 shippers) ===
+S0-HB 1_shipper_20eup {'V': 20.0, 'stops': 10, 'eup_stop': 2.0, 's0': 81.71, 'road': 110.64, 'road_best': 77.51, 'mmh': 28.93, 'mmh_best': -4.19, 'lt_s0': 3.15, 'lt_road': 1.72, 'veh': {'etruck75': 2}, 'staff': 2, 'co2': {'s0': 0.37, 'road': 20.3}}
+S0-HB 2_shippers {'V': 51.0, 'stops': 36, 'eup_stop': 1.42, 's0': 53.05, 'road': 106.36, 'road_best': 85.71, 'mmh': 53.31, 'mmh_best': 32.66, 'lt_s0': 3.41, 'lt_road': 2.39, 'veh': {'etruck75': 3}, 'staff': 1, 'co2': {'s0': 0.35, 'road': 16.38}}
+S0-HB 3_shippers_100eup {'V': 100.0, 'stops': 69, 'eup_stop': 1.45, 's0': 48.37, 'road': 83.77, 'road_best': 72.17, 'mmh': 35.4, 'mmh_best': 23.8, 'lt_s0': 2.86, 'lt_road': 2.95, 'veh': {'etruck75': 5, 'bike': 1}, 'staff': 4, 'co2': {'s0': 0.26, 'road': 12.57}}
+S0-BINZ 1_shipper_20eup {'V': 20.0, 'stops': 10, 'eup_stop': 2.0, 's0': 72.53, 'road': 110.64, 'road_best': 77.51, 'mmh': 38.11, 'mmh_best': 4.98, 'lt_s0': 3.48, 'lt_road': 1.72, 'veh': {'etruck75': 2}, 'staff': 1, 'co2': {'s0': 0.37, 'road': 20.3}}
+S0-BINZ 2_shippers {'V': 51.0, 'stops': 36, 'eup_stop': 1.42, 's0': 51.03, 'road': 106.36, 'road_best': 85.71, 'mmh': 55.33, 'mmh_best': 34.68, 'lt_s0': 3.15, 'lt_road': 2.39, 'veh': {'etruck75': 3}, 'staff': 2, 'co2': {'s0': 0.38, 'road': 16.38}}
+S0-BINZ 3_shippers_100eup {'V': 100.0, 'stops': 69, 'eup_stop': 1.45, 's0': 49.62, 'road': 83.77, 'road_best': 72.17, 'mmh': 34.14, 'mmh_best': 22.55, 'lt_s0': 3.19, 'lt_road': 2.95, 'veh': {'etruck75': 6, 'bike': 2}, 'staff': 1, 'co2': {'s0': 0.32, 'road': 12.57}}
+S0-MUL 1_shipper_20eup {'V': 20.0, 'stops': 10, 'eup_stop': 2.0, 's0': 71.96, 'road': 110.64, 'road_best': 77.51, 'mmh': 38.68, 'mmh_best': 5.56, 'lt_s0': 3.64, 'lt_road': 1.72, 'veh': {'etruck75': 2}, 'staff': 1, 'co2': {'s0': 0.56, 'road': 20.3}}
+S0-MUL 2_shippers {'V': 51.0, 'stops': 36, 'eup_stop': 1.42, 's0': 56.49, 'road': 106.36, 'road_best': 85.71, 'mmh': 49.86, 'mmh_best': 29.21, 'lt_s0': 3.57, 'lt_road': 2.39, 'veh': {'etruck75': 3}, 'staff': 1, 'co2': {'s0': 0.59, 'road': 16.38}}
+S0-MUL 3_shippers_100eup {'V': 100.0, 'stops': 69, 'eup_stop': 1.45, 's0': 58.31, 'road': 83.77, 'road_best': 72.17, 'mmh': 25.46, 'mmh_best': 13.87, 'lt_s0': 3.23, 'lt_road': 2.95, 'veh': {'etruck75': 8}, 'staff': 5, 'co2': {'s0': 0.56, 'road': 12.57}}
+
+=== Bundling (at S0-HB ) ===
+1 shipper (cafe chain) {'V': 20.0, 'stops': 10, 'eup_stop': 2.0, 's0': 81.71, 'road': 110.64, 'road_best': 77.51, 'mmh': 28.93, 'mmh_best': -4.19, 'lt_s0': 3.15, 'lt_road': 1.72, 'veh': {'etruck75': 2}, 'staff': 2, 'co2': {'s0': 0.37, 'road': 20.3}} [{'window': '04.50-07.00', 'eup': 20.0, 'tours': 2, 's0_cost_per_eup': 81.71, 'road_ref_cost_per_eup': 110.64, 'max_main_haul': 28.93, 'container_dispatch_from_cons_hub': '2.76-2.89 h'}]
+2 shippers (+F&V) {'V': 51.0, 'stops': 36, 'eup_stop': 1.42, 's0': 53.05, 'road': 106.36, 'road_best': 85.71, 'mmh': 53.31, 'mmh_best': 32.66, 'lt_s0': 3.41, 'lt_road': 2.39, 'veh': {'etruck75': 3}, 'staff': 1, 'co2': {'s0': 0.35, 'road': 16.38}} [{'window': '04.50-08.00', 'eup': 28.0, 'tours': 3, 's0_cost_per_eup': 47.26, 'road_ref_cost_per_eup': 106.36, 'max_main_haul': 59.09, 'container_dispatch_from_cons_hub': '2.36-2.79 h'}, {'window': '07.00-11.00', 'eup': 23.0, 'tours': 3, 's0_cost_per_eup': 60.09, 'road_ref_cost_per_eup': 85.78, 'max_main_haul': 25.69, 'container_dispatch_from_cons_hub': '4.55-5.25 h'}]
+3 shippers (+gastro supplies) {'V': 100.0, 'stops': 69, 'eup_stop': 1.45, 's0': 48.37, 'road': 83.77, 'road_best': 72.17, 'mmh': 35.4, 'mmh_best': 23.8, 'lt_s0': 2.86, 'lt_road': 2.95, 'veh': {'etruck75': 5, 'bike': 1}, 'staff': 4, 'co2': {'s0': 0.26, 'road': 12.57}} [{'window': '04.50-08.00', 'eup': 28.0, 'tours': 3, 's0_cost_per_eup': 45.85, 'road_ref_cost_per_eup': 106.36, 'max_main_haul': 60.51, 'container_dispatch_from_cons_hub': '2.76-2.98 h'}, {'window': '07.00-12.00', 'eup': 72.0, 'tours': 18, 's0_cost_per_eup': 49.35, 'road_ref_cost_per_eup': 69.75, 'max_main_haul': 20.4, 'container_dispatch_from_cons_hub': '5.87-9.32 h'}]
+3 shippers, 300 EUP/d: drops x3 {'V': 300.0, 'stops': 69, 'eup_stop': 4.35, 's0': 32.17, 'road': 49.89, 'road_best': 47.6, 'mmh': 17.72, 'mmh_best': 15.43, 'lt_s0': 2.6, 'lt_road': 2.26, 'veh': {'etruck75': 11}, 'staff': 7, 'co2': {'s0': 0.19, 'road': 8.43}} [{'window': '04.50-08.00', 'eup': 84.0, 'tours': 10, 's0_cost_per_eup': 29.66, 'road_ref_cost_per_eup': 59.91, 'max_main_haul': 30.25, 'container_dispatch_from_cons_hub': '2.76-4.24 h'}, {'window': '07.00-12.00', 'eup': 216.0, 'tours': 37, 's0_cost_per_eup': 33.14, 'road_ref_cost_per_eup': 46.49, 'max_main_haul': 13.35, 'container_dispatch_from_cons_hub': '5.72-8.75 h'}]
+3 shippers, 300 EUP/d: addresses x3 {'V': 300.0, 'stops': 234, 'eup_stop': 1.28, 's0': 48.19, 'road': 68.16, 'road_best': 63.18, 'mmh': 19.97, 'mmh_best': 14.99, 'lt_s0': 3.04, 'lt_road': 2.94, 'veh': {'etruck75': 19}, 'staff': 11, 'co2': {'s0': 0.2, 'road': 9.52}} [{'window': '04.50-08.00', 'eup': 84.0, 'tours': 8, 's0_cost_per_eup': 44.74, 'road_ref_cost_per_eup': 83.52, 'max_main_haul': 38.78, 'container_dispatch_from_cons_hub': '2.76-2.89 h'}, {'window': '07.00-12.00', 'eup': 216.0, 'tours': 30, 's0_cost_per_eup': 49.54, 'road_ref_cost_per_eup': 58.62, 'max_main_haul': 9.08, 'container_dispatch_from_cons_hub': '4.87-7.89 h'}]
+
+=== Sensitivity (base location, 2 shippers) ===
+{'case': 'base', 's0': 53.05, 'road': 106.36, 'road_best': 85.71, 'max_main_haul': 53.31, 'max_main_haul_vs_best': 32.66, 'lt_s0': 3.41, 'lt_road': 2.39, 'vehicles': '{"etruck75": 3}', 'portal_workers': 1}
+{'case': 'handling_mode=roll (1 step)', 's0': 44.48, 'road': 106.36, 'road_best': 85.71, 'max_main_haul': 61.88, 'max_main_haul_vs_best': 41.23, 'lt_s0': 3.1, 'lt_road': 2.39, 'vehicles': '{"etruck75": 3}', 'portal_workers': 1}
+{'case': 'handling level low', 's0': 48.65, 'road': 106.36, 'road_best': 85.71, 'max_main_haul': 57.71, 'max_main_haul_vs_best': 37.06, 'lt_s0': 3.41, 'lt_road': 2.39, 'vehicles': '{"etruck75": 3}', 'portal_workers': 1}
+{'case': 'handling level high', 's0': 57.81, 'road': 106.36, 'road_best': 85.71, 'max_main_haul': 48.54, 'max_main_haul_vs_best': 27.89, 'lt_s0': 3.41, 'lt_road': 2.39, 'vehicles': '{"etruck75": 3}', 'portal_workers': 1}
+{'case': 'unload 4 min/container', 's0': 60.33, 'road': 106.36, 'road_best': 85.71, 'max_main_haul': 46.02, 'max_main_haul_vs_best': 25.37, 'lt_s0': 3.64, 'lt_road': 2.39, 'vehicles': '{"etruck75": 3, "bike": 1}', 'portal_workers': 1}
+{'case': 'staff 94 CHF/h (market)', 's0': 59.13, 'road': 106.36, 'road_best': 85.71, 'max_main_haul': 47.23, 'max_main_haul_vs_best': 26.58, 'lt_s0': 3.41, 'lt_road': 2.39, 'vehicles': '{"etruck75": 3}', 'portal_workers': 1}
+{'case': 'night_mode=cost (10 % legal, both chains)', 's0': 46.62, 'road': 94.27, 'road_best': 75.69, 'max_main_haul': 47.65, 'max_main_haul_vs_best': 29.07, 'lt_s0': 3.41, 'lt_road': 2.39, 'vehicles': '{"etruck75": 3}', 'portal_workers': 1}
+{'case': 'chilled passive boxes', 's0': 49.01, 'road': 106.36, 'road_best': 85.71, 'max_main_haul': 57.35, 'max_main_haul_vs_best': 36.7, 'lt_s0': 3.41, 'lt_road': 2.39, 'vehicles': '{"etruck75": 3}', 'portal_workers': 1}
+{'case': 'e-vans only', 's0': 54.34, 'road': 106.36, 'road_best': 85.71, 'max_main_haul': 52.02, 'max_main_haul_vs_best': 31.37, 'lt_s0': 2.3, 'lt_road': 2.39, 'vehicles': '{"evan": 3}', 'portal_workers': 1}
+{'case': 'bikes allowed only near (2 km)', 's0': 53.05, 'road': 106.36, 'road_best': 85.71, 'max_main_haul': 53.31, 'max_main_haul_vs_best': 32.66, 'lt_s0': 3.41, 'lt_road': 2.39, 'vehicles': '{"etruck75": 3}', 'portal_workers': 1}
+{'case': 'no bikes', 's0': 53.05, 'road': 106.36, 'road_best': 85.71, 'max_main_haul': 53.31, 'max_main_haul_vs_best': 32.66, 'lt_s0': 3.41, 'lt_road': 2.39, 'vehicles': '{"etruck75": 3}', 'portal_workers': 1}
+{'case': 'sync slack 30 min', 's0': 51.68, 'road': 106.36, 'road_best': 85.71, 'max_main_haul': 54.68, 'max_main_haul_vs_best': 34.03, 'lt_s0': 3.35, 'lt_road': 2.39, 'vehicles': '{"etruck75": 3}', 'portal_workers': 2}
+{'case': 'min driver shift 6 h', 's0': 58.96, 'road': 106.36, 'road_best': 85.71, 'max_main_haul': 47.4, 'max_main_haul_vs_best': 26.75, 'lt_s0': 3.41, 'lt_road': 2.39, 'vehicles': '{"etruck75": 3}', 'portal_workers': 1}
+{'case': 'detour 1.5', 's0': 54.12, 'road': 117.25, 'road_best': 86.9, 'max_main_haul': 63.13, 'max_main_haul_vs_best': 32.78, 'lt_s0': 3.44, 'lt_road': 2.42, 'vehicles': '{"etruck75": 3}', 'portal_workers': 1}
+{'case': 'road distance 20 km', 's0': 53.05, 'road': 59.45, 'road_best': 54.82, 'max_main_haul': 6.4, 'max_main_haul_vs_best': 1.77, 'lt_s0': 2.57, 'lt_road': 2.01, 'vehicles': '{"etruck75": 3}', 'portal_workers': 1}
+{'case': 'road distance 100 km', 's0': 53.05, 'road': 324.21, 'road_best': 137.27, 'max_main_haul': 271.16, 'max_main_haul_vs_best': 84.22, 'lt_s0': 4.8, 'lt_road': 3.15, 'vehicles': '{"etruck75": 3}', 'portal_workers': 1}
+{'case': 'city traffic time x1.25 (road + S0 vans)', 's0': 56.04, 'road': 128.95, 'road_best': 96.29, 'max_main_haul': 72.91, 'max_main_haul_vs_best': 40.25, 'lt_s0': 3.16, 'lt_road': 2.66, 'vehicles': '{"etruck75": 3}', 'portal_workers': 3}
+{'case': 'road night-ban exemption', 's0': 53.05, 'road': 90.04, 'road_best': 81.33, 'max_main_haul': 36.99, 'max_main_haul_vs_best': 28.28, 'lt_s0': 3.41, 'lt_road': 2.68, 'vehicles': '{"etruck75": 3}', 'portal_workers': 1}
+{'case': 'rent 260 (inner city top)', 's0': 53.74, 'road': 106.36, 'road_best': 85.71, 'max_main_haul': 52.62, 'max_main_haul_vs_best': 31.97, 'lt_s0': 3.41, 'lt_road': 2.39, 'vehicles': '{"etruck75": 3}', 'portal_workers': 1}
+{'case': 'operating days 250', 's0': 54.18, 'road': 106.36, 'road_best': 85.71, 'max_main_haul': 52.17, 'max_main_haul_vs_best': 31.52, 'lt_s0': 3.41, 'lt_road': 2.39, 'vehicles': '{"etruck75": 3}', 'portal_workers': 1}
+
+=== Break-even grid (synthetic, max main haul CHF/EUP) ===
+pre07|20|0.5|0.5 {'s0': 163.28, 'road': 242.48, 'road_best': 171.04, 'mmh': 79.2, 'mmh_best': 7.76, 'veh': {'etruck75': 5}, 'late': 0}
+pre07|20|0.5|1.0 {'s0': 214.73, 'road': 293.35, 'road_best': 175.73, 'mmh': 78.61, 'mmh_best': -39.0, 'veh': {'evan': 8}, 'late': 0}
+pre07|20|0.5|2.5 {'s0': 218.67, 'road': 398.8, 'road_best': 189.81, 'mmh': 180.12, 'mmh_best': -28.86, 'veh': {'evan': 8}, 'late': 0}
+pre07|20|0.5|5.0 {'s0': 223.85, 'road': 547.68, 'road_best': 213.28, 'mmh': 323.83, 'mmh_best': -10.57, 'veh': {'evan': 8}, 'late': 0}
+pre07|20|1|0.5 {'s0': 97.6, 'road': 125.04, 'road_best': 119.96, 'mmh': 27.44, 'mmh_best': 22.36, 'veh': {'etruck75': 3}, 'late': 0}
+pre07|20|1|1.0 {'s0': 97.89, 'road': 150.36, 'road_best': 143.94, 'mmh': 52.47, 'mmh_best': 46.05, 'veh': {'etruck75': 3}, 'late': 0}
+pre07|20|1|2.5 {'s0': 126.04, 'road': 202.8, 'road_best': 155.42, 'mmh': 76.76, 'mmh_best': 29.38, 'veh': {'etruck75': 4}, 'late': 0}
+pre07|20|1|5.0 {'s0': 154.97, 'road': 276.96, 'road_best': 163.0, 'mmh': 121.99, 'mmh_best': 8.03, 'veh': {'etruck75': 5}, 'late': 0}
+pre07|20|2|0.5 {'s0': 71.19, 'road': 87.91, 'road_best': 84.13, 'mmh': 16.72, 'mmh_best': 12.94, 'veh': {'etruck75': 2}, 'late': 0}
+pre07|20|2|1.0 {'s0': 71.38, 'road': 89.71, 'road_best': 85.89, 'mmh': 18.34, 'mmh_best': 14.51, 'veh': {'etruck75': 2}, 'late': 0}
+pre07|20|2|2.5 {'s0': 72.26, 'road': 115.55, 'road_best': 110.38, 'mmh': 43.29, 'mmh_best': 38.12, 'veh': {'etruck75': 2}, 'late': 0}
+pre07|20|2|5.0 {'s0': 99.81, 'road': 142.41, 'road_best': 135.88, 'mmh': 42.6, 'mmh_best': 36.06, 'veh': {'etruck75': 3}, 'late': 0}
+pre07|20|4|0.5 {'s0': 70.58, 'road': 58.69, 'road_best': 56.18, 'mmh': -11.89, 'mmh_best': -14.4, 'veh': {'etruck75': 2}, 'late': 0}
+pre07|20|4|1.0 {'s0': 70.65, 'road': 59.55, 'road_best': 57.01, 'mmh': -11.1, 'mmh_best': -13.63, 'veh': {'etruck75': 2}, 'late': 0}
+pre07|20|4|2.5 {'s0': 70.93, 'road': 82.4, 'road_best': 78.59, 'mmh': 11.46, 'mmh_best': 7.66, 'veh': {'etruck75': 2}, 'late': 0}
+pre07|20|4|5.0 {'s0': 77.64, 'road': 85.24, 'road_best': 81.37, 'mmh': 7.59, 'mmh_best': 3.72, 'veh': {'etruck75': 2}, 'late': 0}
+pre07|20|8|0.5 {'s0': 42.63, 'road': 53.91, 'road_best': 51.42, 'mmh': 11.28, 'mmh_best': 8.79, 'veh': {'etruck75': 1}, 'late': 0}
+pre07|20|8|1.0 {'s0': 42.63, 'road': 53.91, 'road_best': 51.42, 'mmh': 11.28, 'mmh_best': 8.79, 'veh': {'etruck75': 1}, 'late': 0}
+pre07|20|8|2.5 {'s0': 42.68, 'road': 53.91, 'road_best': 51.42, 'mmh': 11.23, 'mmh_best': 8.74, 'veh': {'etruck75': 1}, 'late': 0}
+pre07|20|8|5.0 {'s0': 71.27, 'road': 53.91, 'road_best': 51.42, 'mmh': -17.36, 'mmh_best': -19.85, 'veh': {'etruck75': 2}, 'late': 0}
+pre07|100|0.5|0.5 {'s0': 133.69, 'road': 242.59, 'road_best': 171.1, 'mmh': 108.9, 'mmh_best': 37.41, 'veh': {'etruck75': 23}, 'late': 0}
+pre07|100|0.5|1.0 {'s0': 210.06, 'road': 293.56, 'road_best': 175.86, 'mmh': 83.49, 'mmh_best': -34.21, 'veh': {'evan': 40}, 'late': 0}
+pre07|100|0.5|2.5 {'s0': 220.49, 'road': 387.03, 'road_best': 190.12, 'mmh': 166.54, 'mmh_best': -30.37, 'veh': {'bike': 4, 'evan': 38}, 'late': 0}
+pre07|100|0.5|5.0 {'s0': 281.48, 'road': 549.42, 'road_best': 214.81, 'mmh': 267.94, 'mmh_best': -66.67, 'veh': {'bike': 1, 'evan': 42}, 'late': 0}
+pre07|100|1|0.5 {'s0': 80.66, 'road': 125.04, 'road_best': 119.96, 'mmh': 44.38, 'mmh_best': 39.3, 'veh': {'etruck75': 13}, 'late': 0}
+pre07|100|1|1.0 {'s0': 86.6, 'road': 150.36, 'road_best': 143.94, 'mmh': 63.76, 'mmh_best': 57.34, 'veh': {'etruck75': 14}, 'late': 0}
+pre07|100|1|2.5 {'s0': 126.34, 'road': 198.71, 'road_best': 155.42, 'mmh': 72.37, 'mmh_best': 29.08, 'veh': {'etruck75': 21}, 'late': 0}
+pre07|100|1|5.0 {'s0': 266.88, 'road': 279.03, 'road_best': 164.22, 'mmh': 12.15, 'mmh_best': -102.66, 'veh': {'bike': 1, 'evan': 48}, 'late': 0}
+pre07|100|2|0.5 {'s0': 64.76, 'road': 79.33, 'road_best': 76.04, 'mmh': 14.57, 'mmh_best': 11.28, 'veh': {'etruck75': 10}, 'late': 0}
+pre07|100|2|1.0 {'s0': 65.02, 'road': 81.23, 'road_best': 77.9, 'mmh': 16.21, 'mmh_best': 12.88, 'veh': {'etruck75': 10}, 'late': 0}
+pre07|100|2|2.5 {'s0': 71.39, 'road': 103.29, 'road_best': 98.85, 'mmh': 31.9, 'mmh_best': 27.46, 'veh': {'etruck75': 11}, 'late': 0}
+pre07|100|2|5.0 {'s0': 106.31, 'road': 142.41, 'road_best': 135.87, 'mmh': 36.1, 'mmh_best': 29.56, 'veh': {'etruck75': 17}, 'late': 0}
+pre07|100|4|0.5 {'s0': 52.67, 'road': 54.32, 'road_best': 52.06, 'mmh': 1.65, 'mmh_best': -0.61, 'veh': {'etruck75': 7}, 'late': 0}
+pre07|100|4|1.0 {'s0': 59.6, 'road': 55.15, 'road_best': 52.86, 'mmh': -4.46, 'mmh_best': -6.74, 'veh': {'etruck75': 8}, 'late': 0}
+pre07|100|4|2.5 {'s0': 75.79, 'road': 57.62, 'road_best': 55.27, 'mmh': -18.17, 'mmh_best': -20.51, 'veh': {'etruck75': 12}, 'late': 0}
+pre07|100|4|5.0 {'s0': 82.27, 'road': 77.05, 'road_best': 73.66, 'mmh': -5.23, 'mmh_best': -8.61, 'veh': {'etruck75': 13}, 'late': 0}
+pre07|100|8|0.5 {'s0': 42.09, 'road': 63.12, 'road_best': 60.13, 'mmh': 21.03, 'mmh_best': 18.04, 'veh': {'etruck75': 6}, 'late': 0}
+pre07|100|8|1.0 {'s0': 42.12, 'road': 63.12, 'road_best': 60.13, 'mmh': 21.0, 'mmh_best': 18.01, 'veh': {'etruck75': 6}, 'late': 0}
+pre07|100|8|2.5 {'s0': 52.88, 'road': 63.12, 'road_best': 60.13, 'mmh': 10.24, 'mmh_best': 7.26, 'veh': {'etruck75': 7}, 'late': 0}
+pre07|100|8|5.0 {'s0': 70.43, 'road': 63.12, 'road_best': 60.13, 'mmh': -7.31, 'mmh_best': -10.3, 'veh': {'etruck75': 11}, 'late': 0}
+pre07|300|1|0.5 {'s0': 78.1, 'road': 125.04, 'road_best': 119.96, 'mmh': 46.94, 'mmh_best': 41.86, 'veh': {'etruck75': 38}, 'late': 0}
+pre07|300|1|1.0 {'s0': 91.55, 'road': 150.36, 'road_best': 143.94, 'mmh': 58.81, 'mmh_best': 52.39, 'veh': {'etruck75': 45}, 'late': 0}
+pre07|300|1|2.5 {'s0': 191.25, 'road': 195.99, 'road_best': 155.42, 'mmh': 4.74, 'mmh_best': -35.83, 'veh': {'etruck75': 97}, 'late': 0}
+pre07|300|1|5.0 {'s0': 326.42, 'road': 278.33, 'road_best': 163.81, 'mmh': -48.09, 'mmh_best': -162.61, 'veh': {'bike': 1, 'evan': 149}, 'late': 0}
+pre07|300|2|0.5 {'s0': 63.78, 'road': 77.96, 'road_best': 74.76, 'mmh': 14.18, 'mmh_best': 10.98, 'veh': {'etruck75': 30}, 'late': 0}
+pre07|300|2|1.0 {'s0': 64.27, 'road': 79.95, 'road_best': 76.69, 'mmh': 15.68, 'mmh_best': 12.42, 'veh': {'etruck75': 30}, 'late': 0}
+pre07|300|2|2.5 {'s0': 80.52, 'road': 102.22, 'road_best': 97.85, 'mmh': 21.69, 'mmh_best': 17.33, 'veh': {'etruck75': 38}, 'late': 0}
+pre07|300|2|5.0 {'s0': 219.55, 'road': 143.63, 'road_best': 137.06, 'mmh': -75.92, 'mmh_best': -82.49, 'veh': {'evan': 109}, 'late': 0}
+pre07|300|4|0.5 {'s0': 53.9, 'road': 51.46, 'road_best': 49.36, 'mmh': -2.44, 'mmh_best': -4.54, 'veh': {'etruck75': 22}, 'late': 0}
+pre07|300|4|1.0 {'s0': 73.21, 'road': 52.32, 'road_best': 50.2, 'mmh': -20.89, 'mmh_best': -23.01, 'veh': {'etruck75': 31}, 'late': 0}
+pre07|300|4|2.5 {'s0': 79.11, 'road': 54.89, 'road_best': 52.71, 'mmh': -24.22, 'mmh_best': -26.4, 'veh': {'etruck75': 38}, 'late': 0}
+pre07|300|4|5.0 {'s0': 86.86, 'road': 75.77, 'road_best': 72.46, 'mmh': -11.09, 'mmh_best': -14.4, 'veh': {'etruck75': 41}, 'late': 0}
+pre07|300|8|0.5 {'s0': 42.78, 'road': 39.04, 'road_best': 37.45, 'mmh': -3.74, 'mmh_best': -5.32, 'veh': {'etruck75': 19}, 'late': 0}
+pre07|300|8|1.0 {'s0': 46.54, 'road': 39.39, 'road_best': 37.8, 'mmh': -7.15, 'mmh_best': -8.74, 'veh': {'etruck75': 21}, 'late': 0}
+pre07|300|8|2.5 {'s0': 65.42, 'road': 40.45, 'road_best': 38.83, 'mmh': -24.97, 'mmh_best': -26.59, 'veh': {'etruck75': 27}, 'late': 0}
+pre07|300|8|5.0 {'s0': 77.69, 'road': 42.22, 'road_best': 40.56, 'mmh': -35.47, 'mmh_best': -37.13, 'veh': {'etruck75': 37}, 'late': 0}
+day|20|0.5|0.5 {'s0': 95.14, 'road': 110.16, 'road_best': 106.18, 'mmh': 15.02, 'mmh_best': 11.04, 'veh': {'etruck75': 3}, 'late': 0}
+day|20|0.5|1.0 {'s0': 95.0, 'road': 117.3, 'road_best': 113.08, 'mmh': 22.3, 'mmh_best': 18.08, 'veh': {'etruck75': 3}, 'late': 0}
+day|20|0.5|2.5 {'s0': 125.28, 'road': 157.31, 'road_best': 147.0, 'mmh': 32.03, 'mmh_best': 21.72, 'veh': {'etruck75': 4}, 'late': 0}
+day|20|0.5|5.0 {'s0': 186.83, 'road': 212.57, 'road_best': 163.32, 'mmh': 25.75, 'mmh_best': -23.51, 'veh': {'evan': 8}, 'late': 0}
+day|20|1|0.5 {'s0': 63.46, 'road': 66.12, 'road_best': 63.51, 'mmh': 2.66, 'mmh_best': 0.05, 'veh': {'etruck75': 2}, 'late': 0}
+day|20|1|1.0 {'s0': 63.6, 'road': 70.53, 'road_best': 67.82, 'mmh': 6.94, 'mmh_best': 4.22, 'veh': {'etruck75': 2}, 'late': 0}
+day|20|1|2.5 {'s0': 75.03, 'road': 80.05, 'road_best': 77.0, 'mmh': 5.02, 'mmh_best': 1.97, 'veh': {'etruck75': 2}, 'late': 0}
+day|20|1|5.0 {'s0': 95.06, 'road': 117.11, 'road_best': 112.32, 'mmh': 22.06, 'mmh_best': 17.26, 'veh': {'bike': 1, 'etruck75': 2}, 'late': 0}
+day|20|2|0.5 {'s0': 37.97, 'road': 52.81, 'road_best': 50.27, 'mmh': 14.84, 'mmh_best': 12.3, 'veh': {'etruck75': 1}, 'late': 0}
+day|20|2|1.0 {'s0': 38.24, 'road': 54.29, 'road_best': 51.7, 'mmh': 16.05, 'mmh_best': 13.46, 'veh': {'etruck75': 1}, 'late': 0}
+day|20|2|2.5 {'s0': 64.49, 'road': 59.41, 'road_best': 56.67, 'mmh': -5.08, 'mmh_best': -7.82, 'veh': {'etruck75': 2}, 'late': 0}
+day|20|2|5.0 {'s0': 65.6, 'road': 69.35, 'road_best': 66.36, 'mmh': 3.75, 'mmh_best': 0.76, 'veh': {'etruck75': 2}, 'late': 0}
+day|20|4|0.5 {'s0': 37.75, 'road': 47.57, 'road_best': 45.06, 'mmh': 9.82, 'mmh_best': 7.31, 'veh': {'etruck75': 1}, 'late': 0}
+day|20|4|1.0 {'s0': 38.25, 'road': 48.19, 'road_best': 45.66, 'mmh': 9.94, 'mmh_best': 7.41, 'veh': {'etruck75': 1}, 'late': 0}
+day|20|4|2.5 {'s0': 38.85, 'road': 50.02, 'road_best': 47.43, 'mmh': 11.17, 'mmh_best': 8.58, 'veh': {'etruck75': 1}, 'late': 0}
+day|20|4|5.0 {'s0': 43.33, 'road': 53.08, 'road_best': 50.38, 'mmh': 9.75, 'mmh_best': 7.06, 'veh': {'etruck75': 1}, 'late': 0}
+day|20|8|0.5 {'s0': 38.15, 'road': 44.34, 'road_best': 41.85, 'mmh': 6.19, 'mmh_best': 3.71, 'veh': {'etruck75': 1}, 'late': 0}
+day|20|8|1.0 {'s0': 38.11, 'road': 44.34, 'road_best': 41.85, 'mmh': 6.24, 'mmh_best': 3.75, 'veh': {'etruck75': 1}, 'late': 0}
+day|20|8|2.5 {'s0': 38.26, 'road': 44.34, 'road_best': 41.85, 'mmh': 6.08, 'mmh_best': 3.6, 'veh': {'etruck75': 1}, 'late': 0}
+day|20|8|5.0 {'s0': 38.64, 'road': 44.34, 'road_best': 41.85, 'mmh': 5.7, 'mmh_best': 3.21, 'veh': {'etruck75': 1}, 'late': 0}
+day|100|0.5|0.5 {'s0': 71.29, 'road': 95.5, 'road_best': 92.51, 'mmh': 24.2, 'mmh_best': 21.21, 'veh': {'etruck75': 11}, 'late': 0}
+day|100|0.5|1.0 {'s0': 84.13, 'road': 107.46, 'road_best': 103.97, 'mmh': 23.33, 'mmh_best': 19.85, 'veh': {'etruck75': 13}, 'late': 0}
+day|100|0.5|2.5 {'s0': 119.68, 'road': 147.85, 'road_best': 142.42, 'mmh': 28.18, 'mmh_best': 22.75, 'veh': {'etruck75': 17}, 'late': 0}
+day|100|0.5|5.0 {'s0': 209.27, 'road': 210.16, 'road_best': 164.38, 'mmh': 0.89, 'mmh_best': -44.89, 'veh': {'etruck75': 25}, 'late': 0}
+day|100|1|0.5 {'s0': 57.06, 'road': 55.57, 'road_best': 53.71, 'mmh': -1.49, 'mmh_best': -3.35, 'veh': {'etruck75': 10}, 'late': 0}
+day|100|1|1.0 {'s0': 57.7, 'road': 60.31, 'road_best': 58.33, 'mmh': 2.61, 'mmh_best': 0.64, 'veh': {'etruck75': 10}, 'late': 0}
+day|100|1|2.5 {'s0': 68.46, 'road': 78.52, 'road_best': 75.71, 'mmh': 10.06, 'mmh_best': 7.25, 'veh': {'etruck75': 10}, 'late': 0}
+day|100|1|5.0 {'s0': 100.66, 'road': 112.24, 'road_best': 107.83, 'mmh': 11.58, 'mmh_best': 7.17, 'veh': {'etruck75': 12}, 'late': 0}
+day|100|2|0.5 {'s0': 36.03, 'road': 41.71, 'road_best': 39.91, 'mmh': 5.68, 'mmh_best': 3.88, 'veh': {'etruck75': 5}, 'late': 0}
+day|100|2|1.0 {'s0': 37.63, 'road': 43.3, 'road_best': 41.45, 'mmh': 5.67, 'mmh_best': 3.82, 'veh': {'etruck75': 5}, 'late': 0}
+day|100|2|2.5 {'s0': 58.75, 'road': 48.9, 'road_best': 46.88, 'mmh': -9.85, 'mmh_best': -11.86, 'veh': {'etruck75': 10}, 'late': 0}
+day|100|2|5.0 {'s0': 66.54, 'road': 59.9, 'road_best': 57.62, 'mmh': -6.64, 'mmh_best': -8.92, 'veh': {'etruck75': 10}, 'late': 0}
+day|100|4|0.5 {'s0': 30.42, 'road': 36.42, 'road_best': 34.66, 'mmh': 6.0, 'mmh_best': 4.24, 'veh': {'etruck75': 4}, 'late': 0}
+day|100|4|1.0 {'s0': 30.71, 'road': 37.09, 'road_best': 35.3, 'mmh': 6.38, 'mmh_best': 4.59, 'veh': {'etruck75': 4}, 'late': 0}
+day|100|4|2.5 {'s0': 38.86, 'road': 39.08, 'road_best': 37.23, 'mmh': 0.22, 'mmh_best': -1.63, 'veh': {'etruck75': 5}, 'late': 0}
+day|100|4|5.0 {'s0': 50.39, 'road': 42.4, 'road_best': 40.44, 'mmh': -7.99, 'mmh_best': -9.96, 'veh': {'etruck75': 7}, 'late': 0}
+day|100|8|0.5 {'s0': 24.64, 'road': 52.16, 'road_best': 49.18, 'mmh': 27.52, 'mmh_best': 24.53, 'veh': {'etruck75': 3}, 'late': 0}
+day|100|8|1.0 {'s0': 24.93, 'road': 52.16, 'road_best': 49.18, 'mmh': 27.24, 'mmh_best': 24.25, 'veh': {'etruck75': 3}, 'late': 0}
+day|100|8|2.5 {'s0': 27.33, 'road': 52.16, 'road_best': 49.18, 'mmh': 24.83, 'mmh_best': 21.84, 'veh': {'etruck75': 3}, 'late': 0}
+day|100|8|5.0 {'s0': 33.98, 'road': 52.16, 'road_best': 49.18, 'mmh': 18.18, 'mmh_best': 15.19, 'veh': {'etruck75': 4}, 'late': 0}
+day|300|1|0.5 {'s0': 56.22, 'road': 53.11, 'road_best': 51.42, 'mmh': -3.1, 'mmh_best': -4.8, 'veh': {'etruck75': 30}, 'late': 0}
+day|300|1|1.0 {'s0': 57.75, 'road': 57.93, 'road_best': 56.12, 'mmh': 0.18, 'mmh_best': -1.63, 'veh': {'etruck75': 30}, 'late': 0}
+day|300|1|2.5 {'s0': 78.27, 'road': 76.38, 'road_best': 73.73, 'mmh': -1.89, 'mmh_best': -4.54, 'veh': {'etruck75': 30}, 'late': 0}
+day|300|1|5.0 {'s0': 126.29, 'road': 110.08, 'road_best': 105.78, 'mmh': -16.2, 'mmh_best': -20.5, 'veh': {'etruck75': 38}, 'late': 0}
+day|300|2|0.5 {'s0': 35.68, 'road': 39.3, 'road_best': 37.67, 'mmh': 3.62, 'mmh_best': 1.98, 'veh': {'etruck75': 15}, 'late': 0}
+day|300|2|1.0 {'s0': 39.74, 'road': 40.97, 'road_best': 39.28, 'mmh': 1.23, 'mmh_best': -0.46, 'veh': {'etruck75': 15}, 'late': 0}
+day|300|2|2.5 {'s0': 59.63, 'road': 46.9, 'road_best': 45.04, 'mmh': -12.73, 'mmh_best': -14.59, 'veh': {'etruck75': 30}, 'late': 0}
+day|300|2|5.0 {'s0': 79.09, 'road': 59.8, 'road_best': 57.63, 'mmh': -19.28, 'mmh_best': -21.46, 'veh': {'etruck75': 30}, 'late': 0}
+day|300|4|0.5 {'s0': 30.86, 'road': 33.96, 'road_best': 32.36, 'mmh': 3.09, 'mmh_best': 1.49, 'veh': {'etruck75': 13}, 'late': 0}
+day|300|4|1.0 {'s0': 32.92, 'road': 34.64, 'road_best': 33.02, 'mmh': 1.73, 'mmh_best': 0.1, 'veh': {'etruck75': 13}, 'late': 0}
+day|300|4|2.5 {'s0': 43.87, 'road': 36.71, 'road_best': 35.02, 'mmh': -7.16, 'mmh_best': -8.85, 'veh': {'etruck75': 19}, 'late': 0}
+day|300|4|5.0 {'s0': 62.26, 'road': 40.16, 'road_best': 38.35, 'mmh': -22.1, 'mmh_best': -23.91, 'veh': {'etruck75': 23}, 'late': 0}
+day|300|8|0.5 {'s0': 26.02, 'road': 31.37, 'road_best': 29.78, 'mmh': 5.34, 'mmh_best': 3.76, 'veh': {'etruck75': 10}, 'late': 0}
+day|300|8|1.0 {'s0': 26.82, 'road': 31.62, 'road_best': 30.03, 'mmh': 4.8, 'mmh_best': 3.2, 'veh': {'etruck75': 10}, 'late': 0}
+day|300|8|2.5 {'s0': 33.9, 'road': 32.38, 'road_best': 30.76, 'mmh': -1.52, 'mmh_best': -3.14, 'veh': {'etruck75': 13}, 'late': 0}
+day|300|8|5.0 {'s0': 46.3, 'road': 33.65, 'road_best': 31.99, 'mmh': -12.65, 'mmh_best': -14.31, 'veh': {'etruck75': 18}, 'late': 0}

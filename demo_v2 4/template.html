@@ -1,0 +1,266 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CST last mile: cost per pallet</title>
+<style>
+:root{--fg:#12202e;--mut:#5d6b7a;--line:#e1e6ec;--ok:#0b8a4a;--okbg:#d9f2e4;--no:#c2352b;--bar:#0e6ba8;--bar2:#9fb3c4;--bg:#f3f5f8;--card:#fff;--hero1:#0b3954;--hero2:#0e6ba8}
+@media(prefers-color-scheme:dark){:root{--fg:#e8edf2;--mut:#9aa7b4;--line:#2a3340;--ok:#4fd08c;--okbg:#143d2a;--no:#ff8a80;--bar:#58b0ea;--bar2:#4a5a6a;--bg:#0e1217;--card:#161c24;--hero1:#0b2a3f;--hero2:#0e5f96}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--fg);background:var(--bg);margin:0}
+.page{max-width:1080px;margin:0 auto;padding:0 16px 48px}
+header.top{background:linear-gradient(120deg,var(--hero1),var(--hero2));color:#fff;padding:28px 16px 22px}
+header.top>div{max-width:1048px;margin:0 auto}h1{font-size:26px;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+header.top .mut{color:#cfe0ee}
+nav{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap}
+nav div{max-width:1080px;margin:0 auto;padding:0 16px}nav a{display:inline-block;padding:12px 14px 10px;color:var(--mut);text-decoration:none;font-size:14px;font-weight:600;border-bottom:3px solid transparent}
+nav a:hover{color:var(--bar);border-color:var(--bar)}
+section.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:18px 0;box-shadow:0 1px 3px rgba(10,30,50,.05)}
+h2{font-size:19px;margin:0 0 10px;letter-spacing:-.01em}
+.mut{color:var(--mut);font-size:13.5px}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0}
+.kpi{background:var(--bg);border-radius:10px;padding:12px 14px;border-left:4px solid var(--bar)}
+.kpi b{display:block;font-size:26px;line-height:1.15;font-variant-numeric:tabular-nums;letter-spacing:-.01em}.kpi span{color:var(--mut);font-size:12.5px;line-height:1.3;display:block;margin-top:3px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:14.5px}th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right}
+tr:last-child td{border-bottom:0}tr:hover td{background:var(--bg)}
+th:first-child,td:first-child{text-align:left}th{font-weight:600;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin:12px 0}label{font-size:13px;color:var(--mut);font-weight:600}
+input[type=range]{width:240px;max-width:60vw;vertical-align:middle;accent-color:var(--bar)}input[type=checkbox]{accent-color:var(--bar);width:16px;height:16px;vertical-align:middle}
+output{display:inline-block;min-width:52px;font-weight:700;color:var(--fg);margin-left:6px;font-variant-numeric:tabular-nums}
+select,button{font:inherit;font-size:14px;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px;max-width:100%}
+button{cursor:pointer;font-weight:600}button:hover,select:hover{border-color:var(--bar)}
+.yes{color:var(--ok);font-weight:700}.no{color:var(--no);font-weight:600}svg{width:100%;height:220px;display:block}.wrap{overflow-x:auto}
+.verdict{font-size:24px;line-height:1.25;font-weight:700;margin:14px 0 4px;letter-spacing:-.01em}
+.bars{margin:16px 0 6px}.brow{display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:center;margin:8px 0;font-size:14px;font-weight:600}
+.btrack{display:flex;height:34px;border-radius:8px;overflow:hidden;background:var(--bg)}
+.btrack i,.btrack em{display:flex;align-items:center;padding:0 10px;font-style:normal;color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;transition:width .25s}
+.btrack i{background:var(--bar2);color:var(--fg)}.btrack i.hub{background:var(--bar);color:#fff}.btrack em{background:var(--ok)}.btrack em.neg{background:var(--no)}
+.pill{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border-radius:99px;padding:2px 9px;background:var(--okbg);color:var(--ok);vertical-align:middle;margin-left:8px}
+.pill.nn{background:color-mix(in srgb,var(--bar) 18%,transparent);color:var(--bar)}
+@media(max-width:600px){.brow{grid-template-columns:1fr}.verdict{font-size:20px}section.card{padding:16px}}
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:8px}@media(max-width:760px){.maps{grid-template-columns:1fr}}
+.maps canvas{width:100%;display:block;border-radius:12px;background:var(--bg);border:1px solid var(--line)}h3{font-size:15px;margin:6px 0 8px}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:7px;vertical-align:-1px}.dot.road{background:#e07a1f}.dot.cst{background:var(--bar)}
+.maps .kpis{grid-template-columns:repeat(2,1fr)}.maps .kpi b{font-size:21px}.kpi.road{border-left-color:#e07a1f}
+.trow{display:grid;grid-template-columns:230px 1fr 1fr 74px;align-items:center;gap:0;margin:5px 0;font-size:13.5px}
+.trow>span{padding-right:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.trow .l,.trow .r{height:22px;display:flex}.trow .l{justify-content:flex-end;border-right:1px solid var(--mut)}
+.trow i{display:block;height:100%;border-radius:3px}.trow i.dn{background:var(--no);opacity:.8}.trow i.up{background:var(--ok);opacity:.85}
+.trow b{text-align:right;font-variant-numeric:tabular-nums;font-size:12.5px;font-weight:600;color:var(--mut)}
+@media(max-width:600px){.trow{grid-template-columns:120px 1fr 1fr 60px}}
+</style></head><body>
+<header class="top"><div><h1>CST last mile for Zurich: cost per pallet, road vs hub chain</h1>
+<div class="mut">All figures CHF per Euro-pallet (EUP), excl. VAT, cost basis, main haul excluded unless stated. Change a control: every number recalculates.</div></div></header><nav><div><a href="#result">Result</a><a href="#map">Map</a><a href="#price">Price the main haul</a><a href="#segments">By segment</a><a href="#explore">Explore</a><a href="#exact">Engine runs</a><a href="#screen">What matters</a><a href="#day">The day</a></div></nav><div class="page"><section class="card" id="result">
+
+<div class="ctl">
+ <label>Road comparison <select id="variant"></select></label>
+ <label>Case <select id="case"><option value="low">cautious</option><option value="base" selected>base</option><option value="high">favourable</option></select></label>
+</div>
+<div class="verdict" id="verdict"></div>
+<div class="bars" id="bars"></div><div class="kpis" id="kpis"></div>
+</section>
+<section class="card" id="map"><h2>Same shops, same morning: two ways to deliver</h2>
+<div class="ctl"><label>Goods <select id="mseg"></select></label><button id="mplay">▶ Play the morning</button>
+ <label>Clock <input type="range" id="mt" step="1"><output id="mto"></output></label></div>
+<div class="maps"><div><h3><span class="dot road"></span>Road today</h3><canvas id="mc_road"></canvas><div class="kpis" id="mk_road"></div></div>
+<div><h3><span class="dot cst"></span>CST: funicular to the hub, short electric loops</h3><canvas id="mc_cst"></canvas><div class="kpis" id="mk_cst"></div></div></div>
+<div class="verdict" id="mverdict" style="font-size:19px"></div><div class="mut" id="mnote"></div>
+</section>
+<section class="card" id="price"><h2>What may the main haul cost? Price it and see who rides</h2>
+<div class="ctl">
+ <label>Peak price (CHF/EUP) <input type="range" id="p1" min="0" max="120" step="0.5" value="42"><output id="p1o"></output></label>
+ <label>Second tier for the rest <input type="range" id="p2" min="0" max="60" step="0.5" value="0"><output id="p2o"></output></label>
+</div>
+<div class="kpis" id="price_kpis"></div>
+<svg id="curve" viewBox="0 0 1000 220" preserveAspectRatio="none" role="img" aria-label="Funicular revenue per day by single price"></svg>
+<div class="mut">Curve: funicular revenue per day at a single price. A segment rides only if its room for the main haul is at least the price.</div>
+</section>
+
+<section class="card" id="segments"><h2>By segment</h2>
+<div class="wrap"><table id="segs"></table></div>
+<div class="mut" id="notes"></div>
+</section>
+
+<section class="card" id="explore"><h2>Change any assumption, in any combination <span class="pill nn">neural network</span></h2>
+<div class="mut" id="nnnote"></div>
+<div class="ctl" id="nctl"></div><div class="verdict" id="nverdict"></div><div class="kpis" id="nkpis"></div><div class="wrap"><table id="ntab"></table></div>
+</section>
+
+<section class="card" id="exact"><h2>Exact engine runs, one assumption at a time <span class="pill">exact</span></h2>
+<div class="mut">One assumption at a time. Each position is a full re-run of the routing engine, not an interpolation.</div>
+<div class="ctl" id="sctl"></div><div class="ctl"><label>Other engine runs (hubs, night work, rent, combinations) <select id="sother"></select></label></div><div class="kpis" id="skpis"></div><div class="wrap"><table id="stab"></table></div>
+</section>
+
+<section class="card" id="screen"><h2>Which assumptions matter? <span class="pill">exact</span></h2>
+<div class="mut" id="scnote"></div><div id="tornado"></div>
+<details><summary class="mut" style="cursor:pointer;margin-top:10px">Show every assumption tested</summary><div class="wrap"><table id="sctab"></table></div></details>
+</section>
+<section class="card" id="day"><h2>The day on the line</h2>
+<div class="ctl"><label>Schedule <select id="plan"><option value="before">today's delivery times</option><option value="after">spread over the day + evening pre-load</option><option value="B">plan B: non-food stays in the morning, pre-loaded</option></select></label></div>
+<div class="kpis" id="dkpis"></div>
+<svg id="dchart" viewBox="0 0 1000 220" preserveAspectRatio="none" role="img" aria-label="Containers per hour into the city"></svg>
+<div class="mut">Containers per hour into the city by hour of day. Outline: today. Filled: selected schedule. Dashed line: line capacity, 1,800 per hour.</div>
+<div class="wrap"><table id="dtab"></table></div><div class="mut" id="dnote"></div>
+</section>
+</div>
+<script>
+const DATA=/*DATA*/null;const H=DATA.headline;const $=id=>document.getElementById(id);
+const f0=x=>Math.round(x).toLocaleString('en-CH'),f1=x=>(Math.round(x*10)/10).toFixed(1);
+const segs=Object.entries(H.segments).map(([k,s])=>({k,...s}));
+const variants=Object.keys(H.city.road_day);
+$('variant').innerHTML=['base',...variants].map(v=>`<option value="${v}">${v==='base'?'headline (see note)':v+': '+(H.variants[v[0]]||'')}</option>`).join('');
+function roadOf(s,v){if(v==='base')return s.road_base;const r=s.road[v]||s.road.a;return r.road}
+function marginOf(s,v,c){if(v==='base')return s.margin[c];const d=c==='low'?-1:c==='high'?1:0;
+  return roadOf(s,v)-s.cst+d*(s.margin.base-s.margin.low)*(c==='low'?1:0)*0+ (c==='base'?0:(c==='low'?s.margin.low-s.margin.base:0))}
+function render(){const v=$('variant').value,c=$('case').value,p1=+$('p1').value,p2=+$('p2').value;
+  $('p1o').textContent=f1(p1);$('p2o').textContent=f1(p2);
+  let eup=0,road=0,cst=0,rev=0,ride=0,m=0;const rows=segs.map(s=>{const r=roadOf(s,v),mg=marginOf(s,v,c);
+    eup+=s.eup_day;road+=r*s.eup_day;cst+=s.cst*s.eup_day;m+=mg*s.eup_day;
+    const tier=mg>=p1?1:(p2>0&&mg>=p2?2:0),price=tier===1?p1:tier===2?p2:0;if(tier){rev+=price*s.eup_day;ride+=s.eup_day}
+    return {s,r,mg,tier,price}}).sort((a,b)=>b.mg-a.mg);
+  const avg=m/eup;
+  $('verdict').innerHTML=avg>=0?`Hub chain leaves <span class="yes">CHF ${f1(avg)} per pallet</span> for the main haul on average (${f0(m)} CHF a day).`:
+    `<span class="no">Hub chain is CHF ${f1(-avg)} per pallet dearer than road before the main haul.</span>`;
+  $('kpis').innerHTML=[[f1(road/eup),'Road, CHF per EUP'],[f1(cst/eup),'Hub chain excl. main haul'],[f1(avg),'Room for main haul'],
+    [f0(eup),'Pallets a day into the city'],[f0(H.city.ret_day),'Pallets a day back'],[H.city.cst_vehicles,'Last-mile vehicles']]
+    .map(([a,b])=>`<div class="kpi"><b>${a}</b><span>${b}</span></div>`).join('');
+  {const r=road/eup,c=cst/eup,mxb=Math.max(r,c),w=x=>(100*x/mxb).toFixed(1);
+  $('bars').innerHTML=`<div class="brow"><span>Road today</span><div class="btrack"><i style="width:${w(r)}%">CHF ${f1(r)}</i>${c>r?`<em class="neg" style="width:${w(c-r)}%">${f1(c-r)} dearer</em>`:''}</div></div>
+   <div class="brow"><span>CST hub chain</span><div class="btrack"><i class="hub" style="width:${w(Math.min(c,r))}%">CHF ${f1(c)}</i>${r>c?`<em style="width:${w(r-c)}%">${f1(r-c)} left for the main haul</em>`:''}</div></div>`}
+  $('price_kpis').innerHTML=[[f0(rev),'Funicular revenue, CHF a day'],[f0(ride),'Pallets riding'],[Math.round(100*ride/eup)+'%','Share of city volume'],
+    [f1(100*ride/43200)+'%','Of line capacity per direction a day']].map(([a,b])=>`<div class="kpi"><b>${a}</b><span>${b}</span></div>`).join('');
+  $('segs').innerHTML='<tr><th>Segment</th><th>Points</th><th>EUP/day</th><th>Road</th><th>Hub chain</th><th>Room for main haul</th><th>Night-exempt</th><th>Rides at</th></tr>'+
+    rows.map(({s,r,mg,tier,price})=>`<tr><td>${s.label}</td><td>${f0(s.points)}</td><td>${f0(s.eup_day)}</td><td>${f1(r)}</td><td>${f1(s.cst)}</td>
+    <td class="${mg>=0?'yes':'no'}" style="background:linear-gradient(90deg,var(--okbg) ${Math.max(0,Math.min(100,mg/60*100)).toFixed(0)}%,transparent 0)">${f1(mg)}</td><td>${s.night_exempt_road?'yes':'no'}</td><td>${tier?`<span class="yes">${f1(price)}</span>`:'<span class="no">stays on road</span>'}</td></tr>`).join('');
+  // revenue curve for a single price
+  const W=1000,Hh=220,pad=30,pts=[];let mx=1;for(let p=0;p<=120;p+=1){let rv=0;rows.forEach(x=>{if(x.mg>=p)rv+=p*x.s.eup_day});pts.push([p,rv]);mx=Math.max(mx,rv)}
+  const X=p=>pad+p/120*(W-2*pad),Y=r=>Hh-pad-r/mx*(Hh-2*pad);
+  $('curve').innerHTML=`<polygon fill="var(--bar)" opacity=".12" points="${X(0)},${Y(0)} ${pts.map(([p,r])=>X(p)+','+Y(r)).join(' ')} ${X(120)},${Y(0)}"/><polyline fill="none" stroke="var(--bar)" stroke-width="2.5" stroke-linejoin="round" points="${pts.map(([p,r])=>X(p)+','+Y(r)).join(' ')}"/>
+   <line x1="${X(p1)}" x2="${X(p1)}" y1="${pad}" y2="${Hh-pad}" stroke="var(--no)" stroke-dasharray="4 3"/>
+   <line x1="${pad}" x2="${W-pad}" y1="${Hh-pad}" y2="${Hh-pad}" stroke="var(--line)"/>
+   ${[0,20,40,60,80,100,120].map(p=>`<text x="${X(p)}" y="${Hh-8}" font-size="12" text-anchor="middle" fill="var(--mut)">${p}</text>`).join('')}
+   <text x="${pad}" y="${pad-8}" font-size="12" fill="var(--mut)">max ${f0(mx)} CHF a day</text>`;
+  $('notes').textContent='Headline road = '+(H.interval?H.interval.base:'')+'. '+(H.notes||[]).join('. ')+'.';
+}
+['variant','case','p1','p2'].forEach(id=>$(id).addEventListener('input',render));render();
+
+// ---- sensitivity ----
+const S=DATA.sensitivity,kpi=a=>a.map(([x,y])=>`<div class="kpi"><b>${x}</b><span>${y}</span></div>`).join('');
+if(S){const G=[['pallets per stop','Pallets per stop',/x([\d.]+)/,v=>'×'+v,'×1'],['wage','Hourly wage',/([+-]\d+%)/,v=>v,'today'],
+  ['daily volume','Daily volume',/x([\d.]+)/,v=>'×'+v,'×1'],['consolidation hub','Consolidation hub distance',/([\d.]+) km/,v=>(+v)+' km','50 km']];
+ const base=S.table[0];const groups=G.map(([pre,lab,re,fm,bl])=>{const o=S.table.map((r,i)=>({r,i})).filter(x=>x.r.case.startsWith(pre)).map(x=>({i:x.i,v:x.r.case.match(re)[1]}));
+  const num=v=>parseFloat(v),b=pre==='wage'?0:pre==='consolidation hub'?50:1;o.push({i:0,v:null,base:1});o.sort((a,c)=>(a.base?b:num(a.v))-(c.base?b:num(c.v)));return {lab,o,fm,bl,bi:o.findIndex(x=>x.base)}});
+ $('sctl').innerHTML=groups.map((g,k)=>`<label>${g.lab} <input type="range" id="s${k}" min="0" max="${g.o.length-1}" step="1" value="${g.bi}" style="width:150px"><output id="s${k}o"></output></label>`).join('')+
+  (S.table.some(r=>r.case.includes('4.25'))?'<label><input type="checkbox" id="svan"> add 4.25 t e-van</label>':'');
+ function srender(k){groups.forEach((g,j)=>{if(k!==j&&k!==-2)$('s'+j).value=g.bi});if(k!==-1&&$('svan'))$('svan').checked=false;
+  let idx=0;groups.forEach((g,j)=>{const o=g.o[+$('s'+j).value];$('s'+j+'o').textContent=o.base?g.bl:g.fm(o.v);if(!o.base)idx=o.i});
+  if($('svan')&&$('svan').checked)idx=S.table.findIndex(r=>r.case.includes('4.25'));if($('sother').value)idx=+$('sother').value;
+  const r=S.table[idx],c=S.cases[idx].segments,d=x=>(x>=0?'+':'')+f1(x);
+  $('skpis').innerHTML=kpi([[f1(r.city_margin_per_eup),'Room for main haul, CHF per EUP (base '+f1(base.city_margin_per_eup)+')'],[f0(r.city_margin_day),'CHF a day'],[f0(r.eup_day),'Pallets a day'],[r.cst_vehicles,'Last-mile vehicles'],
+   [f1(r.nonfood_margin),'Non-food'],[f1(r.food_chain_margin),'Supermarket chains'],[f1(r.bakery_margin),'Bakeries']]);
+  $('stab').innerHTML='<tr><th>Segment</th><th>EUP/day</th><th>Road</th><th>Hub chain</th><th>Room for main haul</th><th>vs base</th></tr>'+
+   Object.entries(c).sort((a,b)=>b[1].margin-a[1].margin).map(([k,s])=>{const b0=S.cases[0].segments[k];return `<tr><td>${(H.segments[k]||{}).label||k}</td><td>${f0(s.eup_day)}</td><td>${f1(s.road)}</td><td>${f1(s.cst)}</td><td class="${s.margin>=0?'yes':'no'}">${f1(s.margin)}</td><td>${d(s.margin-b0.margin)}</td></tr>`}).join('')}
+ const used=new Set([0]);groups.forEach(g=>g.o.forEach(o=>used.add(o.i)));const oth=S.table.map((r,i)=>i).filter(i=>!used.has(i)&&!S.table[i].case.includes('4.25'));
+ $('sother').innerHTML='<option value="">none</option>'+oth.map(i=>`<option value="${i}">${S.table[i].case}</option>`).join('');
+ $('sother').addEventListener('input',()=>{groups.forEach((g,j)=>$('s'+j).value=g.bi);srender(-1)});
+ groups.forEach((g,k)=>$('s'+k).addEventListener('input',()=>{$('sother').value='';srender(k)}));if($('svan'))$('svan').addEventListener('input',()=>{$('sother').value='';groups.forEach((g,j)=>$('s'+j).value=g.bi);srender(-1)});srender(-2)}
+else $('sctl').textContent='No sensitivity.json in this build.';
+
+// ---- neural surrogate of the engine ----
+const N=DATA.surrogate;
+if(N){const C=[['eps','Pallets per stop',0.5,2,0.05,1,v=>'×'+v.toFixed(2)],['vol','Daily volume',0.5,2,0.05,1,v=>'×'+v.toFixed(2)],['wage','Hourly wage',-20,30,1,0,v=>(v>0?'+':'')+v+'%'],
+  ['km','Consolidation hub distance',30,70,1,50,v=>v+' km'],['night','Night-work surcharge (23–06)',0,50,1,0,v=>'+'+v+'%'],
+  ['prent','Road platform rent, CHF/m² a year',0,135,5,0,v=>v],['hrent','City hub rent',0.5,3,0.05,1,v=>'×'+v.toFixed(2)]];
+ $('nctl').innerHTML=C.map(([id,l,a,b,st,d])=>`<label>${l} <input type="range" id="n_${id}" min="${a}" max="${b}" step="${st}" value="${d}" style="width:150px"><output id="n_${id}o"></output></label>`).join('')+
+  `<label>Hubs <select id="n_hub"><option value="1b">1: Binz</option><option value="1s">1: Schlachthof</option><option value="2">2: Oerlikon + Binz</option><option value="3" selected>3: Binz, Schlachthof, Oerlikon</option><option value="4">4: + Zollikon</option></select></label>
+  <button id="n_reset">reset</button>`;
+ $('nnnote').textContent=`A small neural network (2 layers of 64) trained on ${N.n} full runs of the routing engine answers instantly. Checked on ${N.held_out} runs it never saw: average error ${N.mae} CHF per pallet on the city figure, 9 in 10 within ${N.p90}. At the base settings it is pinned to the exact engine result. Exact engine runs are in the next section.`;
+ const fwd=x=>{let h=x;N.W.forEach((W,l)=>{const o=N.b[l].slice();for(let i=0;i<h.length;i++){const hi=h[i];if(hi!==0){const Wi=W[i];for(let j=0;j<o.length;j++)o[j]+=hi*Wi[j]}}h=l<N.W.length-1?o.map(Math.tanh):o});return h.map((v,i)=>v*N.sd[i]+N.mu[i])};
+ const x0=[0,0,0,0,0,0,0,0,0,0,0],y0=fwd(x0),off=y0.map(()=>0);N.segs.forEach((k,i)=>{const s=H.segments[k];if(s){off[3*i]=s.road_base-y0[3*i];off[3*i+1]=s.cst-y0[3*i+1];off[3*i+2]=Math.log(s.eup_day)-y0[3*i+2]}});
+ off[y0.length-1]=Math.log(H.city.cst_vehicles)-y0[y0.length-1];
+ function nrender(){const g=id=>+$('n_'+id).value;C.forEach(([id,,,,,,f])=>$('n_'+id+'o').textContent=f(g(id)));const hb=$('n_hub').value;
+  const y=fwd([Math.log(g('eps')),Math.log(g('vol')),g('wage')/100,(g('km')-50)/20,+(hb==='1b'),+(hb==='1s'),+(hb==='2'),+(hb==='4'),g('night')/100,g('prent')/100,Math.log(g('hrent'))]).map((v,i)=>v+off[i]);
+  let E=0,Rd=0,Cs=0;const rows=N.segs.map((k,i)=>{const road=y[3*i],cst=y[3*i+1],e=Math.exp(y[3*i+2]);E+=e;Rd+=road*e;Cs+=cst*e;return {k,road,cst,e,m:road-cst}}).sort((a,b)=>b.m-a.m);
+  const avg=(Rd-Cs)/E;$('nverdict').innerHTML=avg>=0?`Room for the main haul: <span class="yes">about CHF ${f1(avg)} per pallet</span> (${f0(Rd-Cs)} CHF a day).`:`<span class="no">Hub chain about CHF ${f1(-avg)} per pallet dearer than road before the main haul.</span>`;
+  $('nkpis').innerHTML=kpi([[f1(Rd/E),'Road, CHF per EUP'],[f1(Cs/E),'Hub chain excl. main haul'],[f1(avg),'Room for main haul'],[f0(E),'Pallets a day'],[f0(Math.exp(y[y.length-1])),'Last-mile vehicles']]);
+  $('ntab').innerHTML='<tr><th>Segment</th><th>EUP/day</th><th>Road</th><th>Hub chain</th><th>Room for main haul</th></tr>'+rows.map(r=>`<tr><td>${(H.segments[r.k]||{}).label||r.k}</td><td>${f0(r.e)}</td><td>${f1(r.road)}</td><td>${f1(r.cst)}</td><td class="${r.m>=0?'yes':'no'}">${f1(r.m)}</td></tr>`).join('')}
+ $('nctl').addEventListener('input',nrender);$('n_reset').addEventListener('click',()=>{C.forEach(([id,,,,,d])=>$('n_'+id).value=d);$('n_hub').value='3';nrender()});nrender()}
+else $('nnnote').textContent='No surrogate.json in this build.';
+
+// ---- map: the same stops served by road and by the hub chain ----
+const RT=DATA.routes;
+if(RT){const SEGN=Object.keys(RT.segs);$('mseg').innerHTML=SEGN.map(k=>`<option value="${k}">${(H.segments[k]||{}).label||k}</option>`).join('');
+ let la0=90,la1=-90,lo0=180,lo1=-180;RT.points.forEach(([,la,lo])=>{la0=Math.min(la0,la);la1=Math.max(la1,la);lo0=Math.min(lo0,lo);lo1=Math.max(lo1,lo)});
+ [RT.entry,...RT.hubs.map(h=>[h.lat,h.lon])].forEach(([la,lo])=>{la0=Math.min(la0,la);la1=Math.max(la1,la);lo0=Math.min(lo0,lo);lo1=Math.max(lo1,lo)});
+ const kx=Math.cos((la0+la1)/2*Math.PI/180),gw=(lo1-lo0)*kx,gh=la1-la0,css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+ const hh=t=>{const m=Math.round(t*60);return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0')};
+ let cur=null,playing=null,bm=null;const ST=DATA.streets;
+ function prep(runs){return runs.map(r=>{const cum=[0];for(let i=1;i<r.path.length;i++){const a=r.path[i-1],b=r.path[i];cum.push(cum[i-1]+Math.hypot((b[1]-a[1])*kx,b[0]-a[0]))}return {...r,cum,tot:cum[cum.length-1]||1}})}
+ function setSeg(){const k=$('mseg').value,s=RT.segs[k];cur={k,s,road:prep(s.road),cst:prep(s.cst)};const all=[...s.road,...s.cst];
+  cur.t0=Math.min(...all.map(r=>r.t))-0.1;cur.t1=Math.max(...all.map(r=>r.t+r.dur));$('mt').min=0;$('mt').max=Math.round((cur.t1-cur.t0)*60);$('mt').value=$('mt').max;drawAll()}
+ function draw(id,runs,mode,t){const c=$(id),W=c.clientWidth,Hc=Math.round(W*gh/gw)+20,d=devicePixelRatio||1;if(c.width!==W*d){c.width=W*d;c.height=Hc*d;c.style.height=Hc+'px'}
+  const g=c.getContext('2d');g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,W,Hc);const pad=14,sc=(W-2*pad)/gw,X=lo=>pad+(lo-lo0)*kx*sc,Y=la=>pad+(la1-la)*sc;
+  const col=mode==='road'?'#e07a1f':css('--bar'),fg=css('--fg'),mut=css('--mut');
+  if(ST){const key=W+'|'+d+'|'+mut;if(!bm||bm.key!==key){const o=document.createElement('canvas');o.width=W*d;o.height=Hc*d;const q=o.getContext('2d');q.setTransform(d,0,0,d,0,0);
+    q.strokeStyle=mut;q.globalAlpha=.42;q.lineWidth=.6;q.beginPath();const s=ST.seg;for(let i=0;i<s.length;i+=4){q.moveTo(X(ST.lo0+s[i+1]/1e4),Y(ST.la0+s[i]/1e4));q.lineTo(X(ST.lo0+s[i+3]/1e4),Y(ST.la0+s[i+2]/1e4))}q.stroke();
+    q.globalAlpha=.7;q.fillStyle=mut;q.font='italic 12px system-ui';q.fillText('Lake Zurich',X(8.552),Y(47.343));bm={key,o}}
+   g.drawImage(bm.o,0,0,W,Hc)}
+  else{g.fillStyle=mut;g.globalAlpha=.22;RT.points.forEach(([sg,la,lo])=>{if(sg!==cur.k)g.fillRect(X(lo),Y(la),1.2,1.2)})}
+  
+  g.fillStyle=fg;g.globalAlpha=.6;RT.points.forEach(([sg,la,lo])=>{if(sg===cur.k){g.beginPath();g.arc(X(lo),Y(la),1.5,0,7);g.fill()}});
+  let active=0,km=0,stops=0;g.lineJoin='round';
+  runs.forEach(r=>{const f=Math.max(0,Math.min(1,(t-r.t)/r.dur));if(f<=0)return;if(f<1)active++;km+=r.km*f;const L=f*r.tot;let hx,hy;
+   g.beginPath();g.moveTo(X(r.path[0][1]),Y(r.path[0][0]));
+   for(let i=1;i<r.path.length;i++){if(r.cum[i]<=L){g.lineTo(X(r.path[i][1]),Y(r.path[i][0]));if(i<r.path.length-1)stops++;hx=X(r.path[i][1]);hy=Y(r.path[i][0])}
+    else{const q=(L-r.cum[i-1])/(r.cum[i]-r.cum[i-1]||1),a=r.path[i-1],b=r.path[i];hx=X(a[1]+(b[1]-a[1])*q);hy=Y(a[0]+(b[0]-a[0])*q);g.lineTo(hx,hy);break}}
+   g.strokeStyle=col;g.globalAlpha=f<1?1:.75;g.lineWidth=f<1?2.2:1.5;g.stroke();
+   if(f<1){g.globalAlpha=1;g.fillStyle=col;g.beginPath();g.arc(hx,hy,3.6,0,7);g.fill();g.strokeStyle='#fff';g.lineWidth=1;g.stroke()}});
+  g.globalAlpha=1;g.font='600 12px system-ui';g.textBaseline='middle';
+  const mark=(la,lo,label,sq)=>{const x=X(lo),y=Y(la);g.fillStyle=col;g.strokeStyle='#fff';g.lineWidth=2;g.beginPath();if(sq)g.rect(x-7,y-7,14,14);else{g.moveTo(x,y-9);g.lineTo(x+9,y+7);g.lineTo(x-9,y+7);g.closePath()}g.fill();g.stroke();
+   const tw=g.measureText(label).width,lx=x+12+tw>W?x-12-tw:x+12;g.fillStyle=css('--card');g.globalAlpha=.85;g.fillRect(lx-3,y-9,tw+6,18);g.globalAlpha=1;g.fillStyle=fg;g.fillText(label,lx,y)};
+  if(mode==='road')mark(RT.entry[0],RT.entry[1],'City entry: vehicles from '+cur.s.origin_km+' km out',false);else RT.hubs.forEach(h=>mark(h.lat,h.lon,h.name+' hub (funicular)',true));
+  return {active,km,stops}}
+ function drawAll(){if(!cur)return;const t=cur.t0+(+$('mt').value)/60,s=cur.s,hs=H.segments[cur.k]||{};$('mto').textContent=hh(t);
+  const a=draw('mc_road',cur.road,'road',t),b=draw('mc_cst',cur.cst,'cst',t),n=r=>r.reduce((x,y)=>x+y.n,0),tk=r=>r.reduce((x,y)=>x+y.km,0),ap=2*s.origin_km*s.road.length;
+  const tile=(x,y,c)=>`<div class="kpi ${c}"><b>${x}</b><span>${y}</span></div>`;
+  $('mk_road').innerHTML=tile(s.road.length,'vehicles driving in from outside ('+a.active+' in the city now)','road')+tile(f0(a.km)+' km','driven in the city (of '+f0(tk(s.road))+')','road')+
+   tile(f0(ap)+' km','on the approach roads, there and back','road')+tile(hs.road_base?f1(hs.road_base):'–','CHF per pallet','road');
+  $('mk_cst').innerHTML=tile(s.cst.length,'short runs from '+RT.hubs.length+' hubs ('+b.active+' out now)','')+tile(f0(b.km)+' km','driven in the city (of '+f0(tk(s.cst))+')','')+
+   tile('0 km','on the approach roads: goods arrive underground','')+tile(hs.cst?f1(hs.cst):'–','CHF per pallet, before the main haul','');
+  const dk=tk(s.road)+ap-tk(s.cst),cl=Math.max(...s.cst.map(r=>r.km)),rl=Math.max(...s.road.map(r=>r.km));
+  $('mverdict').innerHTML=`${f0(s.points)} delivery points. Road: ${f0(tk(s.road)+ap)} vehicle-km above ground. CST: ${f0(tk(s.cst))}. <span class="${dk>=0?'yes':'no'}">${f0(Math.abs(dk))} km ${dk>=0?'fewer':'more'} on the streets every morning.</span>`;
+  $('mnote').textContent=`Every line is a run computed by the routing engine on real OpenStreetMap delivery points, ${RT.streets?'drawn along the real streets (openrouteservice by HeiGIT, map data © OpenStreetMap contributors; geometry and the grey street network are stored in the page, so it works offline)':'drawn as straight lines between stops (no street map is loaded, so the page works offline)'}. One delivery pass is shown; each stop goes to its nearest hub. Longest single run: road ${f1(rl)} km, CST ${f1(cl)} km.${RT.streets?` Measured along the streets the same runs are ${f0(s.road.reduce((x,y)=>x+(y.road_km||y.km),0))} km (road) and ${f0(s.cst.reduce((x,y)=>x+(y.road_km||y.km),0))} km (CST) inside the city; the cost model uses the engine's estimate shown in the tiles.`:''} Road vehicles start ${s.platform?'at the platform':'at the shipper'} ${s.origin_km} km outside the city; delivery window ${hh(s.win[0])}–${hh(s.win[1])}.`}
+ $('mseg').addEventListener('input',()=>{stop();setSeg()});$('mt').addEventListener('input',()=>{stop();drawAll()});
+ function stop(){if(playing){cancelAnimationFrame(playing);playing=null;$('mplay').textContent='▶ Play the morning'}}
+ $('mplay').addEventListener('click',()=>{if(playing){stop();return}const mx=+$('mt').max,st=performance.now();$('mplay').textContent='❚❚ Pause';
+  const step=now=>{const v=Math.min(mx,(now-st)/14000*mx);$('mt').value=v;drawAll();if(v<mx)playing=requestAnimationFrame(step);else stop()};playing=requestAnimationFrame(step)});
+ addEventListener('resize',drawAll);matchMedia('(prefers-color-scheme:dark)').addEventListener('change',drawAll);setSeg()}
+else if($('map'))$('map').style.display='none';
+
+// ---- one-at-a-time screening of every numeric assumption ----
+const SC=DATA.screen;
+if(SC){const R=SC.rows,mag=r=>Math.max(Math.abs(r.lo||0),Math.abs(r.hi||0)),sg=x=>x==null?'n/a':(x>0?'+':'')+f1(x),top=R.slice(0,15),mx=mag(top[0])||1;
+ const small=R.filter(r=>mag(r)<0.5).length,zero=R.filter(r=>mag(r)===0).length,inf=R.filter(r=>r.err&&r.err.length).length;
+ $('scnote').textContent=`Each of ${SC.n} numeric assumptions in the engine was moved by ±20% (delivery windows by ±30 minutes), one at a time, with a full re-run each time. Bars show the change in the city result (base ${f1(SC.base)} CHF per pallet for the main haul): left of the line worse, right better. ${small} of ${SC.n} move it by less than 0.5 CHF; ${zero} of those not at all.${inf?` ${inf} have a side with no feasible plan (shown as n/a).`:''}`;
+ const bar=(v)=>{const w=(100*Math.abs(v||0)/mx).toFixed(1);return v==null?['','']:v<0?[`<i class="dn" style="width:${w}%"></i>`,'']:['',`<i class="up" style="width:${w}%"></i>`]};
+ $('tornado').innerHTML='<div class="trow mut"><span></span><div style="text-align:right;padding-right:8px">worse</div><div style="padding-left:8px">better</div><b></b></div>'+
+  top.map(r=>{const a=bar(r.lo),b=bar(r.hi);return `<div class="trow" title="${r.name}"><span>${r.name}</span><div class="l">${a[0]}${b[0]}</div><div class="r">${a[1]}${b[1]}</div><b>${sg(r.lo)} / ${sg(r.hi)}</b></div>`}).join('')+
+  '<div class="mut" style="margin-top:6px">Numbers at the right: effect of −20% / +20%, CHF per pallet.</div>';
+ $('sctab').innerHTML='<tr><th>Assumption</th><th>Group</th><th>Step</th><th>−</th><th>+</th></tr>'+R.map(r=>`<tr><td>${r.name}</td><td>${r.group}</td><td>${r.note}</td><td class="${(r.lo||0)<0?'no':''}">${sg(r.lo)}</td><td class="${(r.hi||0)<0?'no':''}">${sg(r.hi)}</td></tr>`).join('')}
+else if($('screen'))$('screen').style.display='none';
+// ---- day plan ----
+const D=DATA.dayplan;
+if(D){const last=D.steps[D.steps.length-1];
+ const P={before:{...D.before,margin_day_base:D.steps[0].margin_day_base,inbound:D.profiles.before.inbound,revenue:D.tariff.before.revenue},
+  after:{...D.after,margin_day_base:last.margin_day_base,inbound:D.profiles.after.inbound,revenue:D.tariff.after.revenue},B:D.alternative_B_nonfood_preload};
+ function drender(){const key=$('plan').value,p=P[key],b=P.before,rv=n=>p.revenue&&p.revenue[n]?p.revenue[n].base:null;
+  $('dkpis').innerHTML=kpi([[f0(p.peak_in),'Peak containers per hour in (today '+f0(b.peak_in)+')'],[f1(p.saturation_x.binding)+'×','Zurich volume the line can take'],
+   [p.vehicles,'Last-mile vehicles (today '+b.vehicles+')'],[f0(p.peak_vehicles_in_use),'Vehicles in use at peak'],[f0(p.peak_handling_workers),'Hub workers at peak'],
+   [f1(p.cst_per_eup),'Hub chain, CHF per EUP'],[f0(p.margin_day_base),'Room for main haul, CHF a day']]);
+  const W=1000,Hh=220,pad=30,mx=1800,bw=(W-2*pad)/24,Y=v=>Hh-pad-Math.min(v,mx)/mx*(Hh-2*pad),inb=p.inbound||[];
+  $('dchart').innerHTML=inb.map((v,h)=>`<rect x="${pad+h*bw+3}" y="${Y(v)}" width="${bw-6}" height="${Hh-pad-Y(v)}" rx="2" fill="var(--bar)"/>`).join('')+
+   b.inbound.map((v,h)=>`<rect x="${pad+h*bw+1}" y="${Y(v)}" width="${bw-2}" height="${Hh-pad-Y(v)}" fill="none" stroke="var(--fg)" stroke-width="1"/>`).join('')+
+   `<line x1="${pad}" x2="${W-pad}" y1="${Y(1800)}" y2="${Y(1800)}" stroke="var(--no)" stroke-dasharray="4 3"/><text x="${W-pad}" y="${Y(1800)+14}" font-size="12" text-anchor="end" fill="var(--mut)">1,800 per hour</text>
+   <line x1="${pad}" x2="${W-pad}" y1="${Hh-pad}" y2="${Hh-pad}" stroke="var(--line)"/>`+
+   [0,3,6,9,12,15,18,21].map(h=>`<text x="${pad+h*bw+bw/2}" y="${Hh-8}" font-size="12" text-anchor="middle" fill="var(--mut)">${String(h).padStart(2,'0')}:00</text>`).join('');
+  const rows=[['1_band','One price'],['2_bands','Two time bands'],['3_bands','Three time bands']].map(([n,l])=>{const r=rv(n);return r?`<tr><td>${l}</td><td>${Object.entries(r.prices).map(([k,v])=>k+' '+f1(v)).join(' / ')}</td><td>${f0(r.eup_day)}</td><td>${f0(r.revenue_day)}</td></tr>`:''}).join('');
+  $('dtab').innerHTML='<tr><th>Main-haul tariff</th><th>Price, CHF per EUP</th><th>Pallets riding</th><th>Funicular revenue, CHF a day</th></tr>'+rows;
+  $('dnote').textContent=key==='before'?'Bands: '+Object.entries(D.bands.definition).map(([k,v])=>k+' = '+v).join('; ')+'.':(p.what||'Moves applied: '+D.steps.slice(1).map(s=>s.key).join(', ')+'.')+' Not moved: '+D.not_moved+'.'}
+ $('plan').addEventListener('input',drender);drender()}
+else $('dkpis').textContent='No dayplan.json in this build.';
+</script></body></html>

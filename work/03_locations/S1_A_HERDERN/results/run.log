@@ -28,3 +28,13 @@ A2_pfingstweid base55 osrm t5 65.14 70.45 2.26 {'cargobike': 0, 'evan': 5, 'etru
 A_orig base55 detour1.5 t4 64.76 70.83 2.64 {'cargobike': 0, 'evan': 4, 'etruck18': 1} 12s
 A2_pfingstweid scale:100 osrm t5 70.68 59.61 3.05 {'cargobike': 1, 'evan': 8, 'etruck18': 3} 15s
 A_orig base55 detour1.5 t5 64.76 70.83 2.64 {'cargobike': 0, 'evan': 4, 'etruck18': 1} 15s
+37 tasks
+8 remaining
+A1_schlachthof SENS +5 min per stop t4 72.39 63.21 2.39 {'cargobike': 0, 'evan': 6, 'etruck18': 0} 12s
+A1_schlachthof SENS no outdoor loading before 06:00 t4 74.67 60.93 2.63 {'cargobike': 0, 'evan': 7, 'etruck18': 1} 12s
+A1_schlachthof SENS Kreis7-8 heavy (+20 EUP) t4 68.99 66.19 3.02 {'cargobike': 1, 'evan': 6, 'etruck18': 2} 12s
+A1_schlachthof SENS control: all-area clones to 75 EUP t4 68.85 64.4 2.52 {'cargobike': 1, 'evan': 6, 'etruck18': 1} 12s
+A1_schlachthof SENS no outdoor loading before 06:00 t5 74.67 60.93 2.63 {'cargobike': 0, 'evan': 7, 'etruck18': 1} 15s
+A1_schlachthof SENS +5 min per stop t5 72.39 63.21 2.39 {'cargobike': 0, 'evan': 6, 'etruck18': 0} 15s
+A1_schlachthof SENS Kreis7-8 heavy (+20 EUP) t5 68.99 66.19 3.02 {'cargobike': 1, 'evan': 6, 'etruck18': 2} 15s
+A1_schlachthof SENS control: all-area clones to 75 EUP t5 68.85 64.4 2.52 {'cargobike': 1, 'evan': 6, 'etruck18': 1} 15s

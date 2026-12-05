@@ -1,0 +1,704 @@
+[
+ {
+  "id": "node/299610794",
+  "name": "Porsche Service Zentrum Zürich",
+  "lat": 47.3901555,
+  "lon": 8.4921812
+ },
+ {
+  "id": "node/678309351",
+  "name": "Memphis Garage AG",
+  "lat": 47.3982923,
+  "lon": 8.6066773
+ },
+ {
+  "id": "node/678309352",
+  "name": "Garage Piccolo",
+  "lat": 47.3982396,
+  "lon": 8.6068929
+ },
+ {
+  "id": "node/733637430",
+  "name": "Imfeld Garage",
+  "lat": 47.3884875,
+  "lon": 8.5348056
+ },
+ {
+  "id": "node/771367699",
+  "name": "Corner Garage",
+  "lat": 47.4227366,
+  "lon": 8.5507486
+ },
+ {
+  "id": "node/1023889048",
+  "name": "Autocenter Oerlikon",
+  "lat": 47.4071589,
+  "lon": 8.5472962
+ },
+ {
+  "id": "node/1359733102",
+  "name": "Garage Elefant",
+  "lat": 47.3626493,
+  "lon": 8.5680141
+ },
+ {
+  "id": "node/1524584217",
+  "name": "AmaxX",
+  "lat": 47.4040673,
+  "lon": 8.560423
+ },
+ {
+  "id": "node/1524584235",
+  "name": "Semes Automobile GmbH",
+  "lat": 47.4040408,
+  "lon": 8.5612231
+ },
+ {
+  "id": "node/1525269370",
+  "name": "Garage Wipkingen",
+  "lat": 47.391097,
+  "lon": 8.5269577
+ },
+ {
+  "id": "node/1528037437",
+  "name": "Siewerdt-Garage AG",
+  "lat": 47.4039902,
+  "lon": 8.5674051
+ },
+ {
+  "id": "node/1557986232",
+  "name": "Turicum Automobile GmbH",
+  "lat": 47.4055056,
+  "lon": 8.5740576
+ },
+ {
+  "id": "node/1669936221",
+  "name": "Garage Europabrücke AG",
+  "lat": 47.3888085,
+  "lon": 8.4915988
+ },
+ {
+  "id": "node/1811285406",
+  "name": "Seebach-Garage",
+  "lat": 47.4271843,
+  "lon": 8.5524195
+ },
+ {
+  "id": "node/2006400506",
+  "name": "Garage Ofner AG",
+  "lat": 47.3453507,
+  "lon": 8.5291684
+ },
+ {
+  "id": "node/2330422818",
+  "name": "Kindlimann AG",
+  "lat": 47.3887425,
+  "lon": 8.4847923
+ },
+ {
+  "id": "node/2539720336",
+  "name": "Duetto Automobile GmbH",
+  "lat": 47.4062689,
+  "lon": 8.4620841
+ },
+ {
+  "id": "node/2670675478",
+  "name": "E. Greutmann Carroserie",
+  "lat": 47.4259285,
+  "lon": 8.4975331
+ },
+ {
+  "id": "node/2831939792",
+  "name": "Garage Autoport AG",
+  "lat": 47.3720082,
+  "lon": 8.5216796
+ },
+ {
+  "id": "node/3221606444",
+  "name": "Lochergut-Garage AG",
+  "lat": 47.3766981,
+  "lon": 8.5174914
+ },
+ {
+  "id": "node/3223687826",
+  "name": "Garage dell'Anna",
+  "lat": 47.3828817,
+  "lon": 8.5477614
+ },
+ {
+  "id": "node/3484285062",
+  "name": "Sommerhalder",
+  "lat": 47.3603653,
+  "lon": 8.5684251
+ },
+ {
+  "id": "node/3529959784",
+  "name": "Cuda Marine-Power GmbH",
+  "lat": 47.4302184,
+  "lon": 8.4660441
+ },
+ {
+  "id": "node/3620863228",
+  "name": "Garage Resegatti",
+  "lat": 47.3751968,
+  "lon": 8.4900521
+ },
+ {
+  "id": "node/3733541445",
+  "name": "Garage Schäfer",
+  "lat": 47.3444197,
+  "lon": 8.5351399
+ },
+ {
+  "id": "node/3744088331",
+  "name": "Garage Lika",
+  "lat": 47.3971726,
+  "lon": 8.4503162
+ },
+ {
+  "id": "node/3881641487",
+  "name": "Sieber AG",
+  "lat": 47.4106075,
+  "lon": 8.4521329
+ },
+ {
+  "id": "node/4198332586",
+  "name": "Scarcella Garage",
+  "lat": 47.4182788,
+  "lon": 8.5486957
+ },
+ {
+  "id": "node/4272229187",
+  "name": "octane 126 AG",
+  "lat": 47.4082508,
+  "lon": 8.5915214
+ },
+ {
+  "id": "node/4423506811",
+  "name": "Garage Eichmann",
+  "lat": 47.4312666,
+  "lon": 8.5721442
+ },
+ {
+  "id": "node/4491255489",
+  "name": "Weinmann Service",
+  "lat": 47.378881,
+  "lon": 8.4913693
+ },
+ {
+  "id": "node/4565782958",
+  "name": "Pfenninger Autos",
+  "lat": 47.3384437,
+  "lon": 8.6201136
+ },
+ {
+  "id": "node/4820601026",
+  "name": "Garage Preisig",
+  "lat": 47.3943301,
+  "lon": 8.5298135
+ },
+ {
+  "id": "node/4935627362",
+  "name": "Semes Automobile",
+  "lat": 47.4046361,
+  "lon": 8.5564589
+ },
+ {
+  "id": "node/4942450559",
+  "name": "Garage H.U. Eugster",
+  "lat": 47.3900597,
+  "lon": 8.5347262
+ },
+ {
+  "id": "node/4942450560",
+  "name": "Porsche Zentrum Zürich",
+  "lat": 47.3536266,
+  "lon": 8.5561257
+ },
+ {
+  "id": "node/4961745840",
+  "name": "Garage Zurlinde",
+  "lat": 47.3751342,
+  "lon": 8.5144349
+ },
+ {
+  "id": "node/4961745841",
+  "name": "Zurlinde Garage",
+  "lat": 47.3747469,
+  "lon": 8.518326
+ },
+ {
+  "id": "node/4963884370",
+  "name": "Bernina-Garage Werkstatt",
+  "lat": 47.372582,
+  "lon": 8.5203218
+ },
+ {
+  "id": "node/4977482170",
+  "name": "Binelli Group Zürich",
+  "lat": 47.3830078,
+  "lon": 8.4994312
+ },
+ {
+  "id": "node/4977482196",
+  "name": "Peter Zahnd",
+  "lat": 47.3693071,
+  "lon": 8.5012443
+ },
+ {
+  "id": "node/5032294049",
+  "name": "ABS",
+  "lat": 47.4179711,
+  "lon": 8.541316
+ },
+ {
+  "id": "node/5086740780",
+  "name": "Wydler Motorsport",
+  "lat": 47.3953813,
+  "lon": 8.6023275
+ },
+ {
+  "id": "node/5086740783",
+  "name": "Lucky Car",
+  "lat": 47.3950642,
+  "lon": 8.6021697
+ },
+ {
+  "id": "node/5100506928",
+  "name": "Hansa-Garage",
+  "lat": 47.4125089,
+  "lon": 8.5571461
+ },
+ {
+  "id": "node/5177750656",
+  "name": "Garage Seeberger AG",
+  "lat": 47.3977945,
+  "lon": 8.4887443
+ },
+ {
+  "id": "node/5370500699",
+  "name": "Wehntaler Autoservice",
+  "lat": 47.4125679,
+  "lon": 8.5239121
+ },
+ {
+  "id": "node/5759612722",
+  "name": "Garage Waldburg",
+  "lat": 47.3460328,
+  "lon": 8.5932349
+ },
+ {
+  "id": "node/6034011572",
+  "name": "Hirschen-Garage",
+  "lat": 47.4037882,
+  "lon": 8.5689469
+ },
+ {
+  "id": "node/6034214475",
+  "name": "",
+  "lat": 47.3384126,
+  "lon": 8.619235
+ },
+ {
+  "id": "node/6437897731",
+  "name": "Waldegg-Garage",
+  "lat": 47.3691075,
+  "lon": 8.4455816
+ },
+ {
+  "id": "node/6533481284",
+  "name": "Carglass",
+  "lat": 47.3859162,
+  "lon": 8.4957394
+ },
+ {
+  "id": "node/6564906087",
+  "name": "Garage A. Zwicky AG",
+  "lat": 47.4035688,
+  "lon": 8.4967186
+ },
+ {
+  "id": "node/6670175123",
+  "name": "Carrosserie Nino",
+  "lat": 47.4010709,
+  "lon": 8.6145369
+ },
+ {
+  "id": "node/6760583055",
+  "name": "Wespe",
+  "lat": 47.387754,
+  "lon": 8.4959473
+ },
+ {
+  "id": "node/6780564489",
+  "name": "Agentara",
+  "lat": 47.4022958,
+  "lon": 8.552284
+ },
+ {
+  "id": "node/6796880982",
+  "name": "Euromaster",
+  "lat": 47.4130878,
+  "lon": 8.6248482
+ },
+ {
+  "id": "node/6796912893",
+  "name": "Garage b.a.b.",
+  "lat": 47.4119733,
+  "lon": 8.626723
+ },
+ {
+  "id": "node/6796912894",
+  "name": "Uso",
+  "lat": 47.4119292,
+  "lon": 8.6269846
+ },
+ {
+  "id": "node/6929826085",
+  "name": "",
+  "lat": 47.4394289,
+  "lon": 8.4570137
+ },
+ {
+  "id": "node/7598179730",
+  "name": "Euromaster",
+  "lat": 47.3879973,
+  "lon": 8.5190895
+ },
+ {
+  "id": "node/7611861912",
+  "name": "Garage Iselin",
+  "lat": 47.3387277,
+  "lon": 8.5683757
+ },
+ {
+  "id": "node/8676504433",
+  "name": "Meier & Rohner",
+  "lat": 47.4147803,
+  "lon": 8.6202483
+ },
+ {
+  "id": "node/9378497107",
+  "name": "Emil Frey AG Zollikon",
+  "lat": 47.3443161,
+  "lon": 8.5668973
+ },
+ {
+  "id": "node/9947879895",
+  "name": "Auto Stop Garage",
+  "lat": 47.4179222,
+  "lon": 8.5460911
+ },
+ {
+  "id": "node/10036110847",
+  "name": "Axpert",
+  "lat": 47.3883875,
+  "lon": 8.5247727
+ },
+ {
+  "id": "node/10080734673",
+  "name": "Carglass",
+  "lat": 47.4037831,
+  "lon": 8.5338502
+ },
+ {
+  "id": "node/10080734674",
+  "name": "Corner Garage",
+  "lat": 47.4036597,
+  "lon": 8.5335793
+ },
+ {
+  "id": "node/10143100470",
+  "name": "Autospenglerei U. Siegrist",
+  "lat": 47.3928309,
+  "lon": 8.4905513
+ },
+ {
+  "id": "node/10210196498",
+  "name": "ProAuto",
+  "lat": 47.4146247,
+  "lon": 8.5502243
+ },
+ {
+  "id": "node/10233189923",
+  "name": "Punto Auto",
+  "lat": 47.4024571,
+  "lon": 8.5524458
+ },
+ {
+  "id": "node/10285997636",
+  "name": "Almaz Garage",
+  "lat": 47.4299271,
+  "lon": 8.5405322
+ },
+ {
+  "id": "node/10753707884",
+  "name": "Garage Koller",
+  "lat": 47.3814277,
+  "lon": 8.5098499
+ },
+ {
+  "id": "node/10824269550",
+  "name": "Royal Autogarage",
+  "lat": 47.3725769,
+  "lon": 8.5256665
+ },
+ {
+  "id": "node/10824388828",
+  "name": "Royal Autogarage",
+  "lat": 47.3718331,
+  "lon": 8.5113312
+ },
+ {
+  "id": "node/10829768793",
+  "name": "DESA Autoglass",
+  "lat": 47.4125691,
+  "lon": 8.557145
+ },
+ {
+  "id": "node/11049547941",
+  "name": "Allenmoos Garage",
+  "lat": 47.4067451,
+  "lon": 8.5382781
+ },
+ {
+  "id": "node/11049551969",
+  "name": "Müller Automobile AG",
+  "lat": 47.4076772,
+  "lon": 8.5382895
+ },
+ {
+  "id": "node/11212258897",
+  "name": "Stood Autogarage",
+  "lat": 47.330794,
+  "lon": 8.5163941
+ },
+ {
+  "id": "node/11232521084",
+  "name": "Binelli Group Zürich - Werkstatt",
+  "lat": 47.3812686,
+  "lon": 8.5008018
+ },
+ {
+  "id": "node/11734867446",
+  "name": "Indicar",
+  "lat": 47.3864132,
+  "lon": 8.5026866
+ },
+ {
+  "id": "node/11745995426",
+  "name": "SW Garage",
+  "lat": 47.4123308,
+  "lon": 8.54685
+ },
+ {
+  "id": "node/11746020040",
+  "name": "City Motors",
+  "lat": 47.4120871,
+  "lon": 8.5463926
+ },
+ {
+  "id": "node/11749610048",
+  "name": "Langächer Garage AG",
+  "lat": 47.3413845,
+  "lon": 8.4724647
+ },
+ {
+  "id": "node/11847969917",
+  "name": "Asscar",
+  "lat": 47.3789176,
+  "lon": 8.5097693
+ },
+ {
+  "id": "node/11891939239",
+  "name": "Scheiwiller AG",
+  "lat": 47.3799058,
+  "lon": 8.5076216
+ },
+ {
+  "id": "node/11989815122",
+  "name": "Jenatschgarage Service",
+  "lat": 47.3398765,
+  "lon": 8.5311909
+ },
+ {
+  "id": "node/12310154350",
+  "name": "Dorfgarage Zumikon",
+  "lat": 47.3363136,
+  "lon": 8.6200458
+ },
+ {
+  "id": "node/12374383298",
+  "name": "Linde Carrosserie AG",
+  "lat": 47.3802427,
+  "lon": 8.4942206
+ },
+ {
+  "id": "node/12466919971",
+  "name": "Rauti Garage",
+  "lat": 47.3837159,
+  "lon": 8.4839694
+ },
+ {
+  "id": "node/12470915370",
+  "name": "BestDrive",
+  "lat": 47.3815056,
+  "lon": 8.4924045
+ },
+ {
+  "id": "node/12492103440",
+  "name": "H. Gasser",
+  "lat": 47.3747723,
+  "lon": 8.4947402
+ },
+ {
+  "id": "node/12570789477",
+  "name": "Baggieri",
+  "lat": 47.388219,
+  "lon": 8.4899799
+ },
+ {
+  "id": "node/12570908922",
+  "name": "Carsen",
+  "lat": 47.3876993,
+  "lon": 8.4941962
+ },
+ {
+  "id": "node/12647157176",
+  "name": "Auto Ecker AG",
+  "lat": 47.3788761,
+  "lon": 8.4909843
+ },
+ {
+  "id": "node/12690755508",
+  "name": "Sabri's Garage",
+  "lat": 47.3601291,
+  "lon": 8.5604479
+ },
+ {
+  "id": "node/12691652250",
+  "name": "Hyundai",
+  "lat": 47.3201175,
+  "lon": 8.5210708
+ },
+ {
+  "id": "node/12703375011",
+  "name": "Seiler Classics",
+  "lat": 47.3253201,
+  "lon": 8.4695083
+ },
+ {
+  "id": "node/12785889040",
+  "name": "Pneu Schaller",
+  "lat": 47.3935929,
+  "lon": 8.4724718
+ },
+ {
+  "id": "node/13064904472",
+  "name": "Garage V. Zanoli",
+  "lat": 47.4117406,
+  "lon": 8.4558759
+ },
+ {
+  "id": "node/13072777694",
+  "name": "BMW Service",
+  "lat": 47.3261897,
+  "lon": 8.5304311
+ },
+ {
+  "id": "node/13604774063",
+  "name": "Garage & Transport Bajrami",
+  "lat": 47.4214103,
+  "lon": 8.6004014
+ },
+ {
+  "id": "node/14023888546",
+  "name": "Garage Lentini",
+  "lat": 47.400028,
+  "lon": 8.6070025
+ },
+ {
+  "id": "node/14219543959",
+  "name": "Garage Schweizer Zumikon",
+  "lat": 47.3378878,
+  "lon": 8.620164
+ },
+ {
+  "id": "way/31566382",
+  "name": "Garage Wiedikon",
+  "lat": 47.3616788,
+  "lon": 8.5138954
+ },
+ {
+  "id": "way/33051494",
+  "name": "M&M Carrosserie & Garage",
+  "lat": 47.4194784,
+  "lon": 8.5044239
+ },
+ {
+  "id": "way/34100244",
+  "name": "Letzigraben Garage",
+  "lat": 47.3783304,
+  "lon": 8.4999852
+ },
+ {
+  "id": "way/43054084",
+  "name": "Züri Garage AG",
+  "lat": 47.3794832,
+  "lon": 8.552548
+ },
+ {
+  "id": "way/53017971",
+  "name": "Häusermann",
+  "lat": 47.39537,
+  "lon": 8.4858062
+ },
+ {
+  "id": "way/61587938",
+  "name": "Ernst Ruckstuhl Automobile AG",
+  "lat": 47.3530741,
+  "lon": 8.5256325
+ },
+ {
+  "id": "way/99294714",
+  "name": "",
+  "lat": 47.413546,
+  "lon": 8.5497526
+ },
+ {
+  "id": "way/271204201",
+  "name": "Ortsgarage",
+  "lat": 47.3598225,
+  "lon": 8.5952216
+ },
+ {
+  "id": "way/342616346",
+  "name": "Garage von Koerber GmbH",
+  "lat": 47.3692779,
+  "lon": 8.5012409
+ },
+ {
+  "id": "way/406593717",
+  "name": "Hürstwald-Garage",
+  "lat": 47.4152621,
+  "lon": 8.5180335
+ },
+ {
+  "id": "way/421494034",
+  "name": "Firststop",
+  "lat": 47.4155383,
+  "lon": 8.548529
+ },
+ {
+  "id": "way/448509236",
+  "name": "",
+  "lat": 47.4157923,
+  "lon": 8.562736
+ },
+ {
+  "id": "way/1264214057",
+  "name": "Garage Schlieren",
+  "lat": 47.3991187,
+  "lon": 8.4494847
+ }
+]

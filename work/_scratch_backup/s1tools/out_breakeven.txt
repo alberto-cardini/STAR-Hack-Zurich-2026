@@ -1,0 +1,21 @@
+== Break-even grid (synthetic area around Zurich centre, hub = candidate A) ==
+{'window': '05:00-07:00', 'eup_per_stop': 0.5, 'spacing_km': 0.5, 'eup_day': 30, 'hub_chain': 162.38, 'road': 446.91, 'max_main_haul': 284.53, 'late': 0, 'solver': 'ortools_multitrip_vrptw'}
+{'window': '05:00-07:00', 'eup_per_stop': 0.5, 'spacing_km': 0.5, 'eup_day': 100, 'hub_chain': 177.72, 'road': 448.51, 'max_main_haul': 270.79, 'late': 0, 'solver': 'nearest_neighbour'}
+{'window': '05:00-07:00', 'eup_per_stop': 0.5, 'spacing_km': 2.0, 'eup_day': 30, 'hub_chain': 223.96, 'road': 446.91, 'max_main_haul': 222.94, 'late': 0, 'solver': 'ortools_multitrip_vrptw'}
+{'window': '05:00-07:00', 'eup_per_stop': 0.5, 'spacing_km': 2.0, 'eup_day': 100, 'hub_chain': 274.12, 'road': 448.51, 'max_main_haul': 174.39, 'late': 0, 'solver': 'nearest_neighbour'}
+{'window': '05:00-07:00', 'eup_per_stop': 1.0, 'spacing_km': 0.5, 'eup_day': 30, 'hub_chain': 134.43, 'road': 227.91, 'max_main_haul': 93.48, 'late': 0, 'solver': 'ortools_multitrip_vrptw'}
+{'window': '05:00-07:00', 'eup_per_stop': 1.0, 'spacing_km': 0.5, 'eup_day': 100, 'hub_chain': 167.7, 'road': 231.11, 'max_main_haul': 63.4, 'late': 0, 'solver': 'nearest_neighbour'}
+{'window': '05:00-07:00', 'eup_per_stop': 1.0, 'spacing_km': 2.0, 'eup_day': 30, 'hub_chain': 185.85, 'road': 227.91, 'max_main_haul': 42.06, 'late': 0, 'solver': 'nearest_neighbour'}
+{'window': '05:00-07:00', 'eup_per_stop': 1.0, 'spacing_km': 2.0, 'eup_day': 100, 'hub_chain': 191.37, 'road': 231.11, 'max_main_haul': 39.74, 'late': 0, 'solver': 'nearest_neighbour'}
+{'window': '05:00-07:00', 'eup_per_stop': 2.0, 'spacing_km': 0.5, 'eup_day': 30, 'hub_chain': 77.48, 'road': 118.41, 'max_main_haul': 40.92, 'late': 0, 'solver': 'ortools_multitrip_vrptw'}
+{'window': '05:00-07:00', 'eup_per_stop': 2.0, 'spacing_km': 0.5, 'eup_day': 100, 'hub_chain': 81.35, 'road': 120.01, 'max_main_haul': 38.66, 'late': 0, 'solver': 'ortools_multitrip_vrptw'}
+{'window': '05:00-07:00', 'eup_per_stop': 2.0, 'spacing_km': 2.0, 'eup_day': 30, 'hub_chain': 100.97, 'road': 118.41, 'max_main_haul': 17.44, 'late': 0, 'solver': 'ortools_multitrip_vrptw'}
+{'window': '05:00-07:00', 'eup_per_stop': 2.0, 'spacing_km': 2.0, 'eup_day': 100, 'hub_chain': 175.13, 'road': 120.01, 'max_main_haul': -55.12, 'late': 0, 'solver': 'nearest_neighbour'}
+{'window': '05:00-07:00', 'eup_per_stop': 4.0, 'spacing_km': 0.5, 'eup_day': 30, 'hub_chain': 72.53, 'road': 68.65, 'max_main_haul': -3.88, 'late': 0, 'solver': 'ortools_multitrip_vrptw'}
+{'window': '05:00-07:00', 'eup_per_stop': 4.0, 'spacing_km': 0.5, 'eup_day': 100, 'hub_chain': 91.42, 'road': 66.86, 'max_main_haul': -24.57, 'late': 0, 'solver': 'nearest_neighbour'}
+{'window': '05:00-07:00', 'eup_per_stop': 4.0, 'spacing_km': 2.0, 'eup_day': 30, 'hub_chain': 75.51, 'road': 68.65, 'max_main_haul': -6.86, 'late': 0, 'solver': 'ortools_multitrip_vrptw'}
+{'window': '05:00-07:00', 'eup_per_stop': 4.0, 'spacing_km': 2.0, 'eup_day': 100, 'hub_chain': 94.05, 'road': 66.86, 'max_main_haul': -27.2, 'late': 0, 'solver': 'nearest_neighbour'}
+{'window': '06:00-10:00', 'eup_per_stop': 0.5, 'spacing_km': 0.5, 'eup_day': 30, 'hub_chain': 101.25, 'road': 180.93, 'max_main_haul': 79.67, 'late': 0, 'solver': 'ortools_multitrip_vrptw*'}
+{'window': '06:00-10:00', 'eup_per_stop': 0.5, 'spacing_km': 0.5, 'eup_day': 100, 'hub_chain': 111.96, 'road': 178.95, 'max_main_haul': 66.99, 'late': 0, 'solver': 'ortools_multitrip_vrptw'}
+{'window': '06:00-10:00', 'eup_per_stop': 0.5, 'spacing_km': 2.0, 'eup_day': 30, 'hub_chain': 146.26, 'road': 180.93, 'max_main_haul': 34.67, 'late': 0, 'solver': 'ortools_multitrip_vrptw'}
+{'window': '06:00-10:00', 'eup_per_stop': 0.5, 'spacing_km': 2.0, 'eup_day': 100, 'hub_chain': 230.06, 'road': 178.95, 'max_main_haul': -51.11, 'late': 0, 'solver': 'nearest_neighbour'}

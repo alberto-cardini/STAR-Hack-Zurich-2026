@@ -1,0 +1,555 @@
+===== README A1:A35
+A1 'CST Data Pack – START Hack Zurich 2026'
+A2 'Version November 2026'
+A4 'Purpose'
+A5 'Cost and system data for the CST case. All figures are public or non-critical. There are no figures for the m
+A7 'Sheets'
+A8 '1_Road_Baseline – truck cost rates and surcharges for the road benchmark'
+A9 '2_Vehicle_Costs – full cost rates for delivery vans and trucks (diesel and electric)'
+A10 '3_Hub_Space – space costs by location type (market rents); other hub costs are your assumptions'
+A11 '4_Handling – handling cost and time by handling type'
+A12 '5_System – CST system specifications (capacity, cycle time)'
+A13 '6_Hub_and_Area – your hub and service area (your assumptions)'
+A14 '7_Volumes – volumes and delivery profiles (your assumptions)'
+A15 '8_Staff_Emissions – hub staff cost per hour and emission factors'
+A17 'Rules'
+A18 'All figures per Euro-pallet (EUP, 1200 × 800 mm). One CST container carries 1 EUP or 2 roll containers.'
+A19 'Costs in CHF, excl. VAT.'
+A20 'Keep CST data and your own assumptions clearly separated in your model.'
+A21 'System boundary: both chains start at the consolidation hub. Road = direct truck from there to the customer; 
+A22 'Using CST data: use this file only for this hack. Do not publish it (e.g. in a public code repository) and de
+A24 'Colour code'
+A25 'Blue text = source data · Black text = formula · "Your assumption" = to be set and labeled by your team'
+A27 'Sources'
+A28 'Road surcharges: congestion = average of carrier surcharges 2025; fuel = ASTAG fuel table 2026; service surch
+A29 'Vehicle cost rates: CST calculation based on the ASTAG cost model (Selbstkostenrechnung), validated 12/2024.'
+A30 'Handling: simple full-cost estimate for general cargo handling (industry ranges).'
+A31 'Hub space: derived from JLL, Logistikmarkt Schweiz 2026 and IMMOBILIA 11/2026.'
+A32 'Handling and off-hours/chilled surcharges: Citytrans GmbH price list 04/2025; Fulfillment Service price list.
+A33 'E-cargo bike costs and vehicle pallet capacities are not provided: research them and label your assumptions.'
+A34 'Staff cost: lohncheck.ch (Q1 2026). Emission factors: mobitool (PSI), ewz.'
+A35 'New-build reference hubs: CST rough cost estimates (±25%), anonymised as Land and City.'
+===== 1_Road_Baseline A1:F32
+A1 'Road baseline: cost rates and surcharges for direct truck delivery'
+A2 'Build your road benchmark from these rates: cost of a trip = km x variable rate + hours x fixed rate, plus su
+A3 'Electric trucks: energy consumption is calculated conservatively (18 t: 150 kWh/100 km, 40 t: 250 kWh/100 km,
+A4 'Truck cost rates (own fleet, excl. VAT)'
+A5 'Vehicle'
+B5 'Payload (t)'
+C5 'Variable (CHF/km)'
+D5 'Fixed (CHF/h)'
+E5 'Total (CHF/h)'
+F5 'Total (CHF/km)'
+A6 'Truck 18 t, diesel'
+B6 8
+C6 1.36
+D6 90.92
+E6 126.26
+F6 4.86
+A7 'Truck 18 t, electric'
+B7 6.8
+C7 1.23
+D7 97.68
+E7 129.7
+F7 4.99
+A8 'Semi-trailer 40 t, diesel'
+B8 26
+C8 1.8
+D8 93.01
+E8 163.15
+F8 4.18
+A9 'Semi-trailer 40 t, electric'
+B9 24
+C9 1.71
+D9 101.62
+E9 168.14
+F9 4.31
+A10 'Source: CST calculation based on the ASTAG cost model, 2,000 operating hours and 260 days per year.'
+A11 'The fixed rate per hour already includes the driver (wage, relief driver, social contributions, expenses). Do
+A12 'Surcharges on road transport'
+A13 'Surcharge'
+B13 'Value'
+C13 'Unit'
+D13 'Applies to'
+E13 'Source / note'
+A14 'Congestion surcharge'
+B14 0.0728
+C14 '% of freight'
+D14 'Road transport price'
+E14 'Average of carrier surcharges, 2025. A key lever that makes road transport more expensive in future: test hig
+A15 'Fuel surcharge (diesel, national)'
+B15 0.08
+C15 '% of freight'
+D15 'Diesel vehicles only'
+E15 'ASTAG national fuel table 2026 (source IRU): 0% at CHF 1.64/l, +1% per CHF 0.09/l; 8% applies from CHF 2.315 
+A16 'Advance notice by driver'
+B16 5
+C16 'CHF per order'
+D16 'Delivery'
+E16 'Swiss Post Cargo, Konditionen Zusatzleistungen und Zuschläge, 07/2026'
+A17 'Appointment by customer service'
+B17 5
+C17 'CHF per order'
+D17 'Delivery'
+E17 'Swiss Post Cargo, Konditionen Zusatzleistungen und Zuschläge, 07/2026'
+A18 'Slot booking'
+B18 20
+C18 'CHF per order'
+D18 'Delivery'
+E18 'Swiss Post Cargo, Konditionen Zusatzleistungen und Zuschläge, 07/2026'
+A19 'Delivery by 08:00'
+B19 80
+C19 'CHF per shipment'
+D19 'Delivery'
+E19 'Swiss Post Cargo, Konditionen Zusatzleistungen und Zuschläge, 07/2026'
+A20 'Delivery by 10:00'
+B20 50
+C20 'CHF per shipment'
+D20 'Delivery'
+E20 'Swiss Post Cargo, Konditionen Zusatzleistungen und Zuschläge, 07/2026'
+A21 'Delivery by 12:00'
+B21 30
+C21 'CHF per shipment'
+D21 'Delivery'
+E21 'Swiss Post Cargo, Konditionen Zusatzleistungen und Zuschläge, 07/2026'
+A22 'Fixed time ±30 min'
+B22 80
+C22 'CHF per shipment'
+D22 'Delivery'
+E22 'Swiss Post Cargo, Konditionen Zusatzleistungen und Zuschläge, 07/2026'
+A23 '2-hour time window'
+B23 50
+C23 'CHF per shipment'
+D23 'Delivery'
+E23 'Swiss Post Cargo, Konditionen Zusatzleistungen und Zuschläge, 07/2026'
+A24 'Floor delivery'
+B24 20
+C24 'CHF per 100 kg (min. CHF 30)'
+D24 'Delivery'
+E24 'Swiss Post Cargo, Konditionen Zusatzleistungen und Zuschläge, 07/2026'
+A25 'Waiting time'
+B25 130
+C25 'CHF per hour'
+D25 'Loading / unloading'
+E25 'Beyond 5 min per 1,000 kg included. Swiss Post Cargo, Konditionen Zusatzleistungen und Zuschläge, 07/2026'
+A26 'Pallet exchange'
+B26 0.04
+C26 '% of freight'
+D26 'Shipment'
+E26 '8% for new pallets. Swiss Post Cargo, Konditionen Zusatzleistungen und Zuschläge, 07/2026'
+A27 'Dangerous goods'
+B27 0.1
+C27 '% of freight (CHF 21–55)'
+D27 'Shipment'
+E27 'Swiss Post Cargo, Konditionen Zusatzleistungen und Zuschläge, 07/2026'
+A28 'Off-hours (night, weekend)'
+B28 0.5
+C28 '% of hourly rate'
+D28 'Vehicle and staff hours'
+E28 'Citytrans GmbH, Preisliste B2B 04/2025. Relevant for deliveries before 07:00.'
+A29 'Chilled vehicle'
+B29 0.2
+C29 '% of vehicle tariff'
+D29 'Chilled transport'
+E29 'Citytrans GmbH, Preisliste B2B 04/2025'
+A30 'Not covered: tail lift (usually standard on general cargo vehicles), chilled transport, inner-city zones – us
+A31 'Rules: night driving ban for heavy goods vehicles over 3.5 t (22:00–05:00) and Sunday driving ban; regular ni
+A32 'Lead times: calculate them yourselves (e.g. travel times from OpenRouteService plus loading, unloading and wa
+===== 2_Vehicle_Costs A1:J20
+A1 'Vehicle cost rates for the last mile (excl. VAT)'
+A2 'Source: CST calculation based on the ASTAG cost model, validated 12/2024. Cost of a tour = km × variable rate
+A3 'The fixed rate per hour already includes the driver (wage, relief driver, social contributions, expenses). Do
+A4 'Vehicle'
+B4 'Payload (t)'
+C4 'Purchase price (CHF)'
+D4 'Useful life (years)'
+E4 'km per year'
+F4 'Operating hours per year'
+G4 'Variable (CHF/km)'
+H4 'Fixed (CHF/h)'
+I4 'Total (CHF/h)'
+J4 'Total (CHF/km)'
+A5 'Delivery van 3.5 t, diesel'
+B5 0.85
+C5 82000
+D5 5
+E5 40000
+F5 2000
+G5 0.49
+H5 67.51
+I5 77.25
+J5 3.86
+A6 'Delivery van 3.5 t, electric'
+B6 0.85
+C6 102000
+D6 5
+E6 40000
+F6 2000
+G6 0.48
+H6 69.02
+I6 78.66
+J6 3.93
+A7 'Truck 18 t, diesel'
+B7 8
+C7 215000
+D7 10
+E7 52000
+F7 2000
+G7 1.36
+H7 90.92
+I7 126.26
+J7 4.86
+A8 'Truck 18 t, electric'
+B8 6.8
+C8 385000
+D8 10
+E8 52000
+F8 2000
+G8 1.23
+H8 97.68
+I8 129.7
+J8 4.99
+A9 'Semi-trailer 40 t, diesel'
+B9 26
+C9 236000
+D9 10
+E9 78000
+F9 2000
+G9 1.8
+H9 93.01
+I9 163.15
+J9 4.18
+A10 'Semi-trailer 40 t, electric'
+B10 24
+C10 456000
+D10 10
+E10 78000
+F10 2000
+G10 1.71
+H10 101.62
+I10 168.14
+J10 4.31
+A11 'E-cargo bike'
+B11 'Your assumption'
+A12 'Electric trucks: energy consumption is calculated conservatively (18 t: 150 kWh/100 km, 40 t: 250 kWh/100 km,
+A13 'Tour cost calculator (example)'
+A14 'Vehicle row (from table above)'
+B14 'Truck 18 t, electric'
+A15 'Tour distance (km)'
+B15 60
+A16 'Tour duration (h)'
+B16 8
+A17 'Pallets delivered on tour'
+B17 12
+A18 'Tour cost (CHF)'
+B18 '=B15*INDEX($G$5:$G$10,MATCH(B14,$A$5:$A$10,0))+B16*INDEX($H$5:$H$10,MATCH(B14,$A$5:$A$10,0))'
+A19 'Cost per pallet (CHF)'
+B19 '=IF(B17>0,B18/B17,0)'
+A20 'Example values in blue: change them to test your own tours.'
+===== 3_Hub_Space A1:D36
+A1 'Hub space costs by location type (excl. VAT)'
+A2 'Applies to the consolidation hub and the distribution hub. Market rents for logistics space in Switzerland.'
+A4 'Location type'
+B4 'Low (CHF per m² and year)'
+C4 'High (CHF per m² and year)'
+D4 'Basis'
+A5 'Periphery'
+B5 70
+C5 110
+D5 'Simple, unheated storage (CHF 70–100) up to the Swiss median rent (CHF 110, 2025)'
+A6 'City edge / agglomeration'
+B6 110
+C6 150
+D6 'Swiss median up to the upper end of average logistics space (CHF 90–150)'
+A7 'Inner city'
+B7 150
+C7 260
+D7 'Asking rents in the most expensive markets (canton of Geneva CHF 180–260); Zurich ranks among the most expens
+A8 'Cold storage (any location)'
+B8 200
+C8 'n/a'
+D8 'Cold storage partly above CHF 200; use as a minimum for chilled zones'
+A10 'Derived by CST from JLL market data (Logistikmarkt Schweiz 2026; IMMOBILIA 11/2026). Choose a value within th
+A12 'Your own assumptions (label them in your model):'
+A13 '– Docks and loading bays'
+A14 '– Handling equipment (pallet trucks, forklifts, conveyors)'
+A15 '– Charging infrastructure and parking for the last-mile fleet'
+A16 '– Space needed per pallet of throughput (m²)'
+A18 'Note: the handling rates in sheet 4_Handling already include equipment, energy, IT and building costs. Use "f
+A21 'New-build reference hubs (CST cost estimates, ±25%, excl. logistics, land and VAT)'
+A22 'Item'
+B22 'Land (rural)'
+C22 'City'
+D22 'Unit'
+A23 'Investment total'
+B23 89500000
+C23 80280000
+D23 'CHF'
+A24 'Gross floor area (GF)'
+B24 30281
+C24 25940
+D24 'm²'
+A25 'Investment per m² GF'
+B25 '=B23/B24'
+C25 '=C23/C24'
+D25 'CHF per m²'
+A26 'of which complementary use (rentable to third parties)'
+B26 20450000
+C26 35760000
+D26 'CHF'
+A27 'Complementary use, net floor area'
+B27 5890
+C27 10300
+D27 'm²'
+A28 'Share of complementary use'
+B28 '=B26/B23'
+C28 '=C26/C23'
+D28 '% of investment'
+A30 'Useful life (assumption)'
+B30 40
+D30 'years'
+A31 'Interest rate (assumption)'
+B31 0.04
+D31 '% per year'
+A32 'Annuity factor'
+B32 '=B31/(1-(1+B31)^(-B30))'
+D32 'per year'
+A33 'Capital cost per m² GF and year (excl. land and operation)'
+B33 '=B25*$B$32'
+C33 '=C25*$B$32'
+D33 'CHF per m² and year'
+A35 'Not included: land, logistics and conveyor equipment, charging infrastructure. The city hub has much higher s
+A36 'Compare the annual capital cost with the market rents above: build or rent? Complementary floor space can be 
+===== 4_Handling A1:E31
+A1 'Handling cost and time by handling type'
+A2 'Every transfer counts. Use the rate of the handling type you apply.'
+A4 'A) General cargo handling – full cost by cost type'
+A5 'Cost type'
+B5 'Lower bound (CHF per EUP)'
+C5 'Upper bound (CHF per EUP)'
+D5 'Group'
+A6 'Personnel (direct)'
+B6 1.5
+C6 2.5
+D6 'direct'
+A7 'Handling equipment'
+B7 0.3
+C7 0.8
+D7 'direct'
+A8 'Energy'
+B8 0.1
+C8 0.3
+D8 'direct'
+A9 'Consumables'
+B9 0.05
+C9 0.2
+D9 'direct'
+A10 'Building / rent'
+B10 0.8
+C10 2
+D10 'indirect'
+A11 'IT systems'
+B11 0.5
+C11 1.5
+D11 'indirect'
+A12 'Administration'
+B12 0.4
+C12 1
+D12 'indirect'
+A13 'Safety / insurance'
+B13 0.2
+C13 0.5
+D13 'indirect'
+A14 'Disruption reserve'
+B14 0.2
+C14 0.5
+D14 'indirect'
+A15 'Sum direct costs'
+B15 '=SUMIFS(B6:B14,$D$6:$D$14,"direct")'
+C15 '=SUMIFS(C6:C14,$D$6:$D$14,"direct")'
+A16 'Sum indirect costs'
+B16 '=SUMIFS(B6:B14,$D$6:$D$14,"indirect")'
+C16 '=SUMIFS(C6:C14,$D$6:$D$14,"indirect")'
+A17 'Full cost'
+B17 '=B15+B16'
+C17 '=C15+C16'
+A18 'Full cost excl. building / rent'
+B18 '=B17-B10'
+C18 '=C17-C10'
+A19 'All rates in CHF per Euro-pallet (EUP) handled.'
+A20 'Use "excl. building / rent" if you already count hub space in sheet 3_Hub_Space, to avoid double counting.'
+A22 'B) Rates by handling type'
+A23 'Handling type'
+B23 'Cost (CHF)'
+C23 'Unit'
+D23 'Time'
+E23 'Source'
+A24 'Pallet in or out (one movement)'
+B24 7
+C24 'per EUP and movement'
+D24 'Your assumption'
+E24 'Citytrans GmbH, Preisliste B2B 04/2025 (market price incl. margin)'
+A25 'Pallet cross-docking (unchanged)'
+B25 '=2*B24'
+C25 'per EUP (in + out)'
+D25 'Your assumption'
+E25 'Derived: one movement in plus one out'
+A26 'Goods receipt'
+B26 '1.50–2.50'
+C26 'per order line'
+D26 'Your assumption'
+E26 'Fulfillment Service, Oberbipp, price list (market price incl. margin)'
+A27 'Piece picking'
+B27 '1.50 + 0.50'
+C27 'first item + each additional item'
+D27 'Your assumption'
+E27 'Fulfillment Service, Oberbipp, price list (market price incl. margin)'
+A28 'Unloading the CST container (1 EUP or 2 roll containers)'
+B28 'Your assumption'
+C28 'per container'
+D28 'Your assumption'
+E28 'Not available – label your assumption'
+A29 'Chilled handling'
+B29 'Your assumption'
+C29 'per EUP'
+D29 'Your assumption'
+E29 'Not available. Reference: chilled vehicles cost +20% (Citytrans 04/2025)'
+A30 'Time reference: Swiss Post Cargo includes 5 min per 1,000 kg for loading or unloading (conditions 07/2026).'
+A31 'Market prices include a margin; the cost range in A) is a full-cost estimate. Use one consistently and state 
+===== 5_System A1:D21
+A1 'CST system specifications'
+A2 'The main haul is a continuous cable-hauled conveyor system (freight funicular) between the consolidation hub 
+A4 'Parameter'
+B4 'Value'
+C4 'Unit'
+D4 'Source'
+A5 'Container load'
+B5 1
+C5 'EUP per container (or 2 roll containers)'
+D5 'CST'
+A6 'Cycle time'
+B6 2
+C6 'seconds between containers'
+D6 'CST'
+A7 'Conveyor capacity per direction'
+B7 1800
+C7 'containers per hour'
+D7 'CST (= 3,600 s / cycle time)'
+A8 'Total system capacity'
+B8 60000
+C8 'containers per day'
+D8 'CST'
+A9 'Roll containers per container'
+B9 2
+C9 'roll containers (alternative to 1 EUP)'
+D9 'CST'
+A10 'Pallets per hour per direction'
+B10 '=B7*B5'
+C10 'EUP per hour'
+D10 'Formula'
+A11 'Pallets per day, whole system'
+B11 '=B8*B5'
+C11 'EUP per day'
+D11 'Formula'
+A12 'Conversion EUP ↔ roll container'
+B12 2
+C12 'roll containers per EUP'
+D12 'CST'
+A13 'Conveyor speed'
+B13 10
+C13 'm per second'
+D13 'CST'
+A14 'Conveyor speed'
+B14 '=B13*3.6'
+C14 'km per hour'
+D14 'Formula'
+A15 'Transit time per km'
+B15 '=1000/B13/60'
+C15 'minutes per km'
+D15 'Formula'
+A16 'Reference distance consolidation hub – city'
+B16 50
+C16 'km (approx.)'
+D16 'CST reference – choose and justify your own distance'
+A18 'Your own assumptions (label them in your model):'
+A19 '– Distance between consolidation hub and city / distribution hub (km), see reference above'
+A20 '– Hub operating hours'
+A21 '– Transfer time between container and hub (goods lift, underground connection)'
+===== 6_Hub_and_Area A1:B9
+A1 'Your distribution hub and service area'
+A2 'Not provided by CST: choose your own service area and hub location and describe them here.'
+A4 'Parameter'
+B4 'Value'
+A5 'City'
+B5 'Your assumption'
+A6 'Location (coordinates or area)'
+B6 'Your assumption'
+A7 'Location type (inner city / city edge)'
+B7 'Your assumption'
+A8 'Catchment area'
+B8 'Your assumption'
+A9 'Floor space (m²)'
+B9 'Your assumption'
+===== 7_Volumes A1:F9
+A1 'Volumes and delivery profiles'
+A2 'Not provided by CST: derive volumes and delivery profiles from public data (e.g. OpenStreetMap, BFS) and labe
+A4 'Product group'
+B4 'Pallets per day'
+C4 'Share of chilled goods'
+D4 'Typical drop size (EUP per stop)'
+E4 'Delivery window'
+F4 'Customer segment'
+A5 'Your assumption'
+B5 'Your assumption'
+C5 'Your assumption'
+D5 'Your assumption'
+E5 'Your assumption'
+F5 'Your assumption'
+===== 8_Staff_Emissions A1:D20
+A1 'Staff cost and emission factors'
+A2 'Use these for staffing (operational concept) and for the public benefit (emissions).'
+A4 'A) Hub staff cost'
+A5 'Item'
+B5 'Value'
+C5 'Unit'
+D5 'Source'
+A6 'Gross annual wage, warehouse worker, canton of Zurich (median)'
+B6 58300
+C6 'CHF per year (full time, 13 salaries)'
+D6 'lohncheck.ch, data Q1 2026'
+A7 'Employer social contributions'
+B7 0.19
+C7 '% of gross wage'
+D7 'As in the vehicle cost model (ASTAG basis)'
+A8 'Paid working hours per year'
+B8 1900
+C8 'hours per year'
+D8 'Planning assumption – adjust and state it'
+A9 'Staff cost per hour'
+B9 '=B6*(1+B7)/B8'
+C9 'CHF per hour'
+D9 'Formula'
+A10 'Reference: market rate warehouse staff'
+B10 94
+C10 'CHF per hour (incl. margin)'
+D10 'Citytrans GmbH, Preisliste B2B 04/2025'
+A11 'Night, Sunday and shift work: see the rules and off-hours surcharge in 1_Road_Baseline.'
+A13 'B) Emission factors (life cycle, kg CO2-eq per vehicle-km)'
+A14 'Vehicle / energy'
+B14 'Value'
+C14 'Unit'
+D14 'Source'
+A15 'Delivery van < 3.5 t, petrol/diesel'
+B15 0.38
+C15 'kg CO2-eq per km'
+D15 'mobitool v3.0 (Sacchi & Bauer, PSI 2023), as used by ZHAW'
+A16 'Truck 3.5–7.5 t, diesel'
+B16 1.191
+C16 'kg CO2-eq per km'
+D16 'mobitool v3.0 (Sacchi & Bauer, PSI 2023), as used by ZHAW'
+A17 'Electricity, City of Zurich supply mix (ewz), 2022'
+B17 0.017
+C17 'kg CO2-eq per kWh'
+D17 'ewz electricity disclosure 2022, as used by ZHAW'
+A19 'All other vehicles (trucks 18 t and 40 t, electric vans and trucks, e-cargo bikes): use the official mobitool
+A20 'https://www.energieschweiz.ch/umweltrechner-verkehr/'

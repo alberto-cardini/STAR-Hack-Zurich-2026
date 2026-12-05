@@ -1,0 +1,79 @@
+base|P1_WEST_NORTH 90.46 104.52 14.06
+base|P2_EDGE_MICRO 97.81 104.52 6.71
+base|P2_EDGE_MICRO:shuttle 110.8 104.52 -6.28
+base|P3_NORTH_SOUTH 88.52 104.52 16.0
+base|SINGLE_0 83.46 104.52 21.06
+base|SINGLE_1 72.63 104.52 31.88
+bundle|1 shipper (cafe)|P3_NORTH_SOUTH 119.94 101.93 -18.01
+bundle|1 shipper (cafe)|P1_WEST_NORTH 111.73 101.93 -9.8
+bundle|1 shipper (cafe)|P2_EDGE_MICRO 141.66 101.93 -39.73
+bundle|1 shipper (cafe)|SINGLE_0 91.24 101.93 10.69
+bundle|1 shipper (cafe)|SINGLE_1 99.98 101.93 1.95
+bundle|2 shippers (+F&V)|P3_NORTH_SOUTH 106.8 114.7 7.91
+bundle|2 shippers (+F&V)|P1_WEST_NORTH 106.07 114.7 8.63
+bundle|2 shippers (+F&V)|P2_EDGE_MICRO 120.65 114.7 -5.94
+bundle|2 shippers (+F&V)|SINGLE_0 99.71 114.7 14.99
+bundle|2 shippers (+F&V)|SINGLE_1 92.46 114.7 22.25
+bundle|3 shippers (+gastro)|P3_NORTH_SOUTH 88.52 104.52 16.0
+bundle|3 shippers (+gastro)|P1_WEST_NORTH 90.46 104.52 14.06
+bundle|3 shippers (+gastro)|P2_EDGE_MICRO 97.81 104.52 6.71
+bundle|3 shippers (+gastro)|SINGLE_0 84.36 104.52 20.16
+bundle|3 shippers (+gastro)|SINGLE_1 72.63 104.52 31.88
+volume|100|P1_WEST_NORTH 79.89 106.25 26.35
+volume|100|P2_EDGE_MICRO 87.33 106.25 18.91
+volume|100|P2_EDGE_MICRO:shuttle 101.77 106.25 4.47
+volume|100|P3_NORTH_SOUTH 83.19 106.25 23.06
+volume|100|SINGLE_0 79.56 106.25 26.69
+volume|100|SINGLE_1 70.62 106.25 35.62
+volume|300|P1_WEST_NORTH 80.17 104.87 24.7
+volume|300|P2_EDGE_MICRO 75.3 104.87 29.57
+volume|300|P2_EDGE_MICRO:shuttle 86.55 104.87 18.32
+volume|300|P3_NORTH_SOUTH 72.75 104.87 32.12
+volume|300|SINGLE_0 76.97 104.87 27.9
+volume|300|SINGLE_1 76.14 104.87 28.73
+volume|1000|P1_WEST_NORTH 75.74 104.52 28.78
+volume|1000|P2_EDGE_MICRO 72.61 104.52 31.91
+volume|1000|P2_EDGE_MICRO:shuttle 83.59 104.52 20.93
+volume|1000|P3_NORTH_SOUTH 71.54 104.52 32.98
+volume|1000|SINGLE_0 79.12 104.52 25.4
+volume|1000|SINGLE_1 76.51 104.52 28.0
+sens|base|P3_NORTH_SOUTH 88.52 104.52 16.0
+sens|base|SINGLE_1 72.63 104.52 31.88
+sens|EUP weight 200 kg|P3_NORTH_SOUTH 79.11 104.52 25.4
+sens|EUP weight 200 kg|SINGLE_1 72.28 104.52 32.24
+sens|EUP weight 400 kg|P3_NORTH_SOUTH 89.71 104.52 14.81
+sens|EUP weight 400 kg|SINGLE_1 83.49 104.52 21.03
+sens|min paid 2 h/vehicle-day|P3_NORTH_SOUTH 77.8 104.52 26.72
+sens|min paid 2 h/vehicle-day|SINGLE_1 65.3 104.52 39.22
+sens|min paid 6.67 h (full day, no reuse)|P3_NORTH_SOUTH 111.0 104.52 -6.48
+sens|min paid 6.67 h (full day, no reuse)|SINGLE_1 92.93 104.52 11.59
+sens|off-hours: cost basis 10 % night|P3_NORTH_SOUTH 82.65 104.52 21.87
+sens|off-hours: cost basis 10 % night|SINGLE_1 67.37 104.52 37.15
+sens|hub staff 29 CHF/h (-20 %)|P3_NORTH_SOUTH 86.72 104.52 17.8
+sens|hub staff 29 CHF/h (-20 %)|SINGLE_1 71.89 104.52 32.63
+sens|hub staff 44 CHF/h (+20 %)|P3_NORTH_SOUTH 90.3 104.52 14.22
+sens|hub staff 44 CHF/h (+20 %)|SINGLE_1 73.37 104.52 31.14
+sens|hub handling level low|P3_NORTH_SOUTH 83.02 104.52 21.5
+sens|hub handling level low|SINGLE_1 67.58 104.52 36.94
+sens|hub handling level high|P3_NORTH_SOUTH 100.07 104.52 4.45
+sens|hub handling level high|SINGLE_1 83.26 104.52 21.26
+sens|min staff 2 per hub|P3_NORTH_SOUTH 98.52 104.52 6.0
+sens|min staff 2 per hub|SINGLE_1 76.79 104.52 27.73
+sens|site fixed 0|P3_NORTH_SOUTH 84.38 104.52 20.14
+sens|site fixed 0|SINGLE_1 71.3 104.52 33.22
+sens|site fixed 50k/hub|P3_NORTH_SOUTH 89.71 104.52 14.81
+sens|site fixed 50k/hub|SINGLE_1 73.97 104.52 30.55
+sens|bike radius 3 km|P3_NORTH_SOUTH 90.02 104.52 14.5
+sens|bike radius 3 km|SINGLE_1 74.61 104.52 29.91
+sens|bike radius 8 km|P3_NORTH_SOUTH 87.04 104.52 17.48
+sens|bike radius 8 km|SINGLE_1 77.78 104.52 26.74
+sens|container unload 1 min (automated)|P3_NORTH_SOUTH 87.04 104.52 17.48
+sens|container unload 1 min (automated)|SINGLE_1 72.63 104.52 31.88
+sens|container unload 4 min (manual)|P3_NORTH_SOUTH 94.03 104.52 10.49
+sens|container unload 4 min (manual)|SINGLE_1 76.94 104.52 27.58
+sens|urban speeds x0.8 (congestion)|P3_NORTH_SOUTH 94.63 104.52 9.88
+sens|urban speeds x0.8 (congestion)|SINGLE_1 80.12 104.52 24.4
+sens|stop time +5 min|P3_NORTH_SOUTH 100.74 104.52 3.78
+sens|stop time +5 min|SINGLE_1 91.16 104.52 13.36
+sens|drops x2 (bigger drops, same stops)|P3_NORTH_SOUTH 56.76 61.25 4.5
+sens|drops x2 (bigger drops, same stops)|SINGLE_1 51.36 61.25 9.89
