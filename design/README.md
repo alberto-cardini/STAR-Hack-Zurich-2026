@@ -1,5 +1,9 @@
 # Design kit: the pitch look, without data
 
+> **Visualization only: read [INTEGRATION_NOTES.md](INTEGRATION_NOTES.md) first.** The examples run on made-up data
+> (random stops, straight lines, fake mini-hubs). To get a correct map, plug in the team model's mini-hubs, tours and
+> street geometry.
+
 The style of `pitch/` (colours, type, map, charts, slide transitions) as files that take your own numbers.
 Nothing in here comes from the model or the Data Pack: `sample-data.js` is random points and round numbers.
 
@@ -49,8 +53,9 @@ The `routes` in `model/` already carry the stop order. For street geometry use `
 <script>
 CSTTourMap.draw("map", "list", {
   "CST e-trucks": {
-    origin: {lat, lon, label: "Hub · Name", hover: "CST city hub: pallets arrive by funicular"},
-    tours: [{path: {lat: [...], lon: [...]},                 // street geometry, or the stops in order
+    hubs: [{lat, lon, label: "Mini-hub · Name", hover: "..."}, ...],   // the model's mini-hubs
+    tours: [{hub: 0,                                          // index in hubs[] the tour leaves from
+             path: {lat: [...], lon: [...]},                 // street geometry, or the stops in order
              stops: [{lat, lon, name, arrival: 6.55}],       // arrival in hours or "06:33"
              start: 5.5, end: 7.2, km: 13.6, eup: 5}],
     idle: [{lat, lon, name}],                                 // optional: stops no tour serves (grey)

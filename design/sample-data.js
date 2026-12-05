@@ -1,4 +1,4 @@
-/* SAMPLE DATA, made up: random points around Zurich and round numbers, only to show the design.
+/* SAMPLE DATA, made up (see design/INTEGRATION_NOTES.md): random points around Zurich and round numbers, only to show the design.
    Replace window.SAMPLE with your model's output (same shapes, see cstviz.js). */
 (function () {
   let seed = 7;

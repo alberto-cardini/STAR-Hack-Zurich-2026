@@ -17,6 +17,9 @@
 </head>
 <body>
 <div class="wrap">
+  <div style="background:#fff8e6;border:1px solid #f2d38a;color:#6b4e00;border-radius:10px;padding:8px 14px;font-size:.9rem;margin-bottom:18px">
+    <b>Visualization only.</b> Made-up stops, tours and mini-hubs, straight lines. For the real map plug in the model's
+    mini-hubs, tours and street geometry: see <code>design/INTEGRATION_NOTES.md</code>.</div>
   <div class="ct">The delivery tours on the map</div>
   <div class="cs">Sample data, made up. Each colour is one vehicle; hover a stop to see the name and the arrival time.
     Click a tour in the list to highlight it.</div>
@@ -26,11 +29,14 @@
   // turn the sample rounds into the chain shape CSTTourMap expects
   const S = window.SAMPLE;
   let n = 0;
-  function chain(rounds, origin, t0, speed) {
+  // hubs: one or more; tour i leaves from hubs[hubOf(i)]
+  function chain(rounds, hubs, hubOf, t0, speed) {
     return {
-      origin,
+      hubs,
       summary: S.stops.length + " stops",
-      tours: rounds.map((r, i) => {
+      tours: rounds.map((r0, i) => {
+        const h = hubs[hubOf(i)];
+        const r = { lat: [h.lat].concat(r0.lat.slice(1)), lon: [h.lon].concat(r0.lon.slice(1)) };   // start at its hub
         let t = t0 + i * 0.1, km = 0;
         const stops = [];
         for (let k = 1; k < r.lat.length; k++) {
@@ -38,14 +44,17 @@
           km += d; t += d / speed + 4 / 60;                                                                 // + 4 min a stop
           stops.push({ lat: r.lat[k], lon: r.lon[k], name: "Sample stop " + (++n), arrival: t });
         }
-        return { path: { lat: r.lat.concat([r.lat[0]]), lon: r.lon.concat([r.lon[0]]) }, stops,
+        return { hub: hubOf(i), path: { lat: r.lat.concat([r.lat[0]]), lon: r.lon.concat([r.lon[0]]) }, stops,
                  start: t0 + i * 0.1, end: t + 0.3, km, eup: stops.length * 0.5 };
       }),
     };
   }
   CSTTourMap.draw("map", "list", {
-    "CST e-trucks": chain(S.cst, { lat: S.hub.lat, lon: S.hub.lon, label: "Hub · sample", hover: "City hub (sample)" }, 5.5, 22),
-    "Direct truck": chain(S.truck, { lat: S.entry.lat, lon: S.entry.lon, label: "Motorway exit", hover: "Motorway exit (sample)" }, 5.2, 20),
+    "CST e-trucks": chain(S.cst, [{ lat: S.hub.lat, lon: S.hub.lon, label: "Mini-hub A", hover: "Mini-hub A (sample)" },
+                                  { lat: 47.362, lon: 8.548, label: "Mini-hub B", hover: "Mini-hub B (sample)" }],
+                          (i) => (i < 3 ? 0 : 1), 5.5, 22),
+    "Direct truck": chain(S.truck, [{ lat: S.entry.lat, lon: S.entry.lon, label: "Motorway exit", hover: "Motorway exit (sample)" }],
+                          () => 0, 5.2, 20),
   }, { zoom: 12 });
 </script>
 </body>

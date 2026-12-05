@@ -1,4 +1,7 @@
-/* CSTTourMap: the "delivery tours on the map" view of the jury demo (demo/app.py, Map tab), without data.
+/* VISUALIZATION ONLY: see design/INTEGRATION_NOTES.md. Feed it the model's mini-hubs, tours and street geometry;
+   the example page uses made-up data.
+
+   CSTTourMap: the "delivery tours on the map" view of the jury demo (demo/app.py, Map tab), without data.
    One colour per vehicle, a dot per stop with "Tour n · stop k/N, name, arrival", grey dots for stops nobody serves,
    the hub as a black dot on a white halo, and the tour list beside the map: click a tour to highlight it.
    Needs Plotly (>= 2.35). Styles: .cst-tourmap in tourmap.css.
@@ -6,8 +9,10 @@
    CSTTourMap.draw(mapEl, listEl, chains, opts) → Promise<ctl>
      chains = { "CST e-trucks": chain, "Direct truck": chain }     one or more; a switch appears with two or more
      chain  = {
-       origin: {lat, lon, label: "Hub · Name", hover: "CST city hub: pallets arrive by funicular"},
-       tours:  [{ path: {lat: [...], lon: [...]},                   street geometry (or just the stops, in order)
+       hubs:   [{lat, lon, label: "Hub · Name", hover: "CST city hub: pallets arrive by funicular"}, ...],
+               one or more (mini-hubs); `origin: {...}` is accepted for a single one
+       tours:  [{ hub: 0,                                          index in hubs[] the tour leaves from (default 0)
+                  path: {lat: [...], lon: [...]},                   street geometry (or just the stops, in order)
                   stops: [{lat, lon, name, arrival}],               arrival in hours (6.55) or "06:33"
                   start, end,                                       hours, for the list
                   km, eup }],                                       for the list (eup optional)
@@ -27,6 +32,8 @@
   };
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
+  const hubsOf = (ch) => ch.hubs || (ch.origin ? [ch.origin] : []);
+
   function traces(ch, sel) {
     const out = [];
     if (ch.idle && ch.idle.length)
@@ -43,11 +50,12 @@
                  hovertext: t.stops.map((s, k) => `<b>Tour ${i + 1} · stop ${k + 1}/${t.stops.length}</b><br>` +
                    `${esc(s.name || "stop")}` + (s.arrival != null ? `<br>arrival ${hhmm(s.arrival)}` : "")) });
     });
-    const o = ch.origin;
-    out.push({ type: "scattermap", mode: "markers", lat: [o.lat], lon: [o.lon], marker: { size: 24, color: "white" }, hoverinfo: "skip" });
-    out.push({ type: "scattermap", mode: "markers+text", lat: [o.lat], lon: [o.lon], marker: { size: 16, color: INK },
-               text: [esc(o.label || "Hub")], textposition: "top right", textfont: { size: 14, color: INK },
-               hovertext: [esc(o.hover || o.label || "")], hoverinfo: "text" });
+    const hubs = hubsOf(ch);
+    out.push({ type: "scattermap", mode: "markers", lat: hubs.map((o) => o.lat), lon: hubs.map((o) => o.lon),
+               marker: { size: 24, color: "white" }, hoverinfo: "skip" });
+    out.push({ type: "scattermap", mode: "markers+text", lat: hubs.map((o) => o.lat), lon: hubs.map((o) => o.lon),
+               marker: { size: 16, color: INK }, text: hubs.map((o) => esc(o.label || "Hub")), textposition: "top right",
+               textfont: { size: 14, color: INK }, hovertext: hubs.map((o) => esc(o.hover || o.label || "")), hoverinfo: "text" });
     return out;
   }
 
@@ -56,12 +64,13 @@
     const sw = names.length > 1 ? `<div class="tm-switch">${names.map((n) =>
       `<button data-chain="${esc(n)}" class="${n === current ? "on" : ""}">${esc(n)}</button>`).join("")}</div>` : "";
     listEl.innerHTML = sw +
-      `<div class="tm-head">${ch.tours.length} tours · ${Math.round(km)} km${ch.summary ? " · " + esc(ch.summary) : ""}` +
+      `<div class="tm-head">${hubsOf(ch).length > 1 ? hubsOf(ch).length + " hubs · " : ""}${ch.tours.length} tours · ${Math.round(km)} km${ch.summary ? " · " + esc(ch.summary) : ""}` +
       `<button class="tm-all${sel == null ? " on" : ""}">All tours</button></div>` +
       ch.tours.map((t, i) => {
         const on = sel == null || sel === i;
         return `<div class="tm-tour${on ? "" : " off"}${sel === i ? " sel" : ""}" data-i="${i}">` +
           `<span class="tm-sw" style="background:${PALETTE[i % PALETTE.length]}"></span><b>Tour ${i + 1}</b>` +
+          (hubsOf(ch).length > 1 ? ` <span class="tm-hub">from ${esc(hubsOf(ch)[t.hub || 0].label || "hub " + ((t.hub || 0) + 1))}</span>` : "") +
           (t.start != null ? `<span class="tm-time">${hhmm(t.start)} → ${hhmm(t.end)}</span>` : "") +
           `<div class="tm-meta">${t.stops.length} stops` + (t.km != null ? ` · ${t.km.toFixed(1)} km` : "") +
           (t.eup != null ? ` · ${t.eup.toFixed(1)} ${unitLoad}` : "") + `</div></div>`;

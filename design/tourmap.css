@@ -18,5 +18,6 @@
 .cst-tourmap .tm-tour.sel { border-color: #191919 }
 .cst-tourmap .tm-sw { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin: 0 8px 0 0; vertical-align: -1px }
 .cst-tourmap .tm-time { float: right; color: #666; font-size: .85rem; font-variant-numeric: tabular-nums }
+.cst-tourmap .tm-hub { color: #666; font-size: .8rem; font-weight: 400 }
 .cst-tourmap .tm-meta { color: #666; font-size: .82rem; margin: 2px 0 0 20px }
 @media (max-width: 900px) { .cst-tourmap { grid-template-columns: 1fr } .cst-tourmap .tm-map { height: 480px } }
