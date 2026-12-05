@@ -1,0 +1,218 @@
+[
+ {
+  "id": "node/94847732",
+  "name": "Poststelle 8031 Zürich 31 Industriequartier",
+  "lat": 47.3842753,
+  "lon": 8.5325158
+ },
+ {
+  "id": "node/119800303",
+  "name": "Poststelle 8033 Zürich 33 Oberstrass",
+  "lat": 47.3840769,
+  "lon": 8.5484706
+ },
+ {
+  "id": "node/211155877",
+  "name": "Poststelle 8021 Zürich 1 Sihlpost",
+  "lat": 47.3773339,
+  "lon": 8.5353361
+ },
+ {
+  "id": "node/265091939",
+  "name": "Poststelle 8036 Zürich 36 Wiedikon",
+  "lat": 47.3711945,
+  "lon": 8.5228829
+ },
+ {
+  "id": "node/266630278",
+  "name": "Poststelle 8040 Zürich 40 Sihlfeld",
+  "lat": 47.3780052,
+  "lon": 8.5096462
+ },
+ {
+  "id": "node/271029692",
+  "name": "Poststelle 8032 Zürich 32 Neumünster",
+  "lat": 47.3641215,
+  "lon": 8.555653
+ },
+ {
+  "id": "node/271411934",
+  "name": "Poststelle 8025 Zürich 25 Urania",
+  "lat": 47.3742976,
+  "lon": 8.5398423
+ },
+ {
+  "id": "node/276352478",
+  "name": "Poststelle 8046 Zürich 46 Affoltern",
+  "lat": 47.4198915,
+  "lon": 8.5077657
+ },
+ {
+  "id": "node/283102735",
+  "name": "Poststelle 8037 Zürich 37 Wipkingen",
+  "lat": 47.393695,
+  "lon": 8.5295514
+ },
+ {
+  "id": "node/312411016",
+  "name": "Poststelle 8050 Zürich 50 Oerlikon",
+  "lat": 47.4096081,
+  "lon": 8.542706
+ },
+ {
+  "id": "node/702472428",
+  "name": "Postagentur 8093 Zürich ETH-Hönggerberg",
+  "lat": 47.4086747,
+  "lon": 8.5075425
+ },
+ {
+  "id": "node/729862821",
+  "name": "Poststelle 8039 Zürich 39 Selnau",
+  "lat": 47.3675607,
+  "lon": 8.5355374
+ },
+ {
+  "id": "node/891896152",
+  "name": "Poststelle 8053 Zürich 53 Witikon",
+  "lat": 47.3587395,
+  "lon": 8.5853955
+ },
+ {
+  "id": "node/955271561",
+  "name": "Papeterie Zumstein",
+  "lat": 47.3689736,
+  "lon": 8.5452927
+ },
+ {
+  "id": "node/1024090991",
+  "name": "Postagentur 8057 Zürich Hirschwiesen",
+  "lat": 47.4028622,
+  "lon": 8.5465958
+ },
+ {
+  "id": "node/1246814892",
+  "name": "Poststelle 8027 Zürich 27 Enge",
+  "lat": 47.3649692,
+  "lon": 8.5307268
+ },
+ {
+  "id": "node/1362649056",
+  "name": "Postagentur 8030 Zürich Hottingen",
+  "lat": 47.3697291,
+  "lon": 8.5557478
+ },
+ {
+  "id": "node/1416640166",
+  "name": "Poststelle 8052 Zürich 52 Seebach",
+  "lat": 47.4189958,
+  "lon": 8.5468933
+ },
+ {
+  "id": "node/1487270234",
+  "name": "Postagentur 8061 Zürich Hirzenbach",
+  "lat": 47.4034861,
+  "lon": 8.5891124
+ },
+ {
+  "id": "node/1532529565",
+  "name": "Poststelle 8051 Zürich 51 Schwamendingen",
+  "lat": 47.4042344,
+  "lon": 8.5719544
+ },
+ {
+  "id": "node/2743760883",
+  "name": "Poststelle 8041 Zürich 41 Leimbach",
+  "lat": 47.3358275,
+  "lon": 8.5192422
+ },
+ {
+  "id": "node/4385113592",
+  "name": "Poststelle 8049 Zürich 49 Höngg",
+  "lat": 47.4024289,
+  "lon": 8.4995748
+ },
+ {
+  "id": "node/4827131026",
+  "name": "Postfiliale Zürich 48 Altstetten",
+  "lat": 47.3885556,
+  "lon": 8.4874498
+ },
+ {
+  "id": "node/4840731939",
+  "name": "Postagentur 8068 Zürich West",
+  "lat": 47.3936264,
+  "lon": 8.5131645
+ },
+ {
+  "id": "node/4840731940",
+  "name": "Postagentur 8064 Zürich Grünau",
+  "lat": 47.3962059,
+  "lon": 8.4865605
+ },
+ {
+  "id": "node/4840731942",
+  "name": "Poststelle 8034 Zürich 34 Riesbach",
+  "lat": 47.3577715,
+  "lon": 8.5541355
+ },
+ {
+  "id": "node/4840731943",
+  "name": "Poststelle 8042 Zürich 42 Schaffhauserplatz",
+  "lat": 47.3920566,
+  "lon": 8.5381002
+ },
+ {
+  "id": "node/4840731944",
+  "name": "Poststelle 8047 Zürich 47 Albisrieden",
+  "lat": 47.3761459,
+  "lon": 8.4885835
+ },
+ {
+  "id": "node/5111934007",
+  "name": "Postfachanlage 8037 Zürich 37 Wipkingen",
+  "lat": 47.3928827,
+  "lon": 8.5239707
+ },
+ {
+  "id": "node/5280373589",
+  "name": "Postagentur 8037 Zürich VOI",
+  "lat": 47.3953343,
+  "lon": 8.5183082
+ },
+ {
+  "id": "node/5280373591",
+  "name": "Postagentur 8044 Zürich Fluntern",
+  "lat": 47.3790629,
+  "lon": 8.5598261
+ },
+ {
+  "id": "node/5280373594",
+  "name": "Postagentur 8045 Zürich Friesenbergplatz",
+  "lat": 47.360937,
+  "lon": 8.5068491
+ },
+ {
+  "id": "node/10586192880",
+  "name": "Mailroom On/BBI",
+  "lat": 47.3928078,
+  "lon": 8.5109475
+ },
+ {
+  "id": "node/10942580636",
+  "name": "My Post 24",
+  "lat": 47.3775808,
+  "lon": 8.5357276
+ },
+ {
+  "id": "node/12208585947",
+  "name": "Wollishofen",
+  "lat": 47.3445754,
+  "lon": 8.5301153
+ },
+ {
+  "id": "node/13606781801",
+  "name": "My Post Service Universität Irchel",
+  "lat": 47.3978822,
+  "lon": 8.549228
+ }
+]

@@ -1,0 +1,608 @@
+[
+ {
+  "id": "node/268603397",
+  "name": "Bellevue Apotheke",
+  "lat": 47.3668025,
+  "lon": 8.5461401
+ },
+ {
+  "id": "node/271223620",
+  "name": "Balgrist Apotheke",
+  "lat": 47.3546412,
+  "lon": 8.5753312
+ },
+ {
+  "id": "node/272354353",
+  "name": "Odeon Apotheke",
+  "lat": 47.3676704,
+  "lon": 8.545276
+ },
+ {
+  "id": "node/301815427",
+  "name": "Berg-Apotheke by Medbase",
+  "lat": 47.3731732,
+  "lon": 8.5293204
+ },
+ {
+  "id": "node/301815428",
+  "name": "Olympia Apotheke",
+  "lat": 47.373683,
+  "lon": 8.53089
+ },
+ {
+  "id": "node/310133210",
+  "name": "Medbase Apotheke Seebach",
+  "lat": 47.4205226,
+  "lon": 8.5487362
+ },
+ {
+  "id": "node/313053471",
+  "name": "Apotheke Utogrund",
+  "lat": 47.3789003,
+  "lon": 8.4943881
+ },
+ {
+  "id": "node/313898344",
+  "name": "Medbase Apotheke Helvetiaplatz",
+  "lat": 47.376059,
+  "lon": 8.5252233
+ },
+ {
+  "id": "node/314979529",
+  "name": "Werd Apotheke",
+  "lat": 47.3715926,
+  "lon": 8.5256213
+ },
+ {
+  "id": "node/331314395",
+  "name": "West-Apotheke",
+  "lat": 47.3612769,
+  "lon": 8.5056635
+ },
+ {
+  "id": "node/362690129",
+  "name": "Apotheke zum Meierhof",
+  "lat": 47.4017494,
+  "lon": 8.4996666
+ },
+ {
+  "id": "node/379714379",
+  "name": "TopPharm",
+  "lat": 47.3438585,
+  "lon": 8.5298166
+ },
+ {
+  "id": "node/415400006",
+  "name": "Gesundhaus Falken Apotheke",
+  "lat": 47.4196446,
+  "lon": 8.548453
+ },
+ {
+  "id": "node/415719038",
+  "name": "Landhus Apotheke",
+  "lat": 47.4214731,
+  "lon": 8.550288
+ },
+ {
+  "id": "node/443662303",
+  "name": "Dr. Andres Apotheke Stadelhofen",
+  "lat": 47.3660923,
+  "lon": 8.5482317
+ },
+ {
+  "id": "node/443662304",
+  "name": "Dr. Andres Apotheke Stadelhofen",
+  "lat": 47.3659878,
+  "lon": 8.5485376
+ },
+ {
+  "id": "node/446784541",
+  "name": "TopPharm",
+  "lat": 47.3839118,
+  "lon": 8.5323405
+ },
+ {
+  "id": "node/465284110",
+  "name": "Medbase Apotheke Industrie",
+  "lat": 47.3863905,
+  "lon": 8.5295503
+ },
+ {
+  "id": "node/480274035",
+  "name": "Medbase Apotheke Rotbuch",
+  "lat": 47.3930599,
+  "lon": 8.5285694
+ },
+ {
+  "id": "node/513635042",
+  "name": "BENU Apotheke",
+  "lat": 47.4110882,
+  "lon": 8.5628577
+ },
+ {
+  "id": "node/613667859",
+  "name": "Bären-Apotheke",
+  "lat": 47.3705169,
+  "lon": 8.5143437
+ },
+ {
+  "id": "node/613704433",
+  "name": "Apotheke Altstetten AA1",
+  "lat": 47.3877883,
+  "lon": 8.4855758
+ },
+ {
+  "id": "node/613704525",
+  "name": "Apotheke Schafroth",
+  "lat": 47.3879571,
+  "lon": 8.4863203
+ },
+ {
+  "id": "node/639146393",
+  "name": "Amavita",
+  "lat": 47.404526,
+  "lon": 8.5729473
+ },
+ {
+  "id": "node/648956174",
+  "name": "Apotheke zur Bleiche",
+  "lat": 47.3678875,
+  "lon": 8.5348942
+ },
+ {
+  "id": "node/656616207",
+  "name": "Paracelsus-Apotheke",
+  "lat": 47.3793647,
+  "lon": 8.5276523
+ },
+ {
+  "id": "node/659861585",
+  "name": "Pilgerbrunnen Apotheke",
+  "lat": 47.3782798,
+  "lon": 8.5108558
+ },
+ {
+  "id": "node/660081683",
+  "name": "Albis-Apotheke",
+  "lat": 47.3760408,
+  "lon": 8.4881764
+ },
+ {
+  "id": "node/660086455",
+  "name": "Stauffacher Apotheke",
+  "lat": 47.372996,
+  "lon": 8.5278947
+ },
+ {
+  "id": "node/693318441",
+  "name": "Victoria Apotheke",
+  "lat": 47.3742811,
+  "lon": 8.5383036
+ },
+ {
+  "id": "node/693318592",
+  "name": "Coop Vitality",
+  "lat": 47.3758718,
+  "lon": 8.5391041
+ },
+ {
+  "id": "node/693318670",
+  "name": "Amavita",
+  "lat": 47.37669,
+  "lon": 8.5399521
+ },
+ {
+  "id": "node/703216769",
+  "name": "TopPharm",
+  "lat": 47.3776379,
+  "lon": 8.5435927
+ },
+ {
+  "id": "node/765769912",
+  "name": "Medbase Apotheke Zehntenhaus",
+  "lat": 47.4193712,
+  "lon": 8.5067513
+ },
+ {
+  "id": "node/848939047",
+  "name": "Amavita",
+  "lat": 47.3750349,
+  "lon": 8.5237485
+ },
+ {
+  "id": "node/866556471",
+  "name": "Medbase Apotheke Berninaplatz",
+  "lat": 47.4033589,
+  "lon": 8.5472861
+ },
+ {
+  "id": "node/891896164",
+  "name": "Rigi Apotheke und Drogerie",
+  "lat": 47.3857176,
+  "lon": 8.5487292
+ },
+ {
+  "id": "node/904620471",
+  "name": "Medbase Apotheke Kreis 11",
+  "lat": 47.4096018,
+  "lon": 8.5443935
+ },
+ {
+  "id": "node/916616131",
+  "name": "Sonnen-Apotheke",
+  "lat": 47.3681104,
+  "lon": 8.5458885
+ },
+ {
+  "id": "node/926918994",
+  "name": "Sternen Apotheke",
+  "lat": 47.4095957,
+  "lon": 8.5464844
+ },
+ {
+  "id": "node/936942686",
+  "name": "Coop Vitality",
+  "lat": 47.3734534,
+  "lon": 8.5304688
+ },
+ {
+  "id": "node/943868646",
+  "name": "Biotheke",
+  "lat": 47.3836588,
+  "lon": 8.5484321
+ },
+ {
+  "id": "node/983433415",
+  "name": "Apotheke Zum Mörser",
+  "lat": 47.4034292,
+  "lon": 8.5891049
+ },
+ {
+  "id": "node/1110775501",
+  "name": "Löwen Apotheke",
+  "lat": 47.373314,
+  "lon": 8.5384614
+ },
+ {
+  "id": "node/1305672713",
+  "name": "Nature First Apotheke",
+  "lat": 47.3780503,
+  "lon": 8.5098694
+ },
+ {
+  "id": "node/1346131970",
+  "name": "Apotheke am Kreuzplatz",
+  "lat": 47.3650881,
+  "lon": 8.5537692
+ },
+ {
+  "id": "node/1346131983",
+  "name": "Pill Apotheke Neumünster",
+  "lat": 47.3643816,
+  "lon": 8.5549292
+ },
+ {
+  "id": "node/1359733090",
+  "name": "Klus-Apotheke",
+  "lat": 47.3645751,
+  "lon": 8.5666306
+ },
+ {
+  "id": "node/1360237968",
+  "name": "TopPharm",
+  "lat": 47.3654807,
+  "lon": 8.5213755
+ },
+ {
+  "id": "node/1377451782",
+  "name": "BENU Apotheke",
+  "lat": 47.3680176,
+  "lon": 8.5599727
+ },
+ {
+  "id": "node/1390807245",
+  "name": "Apotheke Schaffhauserplatz",
+  "lat": 47.3916892,
+  "lon": 8.5383642
+ },
+ {
+  "id": "node/1391382161",
+  "name": "Hirsch-Apotheke",
+  "lat": 47.3963465,
+  "lon": 8.5408536
+ },
+ {
+  "id": "node/1413703407",
+  "name": "Fontana Apotheke",
+  "lat": 47.3799333,
+  "lon": 8.5160928
+ },
+ {
+  "id": "node/1545780608",
+  "name": "Lochergut Apotheke",
+  "lat": 47.3756577,
+  "lon": 8.5175375
+ },
+ {
+  "id": "node/1598834330",
+  "name": "BENU Apotheke",
+  "lat": 47.358678,
+  "lon": 8.5862204
+ },
+ {
+  "id": "node/1625431883",
+  "name": "Zürigsund Im Brühl",
+  "lat": 47.403473,
+  "lon": 8.4976988
+ },
+ {
+  "id": "node/1625431886",
+  "name": "Wartau Apotheke",
+  "lat": 47.4025802,
+  "lon": 8.4932544
+ },
+ {
+  "id": "node/1687796033",
+  "name": "Apotheke Affoltern",
+  "lat": 47.4122382,
+  "lon": 8.5247185
+ },
+ {
+  "id": "node/1740538020",
+  "name": "Pfauen-Apotheke",
+  "lat": 47.3706294,
+  "lon": 8.5496573
+ },
+ {
+  "id": "node/1768690515",
+  "name": "Minerva Apotheke",
+  "lat": 47.3614842,
+  "lon": 8.5610538
+ },
+ {
+  "id": "node/1836515686",
+  "name": "TopPharm Apotheke Witikon",
+  "lat": 47.3580584,
+  "lon": 8.587865
+ },
+ {
+  "id": "node/1924110536",
+  "name": "APODRO Apotheke",
+  "lat": 47.3697257,
+  "lon": 8.5205723
+ },
+ {
+  "id": "node/1925758935",
+  "name": "Coop Vitality",
+  "lat": 47.3707249,
+  "lon": 8.5160272
+ },
+ {
+  "id": "node/2081117847",
+  "name": "Dropa Limmatplatz",
+  "lat": 47.3850081,
+  "lon": 8.5315987
+ },
+ {
+  "id": "node/2107009158",
+  "name": "Drogama Apotheke Drogerie",
+  "lat": 47.3703419,
+  "lon": 8.5085106
+ },
+ {
+  "id": "node/2479519173",
+  "name": "Wehntal-Apotheke",
+  "lat": 47.402496,
+  "lon": 8.5358866
+ },
+ {
+  "id": "node/2635575321",
+  "name": "Apotheke & Drogerie Oerlikon",
+  "lat": 47.4111761,
+  "lon": 8.545519
+ },
+ {
+  "id": "node/2743760878",
+  "name": "Leimbach Apotheke",
+  "lat": 47.3263736,
+  "lon": 8.514089
+ },
+ {
+  "id": "node/3324778715",
+  "name": "Apotheke Lintheschergasse",
+  "lat": 47.3751603,
+  "lon": 8.5379795
+ },
+ {
+  "id": "node/3523102254",
+  "name": "TopPharm Apotheke Höschgasse",
+  "lat": 47.3577116,
+  "lon": 8.5547536
+ },
+ {
+  "id": "node/3551593268",
+  "name": "Pill Apotheke Fröhlichstrasse",
+  "lat": 47.355307,
+  "lon": 8.557001
+ },
+ {
+  "id": "node/3561848901",
+  "name": "Coop Vitality",
+  "lat": 47.4132145,
+  "lon": 8.5407512
+ },
+ {
+  "id": "node/3645780293",
+  "name": "Apotheke Paradeplatz",
+  "lat": 47.3698659,
+  "lon": 8.5403094
+ },
+ {
+  "id": "node/3645923695",
+  "name": "Victoria Apotheke",
+  "lat": 47.3761713,
+  "lon": 8.5372618
+ },
+ {
+  "id": "node/3806510697",
+  "name": "BENU Apotheke",
+  "lat": 47.3913118,
+  "lon": 8.4892603
+ },
+ {
+  "id": "node/4008942095",
+  "name": "ApoDoc",
+  "lat": 47.3875997,
+  "lon": 8.5190909
+ },
+ {
+  "id": "node/4237489698",
+  "name": "Amavita",
+  "lat": 47.3385069,
+  "lon": 8.529885
+ },
+ {
+  "id": "node/4244047594",
+  "name": "City Apotheke zur Sihlporte",
+  "lat": 47.3729977,
+  "lon": 8.5343196
+ },
+ {
+  "id": "node/4244056190",
+  "name": "Sihlporte Rotpunkt Apotheke",
+  "lat": 47.3729109,
+  "lon": 8.534211
+ },
+ {
+  "id": "node/4424600895",
+  "name": "Bahnhof Apotheke",
+  "lat": 47.3774306,
+  "lon": 8.5400215
+ },
+ {
+  "id": "node/4424939138",
+  "name": "Amavita",
+  "lat": 47.3773328,
+  "lon": 8.5396659
+ },
+ {
+  "id": "node/4512105546",
+  "name": "Bahnhof Apotheke Oerlikon",
+  "lat": 47.4117347,
+  "lon": 8.5431816
+ },
+ {
+  "id": "node/4827130154",
+  "name": "Neumarkt Apotheke Drogerie",
+  "lat": 47.388597,
+  "lon": 8.4874205
+ },
+ {
+  "id": "node/4833061534",
+  "name": "Medbase Apotheke",
+  "lat": 47.3783532,
+  "lon": 8.5396557
+ },
+ {
+  "id": "node/4833061651",
+  "name": "Amavita",
+  "lat": 47.3753709,
+  "lon": 8.5359571
+ },
+ {
+  "id": "node/4833061653",
+  "name": "Amavita Neumarkt Oerlikon",
+  "lat": 47.4103326,
+  "lon": 8.5426915
+ },
+ {
+  "id": "node/4833061654",
+  "name": "Amavita",
+  "lat": 47.3666096,
+  "lon": 8.5488847
+ },
+ {
+  "id": "node/4838594381",
+  "name": "Dropa",
+  "lat": 47.420051,
+  "lon": 8.5081901
+ },
+ {
+  "id": "node/4838594382",
+  "name": "St. Peter Apotheke",
+  "lat": 47.371089,
+  "lon": 8.538021
+ },
+ {
+  "id": "node/4838594389",
+  "name": "Coop Vitality",
+  "lat": 47.3575868,
+  "lon": 8.5235872
+ },
+ {
+  "id": "node/4838594391",
+  "name": "Coop Vitality",
+  "lat": 47.3860955,
+  "lon": 8.4990872
+ },
+ {
+  "id": "node/4838594393",
+  "name": "Benu",
+  "lat": 47.3638878,
+  "lon": 8.5488655
+ },
+ {
+  "id": "node/4838594394",
+  "name": "TopPharm",
+  "lat": 47.3782355,
+  "lon": 8.5344703
+ },
+ {
+  "id": "node/4838594395",
+  "name": "Medbase Apotheke Wiedikon",
+  "lat": 47.3699367,
+  "lon": 8.5191554
+ },
+ {
+  "id": "node/4838594396",
+  "name": "Medbase Apotheke Kreis 12",
+  "lat": 47.4039056,
+  "lon": 8.5725439
+ },
+ {
+  "id": "node/4838594398",
+  "name": "Triemli-Apotheke & Drogerie",
+  "lat": 47.3683094,
+  "lon": 8.4949064
+ },
+ {
+  "id": "node/4847919195",
+  "name": "Apotheke Fluntern",
+  "lat": 47.376313,
+  "lon": 8.5590941
+ },
+ {
+  "id": "node/4848816877",
+  "name": "Pelikan Apotheke",
+  "lat": 47.3715818,
+  "lon": 8.5367336
+ },
+ {
+  "id": "node/4912996195",
+  "name": "Apotheke Drogerie Brunaupark",
+  "lat": 47.3582478,
+  "lon": 8.5179841
+ },
+ {
+  "id": "node/7465666136",
+  "name": "Zur Rose",
+  "lat": 47.3855599,
+  "lon": 8.5313722
+ },
+ {
+  "id": "node/8497598414",
+  "name": "ZüriPharm AG",
+  "lat": 47.3783858,
+  "lon": 8.5504388
+ }
+]
