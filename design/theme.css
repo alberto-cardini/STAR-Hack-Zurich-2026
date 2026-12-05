@@ -1,0 +1,131 @@
+/* CST pitch look, as a drop-in theme.
+   Two ways to use it:
+   1. On out/demo.html (or any page built on the .viz-root variables): add
+        <link rel="stylesheet" href="../design/theme.css">
+      AFTER the page's own <style>. It overrides the variables and restyles .tile, .card, .controls, h1, .sub.
+   2. On a new page: use the --cst-* tokens and the .cst-* components below.
+   No data in here. */
+
+:root {
+  --cst-paper: #f5f4ef; --cst-card: #fbfaf7; --cst-line: #dedcd3; --cst-grid: #e4e2da;
+  --cst-ink: #161616; --cst-ink2: #5f5f5f; --cst-ink3: #8a8a85; --cst-dark: #121212;
+  --cst-truck: #f47230;   /* direct truck (diesel) */
+  --cst-blue: #257de0;    /* CST chain */
+  --cst-hi: #f6c445;      /* city hub, funicular */
+  --cst-good: #0a7d32; --cst-bad: #c62828; --cst-electric: #00b894; --cst-diesel: #5b6470;
+  --cst-serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --cst-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --cst-ease: cubic-bezier(.22, .61, .36, 1);
+}
+
+/* ------------------------------------------------------------------ 1 · theme for .viz-root pages
+   Same specificity as the page's own rules and loaded later, so it wins, also over the page's dark-mode block
+   (the pitch look is light only). Series 1 and 2 keep the chain colours: blue = CST, orange = truck. */
+.viz-root {
+  color-scheme: light;
+  --surface-0: var(--cst-paper); --surface-1: var(--cst-card); --border: var(--cst-line);
+  --text-primary: var(--cst-ink); --text-secondary: var(--cst-ink2); --grid: var(--cst-grid);
+  --series-1: var(--cst-blue); --series-2: var(--cst-truck); --series-3: var(--cst-electric); --series-4: #f2a600;
+  --series-5: #ee7fac; --series-6: var(--cst-good); --series-7: #6a4ce2;
+  --neutral: #9c9a92; --neg: var(--cst-bad);
+  font-family: var(--cst-serif); -webkit-font-smoothing: antialiased;
+  padding: 28px 36px 56px;
+}
+.viz-root h1 { font-family: var(--cst-serif); font-weight: 400; font-size: 44px; line-height: 1.08; letter-spacing: -.01em; margin: 0 0 8px }
+.viz-root .sub { font-family: var(--cst-mono); font-size: 12.5px; color: var(--cst-ink2); margin: 0 0 22px; letter-spacing: .02em }
+.viz-root .controls { background: rgba(251, 250, 247, .92); backdrop-filter: blur(6px); border-color: var(--cst-line);
+  border-radius: 14px; padding: 14px 18px; box-shadow: 0 6px 24px rgba(0, 0, 0, .05) }
+.viz-root .controls label { font-family: var(--cst-mono); font-size: 11.5px; text-transform: uppercase; letter-spacing: .06em }
+.viz-root .controls output { font-family: var(--cst-serif); font-size: 18px; font-weight: 400; text-transform: none; letter-spacing: 0 }
+.viz-root .controls input[type=range] { accent-color: var(--cst-blue) }
+.viz-root .controls label.check { font-family: var(--cst-serif); text-transform: none !important; letter-spacing: 0 !important; font-size: 16px !important }
+.viz-root .check input { accent-color: var(--cst-blue) }
+.viz-root .tile { background: var(--cst-dark); color: #fff; border: 0; border-radius: 12px; padding: 16px 18px }
+.viz-root .tile .k { font-family: var(--cst-mono); font-size: 11.5px; color: #bdbdbd; text-transform: uppercase; letter-spacing: .06em }
+.viz-root .tile .v { font-family: var(--cst-serif); font-size: 38px; font-weight: 400; line-height: 1.15; letter-spacing: -.01em }
+.viz-root .tile .d { font-family: var(--cst-mono); font-size: 11.5px; color: #bdbdbd; line-height: 1.4 }
+.viz-root .card { background: var(--cst-card); border-color: var(--cst-line); border-radius: 14px; padding: 16px 18px 10px }
+.viz-root .card h2 { font-family: var(--cst-mono); font-weight: 400; font-size: 12.5px; color: var(--cst-ink2); letter-spacing: .02em }
+.viz-root .card p { font-family: var(--cst-serif); font-size: 15px; color: #2a2a2a }
+.viz-root .legend { font-family: var(--cst-mono); font-size: 11.5px }
+.viz-root svg text { font-family: var(--cst-mono) }
+.viz-root .tip { font-family: var(--cst-mono); border-radius: 10px }
+
+/* ------------------------------------------------------------------ 2 · components for new pages */
+.cst-page { background: var(--cst-paper); color: var(--cst-ink); font-family: var(--cst-serif); margin: 0;
+  -webkit-font-smoothing: antialiased }
+.cst-page b { font-weight: 600 }
+.cst-kicker { font-family: var(--cst-mono); font-size: 13px; color: var(--cst-ink2); text-transform: uppercase; letter-spacing: .08em; margin: 0 0 14px }
+.cst-h1 { font-weight: 400; font-size: clamp(44px, 5vw, 72px); line-height: 1.05; letter-spacing: -.015em; margin: 0 0 16px }
+.cst-h2 { font-weight: 400; font-size: clamp(28px, 2.8vw, 42px); line-height: 1.15; margin: 0 0 18px }
+.cst-lede { font-size: clamp(19px, 1.6vw, 26px); line-height: 1.4; color: var(--cst-ink2); margin: 0 }
+.cst-caption { font-family: var(--cst-mono); font-size: 13px; line-height: 1.65; color: var(--cst-ink2) }
+.cst-caption b { color: var(--cst-ink) }
+.cst-pos { color: var(--cst-good) } .cst-neg { color: var(--cst-bad) }
+
+/* big number with a small unit */
+.cst-hero-n { font-size: clamp(56px, 6vw, 104px); line-height: 1; letter-spacing: -.02em }
+.cst-hero-n small { font-size: clamp(15px, 1.2vw, 20px); color: var(--cst-ink2); margin: 0 8px; letter-spacing: 0 }
+
+/* dark stat tiles */
+.cst-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px }
+.cst-stat { background: var(--cst-dark); color: #fff; border-radius: 12px; padding: 16px 18px }
+.cst-stat .v { font-size: 38px; line-height: 1.1 } .cst-stat .v small { font-size: 16px; color: #bdbdbd; margin-left: 4px }
+.cst-stat .v.pos { color: #6fd38e }
+.cst-stat .l { font-family: var(--cst-mono); font-size: 11.5px; color: #bdbdbd; margin-top: 6px; line-height: 1.4 }
+
+/* light panel around a chart or a map */
+.cst-panel { background: var(--cst-card); border: 1px solid var(--cst-line); border-radius: 14px; padding: 14px 16px 10px }
+.cst-figtitle { font-family: var(--cst-mono); font-size: 12.5px; color: var(--cst-ink2); margin: 0 0 6px 2px; letter-spacing: .02em }
+
+/* floating card on a map (story step) */
+.cst-mapcard { background: rgba(251, 250, 247, .97); border: 1px solid var(--cst-line); border-radius: 16px; padding: 22px 26px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, .1); max-width: 420px }
+.cst-mapcard h2 { font-weight: 400; font-size: 34px; line-height: 1.1; margin: 8px 0 10px }
+.cst-mapcard p { font-size: 18px; line-height: 1.5; margin: 0; color: #2a2a2a }
+.cst-tag { font-family: var(--cst-mono); font-size: 12px; color: var(--cst-ink2); text-transform: uppercase; letter-spacing: .07em }
+.cst-tag.truck { color: var(--cst-truck) } .cst-tag.cst { color: var(--cst-blue) }
+.cst-pill { display: inline-block; margin-top: 14px; font-family: var(--cst-mono); font-size: 14px; padding: 6px 12px; border-radius: 999px; color: #fff }
+.cst-pill.truck { background: var(--cst-truck) } .cst-pill.cst { background: var(--cst-blue) }
+
+/* map legend (top right of a map frame) */
+.cst-maplegend { font-family: var(--cst-mono); font-size: 12.5px; background: rgba(251, 250, 247, .95);
+  border: 1px solid var(--cst-line); border-radius: 10px; padding: 10px 14px }
+.cst-maplegend div { display: flex; align-items: center; gap: 8px; line-height: 1.85 }
+.cst-maplegend i { width: 20px; height: 3px; border-radius: 2px; display: inline-block }
+.cst-maplegend i.dot { width: 10px; height: 10px; border-radius: 50% }
+
+/* chain diagram: node → arrow → node */
+.cst-flow { display: flex; align-items: stretch; border: 1.5px dashed #c9c6bb; border-radius: 16px; padding: 30px 22px; background: var(--cst-card) }
+.cst-flow .node { flex: 1 1 0; border: 1px solid #cfccc1; border-radius: 10px; padding: 16px 10px; text-align: center; background: #fff;
+  display: flex; flex-direction: column; justify-content: center; min-height: 96px }
+.cst-flow .node.hi { background: var(--cst-hi); border-color: #d9a520 }
+.cst-flow .k { font-family: var(--cst-mono); font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em }
+.cst-flow .s { font-family: var(--cst-mono); font-size: 12px; color: var(--cst-ink2); margin-top: 5px }
+.cst-flow .arrow { flex: 0 0 100px; position: relative; display: flex; align-items: center; justify-content: center }
+.cst-flow .arrow::before { content: ""; position: absolute; left: 8px; right: 14px; top: 50%; border-top: 2.5px solid var(--cst-truck) }
+.cst-flow .arrow::after { content: ""; position: absolute; right: 6px; top: calc(50% - 6px); border: 6px solid transparent; border-left: 9px solid var(--cst-truck) }
+.cst-flow .arrow.cst::before { border-color: var(--cst-blue) } .cst-flow .arrow.cst::after { border-left-color: var(--cst-blue) }
+.cst-flow .arrow span { position: relative; top: -20px; font-family: var(--cst-mono); font-size: 11px; color: var(--cst-ink2); text-align: center; line-height: 1.25 }
+
+/* scenario card with a meter (stress test) */
+.cst-meters { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px }
+.cst-meter { background: #fff; border: 1px solid var(--cst-line); border-radius: 14px; padding: 18px 20px }
+.cst-meter .l { font-family: var(--cst-mono); font-size: 12.5px; color: var(--cst-ink2); min-height: 34px }
+.cst-meter .v { font-size: 56px; line-height: 1.05; margin-top: 6px } .cst-meter .v small { font-size: 20px; color: var(--cst-ink3) }
+.cst-meter .bar { height: 8px; background: #eceae3; border-radius: 4px; margin-top: 12px; overflow: hidden }
+.cst-meter .bar div { height: 100%; width: 0; transition: width 1.1s var(--cst-ease) .2s }
+.cst-meter .s { font-family: var(--cst-mono); font-size: 12px; color: var(--cst-ink2); margin-top: 10px }
+
+/* dark clock over a dark map (digital twin) */
+.cst-clock { background: rgba(10, 10, 10, .85); color: #fff; border-radius: 14px; padding: 16px 20px; min-width: 300px }
+.cst-clock .time { font-family: var(--cst-mono); font-size: 56px; line-height: 1; letter-spacing: -.02em }
+.cst-clock .sub { font-family: var(--cst-mono); font-size: 13.5px; color: #c9c9c9; margin-top: 10px; line-height: 1.6 }
+.cst-switch { display: inline-flex; background: #232323; border-radius: 999px; padding: 4px }
+.cst-switch button { font-family: var(--cst-mono); font-size: 13px; color: #bbb; background: none; border: 0; padding: 8px 15px; border-radius: 999px; cursor: pointer }
+.cst-switch button.on { background: #fff; color: #111 }
+
+@media (max-width: 900px) {
+  .cst-flow { flex-direction: column } .cst-flow .arrow { flex-basis: 40px }
+  .cst-flow .arrow::before, .cst-flow .arrow::after { display: none }
+}

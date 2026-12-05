@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CST design kit · page example (sample data)</title>
+<link rel="stylesheet" href="theme.css">
+<script src="../pitch/vendor/plotly.min.js"></script>
+<script src="cstviz.js"></script>
+<script src="sample-data.js"></script>
+<style>
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 48px 24px 96px }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px }
+  .mapframe { position: relative; height: 520px; border-radius: 14px; overflow: hidden; border: 1px solid var(--cst-line); background: #e9e7e0 }
+  .mapframe.dark { border: 6px solid var(--cst-dark); background: var(--cst-dark) }
+  .mapframe .cst-maplegend { position: absolute; right: 14px; top: 14px }
+  .mapframe .cst-mapcard { position: absolute; left: 18px; bottom: 18px }
+  .chart { height: 320px }
+  .layers { margin: 12px 0 0; display: flex; gap: 8px }
+  .layers button { font-family: var(--cst-mono); font-size: 12px; border: 1px solid var(--cst-line); background: #fff; border-radius: 999px; padding: 6px 12px; cursor: pointer }
+  section { margin-top: 64px }
+</style>
+</head>
+<body class="cst-page">
+<div class="wrap">
+  <p class="cst-kicker">Design kit · sample data, not the model</p>
+  <h1 class="cst-h1">Page components</h1>
+  <p class="cst-lede">Map, stat tiles, charts and cards in the pitch style. Every number on this page is made up.</p>
+
+  <section>
+    <div class="mapframe dark" id="dark"></div>
+    <div class="cst-stats" style="margin-top:10px">
+      <div class="cst-stat"><div class="v pos">+00<small>CHF</small></div><div class="l">stat tile, positive</div></div>
+      <div class="cst-stat"><div class="v">000<small>km</small></div><div class="l">stat tile</div></div>
+      <div class="cst-stat"><div class="v pos">−00<small>%</small></div><div class="l">stat tile</div></div>
+      <div class="cst-stat"><div class="v">00/00</div><div class="l">stat tile</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="cst-h2">Light map with layers</h2>
+    <div class="mapframe"><div id="light" style="position:absolute;inset:0"></div><div class="cst-maplegend" id="legend"></div>
+      <div class="cst-mapcard"><span class="cst-tag cst">Map card</span><h2>Title</h2><p>Text on the map.</p><div class="cst-pill cst">000 km a day</div></div></div>
+    <div class="layers">
+      <button data-s="0">Stops</button><button data-s="1">Diesel rounds (draw)</button><button data-s="2">CST rounds (draw)</button><button data-s="3">All</button>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="cst-h2">Charts</h2>
+    <div class="row">
+      <div class="cst-panel"><div class="cst-figtitle">Waterfall, CHF per pallet</div><div class="chart" id="w"></div></div>
+      <div class="cst-panel"><div class="cst-figtitle">Curve by distance</div><div class="chart" id="c"></div></div>
+      <div class="cst-panel"><div class="cst-figtitle">Horizontal bars</div><div class="chart" id="h"></div></div>
+      <div class="cst-panel"><div class="cst-figtitle">Bars, positive and negative</div><div class="chart" id="b"></div></div>
+    </div>
+    <p class="cst-caption">Caption in mono: source, assumption, <b>the one number that matters</b>.</p>
+  </section>
+
+  <section>
+    <h2 class="cst-h2">Chain diagram</h2>
+    <div class="cst-flow">
+      <div class="node"><span class="k">Origin</span><span class="s">detail</span></div><div class="arrow"><span>truck</span></div>
+      <div class="node hi"><span class="k">City hub</span><span class="s">detail</span></div><div class="arrow cst"><span>e-trucks</span></div>
+      <div class="node"><span class="k">Customer</span><span class="s">detail</span></div>
+    </div>
+  </section>
+</div>
+<script>
+  const S = window.SAMPLE, V = CSTViz;
+  V.map("dark", S, { dark: true, zoom: 11.8, show: ["stops", "truck", "hub", "cst"] });
+  const STEPS = [[["stops"]], [["stops", "truck", "entry"], "truck"], [["stops", "tunnel", "hub", "cst"], "cst"],
+                 [["stops", "truck", "entry", "tunnel", "hub", "cst"]]];
+  V.map("light", S, { zoom: 11.8, legendEl: "legend", show: STEPS[3][0] }).then((m) =>
+    document.querySelectorAll(".layers button").forEach((b) => b.addEventListener("click", () => {
+      const [show, draw] = STEPS[+b.dataset.s];
+      m.show(show, { draw });
+    })));
+  V.waterfall("w", S.waterfall);
+  V.curve("c", S.curve.x, S.curve.y, { xunit: "km", yunit: "CHF", mark: [50, 28, "case: 50 km"] });
+  V.hbar("h", S.co2, { unit: "kg", left: 110 });
+  V.bars("b", S.restocks.concat([["5 waves", -120]]), { unit: "CHF" });
+</script>
+</body>
+</html>
