@@ -181,3 +181,5 @@
   230 su strada, gli altri 52 a linee dritte. Per completare: `python model/road_geometry.py` (riprende dalla cache,
   ~1 min) poi `python model/story_data.py --html`. Pushati su richiesta utente anche out/story.html e out/whatif.html
   (forzati: out/ e' in .gitignore; contengono dati CST, repo privata).
+- **Percorsi completi:** 282/282 giri su strada (data/road_geometry.json), out/story.html rigenerata e verificata con
+  screenshot (farmacie: giri lungo le strade). Da committare/pushare: cache, story.html, story_data.json non tracciato.
