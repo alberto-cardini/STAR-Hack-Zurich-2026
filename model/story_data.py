@@ -1,8 +1,8 @@
 """Dati della pagina-racconto (out/story.html): handling, tempi, norme ed emissioni, veicoli e turni.
 Caso base: 50 km, giro del mattino, hub Schlachthofareal; piu' le distanze 20-70 km per i tempi. I casi girano in
 parallelo (~3 min). Il margine con gli slider e' la pagina what-if, incorporata nella sezione 2.
-Uso: python model/story_data.py [--html]  ->  out/story_data.json, out/story.html (template model/story_template.html)
---html rigenera solo la pagina dai casi gia' calcolati."""
+Uso: python model/story_data.py [--html | --hubs]  ->  out/story_data.json, out/story.html (template model/story_template.html)
+--html rigenera solo la pagina dai casi gia' calcolati; --hubs ricalcola solo i giri degli altri due hub."""
 import json
 import sys
 from concurrent.futures import ProcessPoolExecutor
@@ -20,6 +20,8 @@ PRODS = ["pharmacy", "food", "parcels", "construction", "auto_parts", "gastro"]
 OWN = ["pharmacy", "parcels", "construction", "auto_parts", *GASTRO]
 FIELDS = ["road", "lastmile", "handling", "space", "cool", "crew"]   # voci del costo per pallet
 CASES = [("base", 50)] + [("km", x) for x in (20, 30, 40, 60, 70)]
+# altri due siti della sezione 2 (hubs.py), per la mappa: solo i giri CST, il camion diretto non cambia
+HUBS = ["Swissmill", "way/159322174"]
 
 
 def routes(chain, names):
@@ -84,7 +86,8 @@ _W = {}
 def _init():
     base = Params(solver_seconds=4, road_haul_km=50, restocks=0)
     pts = {k: osm.load(c["osm"]) for k, c in base.products.items()}
-    _W.update(base=base, pts=pts, hub=locate(base, pts, osm.load("industrial"))[0])
+    rows = locate(base, pts, osm.load("industrial"))[1]
+    _W.update(base=base, pts=pts, hub=rows[0], rows=rows)
 
 
 def run_case(case):
@@ -96,6 +99,16 @@ def run_case(case):
     h = _W["hub"]
     return dict(kind=kind, x=km, funicular_min=funicular_min(p),
                 hub=dict(name=h["name"] or h["id"], zone=h["zone"], rent=h["rent_m2"], lat=h["lat"], lon=h["lon"]), res=res)
+
+
+def run_hub(x):
+    """Giri CST del mattino dallo stesso hub della sezione 2 (hubs.py): Swissmill (centro) o Dietikon (periferia)."""
+    p, pts = _W["base"], _W["pts"]
+    h = next(r for r in _W["rows"] if x in (r["name"], r["id"]))
+    names = {(q["lat"], q["lon"]): q.get("name") or "" for v in pts.values() for q in v}
+    res = {k: dict(routes_cst=routes(compare(p, k, pts[k], h)[1], names)) for k in [*OWN, "food"]}
+    print(f"hub {x}: " + " ".join(f"{k[:5]} {len(r['routes_cst'])}" for k, r in res.items()), flush=True)
+    return dict(name=h["name"] or h["id"], zone=h["zone"], rent=h["rent_m2"], lat=h["lat"], lon=h["lon"], res=res)
 
 
 def handling_check(p, cfg, handling_eup):
@@ -111,12 +124,11 @@ def root_geom():
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
 
 
-def main(html_only=False):
-    if html_only:
-        cases = json.loads((OUT / "story_data.json").read_text(encoding="utf-8"))["cases"]
-    else:
-        with ProcessPoolExecutor(len(CASES), initializer=_init) as ex:
-            cases = list(ex.map(run_case, CASES))
+def main(html_only=False, hubs_only=False):
+    old = json.loads((OUT / "story_data.json").read_text(encoding="utf-8")) if html_only or hubs_only else {}
+    with ProcessPoolExecutor(len(CASES) + len(HUBS), initializer=_init) as ex:
+        cases = old["cases"] if old else list(ex.map(run_case, CASES))
+        hub_tours = old["hub_tours"] if html_only else list(ex.map(run_hub, HUBS))
     p = Params(restocks=0)
     B = cases[0]["res"]
     for k in OWN:
@@ -137,12 +149,14 @@ def main(html_only=False):
     # percorsi sulle strade (model/road_geometry.py): settimo elemento di ogni giro, se gia' scaricato
     roads = root_geom()
     hub, exit_ = (cases[0]["hub"]["lat"], cases[0]["hub"]["lon"]), tuple(p.city_entry)
-    for r in B.values():
-        for key_, depot in (("routes_cst", hub), ("routes_road", exit_)):
-            for route in r.get(key_, []) if isinstance(r, dict) else []:
-                seq = [depot, *[(s[0], s[1]) for s in route[5]], depot]
-                route[6:] = [roads.get(road_key(seq))]
-    data = dict(cases=cases, products=products, consts=consts)
+    chains = [(B, hub, exit_)] + [(h["res"], (h["lat"], h["lon"]), None) for h in hub_tours]
+    for res, hub_xy, exit_xy in chains:
+        for r in res.values():
+            for key_, depot in (("routes_cst", hub_xy), ("routes_road", exit_xy)):
+                for route in r.get(key_, []) if isinstance(r, dict) else []:
+                    seq = [depot, *[(s[0], s[1]) for s in route[5]], depot]
+                    route[6:] = [roads.get(road_key(seq))]
+    data = dict(cases=cases, hub_tours=hub_tours, products=products, consts=consts)
     (OUT / "story_data.json").write_text(json.dumps(data), encoding="utf-8")
     root = Path(__file__).resolve().parent.parent
     html = (Path(__file__).parent / "story_template.html").read_text(encoding="utf-8")
@@ -154,4 +168,4 @@ def main(html_only=False):
 
 
 if __name__ == "__main__":
-    main(html_only="--html" in sys.argv)
+    main(html_only="--html" in sys.argv, hubs_only="--hubs" in sys.argv)

@@ -183,3 +183,10 @@
   (forzati: out/ e' in .gitignore; contengono dati CST, repo privata).
 - **Percorsi completi:** 282/282 giri su strada (data/road_geometry.json), out/story.html rigenerata e verificata con
   screenshot (farmacie: giri lungo le strade). Da committare/pushare: cache, story.html, story_data.json non tracciato.
+- **Mappa con 3 hub (in corso):** story_data.py ha `--hubs` (giri CST da Swissmill e Dietikon, chiave `hub_tours`
+  in story_data.json, ~2 min). Template: pillole "Sito dell'hub" nella sezione 1; camion e fermate grigie uguali per
+  tutti. road_geometry.py include i giri dei nuovi hub: download in corso (~280 giri). Poi `story_data.py --html`,
+  screenshot e, se richiesto, push.
+- **Mappa con 3 hub fatta:** 562 giri su strada in cache (base 282 + Swissmill 141 + Dietikon 139). Cambiando sito
+  la mappa inquadra hub e giri (fitBounds). Verificato screenshot della vista iniziale; il cambio sito non e' cliccabile
+  in headless. Non committato.

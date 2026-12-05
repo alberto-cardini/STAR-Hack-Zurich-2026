@@ -156,10 +156,11 @@ td.ok { font: 12px var(--mono); white-space: nowrap; }
 <div class="col" id="mappa"><div class="q">1 · Mappa</div><h2>Dove sono l'hub e i destinatari</h2>
   <p>I giri del mattino calcolati dal modello, prodotto per prodotto. Ogni colore è un veicolo; passa sopra una
   fermata per vedere il nome e l'ora di arrivo, clicca un giro nella lista per evidenziarlo. Il pulsante in alto
-  nella lista passa dalla catena CST, che parte dall'hub, al camion diretto, che entra dall'uscita A1. In grigio i
+  nella lista passa dalla catena CST, che parte dall'hub, al camion diretto, che entra dall'uscita A1. Puoi spostare l'hub sugli altri due siti confrontati nella sezione 2. In grigio i
   destinatari che oggi non ricevono merce.</p></div>
 <div class="wide"><figure class="box">
   <div class="ctrls" id="tm-prod"><span class="lab">Prodotto</span></div>
+  <div class="ctrls" id="tm-hub"><span class="lab">Sito dell'hub</span></div>
   <div class="cst-tourmap"><div class="tm-map" id="tm-map"></div><div class="tm-list" id="tm-list"></div></div>
   <figcaption>Percorsi sulle strade calcolati con OSRM (profilo auto) sui giri del modello. Mappa di base Esri (serve internet).</figcaption>
 </figure></div>
@@ -360,14 +361,18 @@ const TourMap = (() => {
     const render = () => { const ch = chains[current]; paint(ch, sel);
       list(el, names, current, ch, sel, i => { sel = sel === i ? null : i; render(); }, n => { current = n; sel = null; render(); }); };
     render();
+    if (opts.fit) {   // cambio di sito: inquadra hub e giri (Dietikon e' fuori citta')
+      const ch = chains[names[0]], pts = [...ch.hubs.map(h => [h.lat, h.lon]), ...ch.tours.flatMap(t => t.stops.map(x => [x.lat, x.lon]))];
+      map.fitBounds(L.latLngBounds(pts), { padding: [30, 30] });
+    }
   }
   return { draw };
 })();
 const MP = ["pharmacy", "food", "parcels", "construction", "auto_parts", "horeca", "institutions"];
-function tourChain(k, key, depot) {
+function tourChain(k, key, depot, res = B) {
   return {
     hubs: [depot],
-    tours: B[k][key].map(([v, s, span, eup, km, stops, road]) => ({
+    tours: res[k][key].map(([v, s, span, eup, km, stops, road]) => ({
       start: s, end: s + span, km, eup, vehicle: vname(v),
       // percorso sulle strade (OSRM, model/road_geometry.py); linea dritta se non ancora scaricato
       path: road || [[depot.lat, depot.lon], ...stops.map(x => [x[0], x[1]]), [depot.lat, depot.lon]],
@@ -376,14 +381,23 @@ function tourChain(k, key, depot) {
     summary: `${B[k].stops} ${NAME[k].toLowerCase()}`,
   };
 }
-function tmRender(k) {
-  const hub = { lat: base.hub.lat, lon: base.hub.lon, label: "Hub · " + base.hub.name };
+// i tre siti confrontati nella sezione 2: il camion diretto e le fermate non servite sono gli stessi per tutti
+const ZONE = { "city edge": "margine della città", "inner city": "centro", "periphery": "periferia" };
+const SITES = [{ ...base.hub, res: B }, ...(D.hub_tours || [])].map(h => ({ ...h,
+  label: h.name.startsWith("way/") ? "Dietikon" : h.name }));   // area OSM senza nome
+let tmProd = "pharmacy", tmSite = 0;
+function tmRender(fit = false) {
+  const site = SITES[tmSite], k = tmProd;
+  const hub = { lat: site.lat, lon: site.lon, label: "Hub · " + site.label };
   const exit = { lat: K.city_entry[0], lon: K.city_entry[1], label: `Uscita A1 (camion da ${base.x} km)` };
-  TourMap.draw("tm-map", "tm-list", { "Catena CST": tourChain(k, "routes_cst", hub), "Camion diretto": tourChain(k, "routes_road", exit) },
-    { zoom: 12, center: { lat: 47.38, lon: 8.53 } });
+  const cst = tourChain(k, "routes_cst", hub, site.res);
+  cst.idle = tourChain(k, "routes_cst", hub).idle;
+  TourMap.draw("tm-map", "tm-list", { "Catena CST": cst, "Camion diretto": tourChain(k, "routes_road", exit) },
+    { zoom: 12, center: { lat: 47.38, lon: 8.53 }, fit });
 }
-pills($("tm-prod"), MP.map(k => [k, NAME[k]]), "pharmacy", tmRender);
-tmRender("pharmacy");
+pills($("tm-prod"), MP.map(k => [k, NAME[k]]), tmProd, k => { tmProd = k; tmRender(); });
+pills($("tm-hub"), SITES.map((h, i) => [i, `${h.label} · ${ZONE[h.zone] || h.zone}`]), 0, i => { tmSite = +i; tmRender(true); });
+tmRender();
 
 // ================= 2 MARGINE: l'iframe comunica la sua altezza
 addEventListener("message", e => { if (e.data && e.data.whatifHeight) $("wf").style.height = e.data.whatifHeight + "px"; });
