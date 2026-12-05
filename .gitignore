@@ -6,3 +6,5 @@ __pycache__/
 .ipynb_checkpoints/
 .streamlit/secrets.toml
 .pytest_cache/
+out/
+~$*
