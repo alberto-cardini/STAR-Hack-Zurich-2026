@@ -16,7 +16,7 @@ import pandas as pd
 
 from cst import cost_model as cm
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[4]   # repo root (archive/v1_streamlit/src/cst)
 
 
 # ---------------------------------------------------------------- beneficio pubblico

@@ -7,9 +7,6 @@ per day and still be cheaper than the truck.
 
 Team: Alberto Cardini, Marco Zirilli (ETH Zurich), Gabriele Lulli, Davide Meta (PoliMi).
 
-> ⚠️ `CST_Data_Pack/` and every page in `out/` contain confidential CST data: keep the repository private, do not
-> publish the pages, delete the Data Pack after the event.
-
 ## The product
 
 | Open | What it is |
@@ -66,24 +63,31 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
 .venv/bin/python model/test_model.py           # model self-check
-.venv/bin/python -m pytest -q tests            # first-generation cost model, routing, simulation
-.venv/bin/python -m pytest -q demo/test_demo.py pitch/test_pitch.py
 ```
 
 ## Repository map
 
-| Folder | What | Status |
-|---|---|---|
-| `model/` | The model and the page generators (templates `*_template.html`) | **current** |
-| `out/` | Generated pages and data (git-ignored, pages added with `git add -f`) | **current** |
-| `scripts/` | Speaker scripts for the pitch | **current** |
-| `data/` | OpenStreetMap POI, road geometry cache, assumption register `ipotesi.csv`, destinations builder | shared |
-| `design/` | Design kit (theme, map, slides); `tourmap.css` is embedded in the pages | shared |
-| `docs/` | Analysis, decisions, method, sources: start from [`docs/README.md`](docs/README.md) | shared |
-| `CST_Data_Pack/` | The case material from CST (confidential) | input |
-| `app/`, `src/cst/`, `tests/` | First generation: Streamlit app on the assumption register (`streamlit run app/streamlit_app.py`) | previous |
-| `demo/` | Second generation: Streamlit jury demo on the model engine (`./demo/start.sh`, port 8503) | previous |
-| `pitch/` | Second-generation pitch page and slides built from `demo/` (port 8510) | previous |
+```
+model/          the model and the page generators (templates *_template.html)
+out/            generated pages and data: the product lives here
+scripts/        speaker scripts for the pitch
+data/           OpenStreetMap POI, road geometry cache, assumption register, destinations builder
+design/         design kit (theme, map, slides); tourmap.css is embedded in the pages
+docs/           analysis, decisions, method, sources: start from docs/README.md
+CST_Data_Pack/  the case material from CST
+archive/        earlier generations, kept runnable
+  v1_streamlit/   Streamlit app on the assumption register (app/, src/cst/, tests/)
+  v2_demo/        Streamlit jury demo on the model engine (demo/) and its pitch page (pitch/)
+```
+
+Earlier generations, if needed:
+
+```bash
+.venv/bin/streamlit run archive/v1_streamlit/app/streamlit_app.py
+.venv/bin/python -m pytest -q archive/v1_streamlit/tests
+./archive/v2_demo/demo/start.sh                                    # http://localhost:8503
+.venv/bin/python -m pytest -q archive/v2_demo/demo/test_demo.py archive/v2_demo/pitch/test_pitch.py
+```
 
 [`HANDOVER.md`](HANDOVER.md) is the team's running log of what was done and what is open.
 
@@ -91,4 +95,4 @@ pip install -r requirements.txt
 
 - Every new number goes into the model with its source (`docs/fonti.md`, or `data/ipotesi.csv` for the first generation).
 - Work on your own branch and merge with a pull request.
-- Never commit API keys: `demo/.ors_key` is git-ignored.
+- Never commit API keys: `.ors_key` files are git-ignored.

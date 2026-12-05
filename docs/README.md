@@ -11,7 +11,7 @@ Start from the overview; the numbered files follow the work in the order it was 
 | [`02_modello_farmacie.md`](02_modello_farmacie.md) | The pharmacy model: how it works and what it leaves out |
 | [`pharma_mentor_brief.md`](pharma_mentor_brief.md) | CST for pharma wholesale: idea, first numbers, questions for the mentors |
 
-## Case analysis and the first generation (`app/`, `src/cst/`, `tests/`)
+## Case analysis and the first generation (`archive/v1_streamlit/`)
 
 | File | What |
 |---|---|

@@ -791,7 +791,7 @@ with t_map:
                     f'{res["stops"]} pharmacies</div>' + "".join(rows_html), unsafe_allow_html=True)
     if not roads.api_key():
         st.caption("Straight lines between stops. To follow the streets, put a free OpenRouteService key in "
-                   "demo/.ors_key (or ORS_API_KEY) and reload: tours are fetched once and cached for offline use.")
+                   "archive/v2_demo/demo/.ors_key (or ORS_API_KEY) and reload: tours are fetched once and cached for offline use.")
     elif roads.pending():
         st.caption("Loading street routes from OpenRouteService…")
     elif roads.last_error() and any(roads.cached(pr, ll) is None for pr, ll in paths):

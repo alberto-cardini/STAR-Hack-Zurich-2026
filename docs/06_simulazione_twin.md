@@ -1,6 +1,6 @@
 # Fase 5: simulazione della notte e digital twin
 
-Codice: `src/cst/simulation.py` (SimPy). Test: `tests/test_simulation.py` (11 verifiche). Pagina live: `app/pages/3_Digital_twin.py`.
+Codice: `archive/v1_streamlit/src/cst/simulation.py` (SimPy). Test: `archive/v1_streamlit/tests/test_simulation.py` (11 verifiche). Pagina live: `archive/v1_streamlit/app/pages/3_Digital_twin.py`.
 
 ## Cosa simula
 Una notte all'hub di distribuzione, dalle 22:00 alle 10:00, a eventi discreti. È deterministica: la stessa notte dà sempre lo stesso risultato.
@@ -73,7 +73,7 @@ Poi addetti da 4 a 5: tutto blu, ultima consegna 07:49. Secondo atto: "Picco di 
 ```
 
 ```bash
-streamlit run app/streamlit_app.py
+streamlit run archive/v1_streamlit/app/streamlit_app.py
 ```
 Pagina **Digital twin** nel menu a sinistra (se l'app era già aperta, va riavviata). La prima simulazione dura circa 5 secondi
 (calcolo dei giri), le altre meno di un secondo.

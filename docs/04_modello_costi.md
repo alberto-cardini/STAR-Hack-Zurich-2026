@@ -1,7 +1,7 @@
 # Fase 3: modello dei costi
 
-Codice: `src/cst/cost_model.py`. Test: `tests/test_cost_model.py` (11 verifiche, con parametri congelati in `tests/fixtures/`).
-Pagina live: `app/pages/1_Modello_dei_costi.py`. Tutti i numeri vengono da `data/ipotesi.csv`; gli id tra parentesi sono le righe del registro.
+Codice: `archive/v1_streamlit/src/cst/cost_model.py`. Test: `archive/v1_streamlit/tests/test_cost_model.py` (11 verifiche, con parametri congelati in `archive/v1_streamlit/tests/fixtures/`).
+Pagina live: `archive/v1_streamlit/app/pages/1_Modello_dei_costi.py`. Tutti i numeri vengono da `data/ipotesi.csv`; gli id tra parentesi sono le righe del registro.
 
 ## Come è costruito
 **Unità.** I carichi sono in roll container (RC); i risultati sono per EUP. 1 EUP = 1 container CST = 2 RC.
@@ -94,7 +94,7 @@ ma ci va vicino.
 ```
 
 ```bash
-streamlit run app/streamlit_app.py
+streamlit run archive/v1_streamlit/app/streamlit_app.py
 ```
 La pagina **Modello dei costi** è nel menu a sinistra. Se l'app era già aperta, va riavviata per vedere la nuova pagina.
 In demo: la giuria può muovere i pallet per fermata ("Imposta EUP per fermata") e l'indice salariale.

@@ -15,7 +15,7 @@ import time
 from dataclasses import replace
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[3]   # repo root (archive/v2_demo/demo)
 MODEL = ROOT / "model"
 if str(MODEL) not in sys.path:
     sys.path.insert(0, str(MODEL))

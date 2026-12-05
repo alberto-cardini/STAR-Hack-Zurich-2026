@@ -16,7 +16,7 @@ st.set_page_config(page_title="CST ultimo miglio", layout="wide")
 st.title("CST ultimo miglio")
 
 st.subheader("Destinazioni dell'ultimo miglio")
-dest = pd.read_csv(ROOT / "data" / "destinazioni.csv")
+dest = pd.read_csv(ROOT.parents[1] / "data" / "destinazioni.csv")
 noti = dest.dropna(subset=["lat", "lon"]).assign(
     colore=lambda d: d.tipo.map({"micro-hub": "#1f77b4", "deposito": "#d62728"}),
     dimensione=lambda d: d.tipo.map({"micro-hub": 60, "deposito": 120}),

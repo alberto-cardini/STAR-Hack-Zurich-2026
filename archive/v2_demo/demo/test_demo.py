@@ -66,7 +66,7 @@ def test_demo_equals_engine(change):
         assert demo[k] == pytest.approx(direct[k], abs=1e-9), k
 
 
-TEAM_CSV = Path(__file__).resolve().parent.parent / "out" / "demo_scenarios.csv"
+TEAM_CSV = Path(__file__).resolve().parents[3] / "out" / "demo_scenarios.csv"
 
 
 @pytest.mark.skipif(not TEAM_CSV.exists(), reason="team export out/demo_scenarios.csv not present")

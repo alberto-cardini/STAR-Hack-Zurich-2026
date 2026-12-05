@@ -3,9 +3,9 @@
 ## Ruoli (4 persone, nomi da assegnare)
 | Ruolo | Responsabile | Cosa consegna | File principali |
 |---|---|---|---|
-| 1. Numeri | _da assegnare_ | modello dei costi, max funicolare, break-even, bundling, sensibilità | `src/cst/cost_model.py`, `data/ipotesi.csv` |
-| 2. Giri e dati | _da assegnare_ | volumi (D11), punti di smistamento (D13), VRPTW con OR-Tools | `src/cst/routing.py` |
-| 3. Simulazione e digital twin | _da assegnare_ | SimPy della giornata tipo, scenari, app Streamlit e mappa | `src/cst/simulation.py`, `app/` |
+| 1. Numeri | _da assegnare_ | modello dei costi, max funicolare, break-even, bundling, sensibilità | `archive/v1_streamlit/src/cst/cost_model.py`, `data/ipotesi.csv` |
+| 2. Giri e dati | _da assegnare_ | volumi (D11), punti di smistamento (D13), VRPTW con OR-Tools | `archive/v1_streamlit/src/cst/routing.py` |
+| 3. Simulazione e digital twin | _da assegnare_ | SimPy della giornata tipo, scenari, app Streamlit e mappa | `archive/v1_streamlit/src/cst/simulation.py`, `app/` |
 | 4. Business e pitch | _da assegnare_ | WTP, ricavi extra, beneficio pubblico, pilota, slide, contatto mentor | slide, `docs/` |
 
 ## Tappe

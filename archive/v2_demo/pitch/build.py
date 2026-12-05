@@ -138,7 +138,7 @@ def main():
 
     # ---- the team grid (model/demo_data.py): all products, 50 km, 0 restocks
     grid = {}
-    csv_path = ROOT / "out" / "demo_scenarios.csv"
+    csv_path = ROOT.parents[1] / "out" / "demo_scenarios.csv"
     if csv_path.exists():
         rows = {(x["restocks"], x["on"]): x for x in csv.DictReader(csv_path.open()) if x["km"] == "50"}
         for label, on in [("Pharmacies", "-"), ("+ fresh food", "food"), ("+ Swiss Post", "food+parcels"),

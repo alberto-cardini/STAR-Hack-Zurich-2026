@@ -1,6 +1,6 @@
 # Fase 6: business (beneficio pubblico, disponibilità a pagare, ricavi, pilota)
 
-Codice: `src/cst/business.py`. Test: `tests/test_business.py` (9 verifiche). Pagina live: `app/pages/4_Business.py`.
+Codice: `archive/v1_streamlit/src/cst/business.py`. Test: `archive/v1_streamlit/tests/test_business.py` (9 verifiche). Pagina live: `archive/v1_streamlit/app/pages/4_Business.py`.
 Parametri nuovi nel registro: E01–E05 (emissioni), B01–B10 (ricavi e premi), P01–P07 (pilota).
 
 ## 1. Beneficio pubblico (caso base: hub al bordo città, solo Posta)

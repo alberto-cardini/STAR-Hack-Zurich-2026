@@ -58,7 +58,7 @@ Due benchmark, uno per tipo di destinazione, perché un solo camion "medio" sare
 > (1) il semirimorchio porta **54 roll container (27 EUP), non 66**: in 13,6 m stanno 3 roll da 0,80 × 0,72 m
 > affiancati per 18 file (misure dei roll da verificare); (2) carico, scarico e fermate usano **gli stessi tempi
 > della catena hub** (1 min per roll container, 10 min fissi per fermata), invece dei 30 + 30 min fissi di prima.
-> I numeri qui sotto vengono dal modello (`src/cst/cost_model.py`).
+> I numeri qui sotto vengono dal modello (`archive/v1_streamlit/src/cst/cost_model.py`).
 
 | | A: depositi dei corrieri | B: micro-hub e punti di ritiro |
 |---|---|---|

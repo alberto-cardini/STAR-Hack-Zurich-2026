@@ -1,6 +1,6 @@
 # Fase 4: giri dell'ultimo miglio (VRPTW con OR-Tools)
 
-Codice: `src/cst/routing.py`. Test: `tests/test_routing.py` (7 verifiche). Pagina live: `app/pages/2_Giri.py`.
+Codice: `archive/v1_streamlit/src/cst/routing.py`. Test: `archive/v1_streamlit/tests/test_routing.py` (7 verifiche). Pagina live: `archive/v1_streamlit/app/pages/2_Giri.py`.
 Distanze stradali reali: `data/raw/osrm_tabella.json` (OSRM su dati OpenStreetMap, 2026-12-05).
 
 ## Il problema

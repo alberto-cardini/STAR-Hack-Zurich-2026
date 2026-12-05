@@ -1,6 +1,6 @@
 # Pitch page
 
-> **Previous generation.** The current demo is `out/app.html`, built by `model/story_deck.py`: see the root README.
+> **Previous generation.** The current demo is `out/app.html`, built by `model/story_deck.py`: see the root README. Commands below are from this folder's old location: prefix `archive/v2_demo/`.
 
 One long scrolling page for the pitch: story, maps and charts that change as you scroll.
 Separate from the interactive demo in `demo/` (which is unchanged).

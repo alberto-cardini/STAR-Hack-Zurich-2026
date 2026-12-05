@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pandas as pd
 
-REGISTRO = Path(__file__).resolve().parents[2] / "data" / "ipotesi.csv"
+REGISTRO = Path(__file__).resolve().parents[4] / "data" / "ipotesi.csv"
 
 
 def carica_registro(percorso: Path = REGISTRO) -> pd.DataFrame:

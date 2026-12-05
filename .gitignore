@@ -8,4 +8,4 @@ __pycache__/
 .pytest_cache/
 out/
 ~$*
-demo/.ors_key
+**/.ors_key

@@ -1,6 +1,6 @@
 # Jury demo (Agent 3)
 
-> **Previous generation.** The current demo is `out/app.html`, built by `model/story_deck.py`: see the root README.
+> **Previous generation.** The current demo is `out/app.html`, built by `model/story_deck.py`: see the root README. Commands below are from this folder's old location: prefix `archive/v2_demo/`.
 
 Interactive cost model: pharmacy deliveries in Zurich via the freight funicular + city hub, against a direct truck.
 CHF per pallet (EUP), COST basis, every number from the team engine in `model/` (`chain.compare()`).
