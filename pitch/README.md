@@ -1,5 +1,7 @@
 # Pitch page
 
+> **Previous generation.** The current demo is `out/app.html`, built by `model/story_deck.py`: see the root README.
+
 One long scrolling page for the pitch: story, maps and charts that change as you scroll.
 Separate from the interactive demo in `demo/` (which is unchanged).
 

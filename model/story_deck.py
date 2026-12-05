@@ -1,5 +1,6 @@
-"""Presentation version of out/story.html, in English, that animates as you scroll.
-Writes out/presentation.html and out/whatif_en.html (the what-if embedded in section 2).
+"""English pages built from out/story.html, out/whatif.html and out/twin.html:
+  out/app.html (the demo, one tab per component), out/hook.html (two pitch slides), out/presentation.html
+  (scroll-driven presentation), out/whatif_en.html and out/twin_en.html (embedded in the app and the presentation).
 
 Recomputes nothing. It takes the data blocks already in out/story.html and out/whatif.html, and the code of
 model/story_template.html and model/whatif_template.html, and changes only:

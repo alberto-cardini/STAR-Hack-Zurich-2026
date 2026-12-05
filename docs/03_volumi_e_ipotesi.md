@@ -1,7 +1,7 @@
 # Fase 2: volumi, destinazioni e ipotesi
 
 Parte da `docs/02_scenario.md`. Tutti i numeri sono nel registro `data/ipotesi.csv`;
-le destinazioni sono in `data/destinazioni.csv`, generato da `scripts/costruisci_destinazioni.py`.
+le destinazioni sono in `data/destinazioni.csv`, generato da `data/costruisci_destinazioni.py`.
 
 ## Destinazioni dell'ultimo miglio (D13)
 **16 micro-hub neutrali + 4 depositi di corrieri.**

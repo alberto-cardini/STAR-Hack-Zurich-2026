@@ -1,6 +1,10 @@
 # HANDOVER
 
 ## Stato (2026-12-05)
+- **Repo riordinata (5 dic, sera)**: FINAL unito su main (solo in locale). README riscritto attorno al prodotto
+  (`out/hook.html` + `out/app.html`, script in `scripts/`), indice in `docs/README.md`. Spostati `AGENT_PLAN.md` ->
+  `docs/agent_plan.md` e `scripts/costruisci_destinazioni.py` -> `data/`. Cartelle di codice non spostate: `app/`,
+  `demo/`, `pitch/` restano dove sono e il README le segna come generazioni precedenti.
 - **Digital twin (5 dic, ultimo lavoro, non committato)**: `out/twin.html` da `model/twin_template.html`, scritto da
   `story_data.py` insieme a story.html. Scenari Normale / Picco +50% (VRP rifatto, `run_twin`, chiave `twin` in
   story_data.json) / Guasto mezzo (stima JS) / Blocco CST (giri road). `routes()` ora mette anche la ripartenza

@@ -12,7 +12,7 @@ Regole (ipotesi nostre, vedi docs/03):
 I volumi (roll container al giorno) NON sono qui: li calcola il modello dai parametri del registro,
 così la giuria può cambiarli live. Qui c'è solo la quota di popolazione di ogni destinazione.
 
-Avvio: python scripts/costruisci_destinazioni.py
+Avvio: python data/costruisci_destinazioni.py
 """
 import json
 from pathlib import Path
