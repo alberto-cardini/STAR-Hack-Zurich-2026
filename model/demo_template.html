@@ -59,8 +59,6 @@ svg text { fill: var(--text-secondary); font-size: 11px; font-variant-numeric: t
   <p class="sub" id="sub"></p>
 
   <div class="controls">
-    <label>Distanza consolidation hub → città (camion su strada)
-      <input type="range" id="km" min="0" max="4" step="1"><output id="km-o"></output></label>
     <label>Restock extra al giorno (farmacie e officine)
       <input type="range" id="rs" min="0" max="5" step="1"><output id="rs-o"></output></label>
     <span id="checks" class="checks"></span>
@@ -70,12 +68,13 @@ svg text { fill: var(--text-secondary); font-size: 11px; font-variant-numeric: t
     <div class="tile"><div class="k">Margine massimo al giorno vs strada</div><div class="v" id="t-margin"></div><div class="d" id="t-margin-d"></div></div>
     <div class="tile"><div class="k">Pallet al giorno in funicolare</div><div class="v" id="t-eup"></div><div class="d" id="t-eup-d"></div></div>
     <div class="tile"><div class="k">Magazzino hub</div><div class="v" id="t-space"></div><div class="d" id="t-space-d"></div></div>
+    <div class="tile"><div class="k">CO₂ al giorno, strada → CST</div><div class="v" id="t-co2"></div><div class="d" id="t-co2-d"></div></div>
     <div class="tile"><div class="k">Camion diesel evitati in città</div><div class="v" id="t-trucks"></div><div class="d">al giorno, giro del mattino</div></div>
   </div>
 
   <div class="grid">
     <div class="card"><h2>Margine al giorno rispetto al camion su strada</h2>
-      <p>Budget massimo per la funicolare: risparmio sul giro del mattino + guadagno netto dei restock extra. Linea verticale = distanza scelta.</p>
+      <p>Budget massimo per la funicolare: risparmio sul giro del mattino + guadagno netto dei restock extra, per numero di restock al giorno. Linea verticale = restock scelti.</p>
       <div class="legend" id="lg-margin"></div><svg id="c-margin" viewBox="0 0 560 260"></svg></div>
     <div class="card"><h2>Costo per pallet: camion diretto vs catena CST</h2>
       <p>CHF per pallet. Catena CST = ultimo miglio + handling + spazio hub + freddo, senza funicolare. "max" = differenza = massimo pagabile per la funicolare.</p>
@@ -108,7 +107,6 @@ const SER = { total: ["Totale", "var(--text-primary)", "Totale"],   // somma: in
               auto_parts: ["Ricambi auto", "var(--series-7)", "Ricambi", "Ricambi auto (officine)"],
               gastro: ["Gastronomia", "var(--series-1)", "Gastro", "Gastronomia: ristoranti, bar, ospedali, mense"] };
 $("checks").innerHTML = D.optional.map(k => `<label class="check"><input type="checkbox" id="${k}" checked> ${SER[k][3]}</label>`).join("");
-$("km").max = D.kms.length - 1; $("km").value = D.kms.length - 1;
 $("rs").max = D.restocks.length - 1; $("rs").value = 0;
 
 function rec(km, rs, on) { return D.records.find(r => r.km === km && r.restocks === rs && r.on.join() === on.join()); }
@@ -143,28 +141,31 @@ function yAxis(svg, L, T, W, H, sc, unit) {
   }
 }
 
-function drawMargin(rs, on, kmSel) {
+function drawMargin(km, on, rsSel) {
   const svg = $("c-margin"); svg.innerHTML = "";
   const L = 62, T = 12, W = 400, H = 210;
   const keys = ["total", "pharmacy", "restock", ...on];
   legend("lg-margin", keys);
-  const pts = D.kms.map(km => { const r = rec(km, rs, on); return { km, total: r.margin_day, ...r.margins }; });
+  const pts = D.restocks.map(n => { const r = rec(km, n, on); return { n, total: r.margin_day, ...r.margins }; });
   const vals = pts.flatMap(p => keys.map(k => p[k]));
   const sc = scale(Math.min(0, ...vals), Math.max(0, ...vals));
-  const x = km => L + (km - D.kms[0]) / (D.kms.at(-1) - D.kms[0]) * W, y = v => T + H - (v - sc.lo) / (sc.hi - sc.lo) * H;
+  const n0 = D.restocks[0], n1 = D.restocks.at(-1);
+  const x = n => L + (n - n0) / (n1 - n0) * W, y = v => T + H - (v - sc.lo) / (sc.hi - sc.lo) * H;
   yAxis(svg, L, T, W, H, sc, "");
-  D.kms.forEach(km => text(svg, x(km), T + H + 16, km + " km", "middle"));
-  el(svg, "line", { x1: x(kmSel), x2: x(kmSel), y1: T, y2: T + H, stroke: "var(--text-secondary)", "stroke-dasharray": "3 3" });
+  D.restocks.forEach(n => text(svg, x(n), T + H + 16, String(n), "middle"));
+  text(svg, L + W / 2, T + H + 32, "restock extra al giorno", "middle");
+  el(svg, "line", { x1: x(rsSel), x2: x(rsSel), y1: T, y2: T + H, stroke: "var(--text-secondary)", "stroke-dasharray": "3 3" });
   const ends = [];
   keys.forEach(k => {
-    el(svg, "polyline", { points: pts.map(p => x(p.km) + "," + y(p[k])).join(" "), fill: "none", stroke: SER[k][1], "stroke-width": k === "total" ? 2.5 : 2, "stroke-linejoin": "round" });
-    pts.forEach(p => el(svg, "circle", { cx: x(p.km), cy: y(p[k]), r: p.km === kmSel ? 5 : 3, fill: SER[k][1], stroke: "var(--surface-1)", "stroke-width": 2 }));
+    el(svg, "polyline", { points: pts.map(p => x(p.n) + "," + y(p[k])).join(" "), fill: "none", stroke: SER[k][1], "stroke-width": k === "total" ? 2.5 : 2, "stroke-linejoin": "round" });
+    pts.forEach(p => el(svg, "circle", { cx: x(p.n), cy: y(p[k]), r: p.n === rsSel ? 5 : 3, fill: SER[k][1], stroke: "var(--surface-1)", "stroke-width": 2 }));
     ends.push({ k, y: y(pts.at(-1)[k]) });
   });
   ends.sort((a, b) => a.y - b.y).forEach((e, i, a) => { if (i && e.y - a[i - 1].y < 13) e.y = a[i - 1].y + 13; text(svg, L + W + 10, e.y + 4, SER[e.k][0], "start", { fill: "var(--text-primary)" }); });
   // colonne di hover
-  pts.forEach(p => el(svg, "rect", { x: x(p.km) - 40, y: T, width: 80, height: H, fill: "transparent" },
-    `<b>${p.km} km su strada</b><br>` + keys.map(k => `${SER[k][0]}: ${chf(p[k])}/g`).join("<br>")));
+  const cw = W / (n1 - n0);
+  pts.forEach(p => el(svg, "rect", { x: x(p.n) - cw / 2, y: T, width: cw, height: H, fill: "transparent" },
+    `<b>${p.n} restock al giorno</b><br>` + keys.map(k => `${SER[k][0]}: ${chf(p[k])}/g`).join("<br>")));
 }
 
 function drawCost(r) {
@@ -223,8 +224,8 @@ function drawFuni(r) {
 }
 
 function update() {
-  const km = D.kms[+$("km").value], rs = D.restocks[+$("rs").value], on = D.optional.filter(k => $(k).checked);
-  $("km-o").textContent = km + " km"; $("rs-o").textContent = rs;
+  const km = D.kms[0], rs = D.restocks[+$("rs").value], on = D.optional.filter(k => $(k).checked);
+  $("rs-o").textContent = rs;
   const r = rec(km, rs, on);
   $("t-margin").textContent = chf(r.margin_day); $("t-margin").className = "v" + (r.margin_day < 0 ? " neg" : "");
   $("t-margin-d").textContent = `${chf(r.margin_year)} all'anno (250-300 giorni per prodotto) · in media max ${chf(r.margin_day / r.eup_day)}/pallet`;
@@ -234,11 +235,14 @@ function update() {
   $("t-space").textContent = fmt(r.storage_m2 + r.parking_m2) + " m²";
   $("t-space-d").textContent = `stoccaggio ${fmt(r.storage_m2)} + parcheggi ${fmt(r.parking_m2)} · in media è libero il ${fmt(100 * (1 - usedAvg / Math.max(1, r.storage_m2)))}% dello stoccaggio`;
   $("t-trucks").textContent = fmt(r.trucks_avoided);
-  drawMargin(rs, on, km); drawCost(r); drawSpace(r); drawFuni(r);
+  const [c0, c1] = r.co2_day;
+  $("t-co2").textContent = `${fmt(c0 / 1000, 1)} → ${fmt(c1 / 1000, 1)} t`;
+  $("t-co2-d").textContent = `−${fmt(100 * (1 - c1 / c0))}% · ${fmt(r.co2_year_t[0] - r.co2_year_t[1])} t CO₂-eq in meno all'anno · ciclo di vita mobitool, funicolare esclusa`;
+  drawMargin(km, on, rs); drawCost(r); drawSpace(r); drawFuni(r);
 }
-$("sub").textContent = `Hub: ${D.hub} (${D.hub_zone}) · Zurigo da OpenStreetMap: ${D.poi.pharmacy} farmacie, ${D.poi.food} supermercati e mercati, ${D.poi.parcels} uffici postali, ${D.poi.construction} cantieri, ${D.poi.auto_parts} officine, ${D.poi.horeca} locali, ${D.poi.institutions} ospedali/case di cura/mense · base a costi pieni`;
-$("note").textContent = "Scenari precalcolati con il modello (OR-Tools VRPTW). Distanze in linea d'aria × 1.3. Volumi, ricavo dei restock (50 CHF/consegna) e cargo bike sono assunzioni del team. Dati CST riservati: non pubblicare.";
-["km", "rs", ...D.optional].forEach(id => $(id).addEventListener("input", update));
+$("sub").textContent = `Consolidation hub a ${D.kms[0]} km · Hub: ${D.hub} (${D.hub_zone}) · Zurigo da OpenStreetMap: ${D.poi.pharmacy} farmacie, ${D.poi.food} supermercati e mercati, ${D.poi.parcels} uffici postali, ${D.poi.construction} cantieri, ${D.poi.auto_parts} officine, ${D.poi.horeca} locali, ${D.poi.institutions} ospedali/case di cura/mense · base a costi pieni`;
+$("note").textContent = "Scenari precalcolati con il modello (OR-Tools VRPTW). Distanze in linea d'aria × 1.3. Volumi, ricavo dei restock (50 CHF farmacie, 60 CHF officine) e cargo bike sono assunzioni del team. Dati CST riservati: non pubblicare.";
+["rs", ...D.optional].forEach(id => $(id).addEventListener("input", update));
 update();
 </script>
 </body>

@@ -151,7 +151,7 @@ Per ogni prodotto si risolvono **due** problemi di routing con finestre temporal
   - **peso**: portata / (t per EUP × unità), arrotondato all'unità.
 
   Esempio: un e-van con merce da 0.5 t/EUP porta solo 3 roll container, per peso.
-- **Tempi.** Velocità urbana 20 km/h, traffico incluso [ASS]. Tempo di servizio = fisso + minuti per EUP, diverso
+- **Tempi.** Velocità urbana media 20 km/h, traffico incluso [ASS]. I 36 km/h dell'handbook sono la velocità della funicolare. Tempo di servizio = fisso + minuti per EUP, diverso
   per ogni prodotto.
 - **Finestre.** Ogni prodotto ha la sua finestra di consegna (tabella prodotti, sezione 8).
 - **Turno massimo.** 9 ore di guida [EXT OLR 1].
@@ -254,7 +254,9 @@ Sono consegne in giornata che **oggi non si fanno**: le rende possibili la funic
 meno di 1.5 ore. Non hanno un equivalente su strada, quindi il guadagno è un ricavo netto, non un risparmio.
 
 **Come si generano le onde di richieste:**
-1. La fascia delle richieste si divide in *n* parti uguali, con *n* = restock al giorno, da 0 a 5 (slider).
+1. La fascia delle richieste si divide in *n* parti uguali, con *n* = restock al giorno, da 0 a 8 (slider).
+   Da 4 restock in su le finestre di 3 ore si sovrappongono. Il nolo è pagato a ore di giro, quindi resta corretto;
+   la flotta e i parcheggi, contati come massimo per onda, possono essere sottostimati (shortcut).
 2. In ogni parte la richiesta arriva a un'ora casuale, con seed fisso.
 3. Ogni POI chiede 1 roll container con probabilità del 30%.
 
@@ -297,6 +299,50 @@ multi-temperatura. Il modello risolve **un unico VRPTW del mattino**:
 **Carico misto.** Sui veicoli della flotta A vale il divieto notturno, perché il farmaco non è esente. È la scelta
 prudente.
 
+### 6.8 Emissioni (calcolate, non ottimizzate)
+
+Le emissioni **non entrano nell'obiettivo del solver**: i giri si ottimizzano solo sul costo. Per ogni giro il
+modello calcola:
+
+```
+CO₂ = km del giro × fattore del veicolo
+```
+
+Il fattore è in kg CO₂-eq per km, sull'intero ciclo di vita: diretto, catena energetica, manutenzione, costruzione
+del veicolo, fine vita, strada.
+
+| Veicolo | kg CO₂-eq/km | Fonte |
+|---|---|---|
+| Furgone diesel 3.5 t | 0.380 | [CST 8] (mobitool v3.0) |
+| Camion diesel 18 t | 0.990 | mobitool v3.1: 324.4 g/tkm × 3.05 t |
+| Semirimorchio diesel 40 t | 1.685 | mobitool v3.1: 190.8 g/tkm × 8.83 t |
+| E-van 3.5 t | 0.142 | mobitool v3.1, BEV 3.5 t, con elettricità ewz |
+| E-truck 18 t | 0.218 | mobitool v3.1, BEV 18 t, con elettricità ewz |
+| E-semi 40 t | 0.568 | mobitool v3.1, BEV 40 t, con elettricità ewz |
+| E-cargo bike | 0.012 | mobitool v3.1, cargo bike, con elettricità ewz |
+
+**Come sono ricavati i fattori:**
+- **Da dove vengono.** Il Data Pack [CST 8] dà solo furgone diesel, camion 3.5–7.5 t ed elettricità ewz. Per tutti
+  gli altri veicoli rimanda a mobitool v3.1 [EXT], file `mobitool-Faktoren-v3.1-20250408.xlsx`.
+- **Categoria usata:** trasporto merci su strada sotto i 150 km, EURO-6 o elettrico, anno 2020.
+- **Conversione a km.** I valori sono in g/tkm. Il modello li porta a kg per km moltiplicando per il carico di
+  riferimento di mobitool.
+- **Elettrici.** La catena energetica del mix svizzero di consumo è sostituita dal mix ewz di Zurigo,
+  0.017 kg/kWh [CST 8], moltiplicato per il consumo mobitool in kWh/km.
+
+**Cosa conta:**
+- **Strada:** il giro diretto completo, autostrada più città.
+- **CST:** i giri dall'hub, cioè giro del mattino e restock.
+- **Restock.** Contano solo lato CST, perché oggi non esistono: aggiungono emissioni senza sostituirne.
+
+**Cosa è escluso:**
+- la funicolare: il Data Pack non dà il consumo di energia;
+- l'energia dell'edificio dell'hub.
+
+Il confronto è quindi favorevole a CST per quanto vale l'energia della funicolare, che con il mix ewz è piccola.
+
+**Nella demo:** CO₂ al giorno strada → CST, riduzione percentuale e tonnellate risparmiate all'anno.
+
 ---
 
 ## 7. Norme applicate
@@ -316,7 +362,7 @@ prudente.
 | | Farmacie | Alimenti freschi | Posta | Edilizia | Ricambi auto | Gastronomia | Ospedali e mense |
 |---|---|---|---|---|---|---|---|
 | POI | 101 farmacie | 174 supermercati e mercati | 36 uffici postali | 337 cantieri | 117 officine | 2'580 locali | 82 strutture |
-| Attivi al giorno | 100% | 100% | 100% | 30% | 80% | 15% | 100% |
+| Attivi al giorno | 100% | 100% | 100% | 50% | 80% | 15% | 100% |
 | EUP per fermata | 0.5 | 2.0 | 20.5 | 1.0 | 0.5 | 0.5 | 1.0 |
 | t per EUP | 0.30 | 0.40 | 0.40 | 0.50 | 0.50 | 0.40 | 0.40 |
 | Finestra | 06:00–08:00 | 05:00–07:30 | 05:00–07:00 | 06:30–10:00 | 06:00–07:30 | 06:00–10:00 | 05:30–08:00 |
@@ -344,7 +390,8 @@ Tutti i valori sono [ASS], salvo i conteggi OSM [EXT].
   4. per roll container: 40 pacchi, 8'000 lettere, 600 giornali [ASS].
 - **Edilizia: solo componenti minori.** Niente cemento, inerti, laterizi o acciaio, che sono sfusi o troppo pesanti
   per i container. Entrano ferramenta, materiale elettrico, idraulica, isolanti in rotoli, vernici, attrezzi e DPI,
-  oggi consegnati da Würth, Debrunner, Sanitas Troesch con furgoni e camion leggeri. Circa 101 EUP al giorno.
+  oggi consegnati da Würth, Debrunner, Sanitas Troesch con furgoni e camion leggeri. Il 50% dei 337 cantieri
+  riceve merce in un dato giorno: circa 169 EUP al giorno.
 - **Ricambi auto.** Filtri, freni, batterie e olio; pneumatici esclusi. Oggi i grossisti ESA, Technomag e
   Derendinger consegnano più volte al giorno: il mattino lo modella il giro base, il resto i restock. Circa 47 EUP
   al giorno al mattino.
@@ -363,11 +410,12 @@ Tutti i valori sono [ASS], salvo i conteggi OSM [EXT].
 
 ### La griglia
 
-768 scenari, calcolati in Python e incorporati nell'HTML: la demo funziona offline e non ricalcola nulla.
+288 scenari (1 distanza × 9 livelli di restock × 32 combinazioni di prodotti), calcolati in Python e incorporati nell'HTML: la demo funziona offline e non ricalcola nulla.
 
 **Dimensioni:**
-- **distanza** fra consolidation hub e città: 30 o 50 km;
-- **restock extra** al giorno: 0–5;
+- **distanza** fra consolidation hub e città: solo 50 km. Il caso a 30 km è tolto dalla demo, ma resta nel modello
+  (`KMS` in `demo_data.py`) e nella sezione 10;
+- **restock extra** al giorno: 0–8;
 - **prodotti opzionali**, ognuno acceso o spento (2⁵ = 32 combinazioni): alimenti, Posta, edilizia, ricambi e
   gastronomia.
 
@@ -387,7 +435,7 @@ Ogni combinazione di prodotti somma i risultati.
 | KPI | Come si calcola |
 |---|---|
 | Margine massimo al giorno e all'anno | Somma dei margini per prodotto. All'anno: ogni prodotto × i suoi giorni; i restock seguono i 300 giorni delle farmacie |
-| Grafico margine per distanza | Una linea per prodotto e il totale in grigio scuro, a 30 e 50 km |
+| Grafico margine per restock | Una linea per prodotto e il totale in grigio scuro, da 0 a 8 restock al giorno |
 | Costo per pallet: strada contro CST | Per ogni prodotto: costo del camion diretto contro costo della catena CST senza funicolare. La differenza è il max main haul |
 | Pallet al giorno in funicolare | EUP del mattino più quelli dei restock |
 | Arrivi in hub ora per ora | Il carico di ogni giro arriva distribuito fra l'apertura dell'hub (03:00) e la partenza del giro. I restock arrivano all'ora di richiesta + funicolare |
@@ -399,9 +447,55 @@ usa l'inchiostro neutro.
 
 ---
 
-## 10. Risultati (griglia attuale)
+## 10. Risultati (demo attuale: 50 km, 20 km/h, cantieri 50%, restock 0–8)
 
-Vedi la sezione aggiornata in fondo a questo file, dopo l'ultima run.
+Tutti i prodotti attivi, base COSTI, CHF al giorno. Hub Schlachthofareal. Dati completi in `out/demo_data.json` e
+`out/demo_scenarios.csv`.
+
+| Voce | 0 restock | 3 restock | 5 restock | 8 restock |
+|---|---|---|---|---|
+| Farmacie (mattino) | +2'341 | +2'341 | +2'341 | +2'341 |
+| Restock (farmacie + officine) | 0 | +1'226 | +2'883 | +4'161 |
+| Alimenti freschi | +3'156 | +3'156 | +3'156 | +3'156 |
+| Posta | +7'023 | +7'023 | +7'023 | +7'023 |
+| Edilizia (componenti) | +1'818 | +1'818 | +1'818 | +1'818 |
+| Ricambi auto (mattino) | +2'741 | +2'741 | +2'741 | +2'741 |
+| Gastronomia (locali + ospedali e mense) | +7'093 | +7'093 | +7'093 | +7'093 |
+| **Totale al giorno** | **24'172** | **25'398** | **27'055** | **28'333** |
+| Totale all'anno | 7.02 M | 7.39 M | 7.89 M | 8.27 M |
+| Pallet al giorno in funicolare | 1'627 | 1'728 | 1'797 | 1'898 |
+| Consegne di restock al giorno | 0 | 203 | 340 | 541 |
+| Magazzino + parcheggi | 11'167 m² | 11'647 m² | 11'607 m² | 11'607 m² |
+| Veicoli diesel evitati | 142 | 142 | 142 | 142 |
+| CO₂ al giorno, strada → CST | 16.1 → 0.38 t | 16.1 → 0.50 t | 16.1 → 0.56 t | 16.1 → 0.67 t |
+| CO₂ risparmiata all'anno | 4'578 t | 4'545 t | 4'527 t | 4'493 t |
+
+**Guadagno netto dei restock** in CHF al giorno, da 0 a 8 restock:
+
+| | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|---|
+| Solo farmacie | 0 | −182 | +53 | +329 | +826 | +1'037 | +1'035 | +1'391 | +1'618 |
+| Farmacie + officine | 0 | +84 | +835 | +1'226 | +2'243 | +2'883 | +3'179 | +3'565 | +4'161 |
+
+**Costo per pallet e CO₂ per prodotto**, camion diretto contro catena CST senza funicolare:
+
+| Prodotto | Strada CHF/pallet | CST CHF/pallet | Max main haul CHF/pallet | CO₂ kg/giorno, strada → CST |
+|---|---|---|---|---|
+| Farmacie | 130.4 | 84.1 | 46.3 | 932 → 27 |
+| Alimenti | 63.4 | 54.3 | 9.1 | 2'797 → 56 |
+| Posta | 40.0 | 30.5 | 9.5 | 5'931 → 100 |
+| Edilizia | 64.0 | 53.2 | 10.8 | 1'493 → 40 |
+| Ricambi | 154.6 | 96.2 | 58.4 | 1'320 → 45 |
+| Gastronomia | 111.5 | 85.8 | 25.7 | 3'623 → 114 |
+
+**Lettura:**
+- **Tutti i prodotti sono positivi a 50 km.** Gastronomia e Posta portano il margine più alto in totale. Ricambi e
+  farmacie hanno il margine per pallet più alto.
+- **I restock crescono quasi linearmente fino a 8 al giorno**, ma ogni restock in più rende un po' meno: le
+  finestre si sovrappongono e ogni giro trova meno richieste vicine.
+- **Rumore del solver.** Il VRP ha un limite di tempo di 4 secondi, quindi run diverse danno numeri leggermente
+  diversi: per esempio il restock delle sole farmacie è +1'037 con 5 restock e +1'035 con 6.
+- **Il caso a 30 km** non è più nella demo: l'ultima run a 30 km usava 36 km/h ed è superata.
 
 ---
 
@@ -412,7 +506,8 @@ Vedi la sezione aggiornata in fondo a questo file, dopo l'ultima run.
 2. **Velocità urbana di 20 km/h** uguale per tutti i veicoli. Le e-cargo bike in centro andrebbero più veloci.
 3. **Restock:** ricavi (50 e 60 CHF), probabilità del 30%, fasce orarie.
 4. **Supplemento refrigerato del 20%:** nel Data Pack è un prezzo, qui è usato come costo.
-5. **CO₂ dei camion 18 e 40 t** presa dal camion 3.5–7.5 t: sottostimata, quindi prudente per CST.
+5. **CO₂:** la funicolare e l'edificio dell'hub sono esclusi, perché manca il consumo di energia. I fattori mobitool
+   valgono al carico di riferimento, non al carico reale dei giri.
 6. **Distanze:** linea d'aria × 1.3, non la rete stradale reale.
 7. **Un solo giro per veicolo** al mattino; la domanda è uguale per ogni fermata dello stesso prodotto.
 8. **Posta** consegnata agli uffici postali invece che ai centri di distribuzione.

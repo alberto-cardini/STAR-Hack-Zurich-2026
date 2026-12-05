@@ -24,7 +24,7 @@ File: `CST_Data_Pack/2_Data_Pack/CST_Case_Data_Pack_START_Hack_2026_EN.xlsx`
 
 Altri documenti CST:
 - Handbuch (regole del caso, in particolare la regola 6: costo e prezzo non si sommano mai): `CST_Data_Pack/1_Read_me_first/CST_Case_Handbuch_START_Hack_2026_EN.pdf`
-- Emission factors – mobitool (docx): non ancora letto
+- Emission factors – mobitool (docx): rimanda soltanto a mobitool v3.1 per tutti i veicoli che non sono nel foglio 8
 
 ## 2. Dati geografici
 
@@ -53,14 +53,21 @@ Altri documenti CST:
 | Posta: quota di Zurigo 5% (popolazione), 300 giorni, 300 milioni di pacchi e 700 milioni di giornali, pezzi per roll container (40 pacchi, 8'000 lettere, 600 giornali) | circa 739 pallet al giorno | [ASS] |
 | Farmacie: 0.5 pallet per farmacia al giorno, 10% a temperatura controllata | | [ASS] |
 | Alimenti: 2 pallet per punto vendita al giorno, 100% a temperatura controllata | | [ASS] |
-| Edilizia, solo componenti minori (niente cemento, inerti, laterizi, acciaio): 30% dei 337 cantieri OSM servito al giorno, 1 pallet per cantiere (2 roll container), 0.5 t/pallet, consegna 06:30–10:00, 250 giorni, 10% merce pericolosa, oggi con furgoni e camion leggeri | circa 101 pallet al giorno | [ASS] |
+| Edilizia, solo componenti minori (niente cemento, inerti, laterizi, acciaio): 50% dei 337 cantieri OSM servito al giorno, 1 pallet per cantiere (2 roll container), 0.5 t/pallet, consegna 06:30–10:00, 250 giorni, 10% merce pericolosa, oggi con furgoni e camion leggeri | circa 169 pallet al giorno | [ASS] |
 | Ricambi auto (pneumatici esclusi): 80% delle 117 officine OSM ordina ogni giorno, 1 roll container (0.5 pallet), 0.5 t/pallet, consegna 06:00–07:30, 250 giorni, 15% merce pericolosa, oggi con furgoni dei grossisti; solo la consegna del mattino | circa 47 pallet al giorno | [ASS] |
 | Gastronomia (ristoranti, caffè, bar, pub, fast food; 2'580 locali OSM nella bbox di Zurigo): fresco + surgelato + secco dai grossisti food-service, bevande escluse; 15% dei locali servito al giorno via CST (~40% riceve un grossista al giorno × ~40% dei volumi che aderisce a CST), 1 roll container (0.5 pallet), 0.4 t/pallet, consegna 06:00–10:00, 60% a temperatura controllata, box isotermici 5 CHF/pallet, 300 giorni, non esente dal divieto notturno (carico misto) | circa 194 pallet al giorno | [ASS] |
 | Ospedali, case di cura e mense (82 strutture OSM, le mense aziendali e scolastiche in OSM mancano quasi tutte): 1 pallet per struttura al giorno (ospedale ~4, casa di cura ~0.5), consegna 05:30–08:00, 60% a temperatura controllata, 300 giorni, non esente | circa 82 pallet al giorno | [ASS] |
 | Restock ricambi auto: stesso meccanismo delle farmacie, ricavo 60 CHF a consegna (urgenza officina) | | [ASS] |
 | Restock: 30% di probabilità per farmacia, fascia 9–18, consegna entro 3 ore, ricavo 50 CHF | | [ASS]. Il ricavo usa come proxy la tariffa Post per la finestra di 2 ore [CST 1] |
 
-## 5. Metodo
+## 5. Emissioni
+
+| Dato | Fonte |
+|---|---|
+| Furgone diesel 0.38 kg CO₂-eq/km, camion 3.5–7.5 t 1.191, elettricità ewz 0.017 kg/kWh | [CST 8] (mobitool v3.0, ewz 2022) |
+| Fattori per camion 18 t e 40 t diesel ed elettrici, e-van, e-cargo bike: ciclo di vita in g/tkm × carico di riferimento; per gli elettrici la catena energetica è sostituita dal mix ewz × il consumo mobitool | [EXT] [mobitool v3.1, 2025-04-08](https://assets.ctfassets.net/4y40wxcxzkmz/oVkB45ifGfz5X44f5Omb1/9d3ef33605fb6154d61d7630536c3a92/mobitool-Faktoren-v3.1-20250408.xlsx), dalla [pagina Umweltrechner Verkehr di EnergieSchweiz](https://www.energieschweiz.ch/umweltrechner-verkehr/) |
+
+## 6. Metodo
 
 | Elemento | Fonte |
 |---|---|
@@ -68,12 +75,12 @@ Altri documenti CST:
 | Routing VRPTW con flotta eterogenea | [EXT] Google OR-Tools 9.15 (`model/vrp.py`) |
 | Posizione dell'hub: centro più equo (1-center) con tolleranza del 25% e costo minimo fra affitto e tragitti di linea (Daganzo) | [EXT] metodo di Daganzo, *Logistics Systems Analysis*; tolleranza [ASS] |
 
-## 6. Assunzioni da validare con i mentor (impatto alto)
+## 7. Assunzioni da validare con i mentor (impatto alto)
 
 1. Volumi per punto vendita: farmacie, alimenti, Posta.
 2. Ripartizione fra pacchi e giornali, e pezzi per roll container.
 3. Velocità urbana di 20 km/h.
 4. Ricavo (50 CHF) e probabilità (30%) dei restock.
 5. Supplemento refrigerato del 20% usato anche nella base a costi pieni: nel Data Pack è un prezzo (Citytrans), non un costo.
-6. CO₂ dei camion 18 t e 40 t, ricavata dal camion 3.5–7.5 t: sottostimata.
+6. CO₂: funicolare ed edificio dell'hub esclusi (nessun dato sul consumo di energia).
 7. E-cargo bike: tutti i parametri.

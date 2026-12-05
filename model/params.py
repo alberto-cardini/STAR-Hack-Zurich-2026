@@ -9,24 +9,29 @@ Due basi, mai mescolate (regola 6 del handbook):
 from dataclasses import dataclass, field
 
 # ---------------------------------------------------------------- veicoli [CST 1_Road_Baseline, 2_Vehicle_Costs]
-# floor_eup e co2_km dei veicoli elettrici/18-40 t sono [ASS] (non nel Data Pack). Il c_h include gia' l'autista.
+# floor_eup [ASS]. Il c_h include gia' l'autista.
+# co2_km = kg CO2-eq per km, ciclo di vita (diretto + catena energetica + manutenzione + veicolo + fine vita + strada).
+#   Furgone diesel: 0.38 [CST 8]. Gli altri: mobitool v3.1 (2025-04-08) come chiede [CST 8], g/tkm x carico di
+#   riferimento mobitool (t), trasporto merci <150 km, EURO-6 / BEV 2020. Per gli elettrici la catena energetica
+#   del mix svizzero e' sostituita dal mix ewz di Zurigo 0.017 kg/kWh [CST 8] x consumo mobitool (kWh/km).
+#   Solo calcolate, non entrano nell'ottimizzazione dei giri.
 VEHICLES = {
     "diesel van 3.5t":  dict(c_km=0.49, c_h=67.51, payload_t=0.85, price=82000, life_y=5, km_y=40000, h_y=2000,
-                             floor_eup=4, diesel=True, heavy=False, co2_km=0.38),            # co2 [CST 8]
+                             floor_eup=4, diesel=True, heavy=False, co2_km=0.38),            # [CST 8] (mobitool: 1086.9 g/tkm x 0.35 t)
     "e-van 3.5t":       dict(c_km=0.48, c_h=69.02, payload_t=0.85, price=102000, life_y=5, km_y=40000, h_y=2000,
-                             floor_eup=4, diesel=False, heavy=False, co2_km=0.25 * 0.017),   # 0.25 kWh/km [ASS] x ewz [CST 8]
+                             floor_eup=4, diesel=False, heavy=False, co2_km=0.1416),         # (516.3 - 124.9 g/tkm) x 0.35 t + 0.27 kWh/km x ewz
     "diesel truck 18t": dict(c_km=1.36, c_h=90.92, payload_t=8.0, price=215000, life_y=10, km_y=52000, h_y=2000,
-                             floor_eup=15, diesel=True, heavy=True, co2_km=1.191),           # proxy 3.5-7.5 t [CST 8], ottimistico
+                             floor_eup=15, diesel=True, heavy=True, co2_km=0.9895),          # 324.4 g/tkm x 3.05 t
     "e-truck 18t":      dict(c_km=1.23, c_h=97.68, payload_t=6.8, price=385000, life_y=10, km_y=52000, h_y=2000,
-                             floor_eup=15, diesel=False, heavy=True, co2_km=1.3 * 0.017),
+                             floor_eup=15, diesel=False, heavy=True, co2_km=0.2178),         # (113.2 - 46.9) x 3.05 + 0.926 kWh/km x ewz
     "diesel semi 40t":  dict(c_km=1.80, c_h=93.01, payload_t=26, price=236000, life_y=10, km_y=78000, h_y=2000,
-                             floor_eup=33, diesel=True, heavy=True, co2_km=1.191),           # proxy, sottostima
+                             floor_eup=33, diesel=True, heavy=True, co2_km=1.6845),          # 190.8 g/tkm x 8.83 t
     "e-semi 40t":       dict(c_km=1.71, c_h=101.62, payload_t=24, price=456000, life_y=10, km_y=78000, h_y=2000,
-                             floor_eup=33, diesel=False, heavy=True, co2_km=2.0 * 0.017),
+                             floor_eup=33, diesel=False, heavy=True, co2_km=0.5684),         # (88.7 - 27.3) x 8.83 + 1.559 kWh/km x ewz
     # e-cargo bike: tutto [ASS] (il Data Pack lo lascia a noi). Rider 28 CHF/h lordo x 1.19 sociali [CST 8] = 33.3,
     # + bici 12'000 CHF su 3 anni e 2000 h = 2 CHF/h, + rimorchio/manutenzione 4.7 -> 40 CHF/h; 0.05 CHF/km.
     "e-cargo bike":     dict(c_km=0.05, c_h=40.0, payload_t=0.25, price=12000, life_y=3, km_y=8000, h_y=2000,
-                             floor_eup=0.5, diesel=False, heavy=False, co2_km=0.02 * 0.017),
+                             floor_eup=0.5, diesel=False, heavy=False, co2_km=0.0116),       # mobitool cargo bike: (12.77 - 1.36) g + 0.0096 kWh/km x ewz
 }
 
 # ---------------------------------------------------------------- supplementi road [CST 1_Road_Baseline]
@@ -110,7 +115,7 @@ PRODUCTS = {
         t_per_eup=0.50,           # merce densa (viti, raccordi, cavi): ~250 kg per RC
         window=(6.5, 10.0),       # i cantieri aprono alle 07:00, la merce serve entro la mattinata
         service_fixed_min=10, service_min_per_eup=4,   # scarico a mano o con transpallet, firma del capocantiere
-        active_share=0.30, days_per_year=250,          # 30% dei 337 cantieri OSM riceve merce in un giorno, lun-ven
+        active_share=0.50, days_per_year=250,          # 50% dei 337 cantieri OSM riceve merce in un giorno, lun-ven
         hub_fleet=["e-van 3.5t", "e-truck 18t"],
         road_fleet=["diesel van 3.5t", "diesel truck 18t"],   # oggi furgoni e camion leggeri dei fornitori
         chilled_share=0.0,
@@ -239,7 +244,7 @@ for _cfg in PRODUCTS.values():  # pacchi e cantieri: nessuna catena del freddo
 class Params:
     # --- rete e tempi ---
     circuity: float = 1.30            # [ASS] km stradali / linea d'aria, tipico urbano (Ballou et al. 2002: 1.2-1.4)
-    v_urban_kmh: float = 20.0         # [ASS] media in citta' incluso traffico, uguale per tutti i veicoli
+    v_urban_kmh: float = 20.0         # [ASS] media in citta' incluso traffico, uguale per tutti i veicoli (36 km/h = velocita' della funicolare, non del traffico)
     v_highway_kmh: float = 70.0       # [ASS] camion su A1 inclusi raccordi
     road_haul_km: float = 50.0        # [CST handbook] consolidation hub -> citta'
     city_entry: tuple = (47.3895, 8.4880)   # [ASS] uscita A1 Zurigo-Altstetten

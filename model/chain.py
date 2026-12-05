@@ -23,8 +23,9 @@ def active_stops(p, prod, pts):
 def restock_waves(p, prod, pts):
     """Restock EXTRA: consegne che oggi non si fanno e che la funicolare rende possibili.
     La giornata (restock_hours) e' divisa in `restocks` fasce uguali; in ognuna la richiesta arriva a un'ora
-    casuale, e ogni farmacia chiede 1 roll container con probabilita' restock_prob. Le fasce non si
-    sovrappongono, quindi i veicoli del mattino possono fare tutte le onde. Seed fisso: scenari riproducibili."""
+    casuale, e ogni farmacia chiede 1 roll container con probabilita' restock_prob. Seed fisso: scenari riproducibili.
+    shortcut: oltre ~3 onde le finestre di 3 h si sovrappongono; il nolo e' pagato a ore per giro (corretto), ma la
+    flotta (max per tipo fra le onde) e i parcheggi possono essere sottostimati. Contare i veicoli in parallelo se serve."""
     waves, (t0, t1) = [], p.products[prod].get("restock_hours", p.restock_hours)   # fascia per prodotto se indicata
     slot = (t1 - t0) / max(1, p.restocks)
     for k in range(p.restocks):
@@ -169,7 +170,7 @@ def compare(p, prod, pts, hub_row):
     eup, days, night = h["eup"], cfg["days_per_year"], cfg["hub_night_share"]
 
     # ---- restock extra: solo catena CST; i veicoli del mattino si riusano (flotta = massimo per tipo)
-    rs = dict(eup=0.0, ships=0, freight=0.0, lead=0.0, unserved=0, km=0.0)
+    rs = dict(eup=0.0, ships=0, freight=0.0, lead=0.0, unserved=0, km=0.0, co2=0.0)
     h["waves"] = []   # per la demo: (ora di arrivo in hub, [(partenza giro, EUP)])
     fleet = dict(h["vehicles"])
     for w in restock_waves(p, prod, pts):
@@ -180,6 +181,7 @@ def compare(p, prod, pts, hub_row):
         rs["lead"] += hw["lead_min"] * hw["eup"]
         rs["unserved"] += hw["unserved"]
         rs["km"] += hw["km"]
+        rs["co2"] += hw["co2"]
         h["waves"].append((w["t_h"] + funicular_min(p) / 60,
                            [(rt["start_s"] / 3600, rt["eup"]) for rt in hw["routes"]]))
         for v, k in hw["vehicles"].items():
@@ -272,6 +274,8 @@ def compare(p, prod, pts, hub_row):
         funicular_share_pct=100 * (eup + rs["eup"]) / SYSTEM["per_day"],
         # pubblico
         road_co2_kg_eup=r["co2"] / r["eup"], hub_co2_kg_eup=h["co2"] / eup,
+        # emissioni al giorno (solo calcolate): giro diretto, giro CST del mattino, restock (solo CST, oggi non esistono)
+        road_co2_kg_day=r["co2"], hub_co2_kg_day=h["co2"], restock_co2_kg_day=rs["co2"],
         road_trucks=sum(r["vehicles"].values()), road_vehicles=str(r["vehicles"]), hub_vehicles=str(fleet),
         hub_heavy_vehicles=sum(n for v, n in fleet.items() if VEHICLES[v]["heavy"]),
         # operativo

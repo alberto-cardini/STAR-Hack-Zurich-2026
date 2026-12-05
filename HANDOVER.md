@@ -56,11 +56,25 @@
   - **Gastronomia** (richiesta utente): due prodotti in params, `horeca` (2'580 locali OSM, 15%/g, 0.5 EUP) e
     `institutions` (82 ospedali/case di cura/mense, 1 EUP/g); query OSM su bbox (l'area va in 504). Nella demo una sola
     voce "gastro" (somma; costi per pallet pesati). Totale nel grafico margine ora in inchiostro neutro, gastro = series-1.
-    Singoli: 30 km horeca +685 / ist. +908 CHF/g; 50 km +3'790 / +3'303. Griglia demo 768 scenari.
+    Singoli: 30 km horeca +685 / ist. +908 CHF/g; 50 km +3'790 / +3'303. Griglia demo 384 scenari.
   - **Restock officine 7:30-17** (`restock_hours` per prodotto, confermato dall'utente); prob 30% e 3 h restano globali.
     Crew restock condivisa sull'unione delle fasce (7:30-20) in demo_data. Self-check ok.
-  - **`docs/overview.md`**: spiegazione completa per stage con tutte le assunzioni. Sezione 10 (risultati) da
-    riempire con la griglia da 768 scenari, che girava in background (`python model/demo_data.py`) a fine sessione.
+  - **`docs/overview.md`**: spiegazione completa per stage con tutte le assunzioni. Sezione 10 = risultati
+    della griglia da 384 scenari (fascia officine 7:30-17). Tutto attivo, 0/5 restock: 30 km 3'656 / 7'197 CHF/g;
+    50 km 23'242 / 26'127 CHF/g. 1'560-1'730 EUP/g, ~11'000 m2, 135-137 veicoli evitati. Da committare (l'utente
+    aveva gia' pushato la versione senza risultati, commit 39e8a9f su modello1).
+  - **Velocita' urbana tornata a 20 km/h** (36 era la velocita' della funicolare). Run demo 50 km, 0-8 restock, 288 scenari: tutto attivo 24'172 (0 rs) -> 28'333 (8 rs) CHF/g,
+    CO2 16.1 -> 0.4-0.7 t/g; overview §10 aggiornata; json/csv estratti dall'HTML. e **cantieri 50%** (era 30%), richieste dell'utente.
+  - **Emissioni** (solo calcolate, NON nell'obiettivo VRP): co2_km in VEHICLES da [CST 8] + mobitool v3.1
+    (xlsx scaricato in scratchpad, non nel repo; g/tkm x carico rif., catena energetica elettrici -> ewz).
+    compare() restituisce road/hub/restock_co2_kg_day; demo: tile "CO2 al giorno strada -> CST" (co2_day,
+    co2_year_t per record). Funicolare ed edificio esclusi (nessun consumo nel Data Pack). Doc: overview §6.8.
+    Griglia rifatta (384): tutto attivo 0/5 restock 30 km 1'916 / 8'155; 50 km 20'700 / 25'693 CHF/g;
+    CO2 30 km 9.9 -> 0.4 t/g, 50 km 15.4 -> 0.4 t/g. Risultati in overview §10.
+  - **Demo solo 50 km, restock 0-8** (richiesta utente): 288 scenari; grafico margine con x = restock al giorno,
+    slider distanza tolto.
+    `demo_data.py` scrive anche `out/demo_data.json` (stesso oggetto D della demo) e `out/demo_scenarios.csv`
+    (una riga per scenario, 57 colonne, senza serie orarie) per altre demo. Restock >3/g: finestre sovrapposte, flotta/parcheggi sottostimati (shortcut in chain.py).
   - **Fonti:** `docs/fonti.md` (CST / EXT / ASS) — aggiornarlo a ogni nuovo dato o assunzione.
   - **Demo con slider:** `python model/demo_data.py` (griglia 10-50 km × 0-5 restock × alimenti sì/no × Posta sì/no, solver 4 s,
     ~10 min; `--quick` = 10/50 km × 0/2 restock) → `out/demo.html` autonomo e offline (template `model/demo_template.html`).
