@@ -47,6 +47,7 @@ sys.path.insert(0, str(HERE))
 sys.path.insert(0, "/home/claude/cst/modello1/model")
 import loops as L                                          # noqa: E402
 from params import HANDLING_A, STAFF_COST_H, SURCHARGES as S, VEHICLES, Params   # noqa: E402
+from params import DRIVER_SHARE_OF_HOURLY, NIGHT_END_H, NIGHT_SUPPLEMENT_COST, RENT   # noqa: E402,F401  (A3)
 
 P = Params()
 POIS = Path("/mnt/user-data/uploads/Hackaton/STAR-Hack-Zurich-2026/work/modello1/data/zh_pois.json")
@@ -64,6 +65,23 @@ DISPATCH_H = 8.0                 # [ASS] dispatcher per hub per day
 MIN_PRESENCE_H = 16.0            # [ASS] at least one worker 04:00-20:00 per hub
 COOL_CHF = 8.0                   # [modello1 ASS] insulated box per chilled EUP on the funicular
 KNOB = dict(eup_per_stop=1.0, volume=1.0)   # sensitivity knobs (A2), 1.0 = base
+# A3 night surcharge: wage supplement on hours worked 23:00-06:00 [Labour Act (ArG) art. 10/17b; params NIGHT_END_H,
+# NIGHT_SUPPLEMENT_COST = 25 % for temporary night work]; rate = 0 in the base case (no off-hours cost on either chain).
+# report=True adds night hours and delivered EUP to system()/road_seg() outputs (A3 cases only).
+NIGHT = dict(rate=0.0, report=False)
+NIGHT_START_H = 23.0             # [ArG art. 10: night work 23-06; params comment "notte 23-06 (LL)"]
+NIGHT_BAND = ((NIGHT_START_H - 24.0, NIGHT_END_H), (NIGHT_START_H, NIGHT_END_H + 24.0))
+HUB_OUT_WIN_H = (LEAD_IN_H - 83.3 / 60) + 1.0   # [CALC] outbound moves at a CST hub: containers arrive t-1.5..t-0.5
+#                                                  (funicular rule above), unloaded and staged by the run start t
+HUB_BACK_WIN_H = 0.5             # [OURS] returns are unloaded within 0.5 h after the vehicle is back
+PLAT_WIN_H = 1.0                 # [OURS] road (c) platform: trailer drop, both moves in the hour before the city vehicle leaves
+
+
+def night_h(a, b):
+    """Hours of [a, b] (clock h, may be < 0 or > 24) inside the night band 23-06."""
+    return sum(max(0.0, min(b, hi) - max(a, lo)) for lo, hi in NIGHT_BAND)
+
+
 CHAINS = ("migros", "coop", "denner", "lidl", "aldi", "spar", "volg", "migrolino", "avec", "voi", "coop pronto")
 
 # ---------------------------------------------------------------- segments [OURS unless tagged]
@@ -327,10 +345,12 @@ def runs_of_sector(sec, hubxy, waves_t, share, seg, vehs=None):
         dur = km / L.SPEED[v] + 0.1 + svc
         if dur > L.MAX_RUN_H:
             continue
-        var = (V["c_km"] * km + V["c_h"] * dur) * (1 + S["chilled"] * chilled) * (1 + S["congestion"])
+        nh = night_h(waves_t, waves_t + dur)        # A3: driver hours of this run inside 23-06 (0 cost at rate 0)
+        var = (V["c_km"] * km + V["c_h"] * dur + NIGHT["rate"] * STAFF_COST_H * nh) \
+            * (1 + S["chilled"] * chilled) * (1 + S["congestion"])
         if best is None or var < best["var"]:
             best = dict(var=var, veh=v, t=waves_t, dur=dur, km=km, eup=e_out, back=e_back,
-                        fill_out=e_out / V["floor_eup"], fill_back=e_back / V["floor_eup"])
+                        fill_out=e_out / V["floor_eup"], fill_back=e_back / V["floor_eup"], night_h=nh)
     return best
 
 
@@ -500,6 +520,7 @@ def system(pts, hubs, fp=4):
     prof_out = {s: [0.0] * 24 for s in segs}
     hub_rows, all_runs = [], []
     eup = Counter(); ret = Counter(); fills = defaultdict(list)
+    night_drv, night_stf, delivered = Counter(), Counter(), Counter()     # A3
     for p_ in pts:
         eup[p_["seg"]] += p_["eup"]; ret[p_["seg"]] += p_["eup"] * SEG[p_["seg"]]["ret"]
     for h, hp in assign.items():
@@ -519,6 +540,22 @@ def system(pts, hubs, fp=4):
                 e_hub[p_["seg"]] += p_["eup"]
             runs = fleet_mix(pats, hubxy, hubs[h]["rent_m2"], e_hub)
         fleet = pooled(runs)
+        # A3 night: vehicle prep (PREP_H before each vehicle's first run; greedy assignment = pooled() fleet size).
+        # The rest of the paid minimum shift is idle after the first run; all runs start >= 04:45, so it is daytime [OURS].
+        import heapq
+        for v in fleet:
+            busy_end = []
+            for r in sorted((x for x in runs if x["veh"] == v), key=lambda x: x["t"]):
+                if busy_end and busy_end[0] <= r["t"] + 1e-9:
+                    heapq.heapreplace(busy_end, r["t"] + r["dur"])
+                else:
+                    heapq.heappush(busy_end, r["t"] + r["dur"])
+                    nh = night_h(r["t"] - L.PREP_H, r["t"])
+                    seg_cost[r["seg"]] += NIGHT["rate"] * STAFF_COST_H * nh * (1 + S["congestion"])
+                    night_drv[r["seg"]] += nh
+        for r in runs:
+            night_drv[r["seg"]] += r.get("night_h", 0.0)
+            delivered[r["seg"]] += r["eup"]
         for r in runs:
             seg_cost[r["seg"]] += r["var"]
             seg_busy[r["seg"]] += r["dur"]
@@ -556,6 +593,21 @@ def system(pts, hubs, fp=4):
         for r in runs:
             busy_h[r["seg"]] += r["dur"]
         bsum = sum(busy_h.values()) or 1.0
+        # A3 night: hub staff. Moves happen when the goods are there (outbound: HUB_OUT_WIN_H before the run start,
+        # from the funicular timing; returns: HUB_BACK_WIN_H after the vehicle is back). If the minimum presence binds,
+        # its 04-20 shift counts; the dispatcher's DISPATCH_H shift starts with the hub's first move [OURS].
+        mv_night = Counter()
+        for r in runs:
+            t0_, t1_ = r["t"] - HUB_OUT_WIN_H, r["t"] + r["dur"]
+            mv_night[r["seg"]] += r["eup"] * night_h(t0_, r["t"]) / HUB_OUT_WIN_H \
+                + r["back"] * night_h(t1_, t1_ + HUB_BACK_WIN_H) / HUB_BACK_WIN_H
+        var_h = mv * staff_min / 60 / STAFF_UTIL
+        first = min(r["t"] for r in runs) - HUB_OUT_WIN_H
+        fix_night = night_h(first, first + DISPATCH_H) + (night_h(4.0, 4.0 + MIN_PRESENCE_H) if var_h < MIN_PRESENCE_H else 0.0)
+        for s in e_h:
+            nh = (mv_night[s] * staff_min / 60 / STAFF_UTIL if var_h >= MIN_PRESENCE_H else 0.0) + fix_night * moved[s] / mv
+            seg_cost[s] += NIGHT["rate"] * STAFF_COST_H * nh
+            night_stf[s] += nh
         for s in e_h:
             seg_cost[s] += moved[s] * other2 + staff_h * STAFF_COST_H * moved[s] / mv
             seg_cost[s] += area_goods[s] * rent / 300
@@ -580,10 +632,14 @@ def system(pts, hubs, fp=4):
                       fill_out=round(sum(a for a, _ in fo) / len(fo), 3), fill_back=round(sum(b for _, b in fo) / len(fo), 3),
                       runs=len(fo), busy_h=round(seg_busy[s], 2), moved_day=round(eup[s] + ret[s], 1))
     total = sum(seg_cost.values())
-    return dict(fp=fp, hubs=hub_rows, seg=seg, total_day=round(total), runs=len(all_runs),
-                vehicles=sum(sum(h["vehicles"].values()) for h in hub_rows),
-                prof_in={s: [round(x, 1) for x in v] for s, v in prof_in.items()},
-                prof_out={s: [round(x, 1) for x in v] for s, v in prof_out.items()})
+    out = dict(fp=fp, hubs=hub_rows, seg=seg, total_day=round(total), runs=len(all_runs),
+               vehicles=sum(sum(h["vehicles"].values()) for h in hub_rows),
+               prof_in={s: [round(x, 1) for x in v] for s, v in prof_in.items()},
+               prof_out={s: [round(x, 1) for x in v] for s, v in prof_out.items()})
+    if NIGHT["report"]:
+        out["night_h"] = {s: dict(cst_driver=round(night_drv[s], 1), cst_staff=round(night_stf[s], 1)) for s in segs}
+        out["delivered_eup"] = {s: round(delivered[s], 1) for s in segs}
+    return out
 
 
 # ---------------------------------------------------------------- road
@@ -620,6 +676,7 @@ def road_seg(pts, seg, f, origin=None):
     best, k, after = None, k0, 0
     while k <= n and after < 8:
         cost, ok, nv = 0.0, True, 0
+        tm = [0.0, 99.0, 0.0]    # A3: night driver h, earliest departure of wave 1, platform-move EUP inside 23-06
         for sec in L.sweep(L.ENTRY, pts, k):
             if not sec:
                 continue
@@ -639,21 +696,30 @@ def road_seg(pts, seg, f, origin=None):
                 route_h = 2 * origin / L.HW_KMH + city_h
                 paid = max(L.MIN_PAID_H, f * route_h + f * L.PREP_H) if f * route_h <= 9 else f * (route_h + L.PREP_H)
                 V = VEHICLES[v]
-                c = (V["c_km"] * f * (2 * origin + km_city) + V["c_h"] * paid) * (1 + S["chilled"] * chilled) \
-                    * (1 + S["congestion"] + S["fuel_diesel"])
-                if choice is None or c < choice:
-                    choice = c
+                # A3 night: first wave's city part starts as late as the window allows (cheapest under a surcharge,
+                # W14 bug 2); departure from the origin = city start - origin/highway speed, prep before it. Later
+                # waves (f > 1) are afternoon waves (sched) -> daytime. Idle of the paid minimum shift: after -> daytime.
+                cstart = ROAD_WIN[seg][1] - city_h
+                dep = cstart - origin / L.HW_KMH
+                nh = night_h(dep - L.PREP_H, cstart + city_h)
+                c = (V["c_km"] * f * (2 * origin + km_city) + V["c_h"] * paid + NIGHT["rate"] * STAFF_COST_H * nh) \
+                    * (1 + S["chilled"] * chilled) * (1 + S["congestion"] + S["fuel_diesel"])
+                if choice is None or c < choice[0]:
+                    choice = (c, nh, dep, e_w * night_h(dep - PLAT_WIN_H, dep) / PLAT_WIN_H)
             if choice is None:
                 ok = False
                 break
-            cost += choice; nv += 1
+            cost += choice[0]; nv += 1
+            tm[0] += choice[1]; tm[1] = min(tm[1], choice[2]); tm[2] += choice[3]
         if ok:
             if best is None or cost < best[0]:
-                best = (cost, nv)
+                best = (cost, nv, tuple(tm))
             after += 1
         k += 1 if n < 200 else max(1, k // 25)
     eday = sum(q["eup"] for q in pts)
     _RT[key] = dict(road=round(best[0] / eday, 2), road_day=round(best[0]), road_vehicles=best[1])
+    if NIGHT["report"]:
+        _RT[key].update(night_h=best[2][0], dep_first=best[2][1], plat_night_eup=best[2][2])
     return _RT[key]
 
 
@@ -944,30 +1010,179 @@ def case(knobs):
                 cfg["road_km"] = km
         # trunk length follows the consolidation hub distance
         globals()["_TRUNK_KM"] = km
+    a3 = any(k in knobs for k in ("sites", "night", "plat_rent", "hub_rent_x", "a3"))
+    if a3:
+        NIGHT["report"] = True
+        NIGHT["rate"] = knobs.get("night", 0.0)
     hubs = json.load(open(HERE / "results" / "city_hubs.json"))["3"]
+    if "sites" in knobs:
+        hubs = [dict(site_pool()[i]) for i in knobs["sites"]]
+    if knobs.get("hub_rent_x"):
+        hubs = [dict(h, rent_m2=h["rent_m2"] * knobs["hub_rent_x"]) for h in hubs]
     pts, _ = load_points()
     sy = system(pts, hubs, 2)
     segs = sorted(sy["seg"])
-    res = {}
+    res, night = {}, {}
     for s_ in segs:
         sp = [p_ for p_ in pts if p_["seg"] == s_]
         f = freq(s_, 2)
         eday = sum(q["eup"] for q in sp)
-        a = road_seg(sp, s_, f)["road"]
+        ra = road_seg(sp, s_, f)
+        a = ra["road"]
+        nt = dict(road_driver=ra.get("night_h", 0.0), road_trunk=0.0, road_platform_staff=0.0)
         if s_ in PLATFORM_SEGS:
             tr, _ = trunk_per_eup(s_, f, eday)
-            road = tr + handling_per_moved_eup() * (1 + SEG[s_]["ret"]) + road_seg(sp, s_, f, origin=PLATFORM_KM)["road"]
+            rc = road_seg(sp, s_, f, origin=PLATFORM_KM)
+            road = tr + handling_per_moved_eup() * (1 + SEG[s_]["ret"]) + rc["road"]
+            if a3:
+                nt = dict(road_driver=rc["night_h"], **road_c_night(s_, f, eday, rc))
+                chilled = SEG[s_]["gdp"] or SEG[s_]["chill"] >= 0.25
+                road += NIGHT["rate"] * STAFF_COST_H * (
+                    nt["road_trunk"] * (1 + S["chilled"] * chilled) * (1 + S["congestion"] + S["fuel_diesel"])
+                    + nt["road_platform_staff"]) / eday
+                if knobs.get("plat_rent"):   # platform goods area, same m2/EUP rule as the CST hubs
+                    road += eday * P.m2_per_eup_day / max(1.0, f / 2) * knobs["plat_rent"] / 300 / eday
         else:
             road = a
         cst = sy["seg"][s_]["cst"]
         res[s_] = dict(eup_day=round(eday, 1), cst=cst, road=round(road, 2), margin=round(road - cst, 2),
                        margin_day=round((road - cst) * eday))
+        if a3:
+            night[s_] = dict(sy["night_h"][s_], **{k: round(v, 1) for k, v in nt.items()})
     tot_e = sum(x["eup_day"] for x in res.values())
     tot_m = sum(x["margin_day"] for x in res.values())
-    return dict(knobs=knobs, segments=res, city=dict(eup_day=round(tot_e, 1), margin_day=round(tot_m),
-                                                     margin_per_eup=round(tot_m / tot_e, 2)),
-                vehicles=sy["vehicles"], fleet={h["name"]: h["vehicles"] for h in sy["hubs"]},
-                cst_day=sy["total_day"])
+    out = dict(knobs=knobs, segments=res, city=dict(eup_day=round(tot_e, 1), margin_day=round(tot_m),
+                                                    margin_per_eup=round(tot_m / tot_e, 2)),
+               vehicles=sy["vehicles"], fleet={h["name"]: h["vehicles"] for h in sy["hubs"]},
+               cst_day=sy["total_day"])
+    if a3:
+        out.update(night_h=night, delivered_eup=sy["delivered_eup"],
+                   hubs=[{k: h[k] for k in ("name", "id", "eup_day", "area_m2", "site_m2", "fits", "rent_m2", "staff_fte",
+                                             "vehicles")} for h in sy["hubs"]])
+    return out
+
+
+def road_c_night(s_, f, eday, rc):
+    """A3: night hours of road (c) beyond the city vehicles. Trunk (40 t, under the 22-05 ban): arrives (trailer dropped)
+    PLAT_WIN_H before the first city vehicle leaves the platform, as late as possible; if that would need driving before
+    05:00 it comes the evening before (no night hours) [OURS]. Platform staff: both moves of the first wave's goods in the
+    PLAT_WIN_H before each city vehicle leaves (rc['plat_night_eup']); returns come back in daytime."""
+    km1 = globals().get("_TRUNK_KM", 50.0) - PLATFORM_KM
+    drive = rc["dep_first"] - PLAT_WIN_H - TRUNK_DOCK_H / 2 - km1 / L.HW_KMH
+    trips1 = math.ceil(eday / f / TRUNK_EUP - 1e-9)
+    nh = 0.0 if drive < BAN_END_H else night_h(drive - TRUNK_DOCK_H / 2, drive + 2 * km1 / L.HW_KMH + TRUNK_DOCK_H / 2)
+    staff_min = P.unload_min_per_container + P.min_per_move
+    return dict(road_trunk=trips1 * nh, road_platform_staff=rc["plat_night_eup"] * staff_min / 60 / STAFF_UTIL)
+
+
+HUB_LABEL = {"way/28453108": "Binz/Giesshuebel", "way/14390488": "Schlachthofareal", "way/426426108": "Oerlikon",
+             "way/1470191222": "Busgarage Hardau"}   # [OSM] sites in results/city_hubs.json
+
+
+def site_pool():
+    """Candidate hub sites by id: every site in results/city_hubs.json, then the engine's candidates() [OSM]."""
+    pool = {}
+    for lst in json.load(open(HERE / "results" / "city_hubs.json")).values():
+        for h in lst:
+            pool.setdefault(h["id"], h)
+    for c in candidates():
+        pool.setdefault(c["id"], c)
+    return pool
+
+
+def _sys_sites(ids):
+    try:
+        pts, _ = load_points()
+        sy = system(pts, [site_pool()[i] for i in ids], 2)
+        return tuple(ids), sy["total_day"], all(h["fits"] for h in sy["hubs"])
+    except RuntimeError:
+        return tuple(ids), None, False
+
+
+PLAT_ZONE = P.zone(PLATFORM_KM)     # 12 km from HB -> "periphery" [params rent_zones_km]
+PLAT_RENT = {"low": 0.5 * P.rent(PLAT_ZONE), "mid": P.rent(PLAT_ZONE), "high": 1.5 * P.rent(PLAT_ZONE)}
+#   [OURS] CST 3_Hub_Space rent for the platform's zone (periphery 70-110 at rent_level 0.5 = 90 CHF/m2/yr) +-50 %;
+#   no Zurich-specific public figure found (JLL 2026: Swiss median 110 CHF/m2/yr in 2025, national) -> cross-check only.
+
+
+def a3():
+    import itertools
+    import multiprocessing as mp
+    t0 = time.time()
+    base3 = [h["id"] for h in json.load(open(HERE / "results" / "city_hubs.json"))["3"]]
+    named = list(dict.fromkeys(h["id"] for lst in json.load(open(HERE / "results" / "city_hubs.json")).values() for h in lst))
+    pool_ids = list(site_pool())
+    with mp.get_context("fork").Pool(2) as pool:
+        pairs = pool.map(_sys_sites, [list(p) for p in itertools.combinations(named, 2)])
+        fours = pool.map(_sys_sites, [base3 + [c] for c in pool_ids if c not in base3], chunksize=4)
+    pick = lambda rs: min((r for r in rs if r[1] is not None and r[2]), key=lambda r: r[1])
+    best2, best4 = pick(pairs), pick(fours)
+    lab = lambda i: HUB_LABEL.get(i) or site_pool()[i].get("name") or f"{i} ({site_pool()[i]['d_hb_km']} km from HB)"
+    hub_k = lambda name, ids, **kw: dict(name=name, sites=list(ids), site_labels=[lab(i) for i in ids], **kw)
+    W = "way/28453108"; SH = "way/14390488"; OE = "way/426426108"
+    cases = [hub_k("hubs: 1 Binz", [W]), hub_k("hubs: 1 Schlachthof", [SH]), hub_k("hubs: 1 Oerlikon", [OE]),
+             hub_k("hubs: 2 best pair", best2[0], chosen_by=f"min CST cost/day over the {len(pairs)} pairs of the "
+                   "city_hubs.json sites (road unchanged), site area must fit"),
+             hub_k("hubs: 4 best set", best4[0], chosen_by=f"base 3 + best 4th of {len(fours)} candidates() sites by "
+                   "CST cost/day, site area must fit")] \
+        + [dict(name=f"night surcharge +{int(x * 100)}%", night=x) for x in (0.10, 0.25, 0.50)] \
+        + [dict(name=f"platform rent {k}", plat_rent=PLAT_RENT[k]) for k in ("low", "mid", "high")] \
+        + [dict(name=f"city hub rent x{x}", hub_rent_x=x) for x in (1.5, 2)] \
+        + [dict(name="combo: wage +20% & pallets per stop x0.5", wage=0.2, eup_per_stop=0.5, a3=True),
+           dict(name="combo: night surcharge +25% & platform rent mid", night=0.25, plat_rent=PLAT_RENT["mid"])]
+    chk_cases = [dict(name="base"), dict(name="check: night surcharge +0%", night=0.0),
+                 dict(name="check: base with A3 reporting", a3=True)]
+    with mp.get_context("fork").Pool(2, maxtasksperchild=1) as pool:
+        res = pool.map(_case_task, cases + chk_cases, chunksize=1)
+    res, chk = res[:len(cases)], res[len(cases):]
+    print("cases done", round(time.time() - t0), flush=True)
+    sens = json.load(open(HERE / "results" / "sensitivity.json"))
+    names = {c["name"] for c in cases}
+    keep = [i for i, c in enumerate(sens["cases"]) if c["knobs"]["name"] not in names]
+    sens["cases"] = [sens["cases"][i] for i in keep]
+    sens["table"] = [sens["table"][i] for i in keep]
+    b0 = sens["cases"][0]
+    top3 = sens["top3_segments"]
+    for r in res:
+        row = dict(case=r["knobs"]["name"], city_margin_per_eup=r["city"]["margin_per_eup"],
+                   city_margin_day=r["city"]["margin_day"], eup_day=r["city"]["eup_day"], cst_vehicles=r["vehicles"])
+        for s_ in top3:
+            row[f"{s_}_margin"] = r["segments"][s_]["margin"]
+        sens["table"].append(row)
+        sens["cases"].append(r)
+    same = lambda a, b: all(a["segments"][s]["margin"] == b["segments"][s]["margin"]
+                            and a["segments"][s]["cst"] == b["segments"][s]["cst"] for s in a["segments"])
+    hub1 = [r for r in res if r["knobs"]["name"].startswith("hubs: 1")]
+    pts_e = {s_: round(sum(p_["eup"] for p_ in load_points()[0] if p_["seg"] == s_), 1) for s_ in SEG}
+    sens["checks"]["a3"] = dict(
+        base_identical=same(chk[0], b0) and chk[0]["city"] == b0["city"],
+        base_with_reporting_identical=same(chk[2], b0),
+        night_0_reproduces_base=same(chk[1], b0) and chk[1]["city"] == b0["city"],
+        one_hub_delivered_eup={r["knobs"]["name"]: dict(delivered=round(sum(r["delivered_eup"].values()), 1),
+                                                        points=round(sum(pts_e[s] for s in r["delivered_eup"]), 1))
+                               for r in hub1},
+        base_night_hours=chk[2]["night_h"], base_hub_area=chk[2]["hubs"],
+        pair_screen=[dict(sites=[lab(i) for i in ids], cst_day=c, fits=ok) for ids, c, ok in pairs],
+        fourth_site_top5=[dict(site=lab(ids[-1]), cst_day=c, fits=ok)
+                          for ids, c, ok in sorted((r for r in fours if r[1]), key=lambda r: r[1])[:5]])
+    sens["tags"].update(
+        hubs="[OSM sites, engine fixed hub costs: dispatcher 8 h + minimum presence 16 h per hub; no fixed site, "
+             "funicular station or IT cost per hub -> more hubs are not penalised beyond staff]",
+        night="[ArG art. 17b 25 % temporary night work; levels OURS] on driver hours (STAFF_COST_H [CST 8] proxy, as "
+              "apply_wage) and hub/platform staff, band 23-06, from run/wave clock times",
+        platform_rent=f"[OURS] CST 3_Hub_Space {PLAT_ZONE} rent {P.rent(PLAT_ZONE):.0f} CHF/m2/yr +-50 %, "
+                      f"m2 = EUP/day x {P.m2_per_eup_day} (params m2_per_eup_day)",
+        hub_rent="[CST 3_Hub_Space via params RENT, rent_level] x1.5 / x2")
+    json.dump(sens, open(HERE / "results" / "sensitivity.json", "w"), indent=1)
+    for row in sens["table"]:
+        print(row)
+    print(json.dumps(sens["checks"]["a3"], indent=0)[:4000])
+    for r in res:
+        if "night" in r["knobs"] and r["knobs"]["night"] == 0.25:
+            print(r["knobs"]["name"], json.dumps(r["night_h"]))
+    for r in res:
+        print(r["knobs"]["name"], json.dumps(r["hubs"])[:600])
+    print("runtime", round(time.time() - t0))
 
 
 def checks():
@@ -1092,6 +1307,9 @@ if __name__ == "__main__":
         sys.exit(0)
     if "--a2" in sys.argv:
         a2()
+        sys.exit(0)
+    if "--a3" in sys.argv:
+        a3()
         sys.exit(0)
     t0 = time.time()
     pts, meta = load_points()
