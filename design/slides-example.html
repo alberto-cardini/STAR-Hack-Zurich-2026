@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CST design kit · slides example (sample data)</title>
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="deck.css">
+<script src="../pitch/vendor/plotly.min.js"></script>
+<script src="cstviz.js"></script>
+<script src="deck.js"></script>
+<script src="sample-data.js"></script>
+</head>
+<body class="cst-deck">
+
+<header class="d-top">
+  <a class="d-brand" href="#1">CST <span>×</span> Zurich</a>
+  <div class="d-chapter"></div>
+  <div class="d-count"></div>
+  <div class="d-progress"><div></div></div>
+</header>
+
+<!-- one shared light map for the slides marked data-map -->
+<div class="d-mapstage"><div class="d-bgmap" id="storyMap"></div><div class="cst-maplegend" id="mapLegend"></div></div>
+
+<main class="d-deck">
+
+  <!-- dark title over a dark map -->
+  <section class="slide dark" data-chapter="">
+    <div class="d-bgmap" id="heroMap"></div>
+    <div class="d-shade"></div>
+    <div style="position:absolute;left:72px;bottom:15vh;max-width:900px">
+      <p class="cst-kicker" data-a>Design kit · sample data</p>
+      <h1 class="cst-h1" data-a style="font-size:clamp(56px,7.4vw,112px)">Your title here</h1>
+      <p class="cst-lede" data-a style="color:#cfcfcf">One line on what this is about.</p>
+    </div>
+  </section>
+
+  <!-- big numbers that count up -->
+  <section class="slide" data-chapter="Big numbers">
+    <div class="d-center">
+      <p class="cst-kicker" data-a>Every morning</p>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:28px">
+        <div data-a><div class="cst-hero-n" data-count="60">0</div><p class="cst-caption">stops (sample)</p></div>
+        <div data-a><div class="cst-hero-n"><span data-count="50">0</span><small>km</small></div><p class="cst-caption">a distance</p></div>
+        <div data-a><div class="cst-hero-n cst-pos"><span data-count="12.5" data-dec="1" data-sign="1">0</span><small>CHF</small></div><p class="cst-caption">a result</p></div>
+      </div>
+      <p class="d-say" data-a>Say the point in one sentence. <b>Bold the question.</b></p>
+    </div>
+  </section>
+
+  <!-- map story: same map, layers switch per slide -->
+  <section class="slide onmap" data-chapter="Map story" data-map="0">
+    <div class="cst-mapcard" data-a><span class="cst-tag">01 · Demand</span><h2>60 stops</h2><p>Each slide shows other layers.</p></div>
+  </section>
+  <section class="slide onmap" data-chapter="Map story" data-map="1">
+    <div class="cst-mapcard" data-a><span class="cst-tag truck">02 · Today</span><h2>4 diesel rounds</h2>
+      <p>Drawn as if driven.</p><div class="cst-pill truck">000 km a day</div></div>
+  </section>
+  <section class="slide onmap" data-chapter="Map story" data-map="2">
+    <div class="cst-mapcard" data-a><span class="cst-tag cst">03 · CST</span><h2>6 electric rounds</h2>
+      <p>From the city hub.</p><div class="cst-pill cst">000 km a day</div></div>
+  </section>
+
+  <!-- chain diagram -->
+  <section class="slide" data-chapter="Chain">
+    <div class="d-center">
+      <p class="cst-kicker" data-a>The chain</p>
+      <h2 class="cst-h2" data-a>Node, arrow, node</h2>
+      <div class="cst-flow" data-a>
+        <div class="node"><span class="k">Origin</span><span class="s">detail</span></div>
+        <div class="arrow"><span>truck</span></div>
+        <div class="node"><span class="k">Station</span><span class="s">detail</span></div>
+        <div class="arrow cst"><span>funicular</span></div>
+        <div class="node hi"><span class="k">City hub</span><span class="s">detail</span></div>
+        <div class="arrow cst"><span>e-trucks</span></div>
+        <div class="node"><span class="k">Customer</span><span class="s">detail</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- text left, growing chart right -->
+  <section class="slide" data-chapter="Money" data-enter="waterfall">
+    <div class="d-split">
+      <div>
+        <p class="cst-kicker" data-a>Waterfall</p>
+        <div class="cst-hero-n cst-pos" data-a><span data-count="45" data-sign="1">0</span><small>CHF / pallet</small></div>
+        <p class="d-say" data-a>Start, take the costs off, what is left.</p>
+      </div>
+      <div class="d-visual" data-a><div class="cst-figtitle">CHF per pallet (sample)</div><div class="d-chart" id="waterfall"></div></div>
+    </div>
+  </section>
+
+  <section class="slide" data-chapter="Money" data-enter="curve">
+    <div class="d-split">
+      <div><p class="cst-kicker" data-a>Line drawn left to right</p><div class="cst-hero-n" data-a>27<small>km to break even</small></div></div>
+      <div class="d-visual" data-a><div class="cst-figtitle">Result by distance (sample)</div><div class="d-chart" id="curve"></div></div>
+    </div>
+  </section>
+
+  <!-- scenario meters -->
+  <section class="slide" data-chapter="Stress test" data-enter="meters">
+    <div class="d-center">
+      <p class="cst-kicker" data-a>Stress test</p>
+      <h2 class="cst-h2" data-a>Four scenarios, one meter each</h2>
+      <div class="cst-meters" id="meters"></div>
+    </div>
+  </section>
+
+  <section class="slide" data-chapter="Climate" data-enter="bars">
+    <div class="d-split even">
+      <div class="d-visual" data-a><div class="cst-figtitle">CO₂ per day, kg (sample)</div><div class="d-chart" id="co2"></div></div>
+      <div class="d-visual" data-a><div class="cst-figtitle">Extra profit per day, CHF (sample)</div><div class="d-chart" id="restocks"></div></div>
+    </div>
+  </section>
+
+  <!-- dark closing with stat tiles -->
+  <section class="slide dark" data-chapter="">
+    <div class="d-center">
+      <p class="cst-kicker" data-a>In one sentence</p>
+      <h2 class="cst-h2" data-a style="font-size:clamp(34px,3.6vw,58px)">The closing sentence, with the number in <span style="color:#6fd38e">green</span>.</h2>
+      <div class="cst-stats" data-a>
+        <div class="cst-stat"><div class="v pos">+00<small>CHF</small></div><div class="l">label</div></div>
+        <div class="cst-stat"><div class="v">000<small>→ 0</small></div><div class="l">label</div></div>
+        <div class="cst-stat"><div class="v pos">−00<small>%</small></div><div class="l">label</div></div>
+        <div class="cst-stat"><div class="v">00/00</div><div class="l">label</div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<nav class="d-dots"></nav>
+<button class="d-nav prev" aria-label="Previous slide">←</button>
+<button class="d-nav next" aria-label="Next slide">→</button>
+
+<script>
+  const S = window.SAMPLE, V = CSTViz;
+  V.map("heroMap", S, { dark: true, zoom: 11.6, center: { lat: 47.38, lon: 8.47 }, static: true, show: ["stops", "truck", "hub", "cst"] });
+
+  // shared story map: which layers each data-map step shows, and which one is drawn
+  const STEPS = [{ show: ["stops"] }, { show: ["stops", "truck", "entry"], draw: "truck" },
+                 { show: ["stops", "tunnel", "hub", "cst"], draw: "cst" }];
+  let story = null, want = 0;
+  V.map("storyMap", S, { zoom: 11.7, center: { lat: 47.376, lon: 8.49 }, legendEl: "mapLegend", show: STEPS[0].show })
+    .then((m) => { story = m; story.show(STEPS[want].show); });
+
+  CSTDeck.init({
+    map(i) { want = i; if (story) story.show(STEPS[i].show, { draw: STEPS[i].draw }); },
+    enter: {
+      waterfall() { V.waterfall("waterfall", S.waterfall); },
+      curve() { V.curve("curve", S.curve.x, S.curve.y, { xunit: "km", yunit: "CHF", mark: [50, 28, "case: 50 km"] }); },
+      bars() { V.hbar("co2", S.co2, { unit: "kg", left: 110 }); V.bars("restocks", S.restocks, { unit: "CHF" }); },
+      meters() {
+        const box = document.getElementById("meters");
+        box.innerHTML = S.stress.map(([label, ok, n], i) => `<div class="cst-meter" data-a style="--d:${0.3 + i * 0.15}s">
+          <div class="l">${label}</div><div class="v ${ok === n ? "cst-pos" : "cst-neg"}">${ok}<small>/${n}</small></div>
+          <div class="bar"><div data-w="${100 * ok / n}" style="background:${ok === n ? V.C.good : V.C.bad}"></div></div>
+          <div class="s">a detail line</div></div>`).join("");
+        requestAnimationFrame(() => requestAnimationFrame(() =>
+          box.querySelectorAll(".bar div").forEach((d) => { d.style.width = d.dataset.w + "%"; })));
+      },
+    },
+  });
+</script>
+</body>
+</html>

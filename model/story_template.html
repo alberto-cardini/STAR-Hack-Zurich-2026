@@ -6,6 +6,7 @@
 <title>CST Zurigo – il modello</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>/*TOURMAP_CSS*/</style>
 <style>
 /* stesso stile di whatif.html (pi.website): carta, serif nei titoli, mono nelle etichette, riquadri con ombra netta */
 :root {
@@ -82,11 +83,6 @@ input[type=range]::-moz-range-thumb { width: 11px; height: 11px; border-radius: 
 .node .mono { color: var(--text-2); }
 .arrow { display: flex; align-items: center; padding: 0 8px; font: 18px var(--mono); }
 .road { margin-top: 18px; border: 1px dashed #000; padding: 10px 14px; font-size: 14.5px; }
-/* mappa segnaposto */
-.mapph { aspect-ratio: 16 / 8; display: grid; place-items: center; text-align: center; padding: 24px;
-  background: repeating-linear-gradient(135deg, var(--bg) 0 14px, var(--muted) 14px 15px); }
-.mapph div { background: var(--bg); border: 1px solid #000; padding: 14px 20px; }
-.mapph b { font-family: var(--serif); font-size: 26px; font-weight: 400; display: block; }
 iframe.whatif { width: 100%; border: 0; height: 1500px; display: block; background: var(--bg); }
 /* tabelle */
 table { border-collapse: collapse; width: 100%; font-size: 15px; }
@@ -112,7 +108,19 @@ td.ok { font: 12px var(--mono); white-space: nowrap; }
 .partner .src { font: 11.5px var(--mono); margin-top: 8px; }
 .tip { position: fixed; pointer-events: none; background: var(--bg); border: 1px solid #000; box-shadow: 3px 3px 0 #000;
   padding: 7px 10px; font: 12px/1.55 var(--mono); display: none; z-index: 10; max-width: 340px; }
+/* mappa dei giri (kit di Davide, design/tourmap.css) adattata allo stile della pagina */
+.cst-tourmap { font-family: "Source Sans 3", "Helvetica Neue", Arial, sans-serif; }
+.cst-tourmap .tm-map { border: 1px solid #000; border-radius: 0; height: 620px; }
+.cst-tourmap .tm-list { max-height: 620px; }
+.cst-tourmap .tm-tour, .cst-tourmap .tm-switch, .cst-tourmap .tm-switch button, .cst-tourmap .tm-all { border-radius: 0; }
+.cst-tourmap .tm-head, .cst-tourmap .tm-all, .cst-tourmap .tm-switch button { font-family: var(--mono); }
+.cst-tourmap .tm-switch button.on { background: #111; color: var(--bg); }
+.cst-tourmap .leaflet-container { font: 12px/1.5 var(--mono); background: #f2f2f0; }
+.leaflet-tooltip.tm-tip { border: 1px solid #000; border-radius: 0; box-shadow: 3px 3px 0 #000; font: 12px/1.5 var(--mono); }
+.leaflet-tooltip.tm-hub { background: #fff; border: 1px solid #000; border-radius: 0; box-shadow: none; font: 600 13px "Source Sans 3", sans-serif; }
 </style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 </head>
 <body>
 <div class="col">
@@ -145,9 +153,15 @@ td.ok { font: 12px var(--mono); white-space: nowrap; }
 </figure></div>
 
 <!-- 1 MAPPA -->
-<div class="col" id="mappa"><div class="q">1 · Mappa</div><h2>Dove sono l'hub e i destinatari</h2></div>
+<div class="col" id="mappa"><div class="q">1 · Mappa</div><h2>Dove sono l'hub e i destinatari</h2>
+  <p>I giri del mattino calcolati dal modello, prodotto per prodotto. Ogni colore è un veicolo; passa sopra una
+  fermata per vedere il nome e l'ora di arrivo, clicca un giro nella lista per evidenziarlo. Il pulsante in alto
+  nella lista passa dalla catena CST, che parte dall'hub, al camion diretto, che entra dall'uscita A1. In grigio i
+  destinatari che oggi non ricevono merce.</p></div>
 <div class="wide"><figure class="box">
-  <div class="mapph"><div><b>Mappa in arrivo</b><span class="mono">hub, fermate per prodotto, giri del mattino</span></div></div>
+  <div class="ctrls" id="tm-prod"><span class="lab">Prodotto</span></div>
+  <div class="cst-tourmap"><div class="tm-map" id="tm-map"></div><div class="tm-list" id="tm-list"></div></div>
+  <figcaption>Percorsi sulle strade calcolati con OSRM (profilo auto) sui giri del modello. Mappa di base Esri (serve internet).</figcaption>
 </figure></div>
 
 <!-- 2 MARGINE -->
@@ -261,6 +275,8 @@ const NAME = { pharmacy: "Farmacie", food: "Alimenti freschi", parcels: "Posta",
   auto_parts: "Ricambi auto", gastro: "Gastronomia", horeca: "Ristoranti e bar", institutions: "Ospedali e mense" };
 const COL = k => `var(--p-${k === "horeca" || k === "institutions" ? "gastro" : k})`;
 const K = D.consts, base = D.cases.find(c => c.kind === "base"), B = base.res;
+const VN = { "e-truck 18t": "e-truck 18 t", "e-van 3.5t": "e-van 3.5 t", "e-cargo bike": "e-cargo bike", "diesel truck 18t": "camion 18 t", "diesel van 3.5t": "furgone 3.5 t" };
+const vname = v => VN[v] || v;
 const truckCount = PRODS.reduce((a, k) => a + B[k].trucks, 0);
 
 const tip = $("tip");
@@ -293,6 +309,81 @@ $("m-hub").textContent = `${base.hub.name} (margine della città), affitto ${fmt
 $("d-hub").textContent = base.hub.name;
 $("d-funi").textContent = `${fmt(base.funicular_min)} min · ${fmt(K.per_hour)} pallet/h`;
 $("d-stops").textContent = fmt(PRODS.reduce((a, k) => a + B[k].stops, 0)) + " fermate al giorno";
+
+// ================= 1 MAPPA
+// Aspetto e lista dei giri del kit di Davide (design/tourmap.js, CSTTourMap), disegnati con Leaflet invece di
+// Plotly: MapLibre in Plotly non parte da file:// (il browser blocca il suo worker) e la mappa resta bianca.
+const TourMap = (() => {
+  const PALETTE = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647", "#00a3c4", "#a05a2c"];
+  const INK = "#191919", OFF = "#cfd4da", IDLE = "#9aa3ad";
+  const esc = x => String(x == null ? "" : x).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  let map, layer;
+  function list(el, names, current, ch, sel, onPick, onChain) {
+    const km = ch.tours.reduce((a, t) => a + t.km, 0);
+    el.innerHTML = (names.length > 1 ? `<div class="tm-switch">${names.map(n => `<button data-chain="${esc(n)}" class="${n === current ? "on" : ""}">${esc(n)}</button>`).join("")}</div>` : "") +
+      `<div class="tm-head">${ch.tours.length} giri · ${Math.round(km)} km · ${esc(ch.summary)}<button class="tm-all${sel == null ? " on" : ""}">Tutti</button></div>` +
+      ch.tours.map((t, i) => `<div class="tm-tour${sel == null || sel === i ? "" : " off"}${sel === i ? " sel" : ""}" data-i="${i}">` +
+        `<span class="tm-sw" style="background:${PALETTE[i % PALETTE.length]}"></span><b>Giro ${i + 1}</b><span class="tm-time">${hh(t.start)} → ${hh(t.end)}</span>` +
+        `<div class="tm-meta">${t.stops.length} fermate · ${fmt(t.km, 1)} km · ${fmt(t.eup, 1)} pallet · ${esc(t.vehicle)}</div></div>`).join("");
+    el.querySelectorAll(".tm-tour").forEach(d => d.onclick = () => onPick(+d.dataset.i));
+    el.querySelector(".tm-all").onclick = () => onPick(null);
+    el.querySelectorAll("[data-chain]").forEach(b => b.onclick = () => onChain(b.dataset.chain));
+  }
+  function paint(ch, sel) {
+    if (layer) layer.remove();
+    layer = L.layerGroup().addTo(map);
+    ch.idle.forEach(x => L.circleMarker([x.lat, x.lon], { radius: 2.5, stroke: false, fillColor: IDLE, fillOpacity: .7 })
+      .bindTooltip(esc(x.name) + "<br>oggi senza consegna", { className: "tm-tip" }).addTo(layer));
+    const order = ch.tours.map((_, i) => i).filter(i => i !== sel).concat(sel == null ? [] : [sel]);
+    order.forEach(i => {
+      const t = ch.tours[i], on = sel == null || sel === i, c = on ? PALETTE[i % PALETTE.length] : OFF;
+      L.polyline(t.path, { color: c, weight: sel === i ? 4 : 2.5, opacity: on ? .9 : .6, interactive: false }).addTo(layer);
+      t.stops.forEach((x, k) => L.circleMarker([x.lat, x.lon], { radius: on ? 5 : 3.5, color: "#fff", weight: 1, fillColor: c, fillOpacity: 1 })
+        .bindTooltip(`<b>Giro ${i + 1} · fermata ${k + 1}/${t.stops.length}</b><br>${esc(x.name)}<br>arrivo ${hh(x.arrival)}`, { className: "tm-tip" }).addTo(layer));
+    });
+    ch.hubs.forEach(h => {
+      L.circleMarker([h.lat, h.lon], { radius: 11, stroke: false, fillColor: "#fff", fillOpacity: 1, interactive: false }).addTo(layer);
+      L.circleMarker([h.lat, h.lon], { radius: 7, stroke: false, fillColor: INK, fillOpacity: 1 })
+        .bindTooltip(esc(h.label), { permanent: true, direction: "right", offset: [10, 0], className: "tm-hub" }).addTo(layer);
+    });
+  }
+  function draw(mapId, listId, chains, opts) {
+    if (typeof L === "undefined") { $(mapId).innerHTML = "<p style='padding:20px'>Mappa non disponibile: serve internet per caricare Leaflet.</p>"; return; }
+    if (!map) {
+      map = L.map(mapId, { preferCanvas: true, scrollWheelZoom: true }).setView([opts.center.lat, opts.center.lon], opts.zoom);
+      // tessere Esri: senza chiave anche da file:// (CARTO e OSM vogliono il sito di provenienza)
+      L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+        { maxZoom: 16, attribution: "Tiles © Esri — Esri, HERE, Garmin, © OpenStreetMap contributors" }).addTo(map);
+    }
+    const names = Object.keys(chains), el = $(listId);
+    let current = names[0], sel = null;
+    const render = () => { const ch = chains[current]; paint(ch, sel);
+      list(el, names, current, ch, sel, i => { sel = sel === i ? null : i; render(); }, n => { current = n; sel = null; render(); }); };
+    render();
+  }
+  return { draw };
+})();
+const MP = ["pharmacy", "food", "parcels", "construction", "auto_parts", "horeca", "institutions"];
+function tourChain(k, key, depot) {
+  return {
+    hubs: [depot],
+    tours: B[k][key].map(([v, s, span, eup, km, stops, road]) => ({
+      start: s, end: s + span, km, eup, vehicle: vname(v),
+      // percorso sulle strade (OSRM, model/road_geometry.py); linea dritta se non ancora scaricato
+      path: road || [[depot.lat, depot.lon], ...stops.map(x => [x[0], x[1]]), [depot.lat, depot.lon]],
+      stops: stops.map(([lat, lon, name, arrival]) => ({ lat, lon, name: name || NAME[k], arrival })) })),
+    idle: (B[k].idle || []).map(([lat, lon, name]) => ({ lat, lon, name: name || NAME[k] })),
+    summary: `${B[k].stops} ${NAME[k].toLowerCase()}`,
+  };
+}
+function tmRender(k) {
+  const hub = { lat: base.hub.lat, lon: base.hub.lon, label: "Hub · " + base.hub.name };
+  const exit = { lat: K.city_entry[0], lon: K.city_entry[1], label: `Uscita A1 (camion da ${base.x} km)` };
+  TourMap.draw("tm-map", "tm-list", { "Catena CST": tourChain(k, "routes_cst", hub), "Camion diretto": tourChain(k, "routes_road", exit) },
+    { zoom: 12, center: { lat: 47.38, lon: 8.53 } });
+}
+pills($("tm-prod"), MP.map(k => [k, NAME[k]]), "pharmacy", tmRender);
+tmRender("pharmacy");
 
 // ================= 2 MARGINE: l'iframe comunica la sua altezza
 addEventListener("message", e => { if (e.data && e.data.whatifHeight) $("wf").style.height = e.data.whatifHeight + "px"; });
@@ -414,8 +505,6 @@ $("rules").innerHTML = `<tr><th>Regola</th><th>Base legale</th><th>Come la rispe
 
 // ================= 6 TURNI
 const SP = ["parcels", "food", "institutions", "pharmacy", "auto_parts", "horeca", "construction"];
-const VN = { "e-truck 18t": "e-truck 18 t", "e-van 3.5t": "e-van 3.5 t", "e-cargo bike": "e-cargo bike", "diesel truck 18t": "camion 18 t", "diesel van 3.5t": "furgone 3.5 t" };
-const vname = v => VN[v] || v;
 const RH = Object.values(D.products).map(p => p.restock_hours);
 const CREW = [["Hub · mattino", K.morning_ops[0], K.morning_ops[1]],
   ["Hub · restock", Math.min(...RH.map(r => r[0])), Math.max(...RH.map(r => r[1])) + K.ops_extra_h]];

@@ -158,3 +158,26 @@
   per l'altezza; footer e CSS footer tolti da story.html. Test: test_model "ok", JS di whatif/story passa node --check,
   screenshot Chrome headless controllati. Pendenti: mappa della sezione 1 (segnaposto), prova a larghezza telefono,
   commit/push solo su ordine esplicito (tutto nel working tree: story_data.py, story_template.html, whatif_*, hubs.py).
+- **Commit 140071b pushato su origin/modello1** (su ordine utente). Poi: presi da `origin/davide/setup` solo `design/`
+  (kit di Davide: tourmap.js/css, README, INTEGRATION_NOTES) e `pitch/vendor/plotly.min.js`. Sezione 1 di story.html =
+  CSTTourMap con i NOSTRI giri (story_data esporta le fermate di ogni giro: lat, lon, nome, arrivo; e le fermate non
+  servite). Pillole per prodotto, switch CST / camion diretto (deposito = uscita A1). Plotly e kit incorporati nella
+  pagina da story_data.py. Linee dritte: manca la geometria stradale (serve chiave ORS, vedi design/INTEGRATION_NOTES.md).
+  Etichette del kit in inglese ("Tour", "stops"). In corso: rigenerazione story_data (~3 min), poi controllo screenshot.
+- **Mappa sezione 1 (fine 2026-12-05):** story_data rigenerato, lista dei giri verificata (8 giri farmacie, 122 km,
+  nomi e orari reali). NON verificato il disegno della mappa: in Chrome headless resta vuota anche l'esempio di
+  Davide (WebGL/MapLibre). Da file:// la console dice "Refused to cross-origin redirects of the top-level worker
+  script": aprire con `python -m http.server` dalla radice -> http://127.0.0.1:8000/out/story.html, oppure provare
+  doppio clic. Non committati: design/, pitch/vendor/plotly.min.js, modifiche a story_*.
+- **Mappa sezione 1 risolta:** Plotly/MapLibre restava bianco da file:// (worker bloccato). Ora la mappa e' Leaflet 1.9.4
+  (cdnjs) nel template, con aspetto e lista del kit di Davide (tourmap.css incorporato, testi in italiano) e tessere
+  Esri World Light Gray (CARTO/OSM da file:// danno "API key required"). Plotly tolto (pagina 0.3 MB). Verificato con
+  screenshot headless: giri, fermate, hub e lista corretti. Non committati: design/ (staged), story_*.
+- **Percorsi sulle strade (in corso):** `model/road_geometry.py` scarica da OSRM pubblico (router.project-osrm.org,
+  senza chiave, 1 richiesta/s, profilo auto) la geometria dei 282 giri (CST + camion) in `data/road_geometry.json`
+  (cache, salvata ogni 10 giri: se si interrompe, rilanciare e riparte da dove era). Poi `python model/story_data.py --html`:
+  ogni giro riceve il percorso come 7° elemento, il template lo usa al posto della linea dritta.
+- **Stato percorsi:** download interrotto dall'utente a 230/282 giri (cache in data/road_geometry.json). La pagina usa i
+  230 su strada, gli altri 52 a linee dritte. Per completare: `python model/road_geometry.py` (riprende dalla cache,
+  ~1 min) poi `python model/story_data.py --html`. Pushati su richiesta utente anche out/story.html e out/whatif.html
+  (forzati: out/ e' in .gitignore; contengono dati CST, repo privata).

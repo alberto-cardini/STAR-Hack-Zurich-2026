@@ -1,0 +1,66 @@
+/* Slide deck layout. Only for a page whose <body class="cst-deck">: it takes the whole window and stops scrolling.
+   Needs theme.css for the tokens. Markup: see slides-example.html. */
+body.cst-deck { height: 100vh; margin: 0; overflow: hidden; background: var(--cst-paper); color: var(--cst-ink);
+  font-family: var(--cst-serif); -webkit-font-smoothing: antialiased }
+
+/* top bar: brand, chapter, n / N, progress line */
+.cst-deck .d-top { position: fixed; top: 0; left: 0; right: 0; height: 60px; z-index: 30; display: flex; align-items: center;
+  padding: 0 36px; gap: 24px; transition: color .5s }
+.cst-deck .d-brand { font-size: 21px; text-decoration: none; color: inherit }
+.cst-deck .d-brand span { color: var(--cst-blue) }
+.cst-deck .d-chapter { font-family: var(--cst-mono); font-size: 12px; color: var(--cst-ink2); flex: 1; letter-spacing: .04em; text-transform: uppercase }
+.cst-deck .d-count { font-family: var(--cst-mono); font-size: 12px; color: var(--cst-ink2) }
+.cst-deck .d-progress { position: absolute; left: 0; right: 0; bottom: 0; height: 2px }
+.cst-deck .d-progress div { height: 2px; width: 0; background: var(--cst-blue); transition: width .6s var(--cst-ease) }
+body.cst-deck.on-dark .d-top { color: #fff }
+body.cst-deck.on-dark .d-chapter, body.cst-deck.on-dark .d-count { color: #b9b9b9 }
+
+/* slides: one visible, the next rises in, the previous rises out */
+.cst-deck .d-deck { position: fixed; inset: 0; z-index: 1 }
+.cst-deck .slide { position: absolute; inset: 0; padding: 92px 72px 70px; opacity: 0; visibility: hidden; transform: translateY(40px);
+  transition: opacity .7s var(--cst-ease), transform .7s var(--cst-ease), visibility 0s linear .7s; overflow: hidden }
+.cst-deck .slide.active { opacity: 1; visibility: visible; transform: none; transition: opacity .7s var(--cst-ease), transform .7s var(--cst-ease) }
+.cst-deck .slide.past { transform: translateY(-40px) }
+.cst-deck .slide.dark { background: var(--cst-dark); color: #fff }
+.cst-deck .slide.dark .cst-kicker { color: #b9b9b9 }
+.cst-deck .slide.onmap { background: transparent; pointer-events: none }
+.cst-deck .slide.onmap .cst-mapcard { pointer-events: auto; position: absolute; left: 72px; top: 50%; translate: 0 -50% }
+/* children marked data-a come in one after the other (delay set by deck.js) */
+.cst-deck [data-a] { opacity: 0; transform: translateY(18px); transition: opacity .7s var(--cst-ease), transform .7s var(--cst-ease) }
+.cst-deck .slide.active [data-a] { opacity: 1; transform: none; transition-delay: var(--d, 0s) }
+
+/* layouts inside a slide */
+.cst-deck .d-center { height: 100%; display: flex; flex-direction: column; justify-content: center; max-width: 1180px; margin: 0 auto }
+.cst-deck .d-split { height: 100%; display: grid; grid-template-columns: minmax(320px, .9fr) 1.5fr; gap: 56px; align-items: center;
+  max-width: 1480px; margin: 0 auto }
+.cst-deck .d-split.even { grid-template-columns: 1fr 1fr }
+.cst-deck .d-visual { background: var(--cst-card); border: 1px solid var(--cst-line); border-radius: 16px; padding: 18px 20px 14px;
+  height: 100%; max-height: 640px; display: flex; flex-direction: column }
+.cst-deck .d-chart { flex: 1; min-height: 0 }
+.cst-deck .d-say { font-size: clamp(19px, 1.55vw, 25px); line-height: 1.5; color: #2a2a2a; max-width: 760px; margin: 24px 0 0 }
+.cst-deck .dark .d-say { color: #cfcfcf }
+
+/* full-bleed map behind a slide; one shared map for a run of slides marked data-map */
+.cst-deck .d-bgmap { position: absolute; inset: 0 }
+.cst-deck .d-shade { position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(90deg, rgba(18,18,18,.94) 0%, rgba(18,18,18,.7) 45%, rgba(18,18,18,.1) 100%) }
+.cst-deck .d-mapstage { position: fixed; inset: 0; opacity: 0; transition: opacity .8s var(--cst-ease); background: #e9e7e0; z-index: 0 }
+.cst-deck .d-mapstage > .d-bgmap { position: absolute; inset: 0 }
+.cst-deck .d-mapstage .cst-maplegend { position: absolute; right: 36px; top: 78px; z-index: 2 }
+body.cst-deck.map-on .d-mapstage { opacity: 1 }
+
+/* navigation: dots on the right, arrows bottom right */
+.cst-deck .d-dots { position: fixed; right: 22px; top: 50%; translate: 0 -50%; z-index: 30; display: flex; flex-direction: column; gap: 9px }
+.cst-deck .d-dots button { width: 8px; height: 8px; border-radius: 50%; border: 0; padding: 0; background: #c4c1b6; cursor: pointer; transition: all .3s }
+.cst-deck .d-dots button.on { background: var(--cst-ink); height: 22px; border-radius: 4px }
+body.cst-deck.on-dark .d-dots button { background: #555 } body.cst-deck.on-dark .d-dots button.on { background: #fff }
+.cst-deck .d-nav { position: fixed; bottom: 22px; z-index: 30; width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--cst-line);
+  background: rgba(251, 250, 247, .9); font-size: 18px; cursor: pointer; color: var(--cst-ink) }
+.cst-deck .d-nav.prev { right: 76px } .cst-deck .d-nav.next { right: 26px }
+body.cst-deck.on-dark .d-nav { background: #222; border-color: #333; color: #fff }
+
+@media (max-width: 1000px) {
+  .cst-deck .slide { padding: 80px 24px 70px }
+  .cst-deck .d-split, .cst-deck .d-split.even { grid-template-columns: 1fr; gap: 20px }
+  .cst-deck .slide.onmap .cst-mapcard { left: 24px; right: 24px }
+}

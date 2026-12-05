@@ -10,9 +10,10 @@ from dataclasses import replace
 from pathlib import Path
 
 import osm
-from chain import compare, food_on_shared_fleet, funicular_min
+from chain import active_stops, compare, food_on_shared_fleet, funicular_min
 from demo_data import GASTRO, OUT
 from hub import locate
+from road_geometry import key as road_key
 from params import HANDLING_A, NIGHT_SUPPLEMENT_COST, SURCHARGES, SYSTEM, STAFF_COST_H, VEHICLES, Params
 
 PRODS = ["pharmacy", "food", "parcels", "construction", "auto_parts", "gastro"]
@@ -21,32 +22,35 @@ FIELDS = ["road", "lastmile", "handling", "space", "cool", "crew"]   # voci del 
 CASES = [("base", 50)] + [("km", x) for x in (20, 30, 40, 60, 70)]
 
 
-def routes(chain):
-    """Giri per il diagramma dei turni: [veicolo, partenza h, durata h, EUP, km]."""
-    return [[r["vehicle"], r["start_s"] / 3600, r["span_h"], r["eup"], r["km"]] for r in chain["routes"]]
+def routes(chain, names):
+    """Giri per turni e mappa: [veicolo, partenza h, durata h, EUP, km, [[lat, lon, nome, arrivo h], ...]]."""
+    return [[r["vehicle"], r["start_s"] / 3600, r["span_h"], r["eup"], r["km"],
+             [[*chain["xy"][nd], names.get(chain["xy"][nd], ""), a / 3600] for nd, a in zip(r["nodes"], r["arrivals_s"])]]
+            for r in chain["routes"]]
 
 
-def row(r, h=None, rd=None):
+def row(r, h=None, rd=None, names=None):
     out = dict(eup=r["eup_day"], stops=r["stops"], road=r["road_eup"], lastmile=r["lastmile_eup"],
                handling=r["handling_eup"], space=r["hub_space_eup"], cool=r["cool_box_eup"],
                crew=r["hub_crew_extra_eup"], trucks=r["road_trucks"], hub_vehicles=r["hub_vehicles"],
                road_vehicles=r["road_vehicles"], co2=[r["road_co2_kg_day"], r["hub_co2_kg_day"]],
                lead=[r["road_lead_min"], r["hub_lead_min"]], staff_fte=r["hub_staff_fte"])
     if h is not None:
-        out.update(routes_cst=routes(h), routes_road=routes(rd))
+        out.update(routes_cst=routes(h, names), routes_road=routes(rd, names))
     return out
 
 
 def evaluate(p, pts, hub, detail):
     res, h = {}, None
+    names = {(q["lat"], q["lon"]): q.get("name") or "" for v in pts.values() for q in v}
     for k in OWN:
         r, hk, rk = compare(p, k, pts[k], hub)
-        res[k] = row(r, hk, rk) if detail else row(r)
+        res[k] = row(r, hk, rk, names) if detail else row(r)
         h = hk if k == "pharmacy" else h
     f = food_on_shared_fleet(p, pts["pharmacy"], pts["food"], hub, h)
     # tempi e giri degli alimenti: giro dedicato (sulla flotta condivisa il tempo e' quello delle farmacie)
     fr, fh, frd = compare(p, "food", pts["food"], hub)
-    res["food"] = dict(row(fr, fh, frd) if detail else row(fr), eup=f["food_eup_day"], stops=f["food_stops"],
+    res["food"] = dict(row(fr, fh, frd, names) if detail else row(fr), eup=f["food_eup_day"], stops=f["food_stops"],
                        road=f["road_eup"], lastmile=f["lastmile_incr_eup"], handling=f["handling_eup"],
                        space=f["cold_space_eup"], cool=f["cover_eup"], crew=0.0, trucks=f["road_trucks"],
                        hub_vehicles=str(f["dedicated_fleet"]), co2=[f["road_co2_kg_day"], f["hub_co2_kg_day"]])
@@ -61,6 +65,10 @@ def evaluate(p, pts, hub, detail):
     for r in res.values():
         r["cst"] = sum(r[c] for c in FIELDS[1:])
         r["mh"] = r["road"] - r["cst"]
+    if detail:   # fermate non servite oggi (grigie sulla mappa)
+        for k in [*OWN, "food"]:
+            on = {id(q) for q in active_stops(p, k, pts[k])}
+            res[k]["idle"] = [[q["lat"], q["lon"], q.get("name") or ""] for q in pts[k] if id(q) not in on]
     if detail:   # restock: consegne in giornata che oggi non si fanno, 3 al giorno come nella demo
         res["restock"] = {}
         for k in ("pharmacy", "auto_parts"):
@@ -87,7 +95,7 @@ def run_case(case):
           flush=True)
     h = _W["hub"]
     return dict(kind=kind, x=km, funicular_min=funicular_min(p),
-                hub=dict(name=h["name"] or h["id"], zone=h["zone"], rent=h["rent_m2"]), res=res)
+                hub=dict(name=h["name"] or h["id"], zone=h["zone"], rent=h["rent_m2"], lat=h["lat"], lon=h["lon"]), res=res)
 
 
 def handling_check(p, cfg, handling_eup):
@@ -96,6 +104,11 @@ def handling_check(p, cfg, handling_eup):
     move = lambda m: STAFF_COST_H * m / 60 * (1 + NIGHT_SUPPLEMENT_COST * night) + p.handling_cost_move(0, 0)
     mine = (move(p.unload_min_per_container) / SYSTEM["eup_per_container"] + move(p.min_per_move)) * chill
     assert abs(mine - handling_eup) < 1e-6, (mine, handling_eup)
+
+
+def root_geom():
+    f = Path(__file__).resolve().parent.parent / "data" / "road_geometry.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
 
 
 def main(html_only=False):
@@ -119,11 +132,23 @@ def main(html_only=False):
                   eup_per_container=SYSTEM["eup_per_container"], dwell_min=p.hub_dwell_min,
                   per_hour=SYSTEM["per_hour_dir"], morning_ops=p.morning_ops_h, restock_hours=p.restock_hours,
                   ops_extra_h=p.restock_ops_extra_h, deadline_h=p.restock_deadline_h, max_shift_h=p.max_shift_h,
-                  prep_h=p.vehicle_prep_h, heavy_earliest_h=p.heavy_earliest_h, hub_min_crew=p.hub_min_crew,
+                  prep_h=p.vehicle_prep_h, city_entry=list(p.city_entry), heavy_earliest_h=p.heavy_earliest_h, hub_min_crew=p.hub_min_crew,
                   vehicles={k: dict(heavy=v["heavy"], diesel=v["diesel"], co2_km=v["co2_km"]) for k, v in VEHICLES.items()})
+    # percorsi sulle strade (model/road_geometry.py): settimo elemento di ogni giro, se gia' scaricato
+    roads = root_geom()
+    hub, exit_ = (cases[0]["hub"]["lat"], cases[0]["hub"]["lon"]), tuple(p.city_entry)
+    for r in B.values():
+        for key_, depot in (("routes_cst", hub), ("routes_road", exit_)):
+            for route in r.get(key_, []) if isinstance(r, dict) else []:
+                seq = [depot, *[(s[0], s[1]) for s in route[5]], depot]
+                route[6:] = [roads.get(road_key(seq))]
     data = dict(cases=cases, products=products, consts=consts)
     (OUT / "story_data.json").write_text(json.dumps(data), encoding="utf-8")
+    root = Path(__file__).resolve().parent.parent
     html = (Path(__file__).parent / "story_template.html").read_text(encoding="utf-8")
+    # mappa dei giri: stile del kit di Davide (design/, branch davide/setup); il disegno e' Leaflet, nel template
+    for mark, path in (("/*TOURMAP_CSS*/", "design/tourmap.css"),):
+        html = html.replace(mark, (root / path).read_text(encoding="utf-8").replace("</script>", "<\\/script>"))
     (OUT / "story.html").write_text(html.replace("/*DATA*/null", json.dumps(data)), encoding="utf-8")
     print(f"Scritto {OUT / 'story.html'}")
 
