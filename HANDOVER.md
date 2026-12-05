@@ -75,6 +75,11 @@
     slider distanza tolto.
     `demo_data.py` scrive anche `out/demo_data.json` (stesso oggetto D della demo) e `out/demo_scenarios.csv`
     (una riga per scenario, 57 colonne, senza serie orarie) per altre demo. Restock >3/g: finestre sovrapposte, flotta/parcheggi sottostimati (shortcut in chain.py).
+  - **Sensitivita'** `python model/sensitivity.py` -> `out/sensitivity.csv` (scritto dopo ogni run): 11 prove una alla
+    volta, approvate dall'utente, base 50 km / 3 restock / hub fisso. Nuovo param `origin_handling_min` (0 = base;
+    prova 7 lo mette a 3 min: la "+1 handling" alla stazione di partenza che il modello base non conta).
+    `auto_restock_gain` estratta in demo_data (usata da demo e sensitivita'). Risultati in overview §10b: decidono costo reale del camion (±20% -> ±85%) e distanza
+    (30/70 km -> -78%/+74%); +1 handling partenza -40%; CST vince con drop piccoli; bundling sottostimato (anche la strada raggruppa).
   - **Fonti:** `docs/fonti.md` (CST / EXT / ASS) — aggiornarlo a ogni nuovo dato o assunzione.
   - **Demo con slider:** `python model/demo_data.py` (griglia 10-50 km × 0-5 restock × alimenti sì/no × Posta sì/no, solver 4 s,
     ~10 min; `--quick` = 10/50 km × 0/2 restock) → `out/demo.html` autonomo e offline (template `model/demo_template.html`).

@@ -497,6 +497,76 @@ Tutti i prodotti attivi, base COSTI, CHF al giorno. Hub Schlachthofareal. Dati c
   diversi: per esempio il restock delle sole farmacie è +1'037 con 5 restock e +1'035 con 6.
 - **Il caso a 30 km** non è più nella demo: l'ultima run a 30 km usava 36 km/h ed è superata.
 
+## 10b. Sensitività, una assunzione alla volta (`model/sensitivity.py`, `out/sensitivity.csv`)
+
+**Base:** 50 km, 20 km/h, tutti i prodotti attivi, 3 restock al giorno, hub fisso.
+- **Margine base:** 25'070 CHF al giorno, in media 14.5 CHF a pallet.
+- **Rumore del solver:** la demo dà 25'398 con le stesse assunzioni. La differenza dell'1% è il rumore del limite di 4
+  secondi.
+
+### Impatto sul margine al giorno
+
+Prove ordinate per ampiezza, cioè la distanza fra il valore basso e quello alto:
+
+| # | Assunzione | Basso | Alto | Margine con valore basso | Margine con valore alto |
+|---|---|---|---|---|---|
+| 4 | Costo reale del camion diretto | −20% | +20% | 3'823 (−85%) | 46'616 (+86%) |
+| 5 | Distanza dalla stazione di partenza | 30 km | 70 km | 5'411 (−78%) | 43'721 (+74%) |
+| 10 | Mittenti negli stessi giri | – | 2 / 3 | – | 37'492 (+50%) / 46'579 (+86%) |
+| 2 | Volume giornaliero | ×0.5 | ×1.5 | 14'011 (−44%) | 30'379 (+21%) |
+| 11 | Restock: probabilità e ricavo | 15%, 30/40 CHF | 45%, 70/80 CHF | 22'117 (−12%) | 32'814 (+31%) |
+| 7 | Manipolazione alla partenza | – | +1 movimento | – | 15'122 (**−40%**) |
+| 8 | Minuti per movimento | 2 | 6 | 26'454 (+6%) | 21'318 (−15%) |
+| 9 | Affitto e spazio dell'hub | 110 CHF/m², 4 m² | 150 CHF/m², 8 m² | 26'642 (+6%) | 21'647 (−14%) |
+| 3 | Salario orario dell'hub | 25.56 CHF/h | 47.48 CHF/h | 27'175 (+8%) | 23'115 (−8%) |
+| 6 | Velocità in città | 15 km/h | 25 km/h | 26'152 (+4%) | 23'847 (−5%) |
+| 1 | Pallet per fermata | ×0.5 | ×1.5 | 25'391 (+1%) | 27'466 (+10%) |
+
+Margini in CHF al giorno, scostamento dalla base fra parentesi.
+
+### Margine massimo per pallet
+
+| Caso | Farmacie | Alimenti | Posta | Edilizia | Ricambi | Gastronomia |
+|---|---|---|---|---|---|---|
+| Base | 45.2 | 8.6 | 9.5 | 10.8 | 56.0 | 25.7 |
+| Camion diretto −20% | 19.1 | **−3.6** | 1.5 | **−2.1** | 25.3 | 3.4 |
+| 30 km | 21.5 | **−2.3** | 0.5 | 0.9 | 26.9 | 5.7 |
+| 70 km | 74.4 | 19.6 | 18.5 | 20.6 | 96.5 | 49.2 |
+| +1 manipolazione alla partenza | 39.5 | 2.4 | 4.0 | 5.5 | 50.4 | 19.5 |
+| Pallet per fermata ×0.5 | 45.2 | 20.4 | 17.8 | 27.5 | 56.0 | 29.9 |
+| Pallet per fermata ×1.5 | 24.4 | 6.3 | 8.9 | 6.4 | 27.9 | 12.4 |
+| 3 mittenti | 14.1 | 11.9 | 8.6 | 4.9 | 19.9 | 7.7 |
+
+Valori in CHF a pallet. Farmacie, ricambi e locali hanno già 1 roll container per fermata: con ×0.5 restano a 0.5
+pallet.
+
+### Lettura
+
+- **Le due assunzioni che decidono tutto** sono il costo reale del camion diretto e la distanza.
+  - **Camion.** Se i trasportatori costano il 20% meno delle tariffe ASTAG, perché caricano merce al ritorno e
+    riempiono meglio i camion, il margine crolla dell'85%. Alimenti ed edilizia vanno in perdita.
+  - **Distanza.** Il margine è quasi tutto l'autostrada risparmiata: a 30 km resta un quinto.
+- **La manipolazione alla stazione di partenza** che il modello base non conta toglie il 40% del margine. È una
+  correzione dovuta per la regola 5, non una sensitività.
+- **CST vince con consegne piccole, non grandi.**
+  - Pallet per fermata ×1.5: il totale sale, perché c'è più volume, ma il margine per pallet scende per quasi
+    tutti i prodotti; la Posta resta stabile.
+  - Con consegne grandi il camion diretto diventa efficiente e il vantaggio della catena CST si riduce.
+  - **Risposta alla domanda sul pareggio:** il trasbordo si ripaga con molte fermate piccole e una stazione di
+    partenza lontana.
+- **Mittenti negli stessi giri.** Il totale sale con il volume, ma il margine per pallet scende.
+  - Il motivo è un limite del modello: nel modello raggruppa anche il camion diretto. Nella realtà ogni mittente ha
+    il suo camion, e il raggruppamento lo fa solo l'hub.
+  - L'effetto per CST è quindi **sottostimato**. Per misurarlo bene serve un caso in cui la strada resta divisa per
+    mittente.
+- **I restock sono fragili.**
+  - Con 15% di domanda e 30/40 CHF di ricavo perdono −1'799 CHF al giorno.
+  - A 70 km perdono −2'045, perché la funicolare (117 minuti) più la sosta in hub lasciano poco tempo nella finestra
+    di 3 ore.
+  - A 15 km/h perdono −290.
+  - Con 45% di domanda e 70/80 CHF di ricavo arrivano a +8'829.
+- **Peso medio-basso:** salario, minuti di manipolazione, affitto e velocità spostano il margine del 5–15%.
+
 ---
 
 ## 11. Limiti noti e cosa validare con i mentor

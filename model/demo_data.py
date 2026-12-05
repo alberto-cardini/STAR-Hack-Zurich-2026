@@ -51,6 +51,22 @@ def timeline(p, morning, waves):
     return {k: [round(x, 2) for x in v] for k, v in arr.items() if any(v)}, occ
 
 
+def auto_restock_gain(p, ph, ar, n, staff_h=STAFF_COST_H):
+    """Guadagno dei restock ricambi da sommare a quello delle farmacie. Crew in hub: una sola persona per farmacie
+    e ricambi, aperta sull'unione delle due fasce; il lavoro di entrambi la occupa, si paga solo il tempo vuoto."""
+    if not n:
+        return 0.0
+
+    def window(h):
+        return p.hub_min_crew * (h[1] + p.restock_ops_extra_h - h[0]) * staff_h
+    ph_h = p.restock_hours
+    au_h = p.products["auto_parts"].get("restock_hours", ph_h)
+    ph_work = window(ph_h) - ph["restock_crew_extra_day"]      # lavoro in hub dei restock (CHF)
+    au_work = window(au_h) - ar["restock_crew_extra_day"]
+    both_idle = max(0.0, window((min(ph_h[0], au_h[0]), max(ph_h[1], au_h[1]))) - ph_work - au_work)
+    return ar["restock_gain_day"] + ar["restock_crew_extra_day"] + ph["restock_crew_extra_day"] - both_idle
+
+
 def flat(r):
     """Uno scenario in colonne piatte: margini/EUP/CO2 per prodotto, costi per pallet strada e CST."""
     row = dict(km=r["km"], restocks=r["restocks"], on="+".join(r["on"]) or "-",
@@ -118,17 +134,7 @@ def main(quick=False):
         for n in restocks:
             ph, h, _ = runs[n]
             ar, ah, _ = auto_runs[n]
-            # crew in hub durante i restock: una sola persona per farmacie e ricambi, aperta sull'unione delle due
-            # fasce; il lavoro di entrambi la occupa, si paga solo il tempo vuoto che resta
-            def window(h):
-                return p.hub_min_crew * (h[1] + p.restock_ops_extra_h - h[0]) * STAFF_COST_H
-            ph_h = p.restock_hours
-            au_h = p.products["auto_parts"].get("restock_hours", ph_h)
-            ph_work = window(ph_h) - ph["restock_crew_extra_day"]      # lavoro in hub dei restock (CHF)
-            au_work = window(au_h) - ar["restock_crew_extra_day"]
-            both_idle = max(0.0, window((min(ph_h[0], au_h[0]), max(ph_h[1], au_h[1]))) - ph_work - au_work)
-            auto_rs_gain = (ar["restock_gain_day"] + ar["restock_crew_extra_day"] + ph["restock_crew_extra_day"]
-                            - both_idle) if n else 0.0
+            auto_rs_gain = auto_restock_gain(p, ph, ar, n)
             for flags in product((False, True), repeat=len(OPTIONAL)):
                 on = [k for k, f in zip(OPTIONAL, flags) if f]
                 morning = [(s, {"pharmacy": a, "food": b}) for s, a, b in food["profile"]] if "food" in on else                     [(rt["start_s"] / 3600, {"pharmacy": rt["eup"]}) for rt in h0["routes"]]

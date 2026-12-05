@@ -108,6 +108,12 @@ def night_ban_h(p, vehicle, cfg):
     return p.heavy_earliest_h if VEHICLES[vehicle]["heavy"] and not cfg.get("night_ban_exempt") else 0.0
 
 
+def origin_handling(p, night_share):
+    """Carico nel container CST alla stazione di partenza: la '+1 handling' del consolidation hub (handbook, regola 5).
+    0 minuti = non contato (base attuale); la sensitivita' lo accende."""
+    return p.handling_cost_move(night_share, p.origin_handling_min) if p.origin_handling_min else 0.0
+
+
 def funicular_min(p):
     """[CST 5] 50 km a 10 m/s = 83 minuti."""
     return p.road_haul_km * 1000 / SYSTEM["speed_ms"] / 60
@@ -196,7 +202,7 @@ def compare(p, prod, pts, hub_row):
 
     # ---- COST basis
     handling_cost = (p.handling_cost_move(night, p.unload_min_per_container) / SYSTEM["eup_per_container"]
-                     + p.handling_cost_move(night, p.min_per_move)) * chill
+                     + p.handling_cost_move(night, p.min_per_move) + origin_handling(p, night)) * chill
     cold_extra = cfg["chilled_share"] * max(0.0, COLD_STORAGE_MIN - hub_row["rent_m2"])
     space_cost = (area * (hub_row["rent_m2"] + cold_extra) + n_ev * p.charger_chf_year) / (eup * days)
     road_cost = freight(p, r, cfg, "cost") / r["eup"]
@@ -230,7 +236,7 @@ def compare(p, prod, pts, hub_row):
     # ---- restock: guadagno netto COST = ricavo - (ultimo miglio + handling diurno + box isotermici).
     # Niente spazio in piu' (passano dall'hub senza sosta lunga). Il main haul si paga dopo, sul margine totale.
     rs_handling = (p.handling_cost_move(0, p.unload_min_per_container) / SYSTEM["eup_per_container"]
-                   + p.handling_cost_move(0, p.min_per_move)) * chill
+                   + p.handling_cost_move(0, p.min_per_move) + origin_handling(p, 0)) * chill
     rs_revenue = rs["ships"] * cfg.get("restock_fee_chf", p.restock_fee_chf)   # ricavo per prodotto se indicato
     rh = cfg.get("restock_hours", p.restock_hours)
     day_h = (rh[1] + p.restock_ops_extra_h - rh[0]) if p.restocks else 0.0
@@ -354,7 +360,8 @@ def food_on_shared_fleet(p, ph_pts, food_pts, hub_row, ph_morning):
     lm = (freight(p, dict(routes=routes), fd, "cost") - freight(p, ph_morning, ph, "cost")) / food_eup
     chill = 1 + S["chilled"] * fd["chilled_share"]
     handling = (p.handling_cost_move(fd["hub_night_share"], p.unload_min_per_container)
-                + p.handling_cost_move(fd["hub_night_share"], p.min_per_move)) * chill
+                + p.handling_cost_move(fd["hub_night_share"], p.min_per_move)
+                + origin_handling(p, fd["hub_night_share"])) * chill
     n_b = sum(b_fleet.values())
     cold_rent = max(hub_row["rent_m2"], COLD_STORAGE_MIN)   # tutto in cella fredda [CST 3]
     space = (hub_area_m2(p, food_eup, n_b) * cold_rent + n_b * p.charger_chf_year) / (food_eup * days)
