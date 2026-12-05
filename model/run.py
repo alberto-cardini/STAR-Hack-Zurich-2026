@@ -1,5 +1,5 @@
 """Pipeline: POI OSM -> posizione hub -> VRPTW hub e road -> costo/EUP, max main haul, scenari.
-Uso: python model/run.py [--quick] [--products pharmacy,parcels,construction]   (default: pharmacy; output in out/)"""
+Uso: python model/run.py [--quick] [--products pharmacy,parcels,construction]   (default: pharmacy,food; output in out/)"""
 import csv
 import json
 import sys
@@ -7,7 +7,7 @@ from dataclasses import replace
 from pathlib import Path
 
 import osm
-from chain import compare
+from chain import compare, food_on_shared_fleet
 from hub import locate
 from params import PRODUCTS, SURCHARGES, Params
 
@@ -87,13 +87,21 @@ def main(quick=False, only=("pharmacy",)):
               f"affitto {r['rent_chf'] / 1e3:6.0f} k + tragitti {r['haul_chf'] / 1e3:6.0f} k = "
               f"{r['annual_chf'] / 1e3:6.0f} kCHF/anno")
 
-    results, routes = [], []
+    results, routes, morning = [], [], {}
     for prod in p.products:
+        if p.products[prod].get("shared_with"):
+            continue   # gli alimenti si calcolano insieme alle farmacie, sotto
         res, h, _ = compare(p, prod, pois[prod], hub)
+        morning[prod] = h
         results.append(dict(res, scenario="base"))
         routes += [dict(v=f'{prod} {r["vehicle"]}', pts=[[hub["lat"], hub["lon"]]] +
                         [list(h["xy"][n]) for n in r["nodes"]] + [[hub["lat"], hub["lon"]]]) for r in h["routes"]]
     write_map(OUT / "map.html", pois, rows, hub, routes)
+
+    food = None
+    if "food" in p.products and "pharmacy" in morning:
+        food = food_on_shared_fleet(p, pois["pharmacy"], pois["food"], hub, morning["pharmacy"])
+        write_csv(OUT / "food.csv", [{k: v for k, v in food.items() if k != "profile"}])
 
     sweeps = [s for s in SWEEPS if s[0] in p.products]
     for prod, label, override, shippers, *restocks in (sweeps[:2] if quick else sweeps):
@@ -123,14 +131,29 @@ def main(quick=False, only=("pharmacy",)):
               f"funicolare {r['funicular_share_pct']:.2f}% della capacita' giornaliera")
     print("\nMargine giornaliero = risparmio giro del mattino + guadagno netto restock extra (budget per la funicolare)")
     print(f"{'scenario':20s} {'restock/g':>9s} {'consegne':>8s} {'ricavo':>7s} {'costo':>7s} {'guadagno':>8s} "
-          f"{'CHF/cons':>8s} {'lead min':>8s} {'mattino':>8s} {'TOTALE':>8s} {'MH/EUP':>7s}")
+          f"{'CHF/cons':>8s} {'lead min':>8s} {'mattino':>8s} {'TOTALE':>8s} {'MH/EUP':>7s} {'funic EUP/g':>11s}")
     for r in results:
         if r["product"] == "pharmacy" and (r["scenario"] == "base" or r["restocks"]):
             print(f"{r['scenario']:20s} {r['restocks']:9d} {r['restock_ships_day']:8d} {r['restock_revenue_day']:7.0f} "
                   f"{r['restock_cost_day']:7.0f} {r['restock_gain_day']:8.0f} {r['restock_cost_ship']:8.1f} "
                   f"{r['restock_lead_min']:8.0f} {r['morning_margin_day_chf']:8.0f} {r['margin_day_chf']:8.0f} "
-                  f"{r['max_main_haul_all_eup']:7.1f}" + (f"  !non serviti {r['restock_unserved']}" if r["restock_unserved"] else "")
+                  f"{r['max_main_haul_all_eup']:7.1f} {r['funicular_eup_day']:11.1f}" + (f"  !non serviti {r['restock_unserved']}" if r["restock_unserved"] else "")
                   + f"  flotta {r['hub_vehicles']}")
+
+    if food:
+        ph = next(r for r in results if r["product"] == "pharmacy" and r["scenario"] == "base")
+        print(f"\nALIMENTI FRESCHI (volume per la funicolare, sulla flotta farmacie + flotta dedicata)")
+        print(f"  {food['food_stops']} supermercati e mercati, {food['food_eup_day']:.0f} EUP/g: "
+              f"{food['food_on_pharmacy_fleet_eup']:.0f} sulla flotta farmacie, "
+              f"{food['food_on_dedicated_fleet_eup']:.0f} sulla flotta dedicata {food['dedicated_fleet']}"
+              + (f"  !non serviti {food['unserved']}" if food["unserved"] else ""))
+        print(f"  costo/EUP: ultimo miglio incrementale {food['lastmile_incr_eup']:.1f} + handling "
+              f"{food['handling_eup']:.1f} + cella fredda {food['cold_space_eup']:.1f} + coperture "
+              f"{food['cover_eup']:.1f}  vs road {food['road_eup']:.1f}  -> max main haul {food['max_main_haul_eup']:.1f}")
+        print(f"  camion road evitati {food['road_trucks']}; CO2 road {food['road_co2_kg_day']:.0f} vs CST "
+              f"{food['hub_co2_kg_day']:.0f} kg/g")
+        print(f"  FUNICOLARE: farmacie {ph['funicular_eup_day']:.0f} + alimenti {food['food_eup_day']:.0f} = "
+              f"{ph['funicular_eup_day'] + food['food_eup_day']:.0f} EUP/g (restock esclusi)")
 
     # matrice WTP [CST 1]: quanto paga oggi il mittente per ciascun servizio, per EUP, alla drop size base
     per_ship = ["advance_notice", "appointment", "slot_booking", "by_0800", "by_1000", "by_1200",
@@ -155,5 +178,5 @@ def main(quick=False, only=("pharmacy",)):
 
 if __name__ == "__main__":
     args = sys.argv[1:]
-    only = args[args.index("--products") + 1].split(",") if "--products" in args else ["pharmacy"]
+    only = args[args.index("--products") + 1].split(",") if "--products" in args else ["pharmacy", "food"]
     main(quick="--quick" in args, only=only)

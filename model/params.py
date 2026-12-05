@@ -130,6 +130,26 @@ PRODUCTS = {
         services=["by_0800"],
         hub_night_share=1.0,      # smistamento in hub 03:00-06:00
     ),
+    # Alimenti freschi a 2-8 gradi per supermercati e mercati: non per il margine ma per il VOLUME in funicolare.
+    # Riusano la catena del freddo delle farmacie. Prodotti lungo il corridoio (latticini, carne, verdura regionali).
+    "food": dict(
+        osm="food",
+        eup_per_stop=2.0,         # 4 RC di freschi al giorno per punto vendita: la quota che passa da CST
+        unit_eup=0.5,
+        t_per_eup=0.40,           # RC da ~200 kg
+        window=(5.0, 7.5),        # prima dell'apertura (07:00-08:00)
+        service_fixed_min=10, service_min_per_eup=4,   # ricevimento merce in negozio
+        active_share=1.0, days_per_year=300,
+        hub_fleet=["e-truck 18t"],                     # flotta B dedicata: e-truck refrigerati (un van = 1 negozio)
+        road_fleet=["diesel truck 18t"],
+        chilled_share=1.0,        # tutto a 2-8 gradi: cella fredda in hub, handling +20%
+        temp_vehicle=True,        # veicoli refrigerati +20% [CST 1]
+        cool_box_chf_eup=3.0,     # [ASS] coperture isotermiche per RC sulla funicolare (piu' economiche dei box farmaci)
+        dangerous_share=0.0, pallet_exchange=False, floor_share=0.0, picks_per_eup=0,
+        services=["by_0800"],
+        hub_night_share=1.0,
+        shared_with="pharmacy",   # puo' viaggiare sui veicoli delle farmacie (vano multi-temperatura) se c'e' posto
+    ),
 }
 for _cfg in PRODUCTS.values():  # pacchi e cantieri: nessuna catena del freddo
     _cfg.setdefault("temp_vehicle", False)
@@ -162,6 +182,9 @@ class Params:
     unload_min_per_container: float = 2.0   # [ASS] scarico container CST (passo separato, regola 5)
     order_lines_per_shipment: float = 1.0   # [ASS] goods receipt PRICE
     hub_dwell_min: float = 30.0       # [ASS]
+    hub_min_crew: int = 1             # [ASS] persone sempre presenti in hub quando e' aperto (GDP: anche controllo merce)
+    morning_ops_h: tuple = (3.0, 8.0) # [ASS] hub aperto per il giro del mattino: smistamento 03-06, partenze fino alle 08
+    restock_ops_extra_h: float = 2.0  # [ASS] con i restock l'hub resta aperto da inizio richieste a fine richieste + 2 h
     # --- scenario ---
     shippers: int = 1                 # bundling: mittenti che consegnano agli stessi indirizzi
     restocks: int = 0                 # restock EXTRA al giorno (consegne che oggi non si fanno), 0-5

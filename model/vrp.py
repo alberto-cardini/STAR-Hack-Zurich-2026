@@ -4,10 +4,11 @@ from ortools.constraint_solver import pywrapcp, routing_enums_pb2
 from params import VEHICLES
 
 
-def solve(dist_km, time_s, demand, windows_s, service_s, fleet, max_span_s, seconds=10):
+def solve(dist_km, time_s, demand, windows_s, service_s, fleet, max_span_s, seconds=10, allowed=None):
     """Nodo 0 = deposito. fleet = lista di dict(name, cap, earliest_s, fixed_cost).
     Costo in milli-CHF: c_km * km sugli archi + c_h * durata del giro (attese incluse).
-    Ritorna (routes, unserved) dove route = dict(vehicle, nodes, km, span_h, arrivals_s, start_s)."""
+    allowed: per nodo, lista degli indici di veicolo ammessi (None = tutti).
+    Ritorna (routes, unserved) dove route = dict(vehicle, nodes, km, span_h, arrivals_s, start_s, index)."""
     n = len(dist_km)
     man = pywrapcp.RoutingIndexManager(n, len(fleet), 0)
     rt = pywrapcp.RoutingModel(man)
@@ -41,6 +42,8 @@ def solve(dist_km, time_s, demand, windows_s, service_s, fleet, max_span_s, seco
     # un nodo non servibile (finestra impossibile) non blocca il modello: penalita' altissima e lo riportiamo
     for node in range(1, n):
         rt.AddDisjunction([man.NodeToIndex(node)], 10**9)
+        if allowed and allowed[node] is not None:
+            rt.VehicleVar(man.NodeToIndex(node)).SetValues([-1] + list(allowed[node]))  # -1 = non servito
 
     sp = pywrapcp.DefaultRoutingSearchParameters()
     sp.first_solution_strategy = routing_enums_pb2.FirstSolutionStrategy.PATH_CHEAPEST_ARC
@@ -66,6 +69,6 @@ def solve(dist_km, time_s, demand, windows_s, service_s, fleet, max_span_s, seco
             prev, idx = node, sol.Value(rt.NextVar(idx))
         km += dist_km[prev][0]
         served.update(nodes)
-        routes.append(dict(vehicle=f["name"], nodes=nodes, km=km, start_s=start, arrivals_s=arrivals,
+        routes.append(dict(vehicle=f["name"], index=v, nodes=nodes, km=km, start_s=start, arrivals_s=arrivals,
                            span_h=(sol.Value(td.CumulVar(idx)) - start) / 3600))
     return routes, [i for i in range(1, n) if i not in served]
