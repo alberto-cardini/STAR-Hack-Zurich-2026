@@ -454,12 +454,12 @@ Tutti i prodotti attivi, base COSTI, CHF al giorno. Hub Schlachthofareal. Dati c
 
 | Voce | 0 restock | 3 restock | 5 restock | 8 restock |
 |---|---|---|---|---|
-| Farmacie (mattino) | +2'341 | +2'341 | +2'341 | +2'341 |
+| Farmacie | +2'341 | +2'341 | +2'341 | +2'341 |
 | Restock (farmacie + officine) | 0 | +1'226 | +2'883 | +4'161 |
 | Alimenti freschi | +3'156 | +3'156 | +3'156 | +3'156 |
 | Posta | +7'023 | +7'023 | +7'023 | +7'023 |
 | Edilizia (componenti) | +1'818 | +1'818 | +1'818 | +1'818 |
-| Ricambi auto (mattino) | +2'741 | +2'741 | +2'741 | +2'741 |
+| Ricambi auto | +2'741 | +2'741 | +2'741 | +2'741 |
 | Gastronomia (locali + ospedali e mense) | +7'093 | +7'093 | +7'093 | +7'093 |
 | **Totale al giorno** | **24'172** | **25'398** | **27'055** | **28'333** |
 | Totale all'anno | 7.02 M | 7.39 M | 7.89 M | 8.27 M |
@@ -566,6 +566,63 @@ pallet.
   - A 15 km/h perdono −290.
   - Con 45% di domanda e 70/80 CHF di ricavo arrivano a +8'829.
 - **Peso medio-basso:** salario, minuti di manipolazione, affitto e velocità spostano il margine del 5–15%.
+
+### Sensitività aggiunte (seconda run, 47 casi in parallelo, con CO₂)
+
+**Base:** 24'969 CHF al giorno, CO₂ 16.1 → 0.50 t al giorno. I valori delle prove 1–11 nel CSV sono rifatti in
+questa run e differiscono dalla tabella sopra di circa l'1%, per il rumore del solver.
+
+| # | Assunzione | Basso → margine | Alto → margine |
+|---|---|---|---|
+| 17 | Costo della flotta elettrica dell'hub ±20% | 37'709 (+51%) | 12'235 (**−51%**) |
+| 16 | Costi di manipolazione non di personale (forchetta CST, min / max) | 30'541 (+22%) | 19'357 (−22%) |
+| 13 | Velocità del camion in autostrada, 60 / 80 km/h | 29'331 (+17%) | 21'289 (−15%) |
+| 15 | Minuti per scaricare un container, 1 / 4 | 26'177 (+5%) | 22'371 (−10%) |
+| 23 | Tempo massimo di consegna dei restock, 2 / 4 h | 22'699 (−9%) | 26'209 (+5%) |
+| 22 | Sosta in hub prima del giro, 15 / 60 min | 25'257 (+1%) | 22'327 (−11%) |
+| 20 | Parcheggi e ricarica, 30 m² e 1'500 CHF / 60 m² e 5'000 CHF | 26'175 (+5%) | 22'180 (−11%) |
+| 18 | Supplemento per il veicolo refrigerato, 10% / 30% | 23'614 (−5%) | 26'289 (+5%) |
+| 19 | Costo dei box isotermici ×0.5 / ×2 | 25'931 (+4%) | 23'003 (−8%) |
+| 14 | Preparazione del veicolo, 0.5 / 1 h | 25'893 (+4%) | 24'038 (−4%) |
+| 21 | Personale minimo in hub, 2 persone | – | 23'970 (−4%) |
+| 12 | Tortuosità delle strade, 1.2 / 1.4 | 24'556 | 25'020 (nel rumore) |
+| 24 | Apertura dell'hub dopo l'ultima richiesta, 1 / 3 h | 24'959 | 24'879 (nel rumore) |
+
+Margini in CHF al giorno.
+
+**Lettura:**
+- **Costo della flotta elettrica dell'hub.** Pesa quanto il costo del camion diretto, ma in senso opposto. Le tariffe
+  degli e-van e degli e-truck sono stime CST e vanno verificate.
+- **Supplemento refrigerato.** Più è alto, più il margine sale, perché pesa di più sul camion diretto.
+
+### Demo what-if (`out/whatif.html`)
+
+Ha uno slider per ognuna delle 24 assunzioni, più i restock al giorno e i prodotti da accendere e spegnere. Gli
+slider sono divisi in 5 gruppi. Le caselle in alto mostrano il margine al giorno e all'anno, la CO₂ al giorno e la
+CO₂ evitata all'anno, poi le barre di margine, pallet e CO₂ per prodotto.
+
+**Sito dell'hub.** Tre pulsanti confrontano il caso base (50 km, 3 restock, tutti i prodotti) su tre siti, calcolati
+da `model/hubs.py` (`out/hubs.json`): Schlachthofareal (city edge, scelto) 24'968, Swissmill (centro) 23'982,
+periferia ovest a Dietikon 4'146 CHF al giorno. Per Swissmill e Dietikon gli slider applicano le variazioni
+calcolate sullo Schlachthofareal (approssimazione).
+
+**Come stima il margine:**
+- **Un'assunzione alla volta.** Margine, pallet e CO₂ di ogni prodotto si interpolano in linea retta fra i 2–3 punti
+  calcolati nelle sensitività.
+- **Più assunzioni insieme.** Gli effetti si sommano.
+- **Restock al giorno.** Vengono dalla griglia esatta della demo. Gli effetti delle altre assunzioni sui restock
+  sono riscalati sul numero di restock.
+
+È una **stima al primo ordine, senza interazioni.** Mostra bene la direzione e l'ordine di grandezza. Spostando
+insieme due assunzioni forti la somma esagera: per esempio camion −20% e 30 km insieme danno −15'836 CHF al giorno,
+mentre il modello completo non scenderebbe così. La pagina lo dichiara con un'etichetta "STIMA".
+
+### Pagina-racconto (`out/story.html`)
+
+Spiega il modello in 7 sezioni: mappa (segnaposto), margine (la pagina what-if incorporata), costi di handling,
+tempi di trasporto, norme ed emissioni, veicoli e turni, partner e tecnologie. I dati vengono da
+`model/story_data.py`: caso base a 50 km con i giri, gli orari e i restock, più le distanze 20–70 km per i tempi.
+Il calcolatore dell'handling usa la stessa formula di `chain.compare`, verificata con un assert.
 
 ---
 

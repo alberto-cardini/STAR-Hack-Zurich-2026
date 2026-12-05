@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CST Zurigo – il modello</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>/*TOURMAP_CSS*/</style>
+<style>
+/* stesso stile di whatif.html (pi.website): carta, serif nei titoli, mono nelle etichette, riquadri con ombra netta */
+:root {
+  color-scheme: light;
+  --bg: #f5f4ef; --bg-hover: #ebeae5; --muted: #e5e4dc; --text: #111; --text-2: #686868; --link: #595959;
+  --good: #4f7a50; --bad: #aa5c48;
+  --serif: "Newsreader", "Signifier", Georgia, serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  --p-gastro: #80aeca; --p-food: #df9f8f; --p-pharmacy: #87aa88; --p-parcels: #b9a9d6;
+  --p-construction: #9cbe70; --p-auto_parts: #c9c2ae; --p-restock: #fbd45b;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 18px/1.7 "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased; }
+.col { max-width: 800px; margin: 0 auto; padding: 0 24px; }
+.wide { max-width: 1180px; margin: 28px auto 36px; padding: 0 24px; }
+header.site { display: flex; justify-content: space-between; align-items: baseline; padding-top: 40px; margin-bottom: 72px; gap: 16px; flex-wrap: wrap; }
+.brand { font-family: var(--serif); font-size: 30px; }
+.nav { display: flex; gap: 14px; font: 12.5px var(--mono); flex-wrap: wrap; }
+a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+.nav a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--text); }
+h1 { font-family: var(--serif); font-size: 60px; font-weight: 400; line-height: 1.1; margin: 0 0 32px; text-wrap: balance; }
+h2 { font-family: var(--serif); font-size: 36px; font-weight: 400; line-height: 1.2; margin: 8px 0 18px; text-wrap: balance; }
+h3 { font-family: var(--serif); font-size: 21px; font-weight: 500; margin: 0 0 6px; line-height: 1.3; }
+.meta { display: grid; grid-template-columns: 140px 1fr; font: 13px/1.8 var(--mono); margin: 0 0 56px; }
+.meta dd { margin: 0; }
+.q { font: 700 11.5px/1.6 var(--mono); text-transform: uppercase; letter-spacing: .06em; margin: 96px 0 0; }
+.answer { border-left: 3px solid #000; padding: 2px 0 2px 16px; margin: 20px 0; font-weight: 600; }
+p { margin: 0 0 18px; }
+.mono { font-family: var(--mono); font-size: .8em; }
+.box { background: var(--bg); border: 1px solid #000; box-shadow: 3px 3px 0 #000; }
+figure { margin: 0; padding: 18px 22px 16px; }
+figcaption { font-size: 14.5px; color: var(--text-2); line-height: 1.5; margin-top: 12px; }
+.ctrls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 14px; }
+.lab, .sub, th, .k { font: 700 11px/1.6 var(--mono); text-transform: uppercase; letter-spacing: .06em; }
+.ctrls .lab { margin-right: 4px; }
+.sub { margin-bottom: 6px; }
+button { font: 12.5px var(--mono); padding: 5px 10px; border: 1px solid #000; border-radius: 0; background: var(--bg); color: var(--text);
+  cursor: pointer; box-shadow: 2px 2px 0 #000; transition: transform .1s, box-shadow .1s; }
+button:hover { background: var(--bg-hover); }
+button:active { transform: translate(1px, 1px); box-shadow: 1px 1px 0 #000; }
+button.on { background: #111; color: var(--bg); }
+button:focus-visible, input:focus-visible, a:focus-visible { outline: 1px dashed #000; outline-offset: 3px; }
+.sw { width: 11px; height: 11px; display: inline-block; border: 1px solid #000; margin-right: 6px; vertical-align: -1px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+@media (max-width: 900px) { .grid3 { grid-template-columns: 1fr; } h1 { font-size: 40px; } h2 { font-size: 29px; } }
+@media (max-width: 600px) { body { font-size: 17px; } .meta { grid-template-columns: 105px 1fr; } header.site { margin-bottom: 40px; }
+  .hrow { grid-template-columns: 92px 1fr 70px !important; } }
+.chart svg { display: block; width: 100%; overflow: visible; }
+svg text { font-family: var(--mono); font-size: 11px; fill: var(--text-2); }
+svg .grid { stroke: var(--muted); }
+/* barre orizzontali impilate */
+.hrow { display: grid; grid-template-columns: 130px 1fr 110px; gap: 12px; align-items: center; min-height: 32px; font-size: 15px; }
+.hrow .lab2 { text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hrow .val { font: 12.5px var(--mono); }
+.lane { position: relative; height: 18px; }
+.seg { position: absolute; top: 1px; bottom: 1px; border: 1px solid rgba(0,0,0,.35); transition: left .35s, width .35s; }
+.good { color: var(--good); } .bad { color: var(--bad); }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; font: 12px var(--mono); margin: 12px 0 0; }
+.range { display: grid; grid-template-columns: 260px 1fr 120px; align-items: center; gap: 12px; font: 13px var(--mono); margin-bottom: 6px; }
+@media (max-width: 600px) { .range { grid-template-columns: 1fr; gap: 0; margin-bottom: 12px; } }
+input[type=range] { -webkit-appearance: none; appearance: none; width: 100%; height: 22px; background: transparent; cursor: pointer; }
+input[type=range]::-webkit-slider-runnable-track { height: 2px; background: #111; }
+input[type=range]::-moz-range-track { height: 2px; background: #111; }
+input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 13px; height: 13px; margin-top: -6px; background: var(--bg);
+  border: 1px solid #000; box-shadow: 2px 2px 0 #000; }
+input[type=range]::-moz-range-thumb { width: 11px; height: 11px; border-radius: 0; background: var(--bg); border: 1px solid #000; box-shadow: 2px 2px 0 #000; }
+.out { background: #fbd45b; padding: 0 5px; border: 1px solid #e2b21f; justify-self: start; }
+/* catena */
+.chain { display: flex; align-items: stretch; flex-wrap: wrap; }
+.node { flex: 1 1 150px; padding: 12px 14px; font-size: 14.5px; line-height: 1.4; }
+.node b { display: block; font-family: var(--serif); font-size: 18px; font-weight: 500; margin-bottom: 4px; }
+.node .mono { color: var(--text-2); }
+.arrow { display: flex; align-items: center; padding: 0 8px; font: 18px var(--mono); }
+.road { margin-top: 18px; border: 1px dashed #000; padding: 10px 14px; font-size: 14.5px; }
+iframe.whatif { width: 100%; border: 0; height: 1500px; display: block; background: var(--bg); }
+/* tabelle */
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th { text-align: left; padding: 6px 8px; border-bottom: 1px solid #000; vertical-align: bottom; }
+td { padding: 8px; border-bottom: 1px solid var(--muted); vertical-align: top; line-height: 1.45; }
+td.n { font: 13px var(--mono); text-align: right; white-space: nowrap; }
+td.ok { font: 12px var(--mono); white-space: nowrap; }
+.tbl { overflow-x: auto; }
+.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 22px; }
+@media (max-width: 900px) { .tiles { grid-template-columns: 1fr 1fr; } }
+.tile { padding: 14px 16px; }
+.tile .v { font-family: var(--serif); font-size: 34px; line-height: 1.1; margin: 6px 0 2px; font-variant-numeric: tabular-nums; }
+.tile .d { font: 12px/1.5 var(--mono); color: var(--text-2); }
+.verdict { padding: 14px 16px; }
+.verdict .v { font-family: var(--serif); font-size: 30px; line-height: 1.1; margin: 4px 0 6px; }
+.verdict p { font-size: 15px; margin: 0; line-height: 1.5; }
+.partners { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+@media (max-width: 900px) { .partners { grid-template-columns: 1fr; } }
+.partner { padding: 14px 16px; font-size: 15px; line-height: 1.5; }
+.partner .k { display: flex; justify-content: space-between; gap: 8px; }
+.partner h3 { margin: 6px 0; }
+.partner .how { border-top: 1px solid var(--muted); margin-top: 10px; padding-top: 8px; }
+.partner .src { font: 11.5px var(--mono); margin-top: 8px; }
+.tip { position: fixed; pointer-events: none; background: var(--bg); border: 1px solid #000; box-shadow: 3px 3px 0 #000;
+  padding: 7px 10px; font: 12px/1.55 var(--mono); display: none; z-index: 10; max-width: 340px; }
+/* mappa dei giri (kit di Davide, design/tourmap.css) adattata allo stile della pagina */
+.cst-tourmap { font-family: "Source Sans 3", "Helvetica Neue", Arial, sans-serif; }
+.cst-tourmap .tm-map { border: 1px solid #000; border-radius: 0; height: 620px; }
+.cst-tourmap .tm-list { max-height: 620px; }
+.cst-tourmap .tm-tour, .cst-tourmap .tm-switch, .cst-tourmap .tm-switch button, .cst-tourmap .tm-all { border-radius: 0; }
+.cst-tourmap .tm-head, .cst-tourmap .tm-all, .cst-tourmap .tm-switch button { font-family: var(--mono); }
+.cst-tourmap .tm-switch button.on { background: #111; color: var(--bg); }
+.cst-tourmap .leaflet-container { font: 12px/1.5 var(--mono); background: #f2f2f0; }
+.leaflet-tooltip.tm-tip { border: 1px solid #000; border-radius: 0; box-shadow: 3px 3px 0 #000; font: 12px/1.5 var(--mono); }
+.leaflet-tooltip.tm-hub { background: #fff; border: 1px solid #000; border-radius: 0; box-shadow: none; font: 600 13px "Source Sans 3", sans-serif; }
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+</head>
+<body>
+<div class="col">
+  <header class="site"><span class="brand">CST Zurigo</span>
+    <nav class="nav"><a href="#mappa">Mappa</a><a href="#margine">Margine</a><a href="#handling">Handling</a><a href="#tempi">Tempi</a>
+      <a href="#norme">Norme</a><a href="#turni">Turni</a><a href="#partner">Partner</a></nav></header>
+  <h1>Una funicolare per le merci: quando conviene a Zurigo?</h1>
+  <dl class="meta"><dt>Modello</dt><dd>OpenStreetMap + VRPTW OR-Tools, 7 prodotti</dd>
+    <dt>Base</dt><dd>costi pieni, consolidation hub a 50 km, giro del mattino</dd>
+    <dt>Hub</dt><dd id="m-hub"></dd></dl>
+  <p>Cargo Sous Terrain porta la merce da un consolidation hub fuori città fino a un hub in città. Da lì
+  veicoli elettrici fanno l'ultimo miglio. Il confronto è con il camion diesel che fa tutta la strada da solo.</p>
+  <p>La catena CST ha un passaggio in più, il trasbordo in hub, ma risparmia l'autostrada e usa veicoli più
+  piccoli in città. Per ogni prodotto il modello calcola quanto resta del risparmio dopo il trasbordo: è il
+  <b>massimo che la funicolare può costare per pallet</b> restando competitiva.</p>
+</div>
+<div class="wide"><figure class="box">
+  <div class="chain">
+    <div class="node"><b>Consolidation hub</b>i mittenti consegnano qui<br><span class="mono">50 km fuori città</span></div>
+    <div class="arrow">→</div>
+    <div class="node"><b>Funicolare CST</b>2 roll container per container<br><span class="mono" id="d-funi"></span></div>
+    <div class="arrow">→</div>
+    <div class="node"><b>Hub in città</b>scarico + 1 movimento a pallet<br><span class="mono" id="d-hub"></span></div>
+    <div class="arrow">→</div>
+    <div class="node"><b>Ultimo miglio</b>e-truck, e-van, e-cargo bike<br><span class="mono">giri ottimizzati con finestre</span></div>
+    <div class="arrow">→</div>
+    <div class="node"><b>Destinatari</b><span id="d-stops"></span><br><span class="mono">farmacie, supermercati, Posta…</span></div>
+  </div>
+  <div class="road"><b>Riferimento:</b> camion diesel diretto dal consolidation hub, autostrada a 70 km/h, poi città a 20 km/h.</div>
+</figure></div>
+
+<!-- 1 MAPPA -->
+<div class="col" id="mappa"><div class="q">1 · Mappa</div><h2>Dove sono l'hub e i destinatari</h2>
+  <p>I giri del mattino calcolati dal modello, prodotto per prodotto. Ogni colore è un veicolo; passa sopra una
+  fermata per vedere il nome e l'ora di arrivo, clicca un giro nella lista per evidenziarlo. Il pulsante in alto
+  nella lista passa dalla catena CST, che parte dall'hub, al camion diretto, che entra dall'uscita A1. In grigio i
+  destinatari che oggi non ricevono merce.</p></div>
+<div class="wide"><figure class="box">
+  <div class="ctrls" id="tm-prod"><span class="lab">Prodotto</span></div>
+  <div class="cst-tourmap"><div class="tm-map" id="tm-map"></div><div class="tm-list" id="tm-list"></div></div>
+  <figcaption>Percorsi sulle strade calcolati con OSRM (profilo auto) sui giri del modello. Mappa di base Esri (serve internet).</figcaption>
+</figure></div>
+
+<!-- 2 MARGINE -->
+<div class="col" id="margine">
+  <div class="q">2 · Margine</div>
+  <h2>Quanto può costare la funicolare, se cambiano le assunzioni</h2>
+  <p>Il margine è il risparmio rispetto al camion diretto dopo ultimo miglio, trasbordo, spazio in hub e personale:
+  il tetto di quello che CST può chiedere per la tratta in funicolare. Ogni slider è un'assunzione del modello e
+  le barre si aggiornano subito. Gli effetti di più slider si sommano, quindi è una stima.</p>
+</div>
+<div class="wide"><div class="box"><iframe class="whatif" id="wf" src="whatif.html?embed" title="Margine con le assunzioni modificabili"></iframe></div></div>
+
+<!-- 3 HANDLING -->
+<div class="col" id="handling">
+  <div class="q">3 · Costi di handling</div>
+  <h2>Quanto costa passare la merce dal container al furgone</h2>
+  <p>Ogni pallet in hub fa due operazioni, svolte da persone con un transpallet elettrico: lo <b>scarico del
+  container</b> della funicolare e <b>un movimento</b> fino alla baia del suo giro. Si pagano il salario, il 25%
+  in più sulle ore prima delle 06:00 e le altre voci per movimento del Data Pack CST: attrezzature, energia,
+  materiali, IT, amministrazione, sicurezza e riserva. La merce fredda costa il 20% in più sulla sua quota.
+  Il carico nel container alla stazione di partenza nel caso base non è contato: lo accende l'ultimo slider.</p>
+  <p>Scegli uno scenario o muovi gli slider. Il calcolo è la stessa formula del modello.</p>
+</div>
+<div class="wide"><figure class="box">
+  <div class="ctrls" id="ha-scen"><span class="lab">Scenario</span></div>
+  <div id="ha-sliders"></div>
+  <div style="margin-top:18px" id="ha-bars"></div>
+  <div class="legend" id="ha-leg"></div>
+  <div class="tiles" style="margin:22px 0 0" id="ha-tiles"></div>
+  <figcaption>CHF per pallet (EUP). Ottimista e pessimista sono gli estremi provati nelle sensitività: minuti per
+  movimento 2–6, scarico 1–4 min, salario lohncheck ±30%, voci CST al minimo o al massimo della forchetta.</figcaption>
+</figure></div>
+<div class="col"><div class="answer" id="ha-answer"></div></div>
+
+<!-- 4 TEMPI -->
+<div class="col" id="tempi">
+  <div class="q">4 · Tempi di trasporto</div>
+  <h2>Più lenti al mattino, più veloci durante il giorno</h2>
+  <p>Il tempo si misura dalla partenza della merce dalla stazione fuori città fino alla consegna, in media per
+  pallet. Il camion fa autostrada e città. Con CST la merce fa la funicolare, aspetta il suo turno di scarico,
+  sosta in hub finché il giro è pronto e poi parte con l'ultimo miglio.</p>
+</div>
+<div class="wide"><figure class="box">
+  <div class="ctrls" id="ti-km"><span class="lab">Distanza della stazione</span></div>
+  <div id="ti-bars"></div>
+  <div class="legend" id="ti-leg"></div>
+  <figcaption>Minuti, media per pallet, giro del mattino. Per ogni prodotto: sopra il camion, sotto CST. A destra la
+  differenza, in verde se CST è più veloce e in rosso se è più lenta.</figcaption>
+</figure></div>
+<div class="wide" style="margin-top:0"><div class="grid3" id="ti-verdict"></div></div>
+<div class="col"><p id="ti-text"></p></div>
+
+<!-- 5 NORME + EMISSIONI -->
+<div class="col" id="norme">
+  <div class="q">5 · Norme, regole di guida ed emissioni</div>
+  <h2>Cosa rispettiamo, e quanta CO₂ risparmiamo</h2>
+  <p>Ogni regola qui sotto è un vincolo del modello, non una nota a margine: i giri e i costi sono calcolati
+  rispettandola.</p>
+</div>
+<div class="wide"><figure class="box"><div class="tbl"><table id="rules"></table></div></figure></div>
+<div class="wide"><figure class="box">
+  <div class="tiles" id="co2-tiles"></div>
+  <div class="sub">CO₂ al giorno per prodotto, camion diretto contro catena CST (kg CO₂-eq)</div>
+  <div id="co2-bars"></div>
+  <div class="legend"><span><span class="sw" style="background:#5a5a55"></span>Camion diesel diretto</span><span><span class="sw" style="background:#87aa88"></span>Catena CST (ultimo miglio elettrico)</span></div>
+  <figcaption>Ciclo di vita completo (mobitool v3.1), elettricità del mix ewz di Zurigo. Esclusi l'energia della
+  funicolare e dell'edificio dell'hub, perché il Data Pack non dà i consumi: il confronto è favorevole a CST per quanto valgono.</figcaption>
+</figure></div>
+
+<!-- 6 TURNI -->
+<div class="col" id="turni">
+  <div class="q">6 · Veicoli, personale e turni</div>
+  <h2>Chi guida, chi lavora in hub e a che ora</h2>
+  <p>Ogni barra è un veicolo del giro del mattino, dalla partenza al ritorno; la parte chiara prima è la
+  preparazione pagata (carico, controlli, ricarica). Sotto, i turni del personale in hub. Confronta con i
+  camion del trasporto diretto.</p>
+</div>
+<div class="wide"><figure class="box">
+  <div class="ctrls" id="sh-mode"><span class="lab">Flotta</span></div>
+  <div class="chart" id="sh-gantt"></div>
+  <div class="legend" id="sh-leg"></div>
+  <div class="tbl" style="margin-top:22px"><table id="sh-table"></table></div>
+  <figcaption>Un giro per veicolo al mattino. Fascia grigia: divieto di circolazione per i veicoli oltre 3.5 t
+  (22–05). Righe oblique: ore notturne con supplemento (05–06). Riquadro tratteggiato: finestra di consegna del prodotto.</figcaption>
+</figure></div>
+<div class="col"><p id="sh-text"></p></div>
+
+<!-- 7 PARTNER -->
+<div class="col" id="partner">
+  <div class="q">7 · Partner e tecnologie</div>
+  <h2>Chi trasporta già queste merci, e cosa ci guadagna</h2>
+  <p>Il modello non sostituisce i distributori: porta la loro merce in città più vicino e con meno camion. Sono
+  loro i mittenti che pagano il trasporto. Qui chi oggi rifornisce i destinatari modellati e cosa gli offre la
+  catena CST.</p>
+</div>
+<div class="wide"><div class="partners" id="partners"></div></div>
+<div class="col">
+  <h3 style="margin-top:48px">Tecnologie</h3>
+  <div class="tbl"><table id="tech"></table></div>
+</div>
+<div class="tip" id="tip"></div>
+
+<script>
+const D = /*DATA*/null;
+const $ = id => document.getElementById(id);
+const fmt = (x, d = 0) => x.toLocaleString("de-CH", { maximumFractionDigits: d, minimumFractionDigits: d });
+const sgn = (x, d = 0) => (x < 0 ? "−" : "+") + fmt(Math.abs(x), d);
+const hh = h => { const m = Math.round(h * 60); return `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`; };
+const PRODS = ["pharmacy", "food", "parcels", "construction", "auto_parts", "gastro"];
+const NAME = { pharmacy: "Farmacie", food: "Alimenti freschi", parcels: "Posta", construction: "Edilizia",
+  auto_parts: "Ricambi auto", gastro: "Gastronomia", horeca: "Ristoranti e bar", institutions: "Ospedali e mense" };
+const COL = k => `var(--p-${k === "horeca" || k === "institutions" ? "gastro" : k})`;
+const K = D.consts, base = D.cases.find(c => c.kind === "base"), B = base.res;
+const VN = { "e-truck 18t": "e-truck 18 t", "e-van 3.5t": "e-van 3.5 t", "e-cargo bike": "e-cargo bike", "diesel truck 18t": "camion 18 t", "diesel van 3.5t": "furgone 3.5 t" };
+const vname = v => VN[v] || v;
+const truckCount = PRODS.reduce((a, k) => a + B[k].trucks, 0);
+
+const tip = $("tip");
+document.addEventListener("mousemove", e => {
+  const t = e.target.closest("[data-tip]");
+  if (!t) { tip.style.display = "none"; return; }
+  tip.innerHTML = t.dataset.tip; tip.style.display = "block";
+  tip.style.left = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8) + "px";
+  tip.style.top = Math.min(e.clientY + 14, innerHeight - tip.offsetHeight - 8) + "px";
+});
+// barre impilate: rows = [{label, segs: [{v, color, tip}], val, cls, h}]
+function hbars(host, rows, max) {
+  host.innerHTML = rows.map(r => {
+    let x = 0;
+    const segs = r.segs.map(s => { const h = `<div class="seg" data-tip="${s.tip}" style="left:${x / max * 100}%;width:${Math.max(0, s.v) / max * 100}%;background:${s.color}"></div>`; x += Math.max(0, s.v); return h; }).join("");
+    return `<div class="hrow"${r.style ? ` style="${r.style}"` : ""}><div class="lab2">${r.label}</div><div class="lane"${r.h ? ` style="height:${r.h}px"` : ""}>${segs}</div><div class="val ${r.cls || ""}">${r.val}</div></div>`;
+  }).join("");
+}
+function pills(host, items, on, cb) {
+  host.insertAdjacentHTML("beforeend", items.map(([k, l]) => `<button data-k="${k}" class="${k == on ? "on" : ""}">${l}</button>`).join(""));
+  host.querySelectorAll("button").forEach(b => b.onclick = () => {
+    host.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); cb(b.dataset.k);
+  });
+}
+const legend = (host, items) => host.innerHTML = items.map(([c, l]) => `<span><span class="sw" style="background:${c}"></span>${l}</span>`).join("");
+// coppie di righe (camion / CST) piu' strette, con spazio fra un prodotto e l'altro
+const PAIR = i => `min-height:20px${i % 2 ? ";margin-bottom:10px" : ""}`;
+
+$("m-hub").textContent = `${base.hub.name} (margine della città), affitto ${fmt(base.hub.rent)} CHF/m² all'anno`;
+$("d-hub").textContent = base.hub.name;
+$("d-funi").textContent = `${fmt(base.funicular_min)} min · ${fmt(K.per_hour)} pallet/h`;
+$("d-stops").textContent = fmt(PRODS.reduce((a, k) => a + B[k].stops, 0)) + " fermate al giorno";
+
+// ================= 1 MAPPA
+// Aspetto e lista dei giri del kit di Davide (design/tourmap.js, CSTTourMap), disegnati con Leaflet invece di
+// Plotly: MapLibre in Plotly non parte da file:// (il browser blocca il suo worker) e la mappa resta bianca.
+const TourMap = (() => {
+  const PALETTE = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647", "#00a3c4", "#a05a2c"];
+  const INK = "#191919", OFF = "#cfd4da", IDLE = "#9aa3ad";
+  const esc = x => String(x == null ? "" : x).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  let map, layer;
+  function list(el, names, current, ch, sel, onPick, onChain) {
+    const km = ch.tours.reduce((a, t) => a + t.km, 0);
+    el.innerHTML = (names.length > 1 ? `<div class="tm-switch">${names.map(n => `<button data-chain="${esc(n)}" class="${n === current ? "on" : ""}">${esc(n)}</button>`).join("")}</div>` : "") +
+      `<div class="tm-head">${ch.tours.length} giri · ${Math.round(km)} km · ${esc(ch.summary)}<button class="tm-all${sel == null ? " on" : ""}">Tutti</button></div>` +
+      ch.tours.map((t, i) => `<div class="tm-tour${sel == null || sel === i ? "" : " off"}${sel === i ? " sel" : ""}" data-i="${i}">` +
+        `<span class="tm-sw" style="background:${PALETTE[i % PALETTE.length]}"></span><b>Giro ${i + 1}</b><span class="tm-time">${hh(t.start)} → ${hh(t.end)}</span>` +
+        `<div class="tm-meta">${t.stops.length} fermate · ${fmt(t.km, 1)} km · ${fmt(t.eup, 1)} pallet · ${esc(t.vehicle)}</div></div>`).join("");
+    el.querySelectorAll(".tm-tour").forEach(d => d.onclick = () => onPick(+d.dataset.i));
+    el.querySelector(".tm-all").onclick = () => onPick(null);
+    el.querySelectorAll("[data-chain]").forEach(b => b.onclick = () => onChain(b.dataset.chain));
+  }
+  function paint(ch, sel) {
+    if (layer) layer.remove();
+    layer = L.layerGroup().addTo(map);
+    ch.idle.forEach(x => L.circleMarker([x.lat, x.lon], { radius: 2.5, stroke: false, fillColor: IDLE, fillOpacity: .7 })
+      .bindTooltip(esc(x.name) + "<br>oggi senza consegna", { className: "tm-tip" }).addTo(layer));
+    const order = ch.tours.map((_, i) => i).filter(i => i !== sel).concat(sel == null ? [] : [sel]);
+    order.forEach(i => {
+      const t = ch.tours[i], on = sel == null || sel === i, c = on ? PALETTE[i % PALETTE.length] : OFF;
+      L.polyline(t.path, { color: c, weight: sel === i ? 4 : 2.5, opacity: on ? .9 : .6, interactive: false }).addTo(layer);
+      t.stops.forEach((x, k) => L.circleMarker([x.lat, x.lon], { radius: on ? 5 : 3.5, color: "#fff", weight: 1, fillColor: c, fillOpacity: 1 })
+        .bindTooltip(`<b>Giro ${i + 1} · fermata ${k + 1}/${t.stops.length}</b><br>${esc(x.name)}<br>arrivo ${hh(x.arrival)}`, { className: "tm-tip" }).addTo(layer));
+    });
+    ch.hubs.forEach(h => {
+      L.circleMarker([h.lat, h.lon], { radius: 11, stroke: false, fillColor: "#fff", fillOpacity: 1, interactive: false }).addTo(layer);
+      L.circleMarker([h.lat, h.lon], { radius: 7, stroke: false, fillColor: INK, fillOpacity: 1 })
+        .bindTooltip(esc(h.label), { permanent: true, direction: "right", offset: [10, 0], className: "tm-hub" }).addTo(layer);
+    });
+  }
+  function draw(mapId, listId, chains, opts) {
+    if (typeof L === "undefined") { $(mapId).innerHTML = "<p style='padding:20px'>Mappa non disponibile: serve internet per caricare Leaflet.</p>"; return; }
+    if (!map) {
+      map = L.map(mapId, { preferCanvas: true, scrollWheelZoom: true }).setView([opts.center.lat, opts.center.lon], opts.zoom);
+      // tessere Esri: senza chiave anche da file:// (CARTO e OSM vogliono il sito di provenienza)
+      L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+        { maxZoom: 16, attribution: "Tiles © Esri — Esri, HERE, Garmin, © OpenStreetMap contributors" }).addTo(map);
+    }
+    const names = Object.keys(chains), el = $(listId);
+    let current = names[0], sel = null;
+    const render = () => { const ch = chains[current]; paint(ch, sel);
+      list(el, names, current, ch, sel, i => { sel = sel === i ? null : i; render(); }, n => { current = n; sel = null; render(); }); };
+    render();
+  }
+  return { draw };
+})();
+const MP = ["pharmacy", "food", "parcels", "construction", "auto_parts", "horeca", "institutions"];
+function tourChain(k, key, depot) {
+  return {
+    hubs: [depot],
+    tours: B[k][key].map(([v, s, span, eup, km, stops, road]) => ({
+      start: s, end: s + span, km, eup, vehicle: vname(v),
+      // percorso sulle strade (OSRM, model/road_geometry.py); linea dritta se non ancora scaricato
+      path: road || [[depot.lat, depot.lon], ...stops.map(x => [x[0], x[1]]), [depot.lat, depot.lon]],
+      stops: stops.map(([lat, lon, name, arrival]) => ({ lat, lon, name: name || NAME[k], arrival })) })),
+    idle: (B[k].idle || []).map(([lat, lon, name]) => ({ lat, lon, name: name || NAME[k] })),
+    summary: `${B[k].stops} ${NAME[k].toLowerCase()}`,
+  };
+}
+function tmRender(k) {
+  const hub = { lat: base.hub.lat, lon: base.hub.lon, label: "Hub · " + base.hub.name };
+  const exit = { lat: K.city_entry[0], lon: K.city_entry[1], label: `Uscita A1 (camion da ${base.x} km)` };
+  TourMap.draw("tm-map", "tm-list", { "Catena CST": tourChain(k, "routes_cst", hub), "Camion diretto": tourChain(k, "routes_road", exit) },
+    { zoom: 12, center: { lat: 47.38, lon: 8.53 } });
+}
+pills($("tm-prod"), MP.map(k => [k, NAME[k]]), "pharmacy", tmRender);
+tmRender("pharmacy");
+
+// ================= 2 MARGINE: l'iframe comunica la sua altezza
+addEventListener("message", e => { if (e.data && e.data.whatifHeight) $("wf").style.height = e.data.whatifHeight + "px"; });
+
+// ================= 3 HANDLING (stessa formula di chain.compare, verificata in story_data.py)
+const HP = ["pharmacy", "food", "parcels", "construction", "auto_parts", "horeca", "institutions"];
+const HS = [
+  { id: "move", label: "Minuti per movimento in hub", unit: "min", min: 2, max: 6, step: 0.5, base: K.min_per_move, dec: 1 },
+  { id: "unload", label: "Minuti per scaricare un container", unit: "min", min: 1, max: 4, step: 0.5, base: K.unload_min, dec: 1 },
+  { id: "wage", label: "Salario orario in hub", unit: "CHF/h", min: 25.5, max: 47.5, step: 0.5, base: K.staff_h, dec: 2 },
+  { id: "level", label: "Altre voci CST (min → max)", unit: "", min: 0, max: 1, step: 0.05, base: K.handling_level, dec: 2 },
+  { id: "origin", label: "Carico alla stazione di partenza", unit: "min", min: 0, max: 3, step: 0.5, base: 0, dec: 1 },
+];
+const SCEN = { base: {}, opt: { move: 2, unload: 1, wage: 25.5, level: 0 }, pes: { move: 6, unload: 4, wage: 47.5, level: 1 }, origin: { origin: 3 } };
+$("ha-sliders").innerHTML = HS.map(s => `<div class="range"><label for="h-${s.id}">${s.label}</label>
+  <input type="range" id="h-${s.id}" min="${s.min}" max="${s.max}" step="${s.step}" value="${s.base}"><span class="out" id="h-${s.id}-v"></span></div>`).join("");
+const HPARTS = [["staff", "#fbd45b", "Personale"], ["night", "#e2b21f", "Supplemento notturno"], ["other", "#c9c2ae", "Altre voci CST"],
+  ["cold", "#80aeca", "Supplemento freddo"]];
+legend($("ha-leg"), HPARTS.map(([, c, l]) => [c, l]));
+function handling(k, v) {
+  const c = D.products[k], other = K.other[0] + v.level * (K.other[1] - K.other[0]);
+  const mins = v.unload / K.eup_per_container + v.move + v.origin, moves = 1 / K.eup_per_container + 1 + (v.origin ? 1 : 0);
+  const staff = v.wage * mins / 60, night = staff * K.night * c.night, sub = staff + night + other * moves;
+  return { staff, night, other: other * moves, cold: sub * K.chilled * c.chill, tot: sub * (1 + K.chilled * c.chill) };
+}
+const own = HP.filter(k => B[k]);
+function haRender() {
+  const v = Object.fromEntries(HS.map(s => [s.id, +$("h-" + s.id).value]));
+  HS.forEach(s => $(`h-${s.id}-v`).textContent = `${fmt(v[s.id], s.dec)} ${s.unit}`);
+  const rows = HP.map(k => ({ k, h: handling(k, v) })), max = Math.max(...rows.map(r => r.h.tot), 30) * 1.05;
+  hbars($("ha-bars"), rows.map(({ k, h }) => ({ label: NAME[k], val: `${fmt(h.tot, 2)} CHF`,
+    segs: HPARTS.map(([f, c, l]) => ({ v: h[f], color: c, tip: `<b>${NAME[k]}</b> · ${l}<br>${fmt(h[f], 2)} CHF/pallet` })) })), max);
+  const b0 = Object.fromEntries(HS.map(s => [s.id, s.base]));
+  const sum = vv => own.reduce((a, k) => a + handling(k, vv).tot * B[k].eup, 0), eupAll = own.reduce((a, k) => a + B[k].eup, 0);
+  const day = sum(v), day0 = sum(b0), cst = own.reduce((a, k) => a + B[k].cst * B[k].eup, 0) - day0 + day;
+  const staffH = eupAll * (v.unload / K.eup_per_container + v.move + v.origin) / 60;
+  $("ha-tiles").innerHTML = [
+    ["Handling al giorno", `${fmt(day)} CHF`, `base ${fmt(day0)} · ${sgn(day - day0)} CHF`],
+    ["Media per pallet", `${fmt(day / eupAll, 2)} CHF`, `${fmt(eupAll)} pallet al giorno`],
+    ["Quota del costo CST", `${fmt(100 * day / cst)}%`, "il resto è ultimo miglio e spazio"],
+    ["Ore di lavoro in hub", `${fmt(staffH)} h/g`, `≈ ${fmt(staffH / 8, 1)} persone a 8 h`],
+  ].map(([k, val, d]) => `<div class="tile box"><div class="k">${k}</div><div class="v">${val}</div><div class="d">${d}</div></div>`).join("");
+  const p = handling("parcels", v);
+  $("ha-answer").textContent = `Il trasbordo costa da ${fmt(Math.min(...rows.map(r => r.h.tot)), 1)} a ${fmt(Math.max(...rows.map(r => r.h.tot)), 1)} CHF per pallet, `
+    + `circa il ${fmt(100 * day / cst)}% del costo della catena CST. Le altre voci del Data Pack pesano più del salario `
+    + `(${fmt(p.other, 1)} contro ${fmt(p.staff, 1)} CHF per un pallet della Posta). Contare anche il carico alla stazione di partenza aggiunge un terzo movimento.`;
+}
+pills($("ha-scen"), [["base", "Base"], ["opt", "Ottimista"], ["pes", "Pessimista"], ["origin", "+ carico alla partenza"]], "base", k => {
+  HS.forEach(s => $("h-" + s.id).value = SCEN[k][s.id] ?? s.base); haRender();
+});
+HS.forEach(s => $("h-" + s.id).oninput = haRender);
+haRender();
+
+// ================= 4 TEMPI
+const kmCases = D.cases.slice().sort((a, b) => a.x - b.x);
+const TP = ["pharmacy", "food", "parcels", "construction", "auto_parts", "horeca", "institutions"];
+const TPARTS = { hw: ["#5a5a55", "Autostrada (camion)"], city: ["#a8a8a0", "Città (camion)"], funi: ["#df9f8f", "Funicolare"],
+  wait: ["#fbd45b", "Coda di scarico + sosta in hub"], lm: ["#87aa88", "Ultimo miglio elettrico"] };
+legend($("ti-leg"), Object.values(TPARTS));
+function times(c, k) {
+  const r = c.res[k], hw = c.x / 70 * 60, q = r.eup / K.per_hour * 60 / 2;
+  return { road: { hw, city: r.lead[0] - hw, tot: r.lead[0] },
+           cst: { funi: c.funicular_min, wait: q + K.dwell_min, lm: r.lead[1] - c.funicular_min - q - K.dwell_min, tot: r.lead[1] } };
+}
+const segsOf = (k, t, who) => Object.entries(t).filter(([f]) => f !== "tot").map(([f, v]) => ({ v, color: TPARTS[f][0],
+  tip: `<b>${NAME[k]}</b> · ${who}<br>${TPARTS[f][1]}: ${fmt(v)} min<br>totale ${fmt(t.tot)} min` }));
+let tiKm = 50;
+function tiRender() {
+  const c = kmCases.find(c => c.x == tiKm), max = Math.max(...kmCases.flatMap(c => TP.map(k => Math.max(...c.res[k].lead)))) * 1.02;
+  hbars($("ti-bars"), TP.flatMap(k => {
+    const t = times(c, k), d = t.cst.tot - t.road.tot;
+    return [{ label: NAME[k], val: `${fmt(t.road.tot)} min`, h: 14, segs: segsOf(k, t.road, "camion") },
+            { label: "", val: `${sgn(d)} min`, cls: d > 0 ? "bad" : "good", h: 14, segs: segsOf(k, t.cst, "CST") }];
+  }).map((r, i) => ({ ...r, style: PAIR(i) })), max);
+}
+pills($("ti-km"), kmCases.map(c => [c.x, c.x + " km"]), tiKm, k => { tiKm = +k; tiRender(); });
+tiRender();
+{
+  const avg = (c, j) => TP.reduce((a, k) => a + c.res[k].lead[j] * c.res[k].eup, 0) / TP.reduce((a, k) => a + c.res[k].eup, 0);
+  const gap = c => avg(c, 1) - avg(c, 0), c20 = kmCases[0], c70 = kmCases.at(-1);
+  const R = B.restock, rl = (R.pharmacy.lead + R.auto_parts.lead) / 2, ships = R.pharmacy.ships + R.auto_parts.ships;
+  const span = key => TP.reduce((a, k) => a + B[k][key].reduce((t, r) => t + r[2], 0), 0);   // ore-veicolo di giro
+  $("ti-verdict").innerHTML = [
+    ["Peggio · giro del mattino", `${sgn(gap(base))} min`, `In media la merce arriva ${fmt(gap(base))} minuti dopo, perché fa funicolare (${fmt(base.funicular_min)} min), coda di scarico e ${fmt(K.dwell_min)} minuti di sosta in hub. Basta caricarla prima alla stazione: le finestre di consegna sono rispettate per tutti.`, "bad"],
+    ["Meglio · consegne in giornata", `${fmt(rl)} min`, `Dalla richiesta alla consegna, per i restock di farmacie e officine: ${fmt(ships)} consegne al giorno con 3 onde, entro ${fmt(K.deadline_h)} ore. Il camion da ${base.x} km oggi non le fa: un giro per pochi pezzi non si ripaga.`, "good"],
+    ["Meglio · meno ore su strada", `${sgn(100 * (span("routes_cst") / span("routes_road") - 1))}%`, `Ore-veicolo in giro al mattino: ${fmt(span("routes_cst"))} con CST contro ${fmt(span("routes_road"))} col camion diretto. I giri partono dall'hub in città, quindi ogni veicolo resta meno tempo sulle strade di Zurigo nelle ore di punta.`, "good"],
+  ].map(([k, v, p, cls]) => `<div class="verdict box"><div class="k">${k}</div><div class="v ${cls}">${v}</div><p>${p}</p></div>`).join("");
+  $("ti-text").innerHTML = `Lo svantaggio del mattino dipende dalla distanza: a ${c20.x} km la catena CST è in media a ${sgn(gap(c20))} min rispetto al camion, a ${c70.x} km a ${sgn(gap(c70))} min, perché la funicolare a 36 km/h è più lenta del camion in autostrada. ` +
+    `In città invece l'ultimo miglio parte dall'hub e non dalla stazione: i giri sono corti, con veicoli piccoli. Il modello usa velocità fisse e non conta le code in autostrada, che la funicolare non ha: il vantaggio reale del camion è quindi minore.`;
+}
+
+// ================= 5 NORME + EMISSIONI
+const RULES = [
+  ["Divieto di circolazione notturna 22–05 per i veicoli oltre 3.5 t", "ONC / VRV art. 91", "Camion ed e-truck partono dalle 05:00. Furgoni ed e-cargo bike possono partire prima.", "vincolo dei giri"],
+  ["Esenzione per gli alimenti freschi (consumo entro 30 giorni; deperibili entro 24 h dal 1.7.2026)", "VRV art. 91a cpv. 1 lett. g, i", "Solo gli alimenti freschi circolano di notte. Farmaci, Posta, edilizia, ricambi e gastronomia no; i carichi misti con farmaci restano sotto divieto.", "vincolo dei giri"],
+  ["Guida giornaliera massima 9 ore", "OLR 1 (ARV 1)", "Ogni giro dura al massimo 9 ore, preparazione esclusa; un giro per veicolo al mattino.", "vincolo dei giri"],
+  ["Lavoro notturno (23–06): permesso e supplemento", "Legge sul lavoro art. 10, 17, 17b; OLL 1 art. 31", "L'hub lavora dalle 03:00 tutti i giorni: è lavoro notturno regolare (25 notti o più all'anno), con il permesso della SECO e la visita medica. Le ore prima delle 06:00 sono pagate il 25% in più.", "nei costi"],
+  ["Buona pratica di distribuzione dei farmaci (GDP)", "Linee guida UE 2013/C 343/01, Swissmedic", "Farmaci su veicoli a temperatura controllata; la quota a 2–8 °C viaggia in box isotermici nella funicolare non refrigerata, con controllo alla consegna.", "nei costi"],
+  ["Nessun robot e nessun veicolo autonomo", "OAC (VZV) art. 3, OAOA (CZV)", "Ogni veicolo ha un autista. Per gli e-truck da 18 t serve la patente C (oltre 3.5 t) più il certificato di capacità per il trasporto di merci; per gli e-van basta la B (fino a 3.5 t, fino a 4.25 t se elettrici). In hub lavorano persone con transpallet elettrici: nessuna automazione da autorizzare o da finanziare.", "scelta del modello"],
+  ["Costi a prezzi di mercato", "ASTAG, lohncheck, Data Pack CST", "Costi pieni per camion ed e-truck, salari reali con oneri sociali (×1.19): nessun costo stimato sotto il mercato.", "nei costi"],
+];
+$("rules").innerHTML = `<tr><th>Regola</th><th>Base legale</th><th>Come la rispettiamo</th><th>Dove entra</th></tr>` +
+  RULES.map(r => `<tr><td><b>${r[0]}</b></td><td class="mono">${r[1]}</td><td>${r[2]}</td><td class="ok">${r[3]}</td></tr>`).join("");
+{
+  const road = PRODS.reduce((a, k) => a + B[k].co2[0], 0), cst = PRODS.reduce((a, k) => a + B[k].co2[1], 0);
+  const year = PRODS.reduce((a, k) => a + (B[k].co2[0] - B[k].co2[1]) * D.products[k === "gastro" ? "horeca" : k].days, 0) / 1000;
+  $("co2-tiles").innerHTML = [
+    ["CO₂ al giorno", `${fmt(road / 1000, 1)} → ${fmt(cst / 1000, 2)} t`, "camion diretto → catena CST"],
+    ["Riduzione", `−${fmt(100 * (1 - cst / road))}%`, "sul trasporto su strada"],
+    ["CO₂ evitata all'anno", `${fmt(year)} t`, "250–300 giorni per prodotto"],
+    ["Camion diesel evitati", fmt(truckCount), "veicoli al giorno sulla strada per Zurigo"],
+  ].map(([k, v, d]) => `<div class="tile box"><div class="k">${k}</div><div class="v">${v}</div><div class="d">${d}</div></div>`).join("");
+  const max = Math.max(...PRODS.map(k => B[k].co2[0])) * 1.05;
+  hbars($("co2-bars"), PRODS.flatMap(k => [
+    { label: NAME[k], val: `${fmt(B[k].co2[0])} kg`, h: 14, segs: [{ v: B[k].co2[0], color: "#5a5a55", tip: `<b>${NAME[k]}</b> · camion diretto<br>${fmt(B[k].co2[0])} kg CO₂ al giorno<br>${B[k].trucks} veicoli diesel` }] },
+    { label: "", val: `${fmt(B[k].co2[1])} kg`, cls: "good", h: 14, segs: [{ v: B[k].co2[1], color: "#87aa88", tip: `<b>${NAME[k]}</b> · CST<br>${fmt(B[k].co2[1])} kg CO₂ al giorno (−${fmt(100 * (1 - B[k].co2[1] / B[k].co2[0]))}%)` }] },
+  ]).map((r, i) => ({ ...r, style: PAIR(i) })), max);
+}
+
+// ================= 6 TURNI
+const SP = ["parcels", "food", "institutions", "pharmacy", "auto_parts", "horeca", "construction"];
+const RH = Object.values(D.products).map(p => p.restock_hours);
+const CREW = [["Hub · mattino", K.morning_ops[0], K.morning_ops[1]],
+  ["Hub · restock", Math.min(...RH.map(r => r[0])), Math.max(...RH.map(r => r[1])) + K.ops_extra_h]];
+let shMode = "routes_cst";
+function shRender() {
+  const host = $("sh-gantt"), W = Math.max(320, host.clientWidth), m = { l: 124, r: 10, t: 24, b: 28 }, rh = 6, gap = 10;
+  const groups = SP.map(k => ({ k, r: B[k][shMode].slice().sort((a, b) => a[1] - b[1]) }));
+  const crew = shMode === "routes_cst" ? CREW : [];
+  const n = groups.reduce((a, g) => a + g.r.length, 0), H = m.t + n * rh + groups.length * gap + crew.length * 20 + m.b;
+  const t0 = 1, t1 = 21, sx = t => m.l + (t - t0) / (t1 - t0) * (W - m.l - m.r);
+  let g = `<rect x="${sx(t0)}" y="${m.t - 8}" width="${sx(5) - sx(t0)}" height="${H - m.t - m.b + 8}" fill="#e5e4dc"/>`;
+  g += `<rect x="${sx(5)}" y="${m.t - 8}" width="${sx(6) - sx(5)}" height="${H - m.t - m.b + 8}" fill="url(#hatch)"/>`;
+  for (let t = 2; t <= t1; t += 2) g += `<line class="grid" x1="${sx(t)}" x2="${sx(t)}" y1="${m.t - 8}" y2="${H - m.b}"/><text x="${sx(t)}" y="${H - m.b + 16}" text-anchor="middle">${hh(t)}</text>`;
+  g += `<text x="${sx(3)}" y="${m.t - 12}" text-anchor="middle">divieto &gt; 3.5 t</text>`;
+  let y = m.t;
+  groups.forEach(({ k, r }) => {
+    const w = D.products[k].window;
+    g += `<rect x="${sx(w[0])}" y="${y - 2}" width="${sx(w[1]) - sx(w[0])}" height="${r.length * rh + 3}" fill="none" stroke="#000" stroke-dasharray="2 2"/>`;
+    g += `<text x="${m.l - 8}" y="${y + Math.min(r.length * rh, 24) / 2 + 4}" text-anchor="end" style="fill:#111">${NAME[k]} · ${r.length}</text>`;
+    r.forEach(([v, s, span, eup, km]) => {
+      g += `<rect x="${sx(s - K.prep_h)}" y="${y}" width="${sx(s) - sx(s - K.prep_h)}" height="${rh - 1}" fill="${COL(k)}" opacity=".35"/>`;
+      g += `<rect data-tip="<b>${NAME[k]}</b> · ${vname(v)}<br>${hh(s)}–${hh(s + span)} · ${fmt(eup, 1)} pallet · ${fmt(km)} km" x="${sx(s)}" y="${y}" width="${Math.max(2, sx(s + span) - sx(s))}" height="${rh - 1}" fill="${COL(k)}" stroke="#000" stroke-width=".5"/>`;
+      y += rh;
+    });
+    y += gap;
+  });
+  crew.forEach(([l, a, b]) => {
+    g += `<text x="${m.l - 8}" y="${y + 12}" text-anchor="end" style="fill:#111">${l}</text><rect data-tip="<b>${l}</b><br>${hh(a)}–${hh(b)} · almeno ${K.hub_min_crew} persona" x="${sx(a)}" y="${y + 3}" width="${sx(b) - sx(a)}" height="12" fill="#fbd45b" stroke="#000"/>`;
+    y += 20;
+  });
+  host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="turni dei veicoli e del personale"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#c9c2ae" stroke-width="2"/></pattern></defs>${g}</svg>`;
+}
+pills($("sh-mode"), [["routes_cst", "Catena CST"], ["routes_road", "Camion diretto"]], shMode, k => { shMode = k; shRender(); });
+legend($("sh-leg"), [["#e5e4dc", "Divieto > 3.5 t"], ["#fbd45b", "Personale in hub"], ...PRODS.map(k => [COL(k), NAME[k]])]);
+shRender();
+{
+  const count = (k, key) => { const c = {}; B[k][key].forEach(([v]) => c[v] = (c[v] || 0) + 1); return c; };
+  const drivers = key => SP.reduce((a, k) => a + B[k][key].length, 0);
+  const hours = key => SP.reduce((a, k) => a + B[k][key].reduce((s, r) => s + r[2] + K.prep_h, 0), 0);
+  const fte = SP.reduce((a, k) => a + B[k].staff_fte, 0);
+  const list = (k, key) => Object.entries(count(k, key)).map(([v, n]) => `${n} ${vname(v)}`).join(", ");
+  $("sh-table").innerHTML = `<tr><th>Prodotto</th><th>Catena CST</th><th>Camion diretto</th><th>Finestra</th></tr>` +
+    SP.map(k => { const w = D.products[k].window; return `<tr><td>${NAME[k]}</td><td>${list(k, "routes_cst")}</td><td>${list(k, "routes_road")}</td><td class="n">${hh(w[0])}–${hh(w[1])}</td></tr>`; }).join("") +
+    `<tr><td><b>Totale</b></td><td><b>${drivers("routes_cst")} autisti · ${fmt(hours("routes_cst"))} h</b></td><td><b>${drivers("routes_road")} autisti · ${fmt(hours("routes_road"))} h</b></td><td></td></tr>`;
+  $("sh-text").innerHTML = `<b>Autisti.</b> La catena CST usa ${drivers("routes_cst")} veicoli elettrici contro ${drivers("routes_road")} camion e furgoni diesel; in tutto ${fmt(hours("routes_cst"))} ore di guida e preparazione al giorno contro ${fmt(hours("routes_road"))}. ` +
+    `Ogni autista fa un giro al mattino, al massimo ${K.max_shift_h} ore, più ${fmt(K.prep_h * 60)} minuti di preparazione pagata. Gli autisti dei restock sono a chiamata e pagati a ore di giro. ` +
+    `<b>Hub.</b> Aperto dalle ${hh(K.morning_ops[0])} alle ${hh(K.morning_ops[1])} per il mattino e dalle ${hh(CREW[1][1])} alle ${hh(CREW[1][2])} per i restock, sempre con almeno ${K.hub_min_crew} persona presente, anche per il controllo GDP dei farmaci. Il lavoro di scarico e movimento vale circa ${fmt(fte)} posti a tempo pieno.`;
+}
+
+// ================= 7 PARTNER
+const P = [
+  { k: "pharmacy", role: "Grossisti farmaceutici", name: "Galexis, Amedis, Voigt",
+    who: "Galexis (gruppo Galenica) ha più della metà del mercato, Amedis (Phoenix) circa il 30%. Voigt rifornisce farmacie e drogherie fino a tre volte al giorno.",
+    how: () => `${fmt(B.pharmacy.eup)} pallet al mattino per ${B.pharmacy.stops} farmacie, più ${fmt(B.restock.pharmacy.ships)} consegne in giornata con 3 restock. Veicoli GDP e box isotermici inclusi.`,
+    src: [["Galenica", "https://jobs.galenica.com/en/companies/galexis.php"], ["apotheke adhoc", "https://www.apotheke-adhoc.de/mediathek/detail/grosshaendler-noweda-geht-in-die-schweiz-und-beliefert-apotheken/"], ["CHEManager", "https://chemanager-online.com/de/themen/apotheken-dreimal-taeglich-beliefern"]] },
+  { k: "food", role: "Commercio al dettaglio", name: "Coop, Migros e produttori regionali",
+    who: "I due maggiori distributori svizzeri sono anche fra gli azionisti di CST. Riforniscono i supermercati con flotte proprie.",
+    how: () => `${fmt(B.food.eup)} pallet freschi al giorno per ${B.food.stops} punti vendita, consegnati prima dell'apertura grazie all'esenzione per i freschi.`,
+    src: [["moneycab", "https://www.moneycab.com/?p=1021447"], ["VerkehrsRundschau", "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/migros-und-coop-investieren-in-cargo-sous-terrain-2970726"]] },
+  { k: "gastro", role: "Grossisti food service", name: "Transgourmet (con Saviva), Pistor",
+    who: "Transgourmet, del gruppo Coop, è il primo grossista per la ristorazione e ha rilevato Saviva; Pistor è il secondo.",
+    how: () => `${fmt(B.gastro.eup)} pallet al giorno per ristoranti, ospedali e mense, fresco e surgelato in un'unica consegna prima del servizio.`,
+    src: [["Blick", "https://www.blick.ch/wirtschaft/coop-dominiert-gastro-grosshandel-mit-transgourmet-jetzt-wehren-sich-wirte-wie-maurus-ebneter-das-ist-eine-schlechte-nachricht-fuer-schweizer-konsumenten-id20131075.html"], ["Horizont", "https://www.horizont.net/schweiz/nachrichten/uebernahme-transgourmet-schweiz-schluckt-grosshaendler-217049"]] },
+  { k: "auto_parts", role: "Ricambi auto", name: "Swiss Automotive Group (Derendinger, Technomag), ESA",
+    who: "Derendinger e Technomag formano il primo distributore indipendente di ricambi; ESA è la cooperativa d'acquisto del commercio auto.",
+    how: () => `${fmt(B.auto_parts.eup)} pallet al mattino per ${B.auto_parts.stops} officine, più ${fmt(B.restock.auto_parts.ships)} consegne di pezzi in giornata, entro 3 ore.`,
+    src: [["SAG", "https://www.sag-ag.ch/en/about-us/history-1"], ["Derendinger", "https://www.derendinger.ch/de/produkte/zulieferer/derendinger"]] },
+  { k: "construction", role: "Commercio edile", name: "Debrunner Acifer, Würth, Sanitas Troesch",
+    who: "Ferramenta, fissaggi, idraulica e materiale elettrico: oggi arrivano in cantiere con furgoni e camion leggeri dei fornitori.",
+    how: () => `${fmt(B.construction.eup)} pallet al giorno per ${B.construction.stops} cantieri attivi, senza depositi in cantiere.`,
+    src: [["Debrunner Koenig", "https://www.dkg.ch/dkg/newsroom/media-and-news/blog/optimised-logistics-services-technical-products.html"]] },
+  { k: "parcels", role: "Posta e logistica", name: "La Posta Svizzera",
+    who: "Azionista di CST; dalla fine del 2025 il 70% dei suoi veicoli di consegna è elettrico.",
+    how: () => `${fmt(B.parcels.eup)} pallet al giorno di pacchi, lettere e giornali per ${B.parcels.stops} uffici postali, prima della partenza dei postini.`,
+    src: [["La Posta", "https://www.post.ch/en/about-us/responsibility/nachhaltige-logistik/e-mobilitaet-statt-emission"], ["Blick", "https://www.blick.ch/wirtschaft/steht-die-post-beim-megaprojekt-vor-dem-absprung-logistiker-verlieren-glauben-an-cargo-sous-terrain-id19683663.html"]] },
+  { k: null, role: "Trasportatori", name: "Planzer, Galliker, Camion Transport, Cargo Domizil",
+    who: "I trasportatori che oggi fanno la tratta su strada. Con Cargo Domizil hanno formato un consorzio entrato fra gli azionisti di CST.",
+    how: () => `Restano i vettori fino alla stazione e possono gestire l'ultimo miglio elettrico dall'hub: ${truckCount} camion diesel al giorno in meno verso Zurigo.`,
+    src: [["Galliker", "https://www.galliker.com/enUS/customer-info/news/-/europe/galliker/cargo-domizil-will-be-shareholder-of-cargo-sous-terrain.htm"], ["Planzer", "https://planzer-paket.ch/?p=8547"]] },
+];
+$("partners").innerHTML = P.map(p => `<div class="partner box"><div class="k"><span>${p.role}</span>${p.k ? `<span class="sw" style="background:${COL(p.k)}"></span>` : ""}</div>
+  <h3>${p.name}</h3><div>${p.who}</div><div class="how"><b>Con CST:</b> ${p.how()}</div>
+  <div class="src">${p.src.map(([l, u]) => `<a href="${u}" target="_blank" rel="noopener">${l}</a>`).join(" · ")}</div></div>`).join("");
+const TECH = [
+  ["E-truck 18 t", "Ultimo miglio pesante dall'hub. Costruttori svizzeri come Designwerk riforniscono già la città di Zurigo e i corrieri.", "https://www.electrive.net/2024/01/18/stadt-zuerich-bestellt-26-e-muellautos-bei-designwerk/"],
+  ["E-van 3.5 t ed e-cargo bike", "Partono prima delle 05:00 ed entrano nelle vie strette. Planzer usa già piccoli veicoli elettrici Kyburz per la distribuzione.", "https://planzer-paket.ch/?p=8547"],
+  ["Roll container", "L'unità di carico dalla funicolare al veicolo: entra nel container e nel furgone senza riaprire la merce.", null],
+  ["Box isotermici con piastre eutettiche", "Tengono a 2–8 °C farmaci e alimenti nella funicolare, che non è refrigerata.", null],
+  ["Google OR-Tools", "Ottimizza i giri con finestre orarie, capacità e flotta mista (VRPTW).", "https://developers.google.com/optimization"],
+  ["OpenStreetMap", "Tutte le fermate e i 100 siti candidati per l'hub.", "https://www.openstreetmap.org"],
+  ["mobitool v3.1", "Fattori di emissione sul ciclo di vita di ogni veicolo.", "https://www.mobitool.ch"],
+];
+$("tech").innerHTML = `<tr><th>Tecnologia</th><th>A cosa serve</th></tr>` + TECH.map(([n, d, u]) =>
+  `<tr><td><b>${u ? `<a href="${u}" target="_blank" rel="noopener">${n}</a>` : n}</b></td><td>${d}</td></tr>`).join("");
+
+let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(shRender, 150); });
+</script>
+</body>
+</html>

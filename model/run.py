@@ -101,7 +101,7 @@ def main(quick=False, only=("pharmacy",)):
     food = None
     if "food" in p.products and "pharmacy" in morning:
         food = food_on_shared_fleet(p, pois["pharmacy"], pois["food"], hub, morning["pharmacy"])
-        write_csv(OUT / "food.csv", [{k: v for k, v in food.items() if k != "profile"}])
+        write_csv(OUT / "food.csv", [{k: v for k, v in food.items() if k not in ("profile", "routes", "xy", "node_prod")}])
 
     sweeps = [s for s in SWEEPS if s[0] in p.products]
     for prod, label, override, shippers, *restocks in (sweeps[:2] if quick else sweeps):
