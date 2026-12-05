@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CST × Zurich</title>
+<style>
+:root { --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace; --dim: #8d8d88; --line: #2a2a28; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #0e0e0d; color: #f5f4ef; overscroll-behavior: none; }
+body { font-family: var(--serif); -webkit-font-smoothing: antialiased; }
+/* the two slides sit side by side: a two-finger swipe, the arrows or a clicker move between them */
+.deck { display: flex; height: 100vh; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain; scrollbar-width: none; }
+.deck::-webkit-scrollbar { display: none; }
+.slide { flex: 0 0 100vw; height: 100vh; scroll-snap-align: start; display: flex; flex-direction: column;
+  justify-content: center; padding: 6vh 8vw 0; position: relative; }
+.eye { font: 13px var(--mono); text-transform: uppercase; letter-spacing: .14em; color: var(--dim); margin-bottom: 2.4vh; }
+h1 { font-weight: 400; font-size: clamp(44px, 6.6vw, 104px); line-height: 1.02; letter-spacing: -.025em; margin: 0; max-width: 15ch; }
+.sub { font-size: clamp(19px, 1.7vw, 27px); line-height: 1.4; color: #c9c8c2; max-width: 46ch; margin: 3vh 0 0; }
+.nums { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3vw; margin-top: 7vh; max-width: 1180px;
+  border-top: 1px solid var(--line); padding-top: 3.2vh; }
+.n b { display: block; font-weight: 400; font-size: clamp(40px, 5vw, 80px); line-height: 1; letter-spacing: -.02em;
+  font-variant-numeric: tabular-nums; white-space: nowrap; }
+.n b i { font-style: normal; }
+.n b small { font-size: .42em; letter-spacing: 0; margin-left: .15em; color: #c9c8c2; }
+.n span { display: block; font: 13.5px/1.5 var(--mono); color: var(--dim); margin-top: 1.3vh; max-width: 30ch; }
+.n.go b { color: #7bd88f; }
+.line { font-size: clamp(18px, 1.5vw, 24px); color: #c9c8c2; margin: 5vh 0 0; max-width: 60ch; }
+.line b { color: #f5f4ef; font-weight: 400; }
+sup { font: 10px var(--mono); color: var(--dim); margin-left: 2px; }
+.src { position: absolute; left: 8vw; right: 8vw; bottom: 3.2vh; font: 11px/1.7 var(--mono); color: #6f6f6a;
+  display: flex; flex-wrap: wrap; gap: 4px 22px; }
+.src a { color: inherit; text-decoration: none; border-bottom: 1px solid #3a3a37; }
+.src a:hover { color: #c9c8c2; }
+.count { position: fixed; right: 3vw; top: 3.4vh; font: 12px var(--mono); color: #5d5d59; letter-spacing: .1em; }
+/* reveal on entering a slide */
+.rv { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s cubic-bezier(.2, .7, .2, 1); transition-delay: var(--d, 0s); }
+.on .rv { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .rv { transition: none; opacity: 1; transform: none; } }
+</style>
+</head>
+<body>
+<main class="deck" id="deck">
+
+<section class="slide" aria-label="Today">
+  <div class="eye rv">Zurich · today</div>
+  <h1 class="rv" style="--d:.08s">One or two deliveries a day.</h1>
+  <p class="sub rv" style="--d:.18s">Galexis already runs a top supply chain: ordered yesterday, delivered today<sup>1</sup>,
+    up to twice a day<sup>2</sup>. A diesel truck from 50&nbsp;km cannot pay for a trip with a few packs.</p>
+  <div class="nums rv" style="--d:.3s">
+    <div class="n"><b>2/3</b><span>of Swiss pharmacies supplied every day by Galexis<sup>1</sup></span></div>
+    <div class="n"><b>450'000</b><span>packs a day from two automated centres<sup>1</sup></span></div>
+    <div class="n"><b>99%</b><span>of medicines available within one day<sup>3</sup></span></div>
+  </div>
+  <div class="src">
+    <a href="https://jobs.galenica.com/en/working-at-galenica/working-environments/logistics.php" target="_blank" rel="noopener">1 Galenica, Galenica Logistics, 2026</a>
+    <a href="https://www.galenica.com/en/news/entries/20250521-4692779319-news.php" target="_blank" rel="noopener">2 Galenica, “A self-experiment in the logistics centre”, May 2025</a>
+    <a href="https://www.galenica.com/en/news/entries/20260113-6399860776-news.php" target="_blank" rel="noopener">3 Galenica, “700 medicines are missing”, Jan 2026</a>
+  </div>
+</section>
+
+<section class="slide" aria-label="With the funicular">
+  <div class="eye rv">With the funicular</div>
+  <h1 class="rv" style="--d:.08s">Every pharmacy within 3 hours.</h1>
+  <div class="nums rv" style="--d:.2s">
+    <div class="n"><b data-to="94">94</b><span>same-day restocks a day, in 3 waves from the city hub</span></div>
+    <div class="n"><b><i data-to="146">146</i><small>min</small></b><span>from order to door, on average</span></div>
+    <div class="n go"><b data-to="0">0</b><span>requests missed, across 101 pharmacies</span></div>
+  </div>
+  <p class="line rv" style="--d:.34s">Pharmacies first, then garages: <b>203 same-day deliveries a day</b>, a market the
+    truck cannot serve. 75% of Germans call same-day delivery of pharmacy products important<sup>4</sup>.</p>
+  <div class="src">
+    <a href="https://www.pharmazeutische-zeitung.de/75-prozent-wollen-arzneimittellieferung-am-selben-tag-164710/" target="_blank" rel="noopener">4 Pharmazeutische Zeitung, YouGov survey for Fleetlery, Germany, n = 2123, Apr 2026</a>
+    <span>Model: VRP with time windows (OR-Tools) on 101 Zurich pharmacies, OpenStreetMap, CST Data Pack costs</span>
+  </div>
+</section>
+
+</main>
+<div class="count" id="count">1 / 2</div>
+<script>
+const deck = document.getElementById("deck"), slides = [...deck.children];
+let cur = -1;
+function countUp(el) {   // the number runs up to its value (the value itself is already in the page)
+  const to = +el.dataset.to, t0 = performance.now();
+  const step = now => { const f = Math.min(1, (now - t0) / 900), e = 1 - Math.pow(1 - f, 3);
+    el.textContent = Math.round(to * e).toLocaleString("de-CH"); if (f < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+}
+function show(i) {
+  if (i === cur) return; cur = i;
+  slides.forEach((s, k) => s.classList.toggle("on", k === i));
+  slides[i].querySelectorAll("[data-to]").forEach(countUp);
+  document.getElementById("count").textContent = `${i + 1} / ${slides.length}`;
+}
+const go = i => deck.scrollTo({ left: Math.max(0, Math.min(slides.length - 1, i)) * deck.clientWidth, behavior: "smooth" });
+deck.addEventListener("scroll", () => show(Math.round(deck.scrollLeft / deck.clientWidth)), { passive: true });
+addEventListener("keydown", e => {
+  if (["ArrowRight", "ArrowDown", "PageDown", " ", "Enter"].includes(e.key)) { e.preventDefault(); go(cur + 1); }
+  else if (["ArrowLeft", "ArrowUp", "PageUp", "Backspace"].includes(e.key)) { e.preventDefault(); go(cur - 1); }
+  else if (e.key === "f" || e.key === "F") document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
+});
+deck.addEventListener("wheel", e => {   // a vertical scroll (mouse wheel) also moves to the next slide
+  if (Math.abs(e.deltaY) > Math.abs(e.deltaX) && Math.abs(e.deltaY) > 30) { e.preventDefault(); go(cur + Math.sign(e.deltaY)); }
+}, { passive: false });
+addEventListener("resize", () => deck.scrollTo({ left: cur * deck.clientWidth }));
+show(0);
+</script>
+</body>
+</html>
