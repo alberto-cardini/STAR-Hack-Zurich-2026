@@ -1,0 +1,802 @@
+{
+ "about": "Merged model: our whole-city network (work/06_network) + modello1 rules (model/). K = 3 hubs, pharmacy 2 passes, base road variant (c where a platform exists, else a). CHF per EUP excl. VAT, COST basis, main haul excluded. Margin = road - CST chain excl. funicular = max main haul.",
+ "tags": {
+  "night": "[modello1 ASS + LL art. 17b] params NIGHT_SUPPLEMENT_COST 25 % x DRIVER_SHARE_OF_HOURLY 60 % x vehicle c_h [CST 2] on driver hours before NIGHT_END_H 06:00 (band 00-06 as chain.vehicle_cost), STAFF_COST_H [CST 8] x 25 % on hub and platform staff; both chains",
+  "cool": "[modello1 ASS] params PRODUCTS cool_box_chf_eup via COOL_MAP [OURS]: {\"pharmacy\": \"pharmacy\", \"fresh\": \"food\", \"bakery\": \"food\", \"food_indep\": \"food\", \"food_chain\": \"food\", \"gastro\": \"horeca\", \"institutions\": \"institutions\", \"post\": \"parcels\", \"construction\": \"construction\", \"nonfood\": null, \"auto_parts\": \"auto_parts\"}",
+  "new_segments": "[modello1 ASS] params PRODUCTS auto_parts/institutions; [OSM] osm_garages.json, osm_institutions.json; [OURS] returns 0.3, wave times, dedupe rule",
+  "hub_fit": "[modello1 hub.py rule, params m2_per_eup_day, m2_per_vehicle] vs [OSM] lot area"
+ },
+ "base_network": {
+  "city_margin_per_eup": 18.62,
+  "city_margin_day": 64815,
+  "eup_day": 3480.9,
+  "cst_vehicles": 334,
+  "cst_day": 227334,
+  "segments": {
+   "bakery": {
+    "eup_day": 164.2,
+    "cst": 58.71,
+    "road": 100.72,
+    "margin": 42.01,
+    "margin_day": 6900
+   },
+   "construction": {
+    "eup_day": 302.4,
+    "cst": 75.41,
+    "road": 86.81,
+    "margin": 11.4,
+    "margin_day": 3447
+   },
+   "food_chain": {
+    "eup_day": 971.7,
+    "cst": 52.33,
+    "road": 63.89,
+    "margin": 11.56,
+    "margin_day": 11233
+   },
+   "food_indep": {
+    "eup_day": 115.1,
+    "cst": 63.17,
+    "road": 86.35,
+    "margin": 23.18,
+    "margin_day": 2668
+   },
+   "fresh": {
+    "eup_day": 62.1,
+    "cst": 68.89,
+    "road": 82.32,
+    "margin": 13.43,
+    "margin_day": 834
+   },
+   "gastro": {
+    "eup_day": 1012.9,
+    "cst": 72.43,
+    "road": 78.08,
+    "margin": 5.65,
+    "margin_day": 5723
+   },
+   "nonfood": {
+    "eup_day": 658.0,
+    "cst": 72.17,
+    "road": 114.34,
+    "margin": 42.17,
+    "margin_day": 27747
+   },
+   "pharmacy": {
+    "eup_day": 50.5,
+    "cst": 113.81,
+    "road": 164.83,
+    "margin": 51.02,
+    "margin_day": 2576
+   },
+   "post": {
+    "eup_day": 144.0,
+    "cst": 40.84,
+    "road": 66.45,
+    "margin": 25.61,
+    "margin_day": 3687
+   }
+  }
+ },
+ "merged_base": {
+  "city_margin_per_eup": 23.56,
+  "city_margin_day": 84373,
+  "eup_day": 3581.5,
+  "cst_vehicles": 351,
+  "cst_day": 238566,
+  "segments": {
+   "auto_parts": {
+    "eup_day": 37.6,
+    "cst": 98.81,
+    "road": 381.34,
+    "margin": 282.53,
+    "margin_day": 10623
+   },
+   "bakery": {
+    "eup_day": 164.2,
+    "cst": 63.83,
+    "road": 106.34,
+    "margin": 42.51,
+    "margin_day": 6982
+   },
+   "construction": {
+    "eup_day": 302.4,
+    "cst": 75.69,
+    "road": 86.91,
+    "margin": 11.22,
+    "margin_day": 3393
+   },
+   "food_chain": {
+    "eup_day": 971.7,
+    "cst": 52.72,
+    "road": 64.98,
+    "margin": 12.26,
+    "margin_day": 11913
+   },
+   "food_indep": {
+    "eup_day": 115.1,
+    "cst": 63.33,
+    "road": 88.51,
+    "margin": 25.18,
+    "margin_day": 2898
+   },
+   "fresh": {
+    "eup_day": 62.1,
+    "cst": 71.06,
+    "road": 86.45,
+    "margin": 15.39,
+    "margin_day": 956
+   },
+   "gastro": {
+    "eup_day": 1012.9,
+    "cst": 73.08,
+    "road": 79.67,
+    "margin": 6.59,
+    "margin_day": 6675
+   },
+   "institutions": {
+    "eup_day": 63.0,
+    "cst": 93.95,
+    "road": 195.01,
+    "margin": 101.06,
+    "margin_day": 6367
+   },
+   "nonfood": {
+    "eup_day": 658.0,
+    "cst": 71.27,
+    "road": 114.34,
+    "margin": 43.07,
+    "margin_day": 28342
+   },
+   "pharmacy": {
+    "eup_day": 50.5,
+    "cst": 115.15,
+    "road": 164.84,
+    "margin": 49.69,
+    "margin_day": 2509
+   },
+   "post": {
+    "eup_day": 144.0,
+    "cst": 40.88,
+    "road": 66.68,
+    "margin": 25.8,
+    "margin_day": 3715
+   }
+  }
+ },
+ "merged_30km": {
+  "city_margin_per_eup": 15.27,
+  "city_margin_day": 54677,
+  "eup_day": 3581.5,
+  "cst_vehicles": 351,
+  "cst_day": 238566,
+  "segments": {
+   "auto_parts": {
+    "eup_day": 37.6,
+    "cst": 98.81,
+    "road": 355.82,
+    "margin": 257.01,
+    "margin_day": 9664
+   },
+   "bakery": {
+    "eup_day": 164.2,
+    "cst": 63.83,
+    "road": 94.92,
+    "margin": 31.09,
+    "margin_day": 5106
+   },
+   "construction": {
+    "eup_day": 302.4,
+    "cst": 75.69,
+    "road": 73.04,
+    "margin": -2.65,
+    "margin_day": -801
+   },
+   "food_chain": {
+    "eup_day": 971.7,
+    "cst": 52.72,
+    "road": 64.98,
+    "margin": 12.26,
+    "margin_day": 11913
+   },
+   "food_indep": {
+    "eup_day": 115.1,
+    "cst": 63.33,
+    "road": 72.77,
+    "margin": 9.44,
+    "margin_day": 1087
+   },
+   "fresh": {
+    "eup_day": 62.1,
+    "cst": 71.06,
+    "road": 71.71,
+    "margin": 0.65,
+    "margin_day": 40
+   },
+   "gastro": {
+    "eup_day": 1012.9,
+    "cst": 73.08,
+    "road": 67.02,
+    "margin": -6.06,
+    "margin_day": -6138
+   },
+   "institutions": {
+    "eup_day": 63.0,
+    "cst": 93.95,
+    "road": 139.75,
+    "margin": 45.8,
+    "margin_day": 2885
+   },
+   "nonfood": {
+    "eup_day": 658.0,
+    "cst": 71.27,
+    "road": 110.62,
+    "margin": 39.35,
+    "margin_day": 25895
+   },
+   "pharmacy": {
+    "eup_day": 50.5,
+    "cst": 115.15,
+    "road": 158.52,
+    "margin": 43.37,
+    "margin_day": 2190
+   },
+   "post": {
+    "eup_day": 144.0,
+    "cst": 40.88,
+    "road": 60.57,
+    "margin": 19.69,
+    "margin_day": 2836
+   }
+  }
+ },
+ "steps": [
+  {
+   "step": "step 1: + night supplement modello1 rule",
+   "city_margin_per_eup": 18.26,
+   "city_margin_day": 63562,
+   "eup_day": 3480.9,
+   "cst_vehicles": 334,
+   "delta_per_eup": -0.36,
+   "delta_day": -1253
+  },
+  {
+   "step": "step 2: + cool boxes per product",
+   "city_margin_per_eup": 19.2,
+   "city_margin_day": 66841,
+   "eup_day": 3480.9,
+   "cst_vehicles": 334,
+   "delta_per_eup": 0.94,
+   "delta_day": 3279
+  },
+  {
+   "step": "step 3: + auto_parts, institutions = merged base",
+   "city_margin_per_eup": 23.56,
+   "city_margin_day": 84373,
+   "eup_day": 3581.5,
+   "cst_vehicles": 351,
+   "delta_per_eup": 4.36,
+   "delta_day": 17532
+  }
+ ],
+ "sensitivity_one_tour": {
+  "city_margin_per_eup": -23.46,
+  "city_margin_day": -84038,
+  "eup_day": 3581.5,
+  "cst_vehicles": 789,
+  "cst_day": 406967,
+  "segments": {
+   "auto_parts": {
+    "eup_day": 37.6,
+    "cst": 194.84,
+    "road": 381.34,
+    "margin": 186.5,
+    "margin_day": 7012
+   },
+   "bakery": {
+    "eup_day": 164.2,
+    "cst": 103.22,
+    "road": 106.34,
+    "margin": 3.12,
+    "margin_day": 512
+   },
+   "construction": {
+    "eup_day": 302.4,
+    "cst": 136.8,
+    "road": 86.91,
+    "margin": -49.89,
+    "margin_day": -15087
+   },
+   "food_chain": {
+    "eup_day": 971.7,
+    "cst": 81.74,
+    "road": 64.98,
+    "margin": -16.76,
+    "margin_day": -16286
+   },
+   "food_indep": {
+    "eup_day": 115.1,
+    "cst": 103.88,
+    "road": 88.51,
+    "margin": -15.37,
+    "margin_day": -1769
+   },
+   "fresh": {
+    "eup_day": 62.1,
+    "cst": 119.01,
+    "road": 86.45,
+    "margin": -32.56,
+    "margin_day": -2022
+   },
+   "gastro": {
+    "eup_day": 1012.9,
+    "cst": 122.93,
+    "road": 79.67,
+    "margin": -43.26,
+    "margin_day": -43818
+   },
+   "institutions": {
+    "eup_day": 63.0,
+    "cst": 167.65,
+    "road": 195.01,
+    "margin": 27.36,
+    "margin_day": 1724
+   },
+   "nonfood": {
+    "eup_day": 658.0,
+    "cst": 132.92,
+    "road": 114.34,
+    "margin": -18.58,
+    "margin_day": -12226
+   },
+   "pharmacy": {
+    "eup_day": 50.5,
+    "cst": 206.82,
+    "road": 164.84,
+    "margin": -41.98,
+    "margin_day": -2120
+   },
+   "post": {
+    "eup_day": 144.0,
+    "cst": 66.39,
+    "road": 66.68,
+    "margin": 0.29,
+    "margin_day": 42
+   }
+  }
+ },
+ "hub_fit": {
+  "base_network": [
+   {
+    "hub": "Binz/Giesshuebel",
+    "id": "way/28453108",
+    "eup_day": 1475.1,
+    "vehicles": 173,
+    "area_m1_m2": 14296,
+    "area_engine_m2": 14295,
+    "site_m2": 178052,
+    "fits": true,
+    "use_pct": 8
+   },
+   {
+    "hub": "Schlachthofareal",
+    "id": "way/14390488",
+    "eup_day": 1271.2,
+    "vehicles": 101,
+    "area_m1_m2": 10396,
+    "area_engine_m2": 10396,
+    "site_m2": 55125,
+    "fits": true,
+    "use_pct": 19
+   },
+   {
+    "hub": "Oerlikon",
+    "id": "way/426426108",
+    "eup_day": 734.7,
+    "vehicles": 60,
+    "area_m1_m2": 6074,
+    "area_engine_m2": 6074,
+    "site_m2": 18277,
+    "fits": true,
+    "use_pct": 33
+   }
+  ],
+  "merged_base": [
+   {
+    "hub": "Binz/Giesshuebel",
+    "id": "way/28453108",
+    "eup_day": 1518.3,
+    "vehicles": 179,
+    "area_m1_m2": 14752,
+    "area_engine_m2": 14751,
+    "site_m2": 178052,
+    "fits": true,
+    "use_pct": 8
+   },
+   {
+    "hub": "Schlachthofareal",
+    "id": "way/14390488",
+    "eup_day": 1299.0,
+    "vehicles": 101,
+    "area_m1_m2": 10535,
+    "area_engine_m2": 10535,
+    "site_m2": 55125,
+    "fits": true,
+    "use_pct": 19
+   },
+   {
+    "hub": "Oerlikon",
+    "id": "way/426426108",
+    "eup_day": 764.3,
+    "vehicles": 71,
+    "area_m1_m2": 6662,
+    "area_engine_m2": 6662,
+    "site_m2": 18277,
+    "fits": true,
+    "use_pct": 36
+   }
+  ]
+ },
+ "vrptw_check": [
+  {
+   "seg": "pharmacy",
+   "hub": "Binz/Giesshuebel",
+   "points": 51,
+   "points_segment": 101,
+   "wave": 7.0,
+   "share": 0.5,
+   "eup_wave": 12.75,
+   "heuristic": {
+    "cost_day": 818.8,
+    "vehicles": 6,
+    "fleet": {
+     "e-van 3.5t": 6
+    },
+    "km": 70.7,
+    "cost_per_eup": 64.22
+   },
+   "vrptw": {
+    "cost_day": 801.1,
+    "vehicles": 9,
+    "fleet": {
+     "e-cargo bike": 5,
+     "e-van 3.5t": 4
+    },
+    "km": 68.4,
+    "unserved": 0,
+    "solver_s": 45,
+    "time_matrix_kmh": 15.0,
+    "cost_per_eup": 62.83
+   },
+   "gap_pct": 2.2,
+   "note": "gap = (heuristic - VRPTW) / VRPTW; routing cost only (no pooled idle, hub, handling)"
+  },
+  {
+   "seg": "post",
+   "hub": "Schlachthofareal",
+   "points": 15,
+   "points_segment": 36,
+   "wave": 8.0,
+   "share": 0.6,
+   "eup_wave": 36.0,
+   "heuristic": {
+    "cost_day": 554.9,
+    "vehicles": 3,
+    "fleet": {
+     "e-truck 18t": 3
+    },
+    "km": 29.3,
+    "cost_per_eup": 15.41
+   },
+   "vrptw": {
+    "cost_day": 534.1,
+    "vehicles": 3,
+    "fleet": {
+     "e-truck 18t": 3
+    },
+    "km": 26.2,
+    "unserved": 0,
+    "solver_s": 45,
+    "time_matrix_kmh": 20.0,
+    "cost_per_eup": 14.84
+   },
+   "gap_pct": 3.9,
+   "note": "gap = (heuristic - VRPTW) / VRPTW; routing cost only (no pooled idle, hub, handling)"
+  }
+ ],
+ "dedup": {
+  "auto_parts": {
+   "osm": 117,
+   "outside_city_box": 23,
+   "same_id": 0,
+   "near_same_name": 0,
+   "kept": 94,
+   "dropped": [
+    "Memphis Garage AG (outside city)",
+    "Garage Piccolo (outside city)",
+    "Duetto Automobile GmbH (outside city)",
+    "Cuda Marine-Power GmbH (outside city)",
+    "Garage Lika (outside city)",
+    "Sieber AG (outside city)",
+    "Pfenninger Autos (outside city)",
+    "Wydler Motorsport (outside city)",
+    "Lucky Car (outside city)",
+    " (outside city)",
+    "Waldegg-Garage (outside city)",
+    "Carrosserie Nino (outside city)",
+    "Euromaster (outside city)",
+    "Garage b.a.b. (outside city)",
+    "Uso (outside city)",
+    " (outside city)",
+    "Meier & Rohner (outside city)",
+    "Dorfgarage Zumikon (outside city)",
+    "Hyundai (outside city)",
+    "Garage V. Zanoli (outside city)",
+    "Garage Lentini (outside city)",
+    "Garage Schweizer Zumikon (outside city)",
+    "Garage Schlieren (outside city)"
+   ]
+  },
+  "institutions": {
+   "osm": 82,
+   "outside_city_box": 17,
+   "same_id": 0,
+   "near_same_name": 2,
+   "kept": 63,
+   "dropped": [
+    "Seniorenresidenz Spirgarten = gastro:Residenz Caf\u00e9 Spirgarten",
+    "Villa Sonnenberg (outside city)",
+    "Gerontopsychiatrische Pflegewohnung Ch\u00fcrzi (outside city)",
+    " (outside city)",
+    "Altersheim im Ris (outside city)",
+    "Alterswohnheim Wangensbach (outside city)",
+    "Pflege-Wohn-Heim Smaily (outside city)",
+    "Pflegeheim Rehalp = gastro:Pflegezentrum Rehalp",
+    "Altersheim- und Pflegeheim Furttal (outside city)",
+    "Pflegezentrum Rotacher (outside city)",
+    " (outside city)",
+    "Residenz K\u00fcsnacht (outside city)",
+    "IMWIL Alters- und Spitexzentrum D\u00fcbendorf (outside city)",
+    "Almacasa (outside city)",
+    "Senevita Stockenhof (outside city)",
+    "Altersheim im Ris (outside city)",
+    "Tertianum Giessenturm (outside city)",
+    "Alterszentrum Hofwiesen (outside city)",
+    "Altersheim Hochweid (outside city)"
+   ]
+  }
+ },
+ "new_segment_params": {
+  "auto_parts": {
+   "label": "Car repair shops (auto parts)",
+   "eup": 0.4,
+   "kg": 500.0,
+   "ret": 0.3,
+   "chill": 0.0,
+   "gdp": false,
+   "s_fix": 5,
+   "s_eup": 4,
+   "veh": [
+    "e-van 3.5t",
+    "e-truck 18t"
+   ],
+   "road_km": 50,
+   "why": "modello1 auto_parts: 0.5 EUP/stop x active 0.8; returns [OURS] old parts for core refund, battery returns, empty totes",
+   "sched": [
+    [
+     [
+      5.75
+     ],
+     1.0
+    ]
+   ],
+   "window": [
+    6.0,
+    7.5
+   ]
+  },
+  "institutions": {
+   "label": "Hospitals, care homes, canteens",
+   "eup": 1.0,
+   "kg": 400.0,
+   "ret": 0.3,
+   "chill": 0.6,
+   "gdp": true,
+   "s_fix": 10,
+   "s_eup": 4,
+   "veh": [
+    "e-van 3.5t",
+    "e-truck 18t"
+   ],
+   "road_km": 50,
+   "why": "modello1 institutions: 1.0 EUP/stop x active 1.0; returns [OURS] crates and thermo boxes, as gastro",
+   "sched": [
+    [
+     [
+      5.25,
+      6.0
+     ],
+     1.0
+    ]
+   ],
+   "window": [
+    5.5,
+    8.0
+   ]
+  }
+ },
+ "night_hours_merged_base": {
+  "auto_parts": {
+   "cst_driver": 15.2,
+   "cst_staff": 4.6,
+   "road_driver": 36.4,
+   "road_trunk": 0.0,
+   "road_platform_staff": 0.0
+  },
+  "bakery": {
+   "cst_driver": 71.4,
+   "cst_staff": 24.4,
+   "road_driver": 48.9,
+   "road_trunk": 0.0,
+   "road_platform_staff": 0.0
+  },
+  "construction": {
+   "cst_driver": 0.0,
+   "cst_staff": 5.1,
+   "road_driver": 1.8,
+   "road_trunk": 0.0,
+   "road_platform_staff": 0.0
+  },
+  "food_chain": {
+   "cst_driver": 68.0,
+   "cst_staff": 70.3,
+   "road_driver": 56.3,
+   "road_trunk": 0.0,
+   "road_platform_staff": 0.0
+  },
+  "food_indep": {
+   "cst_driver": 7.5,
+   "cst_staff": 7.5,
+   "road_driver": 13.2,
+   "road_trunk": 0.0,
+   "road_platform_staff": 0.0
+  },
+  "fresh": {
+   "cst_driver": 10.0,
+   "cst_staff": 5.4,
+   "road_driver": 13.6,
+   "road_trunk": 0.0,
+   "road_platform_staff": 0.0
+  },
+  "gastro": {
+   "cst_driver": 79.5,
+   "cst_staff": 63.0,
+   "road_driver": 85.4,
+   "road_trunk": 0.0,
+   "road_platform_staff": 0.0
+  },
+  "institutions": {
+   "cst_driver": 24.9,
+   "cst_staff": 7.7,
+   "road_driver": 21.2,
+   "road_trunk": 0.0,
+   "road_platform_staff": 0.0
+  },
+  "nonfood": {
+   "cst_driver": 0.0,
+   "cst_staff": 13.8,
+   "road_driver": 0.0,
+   "road_trunk": 0.0,
+   "road_platform_staff": 0.3
+  },
+  "pharmacy": {
+   "cst_driver": 0.0,
+   "cst_staff": 1.2,
+   "road_driver": 0.0,
+   "road_trunk": 0.0,
+   "road_platform_staff": 0.1
+  },
+  "post": {
+   "cst_driver": 0.0,
+   "cst_staff": 0.3,
+   "road_driver": 0.0,
+   "road_trunk": 2.1,
+   "road_platform_staff": 0.0
+  }
+ },
+ "not_merged": [
+  "modello1 one tour per vehicle per wave: we pool runs per hub and vehicle type (several runs per vehicle, 4 h minimum shift); shown only as sensitivity_one_tour",
+  "modello1 restock revenue (50/60 CHF per extra delivery, a market PRICE): overlaps with our freqmarkets frequency model (double counting) and mixes PRICE into the COST margin",
+  "modello1 single hub chosen by hub.py: we keep our 3 p-median hubs; hub.py is used only for the area check",
+  "modello1 random active share per day: we use the expected volume on every point"
+ ],
+ "checks": {
+  "base_equals_old_base": {
+   "old": {
+    "per_eup": 18.62,
+    "day": 64815
+   },
+   "merged_code_switches_off": {
+    "per_eup": 18.62,
+    "day": 64815
+   },
+   "ok": true
+  },
+  "new_segments_deliver_all_points": {
+   "auto_parts": {
+    "points": 94,
+    "on_runs": 94,
+    "eup_day": 37.6,
+    "delivered_eup": 37.6,
+    "ok": true
+   },
+   "institutions": {
+    "points": 63,
+    "on_runs": 63,
+    "eup_day": 63.0,
+    "delivered_eup": 63.0,
+    "ok": true
+   }
+  },
+  "cool_only_chilled": {
+   "rows": {
+    "bakery": {
+     "chill": 0.3,
+     "delta_cst": -1.5,
+     "expected": -1.5,
+     "ok": true
+    },
+    "construction": {
+     "chill": 0.0,
+     "delta_cst": 0.0,
+     "expected": -0.0,
+     "ok": true
+    },
+    "food_chain": {
+     "chill": 0.3,
+     "delta_cst": -1.5,
+     "expected": -1.5,
+     "ok": true
+    },
+    "food_indep": {
+     "chill": 0.3,
+     "delta_cst": -1.5,
+     "expected": -1.5,
+     "ok": true
+    },
+    "fresh": {
+     "chill": 0.6,
+     "delta_cst": -3.0,
+     "expected": -3.0,
+     "ok": true
+    },
+    "gastro": {
+     "chill": 0.4,
+     "delta_cst": -1.2,
+     "expected": -1.2,
+     "ok": true
+    },
+    "nonfood": {
+     "chill": 0.0,
+     "delta_cst": 0.0,
+     "expected": -0.0,
+     "ok": true
+    },
+    "pharmacy": {
+     "chill": 0.1,
+     "delta_cst": 0.0,
+     "expected": 0.0,
+     "ok": true
+    },
+    "post": {
+     "chill": 0.0,
+     "delta_cst": 0.0,
+     "expected": -0.0,
+     "ok": true
+    }
+   },
+   "ok": true
+  }
+ },
+ "runtime_s": 49
+}

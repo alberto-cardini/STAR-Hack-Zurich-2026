@@ -33,6 +33,9 @@ Funicular: inbound containers leave in the hour before (run start - 83 min trans
           up 1.5 h after the run start. 1 container = 1 EUP or 2 roll containers [CST 5].
 
 python citymodel.py -> results/city.json, demo/city.json
+python citymodel.py --merged -> results/merged.json (modello1 rules on top of this network: night supplement, cool boxes
+       per product, auto_parts + institutions, hub area check, VRPTW cross-check; switches in MERGE, all off = old base)
+python citymodel.py --headline --out PATH -> headline check without touching results/headline.json
 """
 import json
 import math
@@ -81,8 +84,42 @@ PLAT_WIN_H = 1.0                 # [OURS] road (c) platform: trailer drop, both 
 
 
 def night_h(a, b):
-    """Hours of [a, b] (clock h, may be < 0 or > 24) inside the night band 23-06."""
-    return sum(max(0.0, min(b, hi) - max(a, lo)) for lo, hi in NIGHT_BAND)
+    """Hours of [a, b] (clock h, may be < 0 or > 24) inside the night band (A3: 23-06; merged: 00-06)."""
+    return sum(max(0.0, min(b, hi) - max(a, lo)) for lo, hi in NIGHT.get("band", NIGHT_BAND))
+
+
+# ---------------------------------------------------------------- MERGE (python citymodel.py --merged)
+# Switches that bring modello1 rules into the city network; all False = the old base (A1/A2 numbers unchanged).
+#  night    : modello1 night rule in the BASE [LL art. 17b via params NIGHT_SUPPLEMENT_COST = 25 %], on the driver share
+#             of each vehicle's hourly rate [params DRIVER_SHARE_OF_HOURLY = 60 %] and on hub/platform staff
+#             [params STAFF_COST_H], hours before 06:00 [params NIGHT_END_H]; band 00-06 as modello1 chain.vehicle_cost
+#             (it clips at 00:00). A3 instead used the full STAFF_COST_H on driver hours, band 23-06.
+#  cool     : cool boxes per product [modello1 ASS, params PRODUCTS[..]["cool_box_chf_eup"]] instead of COOL_CHF = 8.
+#  newsegs  : modello1 products auto_parts and institutions as new segments [modello1 ASS params + OSM caches].
+#  one_tour : sensitivity only, modello1 "one tour per vehicle": no pooling, every run is its own vehicle (our 4 h
+#             minimum shift kept).
+MERGE = dict(night=False, cool=False, newsegs=False, one_tour=False)
+M1_NIGHT_BAND = ((0.0, NIGHT_END_H), (24.0, 24.0 + NIGHT_END_H))   # [modello1 chain.vehicle_cost: max(0, start)..06]
+
+
+def night_rate_h(v=None):
+    """CHF per night hour of the driver of vehicle v (v=None: hub/platform staff)."""
+    if NIGHT.get("mode") == "m1" and v is not None:
+        return NIGHT["rate"] * DRIVER_SHARE_OF_HOURLY * VEHICLES[v]["c_h"]   # [modello1 rule]
+    return NIGHT["rate"] * STAFF_COST_H                                      # A3 rule / staff
+
+
+# [OURS] mapping of our segments to modello1 products for the cool boxes (params PRODUCTS[..]["cool_box_chf_eup"])
+COOL_MAP = {"pharmacy": "pharmacy", "fresh": "food", "bakery": "food", "food_indep": "food", "food_chain": "food",
+            "gastro": "horeca", "institutions": "institutions", "post": "parcels", "construction": "construction",
+            "nonfood": None, "auto_parts": "auto_parts"}
+
+
+def cool_chf(seg):
+    if not MERGE["cool"]:
+        return COOL_CHF
+    m = COOL_MAP.get(seg)
+    return P.products[m]["cool_box_chf_eup"] if m else 0.0
 
 
 CHAINS = ("migros", "coop", "denner", "lidl", "aldi", "spar", "volg", "migrolino", "avec", "voi", "coop pronto")
@@ -156,6 +193,8 @@ def sched(seg, fp=4):
     """Run patterns [(waves, share)]. Times are run starts at the hub [OURS]."""
     if seg == "pharmacy":
         return [([7.0 + i * 12.0 / fp], 1.0 / fp) for i in range(fp)]
+    if seg in NEW_SEGS:
+        return NEW_SEGS[seg]["sched"]
     return {
         "post": [([8.0], 0.6), ([15.0], 0.4)],                       # morning drop + afternoon drop/pickup
         "gastro": [([6.0, 8.0], 1.0)],                               # once a day, before lunch prep (06-10)
@@ -190,6 +229,72 @@ BAN_END_H = P.heavy_earliest_h          # 05:00 (modello1 params, from the CST r
 ROAD_VEH = ("diesel van 3.5t", "diesel truck 18t")   # road vehicle options [CST 2_Vehicle_Costs via params]
 PLATFORM_KM = 12.0                       # [OURS, pharma_mentor_brief: Regensdorf ~12 km from the districts] road (c)
 PLATFORM_SEGS = ("pharmacy", "post", "nonfood")   # [OURS] today served via a carrier/wholesaler platform near the city
+
+
+# ---------------------------------------------------------------- MERGE: modello1 products as new segments
+# All volumes, weights, stop times, windows, fleets and the night-ban status come from modello1 params.PRODUCTS
+# [modello1 ASS]; points from modello1's OSM caches [OSM]. Ours: return shares (modello1 has none), wave times inside
+# the modello1 window, expected volume per point (EUP/stop x active share on every point, instead of a random 80 %).
+NEW_SEGS = {
+    "auto_parts": dict(osm="osm_garages.json", label="Car repair shops (auto parts)", ret=0.3,
+                       ret_why="[OURS] old parts for core refund, battery returns, empty totes",
+                       sched=[([5.75], 1.0)]),          # [OURS] one wave, first stop ~06:00, inside modello1 06:00-07:30
+    "institutions": dict(osm="osm_institutions.json", label="Hospitals, care homes, canteens", ret=0.3,
+                         ret_why="[OURS] crates and thermo boxes, as gastro",
+                         sched=[([5.25, 6.0], 1.0)]),   # [OURS] two waves inside modello1 05:30-08:00 (e-truck >= 05:00)
+}
+NEW_DEDUP_M = 30.0                       # [OURS] dedupe radius vs points already in the zh_pois segments
+
+
+def enable_newsegs():
+    for s_, ns in NEW_SEGS.items():
+        if s_ in SEG:
+            continue
+        m = P.products[s_]                   # [modello1 ASS] params.PRODUCTS
+        SEG[s_] = dict(label=ns["label"], eup=m["eup_per_stop"] * m["active_share"], kg=m["t_per_eup"] * 1000,
+                       ret=ns["ret"], chill=m["chilled_share"], gdp=bool(m["temp_vehicle"]),
+                       s_fix=m["service_fixed_min"], s_eup=m["service_min_per_eup"], veh=tuple(m["hub_fleet"]),
+                       road_km=50, why=f"modello1 {s_}: {m['eup_per_stop']} EUP/stop x active {m['active_share']}; "
+                                        f"returns {ns['ret_why']}")
+        WIN_H[s_] = m["window"][1] - m["window"][0]
+        ROAD_WIN[s_] = tuple(m["window"])
+        if m.get("night_ban_exempt"):
+            NIGHT_EXEMPT[s_] = True
+        assert set(m["road_fleet"]) <= set(ROAD_VEH)
+
+
+DEDUP_LOG = {}
+
+
+def new_seg_points(pts):
+    """Points of the new segments inside the City of Zurich box (extent of the zh_pois points; modello1's caches use a
+    wider bbox, e.g. Zumikon, Duebendorf), minus duplicates of points already in the zh_pois segments: same OSM id, or
+    < NEW_DEDUP_M with a shared name word (>= 4 letters) [OURS: a bare 30 m rule would drop garages next to kebab
+    shops; the shared word catches e.g. a care home mapped also as its own cafe]."""
+    words = lambda n: {w for w in n.lower().replace("-", " ").split() if len(w) >= 4}
+    ids = {p_.get("oid") for p_ in pts}
+    out = []
+    DEDUP_LOG.clear()
+    zp = [p_ for p_ in pts if p_["seg"] != "construction"]          # zh_pois points = City of Zurich (wikidata Q72)
+    box = (min(q["lat"] for q in zp), max(q["lat"] for q in zp), min(q["lon"] for q in zp), max(q["lon"] for q in zp))
+    for s_, ns in NEW_SEGS.items():
+        log = DEDUP_LOG.setdefault(s_, dict(osm=0, outside_city_box=0, same_id=0, near_same_name=0, kept=0, dropped=[]))
+        for c in json.load(open(M1_DATA / ns["osm"])):
+            log["osm"] += 1
+            if not (box[0] <= c["lat"] <= box[1] and box[2] <= c["lon"] <= box[3]):   # modello1 caches use a wider
+                log["outside_city_box"] += 1; log["dropped"].append(f"{c['name']} (outside city)"); continue   # bbox
+            if c["id"] in ids:
+                log["same_id"] += 1; log["dropped"].append(c["name"]); continue
+            near = [q for q in pts if abs(q["lat"] - c["lat"]) < 0.0005 and abs(q["lon"] - c["lon"]) < 0.0007
+                    and L.hav((q["lat"], q["lon"]), (c["lat"], c["lon"])) / L.CIRC * 1000 < NEW_DEDUP_M
+                    and words(q["name"]) & words(c.get("name", ""))]
+            if near:
+                log["near_same_name"] += 1; log["dropped"].append(f"{c['name']} = {near[0]['seg']}:{near[0]['name']}")
+                continue
+            log["kept"] += 1
+            out.append(dict(seg=s_, sub=s_, lat=c["lat"], lon=c["lon"], name=c.get("name", ""), oid=c["id"],
+                            eup=SEG[s_]["eup"]))
+    return out
 
 
 # ---------------------------------------------------------------- points
@@ -249,11 +354,14 @@ def load_points():
             else:
                 seg, sub, eup = "nonfood", "other_retail", NONFOOD["other_retail"][0]
         cfg = SEG[seg]
-        pts.append(dict(seg=seg, sub=sub or seg, lat=lat, lon=lon, name=name,
+        pts.append(dict(seg=seg, sub=sub or seg, lat=lat, lon=lon, name=name, oid=f"{e.get('type')}/{e.get('id')}",
                         eup=eup if eup is not None else cfg["eup"]))
     for c in json.load(open(CONSTR)):
         pts.append(dict(seg="construction", sub="construction", lat=c["lat"], lon=c["lon"], name=c.get("name", ""),
                         eup=SEG["construction"]["eup"]))
+    if MERGE["newsegs"]:
+        enable_newsegs()
+        pts += new_seg_points(pts)
     n0 = len(pts)
     pts = dedupe(pts)
     retail = [p_ for p_ in pts if p_["seg"] in ("bakery", "fresh", "food_indep", "food_chain", "nonfood")]
@@ -349,7 +457,7 @@ def runs_of_sector(sec, hubxy, waves_t, share, seg, vehs=None):
         if dur > L.MAX_RUN_H:
             continue
         nh = night_h(waves_t, waves_t + dur)        # A3: driver hours of this run inside 23-06 (0 cost at rate 0)
-        var = (V["c_km"] * km + V["c_h"] * dur + NIGHT["rate"] * STAFF_COST_H * nh) \
+        var = (V["c_km"] * km + V["c_h"] * dur + night_rate_h(v) * nh) \
             * (1 + S["chilled"] * chilled) * (1 + S["congestion"])
         if best is None or var < best["var"]:
             best = dict(var=var, veh=v, t=waves_t, dur=dur, km=km, eup=e_out, back=e_back,
@@ -403,6 +511,8 @@ def pooled(allruns):
             cur += d; n = max(n, cur)
         busy = sum(x["dur"] for x in rs)
         paid = n * max(L.MIN_PAID_H, busy / n + L.PREP_H)
+        if MERGE["one_tour"]:    # modello1 rule: one tour per vehicle, each paid its own minimum shift [OURS 4 h]
+            n, paid = len(rs), sum(max(L.MIN_PAID_H, x["dur"] + L.PREP_H) for x in rs)
         fleet[v] = dict(n=n, busy=busy, paid=paid, idle=(paid - busy) * VEHICLES[v]["c_h"] * (1 + S["congestion"]))
     return fleet
 
@@ -524,6 +634,7 @@ def system(pts, hubs, fp=4):
     hub_rows, all_runs = [], []
     eup = Counter(); ret = Counter(); fills = defaultdict(list)
     night_drv, night_stf, delivered = Counter(), Counter(), Counter()     # A3
+    dpts = defaultdict(set)                                                # MERGE check: points on some run
     for p_ in pts:
         eup[p_["seg"]] += p_["eup"]; ret[p_["seg"]] += p_["eup"] * SEG[p_["seg"]]["ret"]
     for h, hp in assign.items():
@@ -549,16 +660,18 @@ def system(pts, hubs, fp=4):
         for v in fleet:
             busy_end = []
             for r in sorted((x for x in runs if x["veh"] == v), key=lambda x: x["t"]):
-                if busy_end and busy_end[0] <= r["t"] + 1e-9:
+                if busy_end and busy_end[0] <= r["t"] + 1e-9 and not MERGE["one_tour"]:
                     heapq.heapreplace(busy_end, r["t"] + r["dur"])
                 else:
                     heapq.heappush(busy_end, r["t"] + r["dur"])
                     nh = night_h(r["t"] - L.PREP_H, r["t"])
-                    seg_cost[r["seg"]] += NIGHT["rate"] * STAFF_COST_H * nh * (1 + S["congestion"])
+                    seg_cost[r["seg"]] += night_rate_h(v) * nh * (1 + S["congestion"])
                     night_drv[r["seg"]] += nh
         for r in runs:
             night_drv[r["seg"]] += r.get("night_h", 0.0)
             delivered[r["seg"]] += r["eup"]
+            for q in r.get("_sec", ()):
+                dpts[r["seg"]].add(id(q))
         for r in runs:
             seg_cost[r["seg"]] += r["var"]
             seg_busy[r["seg"]] += r["dur"]
@@ -615,7 +728,7 @@ def system(pts, hubs, fp=4):
             seg_cost[s] += moved[s] * other2 + staff_h * STAFF_COST_H * moved[s] / mv
             seg_cost[s] += area_goods[s] * rent / 300
             seg_cost[s] += nveh * (P.m2_per_vehicle * rent + P.charger_chf_year) / 300 * busy_h[s] / bsum
-            seg_cost[s] += e_h[s] * SEG[s]["chill"] * COOL_CHF
+            seg_cost[s] += e_h[s] * SEG[s]["chill"] * cool_chf(s)
         # docks: peak inbound EUP per hour at this hub / 21 EUP per unloading point per hour [S0 hub thread]
         pin = [0.0] * 24
         for r in runs:
@@ -642,6 +755,7 @@ def system(pts, hubs, fp=4):
     if NIGHT["report"]:
         out["night_h"] = {s: dict(cst_driver=round(night_drv[s], 1), cst_staff=round(night_stf[s], 1)) for s in segs}
         out["delivered_eup"] = {s: round(delivered[s], 1) for s in segs}
+        out["delivered_points"] = {s: len(dpts[s]) for s in segs}
     return out
 
 
@@ -705,7 +819,7 @@ def road_seg(pts, seg, f, origin=None):
                 cstart = ROAD_WIN[seg][1] - city_h
                 dep = cstart - origin / L.HW_KMH
                 nh = night_h(dep - L.PREP_H, cstart + city_h)
-                c = (V["c_km"] * f * (2 * origin + km_city) + V["c_h"] * paid + NIGHT["rate"] * STAFF_COST_H * nh) \
+                c = (V["c_km"] * f * (2 * origin + km_city) + V["c_h"] * paid + night_rate_h(v) * nh) \
                     * (1 + S["chilled"] * chilled) * (1 + S["congestion"] + S["fuel_diesel"])
                 if choice is None or c < choice[0]:
                     choice = (c, nh, dep, e_w * night_h(dep - PLAT_WIN_H, dep) / PLAT_WIN_H)
@@ -888,7 +1002,8 @@ def headline():
                "no off-hours surcharge on either chain in this engine, so a night departure is never dearer",
                "pharmacy CST fp=2 from the K=3 system run at fp=2"],
         runtime_s=round(time.time() - t0))
-    json.dump(out, open(HERE / "results" / "headline.json", "w"), indent=1)
+    dst = Path(sys.argv[sys.argv.index("--out") + 1]) if "--out" in sys.argv else HERE / "results" / "headline.json"
+    json.dump(out, open(dst, "w"), indent=1)      # --out PATH: check runs without touching results/headline.json
     print(json.dumps(out["city"], indent=1), json.dumps(out["revenue_max"], indent=1), flush=True)
     return out
 
@@ -1000,6 +1115,10 @@ def road_shared(pts, origin=PLATFORM_KM):
 
 def case(knobs):
     """One sensitivity case in a fresh process: returns base-variant margins per segment (fp = 2)."""
+    for k_ in MERGE:
+        MERGE[k_] = bool(knobs.get("m_" + k_, False))
+    if MERGE["newsegs"]:
+        enable_newsegs()
     KNOB.update({k: knobs[k] for k in ("eup_per_stop", "volume") if k in knobs})
     if knobs.get("van425"):
         add_van425()
@@ -1013,10 +1132,12 @@ def case(knobs):
                 cfg["road_km"] = km
         # trunk length follows the consolidation hub distance
         globals()["_TRUNK_KM"] = km
-    a3 = any(k in knobs for k in ("sites", "night", "plat_rent", "hub_rent_x", "a3"))
+    a3 = any(k in knobs for k in ("sites", "night", "plat_rent", "hub_rent_x", "a3", "merged"))
     if a3:
         NIGHT["report"] = True
         NIGHT["rate"] = knobs.get("night", 0.0)
+    if MERGE["night"]:                       # modello1 night rule [params NIGHT_SUPPLEMENT_COST, DRIVER_SHARE_OF_HOURLY]
+        NIGHT.update(rate=NIGHT_SUPPLEMENT_COST, mode="m1", band=M1_NIGHT_BAND)
     hubs = json.load(open(HERE / "results" / "city_hubs.json"))["3"]
     if "sites" in knobs:
         hubs = [dict(site_pool()[i]) for i in knobs["sites"]]
@@ -1040,9 +1161,8 @@ def case(knobs):
             if a3:
                 nt = dict(road_driver=rc["night_h"], **road_c_night(s_, f, eday, rc))
                 chilled = SEG[s_]["gdp"] or SEG[s_]["chill"] >= 0.25
-                road += NIGHT["rate"] * STAFF_COST_H * (
-                    nt["road_trunk"] * (1 + S["chilled"] * chilled) * (1 + S["congestion"] + S["fuel_diesel"])
-                    + nt["road_platform_staff"]) / eday
+                road += (night_rate_h("diesel semi 40t") * nt["road_trunk"] * (1 + S["chilled"] * chilled)
+                         * (1 + S["congestion"] + S["fuel_diesel"]) + night_rate_h() * nt["road_platform_staff"]) / eday
                 if knobs.get("plat_rent"):   # platform goods area, same m2/EUP rule as the CST hubs
                     road += eday * P.m2_per_eup_day / max(1.0, f / 2) * knobs["plat_rent"] / 300 / eday
         else:
@@ -1058,8 +1178,11 @@ def case(knobs):
                                                     margin_per_eup=round(tot_m / tot_e, 2)),
                vehicles=sy["vehicles"], fleet={h["name"]: h["vehicles"] for h in sy["hubs"]},
                cst_day=sy["total_day"])
+    if MERGE["newsegs"]:
+        out["dedup"] = {k: dict(v, dropped=v["dropped"]) for k, v in DEDUP_LOG.items()}
     if a3:
-        out.update(night_h=night, delivered_eup=sy["delivered_eup"],
+        out.update(night_h=night, delivered_eup=sy["delivered_eup"], delivered_points=sy["delivered_points"],
+                   points={s_: sy["seg"][s_]["points"] for s_ in segs},
                    hubs=[{k: h[k] for k in ("name", "id", "eup_day", "area_m2", "site_m2", "fits", "rent_m2", "staff_fte",
                                              "vehicles")} for h in sy["hubs"]])
     return out
@@ -1302,6 +1425,177 @@ def a2():
     print(json.dumps(chk, indent=0)[:3000])
 
 
+
+# ---------------------------------------------------------------- MERGE: python citymodel.py --merged -> results/merged.json
+def vrptw_check(seg, seconds=45):
+    """Route-quality cross-check: modello1's OR-Tools VRPTW (model/vrp.py) on the SAME points, hub, wave, vehicles,
+    distances (air x circuity), speeds, stop times, 2 h run limit and cost rates as our sweep + NN + 2-opt heuristic.
+    One wave (the first pattern at fp = 2), the hub that serves most points of the segment. Cost = vehicle variable
+    cost of the runs (km + hours incl. the 0.1 h fixed per run, chilled and congestion as runs_of_sector); no idle/pool."""
+    import vrp as V1                                     # modello1 engine, read-only
+    hubs = json.load(open(HERE / "results" / "city_hubs.json"))["3"]
+    pts, _ = load_points()
+    sp_all = [p_ for p_ in pts if p_["seg"] == seg]
+    near = lambda p_: min(range(len(hubs)), key=lambda i: L.hav((hubs[i]["lat"], hubs[i]["lon"]), (p_["lat"], p_["lon"])))
+    cnt = Counter(near(p_) for p_ in sp_all)
+    h = cnt.most_common(1)[0][0]
+    hub = hubs[h]; hubxy = (hub["lat"], hub["lon"])
+    sp = [p_ for p_ in sp_all if near(p_) == h]
+    waves, share = sched(seg, 2)[0]
+    t0 = waves[0]
+    cfg = SEG[seg]
+    chilled = cfg["gdp"] or cfg["chill"] >= 0.25
+    mult = (1 + S["chilled"] * chilled) * (1 + S["congestion"])
+    rr = pattern_runs(sp, hubxy, seg, [t0], share, base_vehs(seg))
+    eup = sum(r["eup"] for r in rr)
+    heur = dict(cost_day=round(sum(r["var"] for r in rr), 1), vehicles=len(rr),
+                fleet=dict(Counter(r["veh"] for r in rr)), km=round(sum(r["km"] for r in rr), 1))
+    # VRPTW instance
+    xy = [hubxy] + [(q["lat"], q["lon"]) for q in sp]
+    n = len(xy)
+    dist = [[L.hav(xy[i], xy[j]) for j in range(n)] for i in range(n)]
+    vehs = base_vehs(seg)
+    speeds = {L.SPEED[v] for v in vehs}
+    spd = min(speeds)                                    # one time matrix in vrp.solve: slowest allowed speed
+    time_s = [[round(d / spd * 3600) for d in row] for row in dist]
+    SC = 100
+    demand = [0] + [round(q["eup"] * share * SC) for q in sp]
+    service = [0] + [round((cfg["s_fix"] + cfg["s_eup"] * q["eup"] * share + L.PICK_MIN_PER_EUP * q["eup"] * share
+                            * cfg["ret"]) * 60) for q in sp]
+    span = L.MAX_RUN_H - 0.1
+    windows = [(0, 24 * 3600)] + [(round(t0 * 3600), round((t0 + span) * 3600))] * (n - 1)
+    fleet = []
+    for v in vehs:
+        Vv = VEHICLES[v]
+        cap = min(Vv["floor_eup"], Vv["payload_t"] * 1000 / cfg["kg"])      # as loops.cap_ok (floor and kg)
+        fleet += [dict(name=v, cap=int(cap * SC + 1e-6), fixed_cost=Vv["c_h"] * 0.1, earliest_s=round(t0 * 3600))
+                  for _ in range(n - 1)]
+    routes, unserved = V1.solve(dist, time_s, demand, windows, service, fleet, round(span * 3600), seconds)
+    vcost = sum((VEHICLES[r["vehicle"]]["c_km"] * r["km"] + VEHICLES[r["vehicle"]]["c_h"] * (r["span_h"] + 0.1)) * mult
+                for r in routes)
+    opt = dict(cost_day=round(vcost, 1), vehicles=len(routes), fleet=dict(Counter(r["vehicle"] for r in routes)),
+               km=round(sum(r["km"] for r in routes), 1), unserved=len(unserved), solver_s=seconds,
+               time_matrix_kmh=spd)
+    heur["cost_per_eup"] = round(heur["cost_day"] / eup, 2)
+    opt["cost_per_eup"] = round(opt["cost_day"] / eup, 2)
+    return dict(seg=seg, hub=HUB_LABEL.get(hub["id"], hub["id"]), points=len(sp), points_segment=len(sp_all),
+                wave=t0, share=share, eup_wave=round(eup, 2), heuristic=heur, vrptw=opt,
+                gap_pct=round((heur["cost_day"] - opt["cost_day"]) / opt["cost_day"] * 100, 1),
+                note="gap = (heuristic - VRPTW) / VRPTW; routing cost only (no pooled idle, hub, handling)")
+
+
+def _vrptw_task(seg):
+    return vrptw_check(seg)
+
+
+def _summary(r):
+    return dict(city_margin_per_eup=r["city"]["margin_per_eup"], city_margin_day=r["city"]["margin_day"],
+                eup_day=r["city"]["eup_day"], cst_vehicles=r["vehicles"], cst_day=r["cst_day"],
+                segments={s_: {k: x[k] for k in ("eup_day", "cst", "road", "margin", "margin_day")}
+                          for s_, x in r["segments"].items()})
+
+
+def hub_fit(r):
+    """modello1 hub.py rule: area = EUP/day x m2_per_eup_day + vehicles x m2_per_vehicle [params] vs OSM lot area."""
+    out = []
+    for h in r["hubs"]:
+        nveh = sum(h["vehicles"].values())
+        need = h["eup_day"] * P.m2_per_eup_day + nveh * P.m2_per_vehicle
+        row = dict(hub=HUB_LABEL.get(h["id"], h["name"]), id=h["id"], eup_day=h["eup_day"], vehicles=nveh,
+                   area_m1_m2=round(need), area_engine_m2=h["area_m2"], site_m2=h["site_m2"],
+                   fits=need <= h["site_m2"], use_pct=round(need / h["site_m2"] * 100))
+        if not row["fits"]:
+            row["needs"] = dict(extra_m2=round(need - h["site_m2"]),
+                                max_eup_day_same_fleet=round((h["site_m2"] - nveh * P.m2_per_vehicle) / P.m2_per_eup_day))
+        out.append(row)
+    return out
+
+
+def merged():
+    import multiprocessing as mp
+    t0 = time.time()
+    on = dict(m_night=True, m_cool=True, m_newsegs=True)
+    cases = [dict(name="base network (all merge switches off)", merged=True),
+             dict(name="step 1: + night supplement modello1 rule", merged=True, m_night=True),
+             dict(name="step 2: + cool boxes per product", merged=True, m_night=True, m_cool=True),
+             dict(name="step 3: + auto_parts, institutions = merged base", merged=True, **on),
+             dict(name="merged base, consolidation hub 30 km", merged=True, cons_km=30.0, **on),
+             dict(name="sensitivity: fleet one tour per vehicle (merged base)", merged=True, m_one_tour=True, **on)]
+    with mp.get_context("fork").Pool(2, maxtasksperchild=1) as pool:
+        vr = pool.map_async(_vrptw_task, ["pharmacy", "post"], chunksize=1)
+        res = pool.map(_case_task, cases, chunksize=1)
+        vr = vr.get()
+    print("cases done", round(time.time() - t0), flush=True)
+    enable_newsegs()                     # parent process: SEG entries of the new segments for the report
+    base, s1, s2, mb, m30, one = res
+    old = json.load(open(HERE / "results" / "sensitivity.json"))["table"][0]
+    steps, prev = [], base
+    for r in (s1, s2, mb):
+        steps.append(dict(step=r["knobs"]["name"], city_margin_per_eup=r["city"]["margin_per_eup"],
+                          city_margin_day=r["city"]["margin_day"], eup_day=r["city"]["eup_day"],
+                          cst_vehicles=r["vehicles"],
+                          delta_per_eup=round(r["city"]["margin_per_eup"] - prev["city"]["margin_per_eup"], 2),
+                          delta_day=r["city"]["margin_day"] - prev["city"]["margin_day"]))
+        prev = r
+    # checks
+    cool_rows = {}
+    for s_ in s1["segments"]:
+        d = round(s2["segments"][s_]["cst"] - s1["segments"][s_]["cst"], 2)
+        m = COOL_MAP.get(s_)
+        exp = SEG[s_]["chill"] * ((P.products[m]["cool_box_chf_eup"] if m else 0.0) - COOL_CHF)
+        cool_rows[s_] = dict(chill=SEG[s_]["chill"], delta_cst=d, expected=round(exp, 2), ok=abs(d - exp) < 0.011)
+    new = [s_ for s_ in NEW_SEGS]
+    chk = dict(
+        base_equals_old_base=dict(old=dict(per_eup=old["city_margin_per_eup"], day=old["city_margin_day"]),
+                                  merged_code_switches_off=dict(per_eup=base["city"]["margin_per_eup"],
+                                                                day=base["city"]["margin_day"]),
+                                  ok=(old["city_margin_per_eup"], old["city_margin_day"])
+                                  == (base["city"]["margin_per_eup"], base["city"]["margin_day"])),
+        new_segments_deliver_all_points={s_: dict(points=mb["points"][s_], on_runs=mb["delivered_points"][s_],
+                                                  eup_day=mb["segments"][s_]["eup_day"],
+                                                  delivered_eup=mb["delivered_eup"][s_],
+                                                  ok=mb["points"][s_] == mb["delivered_points"][s_]
+                                                  and abs(mb["segments"][s_]["eup_day"] - mb["delivered_eup"][s_]) < 0.2)
+                                         for s_ in new},
+        cool_only_chilled=dict(rows=cool_rows, ok=all(x["ok"] for x in cool_rows.values())
+                               and all(x["delta_cst"] == 0 for x in cool_rows.values() if x["chill"] == 0)))
+    out = dict(
+        about="Merged model: our whole-city network (work/06_network) + modello1 rules (model/). K = 3 hubs, pharmacy "
+              "2 passes, base road variant (c where a platform exists, else a). CHF per EUP excl. VAT, COST basis, "
+              "main haul excluded. Margin = road - CST chain excl. funicular = max main haul.",
+        tags=dict(night="[modello1 ASS + LL art. 17b] params NIGHT_SUPPLEMENT_COST 25 % x DRIVER_SHARE_OF_HOURLY 60 % "
+                        "x vehicle c_h [CST 2] on driver hours before NIGHT_END_H 06:00 (band 00-06 as chain.vehicle_cost), "
+                        "STAFF_COST_H [CST 8] x 25 % on hub and platform staff; both chains",
+                  cool="[modello1 ASS] params PRODUCTS cool_box_chf_eup via COOL_MAP [OURS]: " + json.dumps(COOL_MAP),
+                  new_segments="[modello1 ASS] params PRODUCTS auto_parts/institutions; [OSM] osm_garages.json, "
+                               "osm_institutions.json; [OURS] returns 0.3, wave times, dedupe rule",
+                  hub_fit="[modello1 hub.py rule, params m2_per_eup_day, m2_per_vehicle] vs [OSM] lot area"),
+        base_network=_summary(base), merged_base=_summary(mb), merged_30km=_summary(m30),
+        steps=steps, sensitivity_one_tour=_summary(one),
+        hub_fit=dict(base_network=hub_fit(base), merged_base=hub_fit(mb)),
+        vrptw_check=vr, dedup=mb.get("dedup"),
+        new_segment_params={s_: {k: v for k, v in SEG[s_].items()} | dict(sched=NEW_SEGS[s_]["sched"],
+                                                                          window=ROAD_WIN[s_]) for s_ in new},
+        night_hours_merged_base=mb["night_h"],
+        not_merged=[
+            "modello1 one tour per vehicle per wave: we pool runs per hub and vehicle type (several runs per vehicle, "
+            "4 h minimum shift); shown only as sensitivity_one_tour",
+            "modello1 restock revenue (50/60 CHF per extra delivery, a market PRICE): overlaps with our freqmarkets "
+            "frequency model (double counting) and mixes PRICE into the COST margin",
+            "modello1 single hub chosen by hub.py: we keep our 3 p-median hubs; hub.py is used only for the area check",
+            "modello1 random active share per day: we use the expected volume on every point"],
+        checks=chk, runtime_s=round(time.time() - t0))
+    json.dump(out, open(HERE / "results" / "merged.json", "w"), indent=1)
+    for r in res:
+        print(r["knobs"]["name"], r["city"], r["vehicles"])
+    print(json.dumps(steps, indent=0))
+    print(json.dumps(out["hub_fit"], indent=0))
+    print(json.dumps(vr, indent=0))
+    print(json.dumps(chk, indent=0)[:3000])
+    print(json.dumps({k: {kk: vv for kk, vv in v.items() if kk != "dropped"} for k, v in (mb.get("dedup") or {}).items()}))
+    print("runtime", round(time.time() - t0))
+
+
 HUBS = {}
 
 if __name__ == "__main__":
@@ -1310,6 +1604,9 @@ if __name__ == "__main__":
         sys.exit(0)
     if "--a2" in sys.argv:
         a2()
+        sys.exit(0)
+    if "--merged" in sys.argv:
+        merged()
         sys.exit(0)
     if "--a3" in sys.argv:
         a3()
