@@ -25,7 +25,10 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, "/home/claude/cst/modello1/model")
+REPO = HERE.parents[1]                                     # repo root (merge-modelli layout)
+M1_MODEL = REPO / "model"                                  # modello1 engine (params, vrp, chain)
+M1_DATA = REPO / "data"                                    # OSM caches of modello1 + zh_pois.json
+sys.path.insert(0, str(M1_MODEL))
 import osm                                     # noqa: E402
 from params import HANDLING_A, STAFF_COST_H, SURCHARGES as S, VEHICLES, Params   # noqa: E402
 
@@ -64,7 +67,7 @@ def stops_for(prods):
     if "post" in prods:
         out += [dict(p="post", lat=x["lat"], lon=x["lon"]) for x in osm.load("post_offices")]
     if "restaurant" in prods:
-        cs = json.load(open("/home/claude/cst/work/02_scenarios/S0/customers_base.json"))["customers"]
+        cs = json.load(open(REPO / "work/02_scenarios/S0/customers_base.json"))["customers"]
         seen = set()
         for c in cs:
             if c["shipper"] == "C_gastro_supplies" and (round(c["lat"], 4), round(c["lon"], 4)) not in seen:

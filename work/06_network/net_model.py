@@ -23,8 +23,11 @@ from dataclasses import replace
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-M1 = Path("/home/claude/cst/modello1/model")
-S0C = Path("/home/claude/cst/work/02_scenarios/S0/customers_base.json")
+REPO = HERE.parents[1]                                     # repo root (merge-modelli layout)
+M1_MODEL = REPO / "model"                                  # modello1 engine (params, vrp, chain)
+M1_DATA = REPO / "data"                                    # OSM caches of modello1 + zh_pois.json
+M1 = M1_MODEL
+S0C = REPO / "work/02_scenarios/S0/customers_base.json"
 sys.path.insert(0, str(M1))
 
 import osm                                        # noqa: E402

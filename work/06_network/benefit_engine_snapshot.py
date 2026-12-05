@@ -43,15 +43,18 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+REPO = HERE.parents[1]                                     # repo root (merge-modelli layout)
+M1_MODEL = REPO / "model"                                  # modello1 engine (params, vrp, chain)
+M1_DATA = REPO / "data"                                    # OSM caches of modello1 + zh_pois.json
 sys.path.insert(0, str(HERE))
-sys.path.insert(0, "/home/claude/cst/modello1/model")
+sys.path.insert(0, str(M1_MODEL))
 import loops as L                                          # noqa: E402
 from params import HANDLING_A, STAFF_COST_H, SURCHARGES as S, VEHICLES, Params   # noqa: E402
 
 P = Params()
-POIS = Path("/mnt/user-data/uploads/Hackaton/STAR-Hack-Zurich-2026/work/modello1/data/zh_pois.json")
-CONSTR = Path("/home/claude/cst/modello1/data/osm_construction.json")
-INDUS = Path("/home/claude/cst/modello1/data/osm_industrial.json")
+POIS = M1_DATA / "zh_pois.json"
+CONSTR = M1_DATA / "osm_construction.json"
+INDUS = M1_DATA / "osm_industrial.json"
 CITY_RETAIL_SITES = 4178        # city study (team message 12:10): retail sites in the City of Zurich
 CITY_RESTAURANTS = 1727
 HB = P.hub_city_center
