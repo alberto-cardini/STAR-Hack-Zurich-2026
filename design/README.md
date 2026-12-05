@@ -7,12 +7,14 @@ Nothing in here comes from the model or the Data Pack: `sample-data.js` is rando
 .venv/bin/python -m http.server 8520 --bind 127.0.0.1    # from the repo root
 # http://127.0.0.1:8520/design/example.html          page components
 # http://127.0.0.1:8520/design/slides-example.html   slide deck (arrow keys)
+# http://127.0.0.1:8520/design/tourmap-example.html  tour map of the jury demo
 ```
 
 | File | What |
 |---|---|
 | `theme.css` | Tokens (`--cst-*`), a theme for pages built on the `.viz-root` variables, and `.cst-*` components |
 | `cstviz.js` | `CSTViz.map` (CARTO light/dark map, layers, rounds drawn as if driven, moving vehicles) and charts that grow: `waterfall`, `hbar`, `bars`, `curve`; `countUp`, `tween`. Needs Plotly |
+| `tourmap.js`, `tourmap.css` | The jury demo's Map tab: one colour per vehicle, hover "Tour n · stop k/N, name, arrival", hub on a white halo, clickable tour list, CST / truck switch. Needs Plotly |
 | `deck.css`, `deck.js` | Slide engine, only for `<body class="cst-deck">` (it stops page scrolling) |
 | `example.html`, `slides-example.html` | Every component, with sample data |
 | `sample-data.js` | Made-up data in the shapes `cstviz.js` expects |
@@ -37,6 +39,31 @@ CSTViz.map("mapDiv", {
 ```
 
 The `routes` in `model/` already carry the stop order. For street geometry use `demo/cache/roads.json`, as `pitch/build.py` does.
+
+## The tour map (Map tab of the jury demo)
+
+```html
+<link rel="stylesheet" href="../design/tourmap.css">
+<script src="../pitch/vendor/plotly.min.js"></script><script src="../design/tourmap.js"></script>
+<div class="cst-tourmap"><div class="tm-map" id="map"></div><div class="tm-list" id="list"></div></div>
+<script>
+CSTTourMap.draw("map", "list", {
+  "CST e-trucks": {
+    origin: {lat, lon, label: "Hub · Name", hover: "CST city hub: pallets arrive by funicular"},
+    tours: [{path: {lat: [...], lon: [...]},                 // street geometry, or the stops in order
+             stops: [{lat, lon, name, arrival: 6.55}],       // arrival in hours or "06:33"
+             start: 5.5, end: 7.2, km: 13.6, eup: 5}],
+    idle: [{lat, lon, name}],                                 // optional: stops no tour serves (grey)
+    summary: "101 pharmacies",                               // optional
+  },
+  "Direct truck": { ... },                                    // optional: a second chain adds the switch
+});
+</script>
+```
+
+From the model: one `tours[]` entry per `route` (`nodes` → stops, `arrivals_s / 3600` → arrival, `start_s / 3600` and
+`start_s / 3600 + span_h` → start/end, `km`, `eup`). For `path`, the street geometry is in `demo/cache/roads.json`
+(see `roads.cached` in `demo/roads.py`); without it, pass the stops and the lines go straight.
 
 ## Rules the look depends on
 
