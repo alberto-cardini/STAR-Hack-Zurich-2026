@@ -263,6 +263,7 @@ class Params:
     # --- handling ---
     handling_level: float = 0.5       # 0 = minimo, 1 = massimo della forchetta A [CST 4]
     min_per_move: float = 3.0         # [ASS] un movimento pallet con transpallet elettrico
+    origin_handling_min: float = 0.0  # [ASS] carico nel container alla stazione di partenza; 0 = non contato (da decidere)
     unload_min_per_container: float = 2.0   # [ASS] scarico container CST (passo separato, regola 5)
     order_lines_per_shipment: float = 1.0   # [ASS] goods receipt PRICE
     hub_dwell_min: float = 30.0       # [ASS]
