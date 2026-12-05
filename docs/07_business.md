@@ -1,6 +1,6 @@
 # Fase 6: business (beneficio pubblico, disponibilità a pagare, ricavi, pilota)
 
-Codice: `src/cst/business.py`. Test: `tests/test_business.py` (8 verifiche). Pagina live: `app/pages/4_Business.py`.
+Codice: `src/cst/business.py`. Test: `tests/test_business.py` (9 verifiche). Pagina live: `app/pages/4_Business.py`.
 Parametri nuovi nel registro: E01–E05 (emissioni), B01–B10 (ricavi e premi), P01–P07 (pilota).
 
 ## 1. Beneficio pubblico (caso base: hub al bordo città, solo Posta)
@@ -12,8 +12,12 @@ Parametri nuovi nel registro: E01–E05 (emissioni), B01–B10 (ricavi e premi),
 | Km diesel | 2.203 | **0** |
 | CO₂ all'anno (solo strada) | 1.004 t | 55 t |
 
-- **CO₂ evitata: circa 950 t all'anno** (intervallo 760–1.200 t), 10 kg per EUP. La funicolare è esclusa: il Data Pack non dà il suo consumo.
-- **Hub urbano + 4 corrieri:** 1.260 t all'anno (1.030–1.580), e anche i **km in città scendono** (424 → 265).
+- **CO₂ evitata: circa 950 t all'anno** (intervallo 760–1.200 t), 10 kg per EUP. Ma va letta in due parti:
+  - **in città: 63 t all'anno.** Poco, perché all'hub al bordo città i camion elettrici fanno più km in città (406 contro 258);
+  - **tratta principale: 886 t, lorde**, perché la funicolare conta zero (il Data Pack non dà il suo consumo).
+    Il risparmio resta finché la funicolare consuma meno di **8,6 kWh per container-km**: un camion 18 t elettrico ne usa circa
+    0,1 per EUP-km, quindi il margine è molto ampio. La costruzione del tunnel è esclusa.
+- **Hub urbano + 4 corrieri:** 1.260 t all'anno (1.030–1.580), di cui **154 t in città**, e i **km in città scendono** (424 → 265).
 - **Onestà sui numeri:** la catena hub fa *più* viaggi pesanti in città, perché un camion 18 t elettrico porta meno di un
   semirimorchio 40 t. Il messaggio giusto per la città è **meno diesel, meno km, niente semirimorchi in centro, mezzi silenziosi**,
   non "meno camion".
@@ -38,18 +42,19 @@ Chi paga: i **mittenti del trasporto** (corrieri, e attraverso loro l'e-commerce
 - **Emissioni zero:** 0,15 CHF per pacco × 20% dei pacchi verso i micro-hub = **0,75 CHF per EUP**.
 
 ## 3. Ricavi aggiuntivi (CHF per EUP spedito in andata, sommabili al costo massimo della funicolare)
-| Voce | Caso base | Urbano + 4 corrieri | Calcolo |
+| Voce | Caso base | Nel totale | Calcolo |
 |---|---|---|---|
-| Resi sulla funicolare (direzione vuota) | 0,28 | 0,28 | 8% resi × (14 CHF di mercato − 10,56 di costo pieno per 2 movimenti) |
-| Roll container vuoti | 0,64 | 0,70 | metà dello scambio pallet (4% del nolo, Data Pack) |
-| Spazio libero dell'hub affittato | 0,38 | 0,07 | m² oltre il bisogno × affitto × 1,2 |
-| Servizi per la città | 0 | 0 | contratto (B10), non contato nel caso base |
-| **Totale ricavi** | **+1,3** | **+1,0** | |
-| Premi (finestra + emissioni zero) | +1,3 | +1,2 | sezione 2 |
+| Resi sulla funicolare (direzione vuota) | 0,28 | sì | 8% resi × (14 CHF di mercato − 10,56 di costo pieno per 2 movimenti) |
+| Servizi per la città | 0 | sì | contratto (B10), 0 nel caso base |
+| Premio finestra garantita | 0,52 | sì, come premio | sezione 2 |
+| Premio emissioni zero | 0,75 | sì, come premio | sezione 2 |
+| Roll container vuoti | 0,64 | **no** | lo scambio pallet (4% del nolo) lo fattura anche il camion diretto, e il servizio ha un costo che non abbiamo |
+| Spazio libero dell'hub | 0,38 | **no** | quei m² fanno parte della superficie minima H02. Con un hub costruito il Data Pack prevede superfici complementari da affittare (10.300 m² nell'hub di città) |
 
 **Costo massimo della funicolare per EUP:**
-- caso base: −3,3 a costo pieno → −2,0 con i ricavi → **−0,7 con ricavi e premi**;
-- hub urbano + 4 corrieri: +3,9 → +5,0 → **+6,1**. Circa 240–260 mila CHF di ricavi e premi all'anno.
+- caso base: −3,3 a costo pieno → −3,0 con i ricavi → **−1,7 con ricavi e premi**;
+- hub urbano + 4 corrieri: +3,9 → +4,2 → **+5,4**. Circa 140–170 mila CHF di ricavi e premi all'anno.
+- **I ricavi aggiuntivi non cambiano la conclusione:** quello che decide è dove va la merce (micro-hub) e quanti corrieri aderiscono.
 
 **Non sommato, di proposito:**
 - *Flotta di giorno:* il modello assume già 2.000 ore all'anno (L06). Se i camion lavorassero solo di notte il margine scenderebbe
@@ -63,31 +68,36 @@ Chi paga: i **mittenti del trasporto** (corrieri, e attraverso loro l'e-commerce
 - **Quanto:** 6 mesi. 1 di avvio, 2 con la sola Posta (52 giorni), 3 con un secondo corriere, Planzer (78 giorni).
 - **Senza funicolare:** il primo tratto CST è sospeso, quindi un semirimorchio porta i roll container da Härkingen all'hub.
   Il pilota misura ultimo miglio, movimentazione e bundling: i parametri che decidono la scala.
-- **Volumi:** circa 18–20 EUP al giorno, 4,6–4,9 EUP per fermata, 2.490 EUP in tutto.
+- **Volumi:** circa 18–20 EUP al giorno, 4,6–4,9 EUP per fermata, 2.490 EUP in tutto. La navetta è un semirimorchio al giorno, non pieno.
 
-| CHF per EUP | Navetta su strada | Movimentazione | Ultimo miglio | Catena hub | Camion diretto oggi |
-|---|---|---|---|---|---|
-| Solo Posta | 26,7 | 15,8 | 17,0 | 59,5 | 47,2 |
-| Posta + Planzer | 26,7 | 15,8 | 16,2 | 58,7 | 52,2 |
+| CHF per EUP | Navetta su strada | Movimentazione | Ultimo miglio | Variabile hub | Catena hub | Camion diretto oggi |
+|---|---|---|---|---|---|---|
+| Solo Posta | 33,5 | 15,8 | 17,0 | 32,8 | 66,3 | 47,2 |
+| Posta + Planzer | 30,9 | 15,8 | 16,2 | 32,0 | 63,0 | 52,2 |
 
-- **Costi fissi:** avvio 120.000, progetto 60.000, spazio 30.750, supervisore 34.675 CHF.
-- **Costo lordo 392.000 CHF, costo netto 267.000 CHF** (tolti i camion diretti che il pilota sostituisce).
-- Senza la tratta principale il margine B è +14,4 CHF per EUP con la Posta e **+20,2 con due corrieri**: il pilota mostra il bundling
-  sul campo. Costa di più di oggi solo per la navetta che sostituisce la funicolare.
+- **Costi fissi:** avvio 120.000, progetto 60.000, spazio 30.750, supervisore 34.675 CHF, cioè circa 100 CHF per EUP del pilota.
+- **Costo lordo 405.000 CHF, costo netto 280.000 CHF** (tolti i camion diretti che il pilota sostituisce).
+- **Cosa misura il pilota, onestamente:** il costo variabile della catena hub (movimentazione + ultimo miglio) scende poco col secondo
+  corriere (32,8 → 32,0). Il vantaggio del bundling nel modello viene soprattutto dal benchmark: Planzer da solo oggi paga circa 52 CHF
+  per EUP perché le sue fermate sono piccole. Il pilota deve quindi misurare **anche il costo attuale del secondo corriere**.
+  I costi fissi del pilota non dicono nulla sulla scala e non entrano nei criteri.
 
 **KPI e criteri di successo**
 | KPI | Obiettivo | Perché |
 |---|---|---|
-| Margine B senza tratta principale | > 0 con 2 corrieri | camion diretto − catena hub (docs/04) |
-| Tempo di scarico di un container | ≤ 4 min (D09a) | decide gli addetti di notte (docs/06) |
+| Costo variabile della catena hub (movimentazione + ultimo miglio) | ≤ 35 CHF per EUP | modello: 32,8 con la Posta, 32,0 con due corrieri |
+| Costo attuale del secondo corriere verso gli stessi micro-hub | ≥ 45 CHF per EUP, dai suoi dati | è da qui che viene il vantaggio del bundling (modello: 52) |
+| Tempo per roll container, scarico e carico | ≤ 1 min (D09e) | decide gli addetti di notte (docs/06) |
+| Scarico di un container CST di prova | ≤ 4 min (D09a) | solo se CST fornisce prototipi di container; altrimenti resta un'ipotesi |
 | Costo di movimentazione per movimento | ≤ 5,28 CHF (H01) | il parametro che pesa di più |
-| EUP per fermata ai micro-hub | ≥ 2 | margine positivo tra 0,5 e 12 |
+| EUP per fermata ai micro-hub | ≥ 4 | modello: 4,6 con la Posta, 4,9 con due corrieri |
 | Consegne tra le 04:00 e le 08:00 | ≥ 98% | finestra D10c |
 | Corrieri aderenti | 2 dal mese 4, lettera d'intenti del 3° | break-even a circa 3 corrieri |
 | Km di camion diesel in città evitati | misurati contro la settimana prima | beneficio pubblico |
 | Gestori dei micro-hub soddisfatti | ≥ 4 su 5 | disponibilità a pagare dei riceventi |
 
-**Go per la scala** se, con 2 corrieri: margine B > 0, puntualità ≥ 98%, scarico ≤ 4 min e lettera d'intenti di un terzo corriere.
+**Go per la scala** se, con 2 corrieri: costo variabile della catena hub ≤ 35 CHF per EUP, costo attuale del secondo corriere ≥ 45,
+puntualità ≥ 98%, ≤ 1 min per roll container e lettera d'intenti di un terzo corriere.
 
 **Partner (tutti proposti, nessuno ancora contattato):** Posta (corriere di base e filiali come micro-hub), Planzer (secondo corriere),
 Città di Zurigo (permessi, finestre, spazi), CST (dati e accompagnamento), ewz (ricarica).

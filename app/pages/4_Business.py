@@ -47,9 +47,11 @@ with tab1:
     m[2].metric("Semirimorchi 40 t fuori dalla città", f"{g['semirimorchi_in_citta_evitati']:.0f} al giorno")
     m[3].metric("Km in città al giorno", f"{g['km_citta_hub']:.0f}", f"{g['km_citta_hub'] - g['km_citta_strada']:+.0f} vs camion diretti",
                 delta_color="inverse")
-    st.caption(f"CO₂ per EUP: {b['co2_kg_eup']:.1f} kg in meno. Camion diretti {b['co2_strada_t_anno']:,.0f} t all'anno, "
-               f"catena hub {b['co2_hub_t_anno']:,.0f} t (solo tratti su strada). I fattori di emissione sono nostre stime "
-               "da confermare con mobitool v3.1.".replace(",", "'"))
+    st.caption(f"Di cui **in città {b['co2_citta_t_anno']:,.0f} t** e sulla tratta principale {b['co2_tratta_principale_t_anno']:,.0f} t "
+               f"(lorde: la funicolare conta zero). Il risparmio della tratta principale resta finché la funicolare consuma meno di "
+               f"{b['funicolare_kwh_pareggio']:.1f} kWh per container-km (un camion 18 t elettrico ne usa circa 0,1 per EUP-km); "
+               "la costruzione del tunnel è esclusa. I fattori di emissione sono nostre stime da confermare con mobitool v3.1."
+               .replace(",", "'"))
 
     # tre misure diverse: tre piccoli grafici, ognuno col proprio asse
     misure = [
@@ -109,7 +111,7 @@ with tab3:
     m[3].metric("Ricavi e premi all'anno", f"{r['ricavi_anno'] / 1000:,.0f}k CHF".replace(",", "'"))
     st.caption("CHF per EUP spedito in andata, margine pesato su depositi e micro-hub. Il titolo resta il costo pieno (D5); "
                "ricavi e premi sono una riga separata.")
-    voci = r["voci"] + r["premi"]
+    voci = [v for v in r["voci"] if v["sommata"] and v["chf_eup"]] + r["premi"]
     fig = go.Figure(go.Waterfall(
         x=["Costo pieno"] + [v["voce"] for v in voci] + ["Con ricavi e premi"],
         y=[r["margine_pesato"]] + [v["chf_eup"] for v in voci] + [0],
@@ -122,7 +124,8 @@ with tab3:
     fig.update_layout(height=420, margin=dict(t=20, b=10), yaxis=dict(title="CHF per EUP"), showlegend=False)
     st.plotly_chart(fig, width="stretch")
     st.dataframe(pd.DataFrame([{"Voce": v["voce"], "Chi paga": v["chi"], "CHF per EUP": round(v["chf_eup"], 2),
-                                "Calcolo": v["come"]} for v in voci]), hide_index=True, width="stretch")
+                                "Nel totale": "sì" if v.get("sommata", True) else "no", "Calcolo": v["come"]}
+                               for v in r["voci"] + r["premi"]]), hide_index=True, width="stretch")
     st.info(f"**Non sommato:** il modello assume che la flotta lavori anche di giorno (L06 = 2.000 h). Se i camion lavorassero "
             f"solo di notte il margine scenderebbe di {-r['rischio_flotta_notturna']:.1f} CHF per EUP. I contratti diurni "
             "(ricambi, fiori, servizi comunali con la flotta ferma dalle 9) servono a coprire questo rischio, non a creare margine nuovo.")
@@ -139,22 +142,25 @@ with tab4:
     m[0].metric("Costo netto del pilota", f"{pl['costo_netto'] / 1000:,.0f}k CHF", help="Catena hub + navetta + costi fissi − camion diretti sostituiti")
     m[1].metric("Costo lordo", f"{pl['costo_lordo'] / 1000:,.0f}k CHF")
     m[2].metric("EUP nel pilota", f"{pl['eup_totali']:,.0f}".replace(",", "'"))
-    m[3].metric("Margine B senza tratta principale", f"{pl['fasi'][-1]['margine_B']:.1f} CHF/EUP",
-                f"{pl['fasi'][-1]['margine_B'] - pl['fasi'][0]['margine_B']:+.1f} col 2° corriere")
+    m[3].metric("Costo variabile hub", f"{pl['fasi'][-1]['variabile_hub']:.1f} CHF/EUP",
+                f"{pl['fasi'][-1]['variabile_hub'] - pl['fasi'][0]['variabile_hub']:+.1f} col 2° corriere", delta_color="inverse",
+                help="Movimentazione + ultimo miglio, senza tratta principale né costi fissi del pilota")
     fasi = pd.DataFrame([{"Fase": f["fase"], "Giorni": int(f["giorni"]), "EUP al giorno": round(f["eup_giorno"], 1),
                           "EUP per fermata": round(f["eup_fermata"], 1), "Navetta": round(f["navetta"], 1),
                           "Movimentazione": round(f["movimentazione"], 1), "Ultimo miglio": round(f["ultimo_miglio"], 1),
-                          "Catena hub": round(f["catena_eup"], 1), "Camion diretto": round(f["strada_eup"], 1)}
+                          "Variabile hub": round(f["variabile_hub"], 1), "Catena hub": round(f["catena_eup"], 1),
+                          "Camion diretto": round(f["strada_eup"], 1)}
                          for f in pl["fasi"]])
     st.markdown("**Costi per EUP** (CHF)")
     st.dataframe(fasi, hide_index=True, width="stretch")
-    st.markdown("**Costi fissi** (CHF): " + ", ".join(f"{k} {v:,.0f}".replace(",", "'") for k, v in pl["fissi"].items()))
-    st.caption("La navetta su strada costa quanto un camion diretto ai depositi: è il prezzo del pilota senza funicolare. "
+    st.markdown("**Costi fissi** (CHF): " + ", ".join(f"{k} {v:,.0f}".replace(",", "'") for k, v in pl["fissi"].items())
+                + f", cioè {pl['fisso_eup']:.0f} CHF per EUP del pilota.")
+    st.caption("La navetta è un semirimorchio al giorno da Härkingen, non pieno: è il prezzo del pilota senza funicolare. "
                "Il pilota non deve essere competitivo, deve misurare i parametri che decidono la scala.")
     c1, c2 = st.columns([3, 2])
     c1.markdown("**KPI e criteri di successo**")
     c1.dataframe(pd.DataFrame(bz.KPI_PILOTA, columns=["KPI", "Unità", "Obiettivo", "Perché"]), hide_index=True, width="stretch")
     c2.markdown("**Partner**")
     c2.dataframe(pd.DataFrame(bz.PARTNER_PILOTA, columns=["Partner", "Ruolo", "Stato"]), hide_index=True, width="stretch")
-    st.success("**Go per la scala** se, con 2 corrieri: margine B > 0, consegne puntuali ≥ 98%, scarico ≤ 4 min per container "
-               "e lettera d'intenti di un terzo corriere.")
+    st.success("**Go per la scala** se, con 2 corrieri: costo variabile della catena hub ≤ 35 CHF per EUP, costo attuale del "
+               "secondo corriere ≥ 45, consegne puntuali ≥ 98%, ≤ 1 min per roll container e lettera d'intenti di un terzo corriere.")

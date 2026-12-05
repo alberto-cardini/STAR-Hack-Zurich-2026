@@ -31,6 +31,12 @@ def test_co2_in_intervallo_ordinato_e_positivo():
     assert 0 < c["min"] < c["medio"] < c["max"]
 
 
+def test_co2_divisa_tra_citta_e_tratta_principale():
+    b = bz.beneficio_pubblico(P)
+    assert b["co2_citta_t_anno"] + b["co2_tratta_principale_t_anno"] == pytest.approx(b["co2_t_anno"]["medio"])
+    assert b["funicolare_kwh_pareggio"] > 1  # molto più di quanto consuma un camion elettrico per EUP-km
+
+
 def test_giri_reali_sostituiscono_la_stima():
     b = bz.beneficio_pubblico(P, km_B_hub=100.0, viaggi_B_hub=7, veicolo_B_hub="camion 18 t elettrico")
     assert b["hub"][1]["km"] == 100.0 and b["hub"][1]["viaggi"] == 7
@@ -38,7 +44,10 @@ def test_giri_reali_sostituiscono_la_stima():
 
 def test_ricavi_si_sommano_al_margine():
     r = bz.ricavi_aggiuntivi(P)
-    assert r["margine_con_ricavi"] == pytest.approx(r["margine_pesato"] + sum(v["chf_eup"] for v in r["voci"]))
+    assert r["margine_con_ricavi"] == pytest.approx(r["margine_pesato"] + sum(v["chf_eup"] for v in r["voci"] if v["sommata"]))
+    # niente doppi conteggi: roll container vuoti (anche la strada li fattura) e spazio minimo dell'hub restano fuori
+    assert {v["voce"] for v in r["voci"] if not v["sommata"]} == {"Gestione dei roll container vuoti",
+                                                                  "Affitto dello spazio libero dell'hub"}
     assert r["margine_con_premi"] == pytest.approx(r["margine_con_ricavi"] + sum(v["chf_eup"] for v in r["premi"]))
     resi = next(v for v in r["voci"] if v["voce"].startswith("Resi"))
     assert resi["chf_eup"] == pytest.approx(P["B01"] * (P["B02"] - 2 * P["H01"]))
@@ -61,3 +70,4 @@ def test_pilota():
     uno, due = pl["fasi"]
     assert due["margine_B"] > uno["margine_B"]  # il secondo corriere aumenta il vantaggio (bundling)
     assert all(f["catena_eup"] > f["strada_eup"] for f in pl["fasi"])  # senza funicolare il pilota costa di più
+    assert all(f["viaggi_navetta"] == 1 for f in pl["fasi"])  # meno di un semirimorchio al giorno, pagato intero

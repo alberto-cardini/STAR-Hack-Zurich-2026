@@ -9,6 +9,7 @@ Tutto parte dagli stessi parametri (data/ipotesi.csv) e dalle stesse funzioni de
 """
 from __future__ import annotations
 
+import math
 from pathlib import Path
 
 import pandas as pd
@@ -99,6 +100,13 @@ def beneficio_pubblico(p: dict, intervalli: dict | None = None, km_B_hub: float 
         semirimorchi_in_citta_evitati=viaggi_A,
     )
     out["co2_t_anno"] = {q: (co2(strada, q) - co2(hub, q)) * giorni / 1000 for q in ("min", "medio", "max")}
+    # in città contro tratta principale: la funicolare conta zero, quindi la parte "tratta principale" è lorda
+    citta = lambda righe: [{**r, "km": r["km_citta"]} for r in righe]  # noqa: E731
+    out["co2_citta_t_anno"] = (co2(citta(strada), "medio") - co2(citta(hub), "medio")) * giorni / 1000
+    out["co2_tratta_principale_t_anno"] = out["co2_t_anno"]["medio"] - out["co2_citta_t_anno"]
+    # pareggio: kWh per container-km che la funicolare può consumare prima di annullare il risparmio della tratta principale
+    container_km = b["eup_giorno"] * p["D04"] * giorni
+    out["funicolare_kwh_pareggio"] = out["co2_tratta_principale_t_anno"] * 1000 / (container_km * p.get("E06", 0.017))
     out["co2_strada_t_anno"] = co2(strada, "medio") * giorni / 1000
     out["co2_hub_t_anno"] = co2(hub, "medio") * giorni / 1000
     out["co2_kg_eup"] = (co2(strada, "medio") - co2(hub, "medio")) / b["eup_giorno"]
@@ -144,16 +152,17 @@ def ricavi_aggiuntivi(p: dict, supplementi: bool = False) -> dict:
     libero = max(0.0, p["H02"] - p["D12a"] * eup)
     pacchi_B = b["rc_giorno"] * p["D11b"] * p["D08b"]  # pacchi verso i micro-hub, tutti i corrieri aderenti
     voci = [
-        dict(voce="Resi sulla funicolare (direzione vuota)", chi="corrieri",
+        dict(voce="Resi sulla funicolare (direzione vuota)", chi="corrieri", sommata=True,
              chf_eup=p["B01"] * (p["B02"] - 2 * p["H01"]),
              come="quota resi × (prezzo di mercato di 2 movimenti − costo pieno di 2 movimenti)"),
-        dict(voce="Gestione dei roll container vuoti", chi="corrieri",
+        dict(voce="Gestione dei roll container vuoti", chi="corrieri", sommata=False,
              chf_eup=p["B03"] * p["B04"] * nolo,
-             come="quota dello scambio pallet (4% del nolo, Data Pack) che l'hub incassa"),
-        dict(voce="Affitto dello spazio libero dell'hub", chi="corrieri, armadietti, terzi",
+             come="non sommata: lo scambio pallet (4% del nolo) lo fattura anche il camion diretto, e manca il costo del servizio"),
+        dict(voce="Affitto dello spazio libero dell'hub", chi="corrieri, armadietti, terzi", sommata=False,
              chf_eup=libero * affitto * (1 + p["B05"]) / (eup * p["V03"]),
-             come=f"{libero:.0f} m² liberi × affitto × (1 + ricarico)"),
-        dict(voce="Servizi per la città", chi="città di Zurigo",
+             come=f"non sommata: i {libero:.0f} m² fanno parte della superficie minima H02. Con un hub costruito, "
+                  "il Data Pack prevede superfici complementari da affittare (10.300 m² nell'hub di città)"),
+        dict(voce="Servizi per la città", chi="città di Zurigo", sommata=True,
              chf_eup=p["B10"] / (eup * p["V03"]), come="contratto annuo (0 nel caso base)"),
     ]
     premi = [
@@ -164,7 +173,7 @@ def ricavi_aggiuntivi(p: dict, supplementi: bool = False) -> dict:
              chf_eup=pacchi_B * p["B09"] * p["B08"] / eup,
              come="pacchi verso i micro-hub × quota con premio × premio per pacco"),
     ]
-    extra = sum(v["chf_eup"] for v in voci)
+    extra = sum(v["chf_eup"] for v in voci if v["sommata"])
     premio = sum(v["chf_eup"] for v in premi)
     flotta = cm.calcola({**p, "L06": 1200}, supplementi)["margine_pesato"] - r["margine_pesato"]
     return dict(voci=voci, premi=premi, ricavi_eup=extra, premi_eup=premio,
@@ -177,10 +186,14 @@ def ricavi_aggiuntivi(p: dict, supplementi: bool = False) -> dict:
 
 # ---------------------------------------------------------------- pilota
 KPI_PILOTA = [
-    ("Margine B senza tratta principale", "CHF per EUP", "> 0 con 2 corrieri", "camion diretto − catena hub (docs/04)"),
-    ("Tempo di scarico di un container CST", "min", "≤ 4 (D09a)", "decide gli addetti di notte (docs/06)"),
+    ("Costo variabile della catena hub (movimentazione + ultimo miglio)", "CHF per EUP", "≤ 35",
+     "modello: 32,8 con la Posta, 32,0 con due corrieri; i costi fissi del pilota (circa 100 CHF per EUP) non dicono nulla sulla scala"),
+    ("Costo attuale del secondo corriere verso gli stessi micro-hub", "CHF per EUP", "≥ 45, dai suoi dati",
+     "il bundling vale soprattutto perché i corrieri piccoli oggi pagano fermate piccole (modello: 52)"),
+    ("Tempo per roll container, scarico e carico", "min", "≤ 1 (D09e)", "decide gli addetti di notte (docs/06)"),
+    ("Scarico di un container CST di prova", "min", "≤ 4 (D09a)", "solo se CST fornisce prototipi di container; altrimenti resta un'ipotesi"),
     ("Costo di movimentazione per movimento", "CHF", "≤ 5,28 (H01)", "il parametro che pesa di più (docs/04)"),
-    ("EUP per fermata ai micro-hub", "EUP", "≥ 2", "margine B positivo tra 0,5 e 12 EUP per fermata"),
+    ("EUP per fermata ai micro-hub", "EUP", "≥ 4", "modello: 4,6 con la Posta, 4,9 con due corrieri"),
     ("Consegne ai micro-hub tra le 04:00 e le 08:00", "%", "≥ 98", "finestra D10c"),
     ("Corrieri aderenti", "numero", "2 dal mese 4; lettera d'intenti del 3°", "break-even a circa 3 corrieri"),
     ("Km di camion diesel in città evitati", "km al giorno", "misurati contro la settimana prima", "beneficio pubblico"),
@@ -216,12 +229,16 @@ def pilota(p: dict) -> dict:
         b = cm._base(q)
         eup = b["rc_giorno"] * q["D11b"] * quota / cm.RC_PER_EUP
         drop = eup / len(mh)
-        navetta = cm.camion_diretto_A(q, False)["costo_eup"]
+        # navetta su strada al posto della funicolare: semirimorchi interi al giorno, anche se non pieni
+        pieno = q["D07d"] * q["D06c"] / cm.RC_PER_EUP
+        viaggi = math.ceil(eup / pieno - 1e-9)
+        navetta = cm.camion_diretto_A(q, False)["costo_eup"] * pieno * viaggi / eup
         mov = cm.movimentazione_eup(q, False)
         lm = cm.ultimo_miglio_B(q, False, eup_fermata=drop)["costo_eup"]
         strada = cm.camion_diretto_B_corrieri(q, False)["costo_eup"]
         fasi.append(dict(fase=nome, corrieri=corrieri, giorni=giorni, eup_giorno=eup, eup_fermata=drop,
-                         navetta=navetta, movimentazione=mov, ultimo_miglio=lm, catena_eup=navetta + mov + lm,
+                         navetta=navetta, viaggi_navetta=viaggi, movimentazione=mov, ultimo_miglio=lm,
+                         variabile_hub=mov + lm, catena_eup=navetta + mov + lm,
                          strada_eup=strada, margine_B=strada - mov - lm))
     mesi = p["P01"]
     fissi = dict(avvio=p["P04"], progetto=p["P05"], spazio=p["P06"] * p["C17"] * mesi / 12,
@@ -231,5 +248,6 @@ def pilota(p: dict) -> dict:
     evitato = sum(f["strada_eup"] * f["eup_giorno"] * f["giorni"] for f in fasi)
     totale_fissi = sum(fissi.values())
     return dict(microhub=list(mh.id), nomi=list(mh.nome), quota_popolazione=quota, fasi=fasi, fissi=fissi,
+                fisso_eup=totale_fissi / eup_tot,
                 eup_totali=eup_tot, costo_catena=catena, costo_evitato=evitato, costo_fisso=totale_fissi,
                 costo_netto=catena + totale_fissi - evitato, costo_lordo=catena + totale_fissi)
