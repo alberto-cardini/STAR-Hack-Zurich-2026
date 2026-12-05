@@ -1,0 +1,68 @@
+{
+ "1": [
+  {
+   "id": "way/1470191222",
+   "name": "Busgarage Hardau",
+   "lat": 47.3819014,
+   "lon": 8.507073640909091,
+   "site_m2": 33192,
+   "zone": "city edge",
+   "rent_m2": 130.0,
+   "d_hb_km": 2.54
+  }
+ ],
+ "2": [
+  {
+   "id": "way/1470191222",
+   "name": "Busgarage Hardau",
+   "lat": 47.3819014,
+   "lon": 8.507073640909091,
+   "site_m2": 33192,
+   "zone": "city edge",
+   "rent_m2": 130.0,
+   "d_hb_km": 2.54
+  },
+  {
+   "id": "way/426426108",
+   "name": "",
+   "lat": 47.41335855,
+   "lon": 8.5427915375,
+   "site_m2": 18277,
+   "zone": "city edge",
+   "rent_m2": 130.0,
+   "d_hb_km": 3.95
+  }
+ ],
+ "3": [
+  {
+   "id": "way/14390488",
+   "name": "Schlachthofareal",
+   "lat": 47.384677037500005,
+   "lon": 8.507167366666666,
+   "site_m2": 55125,
+   "zone": "city edge",
+   "rent_m2": 130.0,
+   "d_hb_km": 2.61
+  },
+  {
+   "id": "way/426426108",
+   "name": "",
+   "lat": 47.41335855,
+   "lon": 8.5427915375,
+   "site_m2": 18277,
+   "zone": "city edge",
+   "rent_m2": 130.0,
+   "d_hb_km": 3.95
+  },
+  {
+   "id": "way/28453108",
+   "name": "",
+   "lat": 47.362225937931036,
+   "lon": 8.512999289655173,
+   "site_m2": 178052,
+   "zone": "city edge",
+   "rent_m2": 130.0,
+   "d_hb_km": 2.7
+  }
+ ]
+}

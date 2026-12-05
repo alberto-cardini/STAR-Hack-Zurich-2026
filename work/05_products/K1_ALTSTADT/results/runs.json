@@ -1,0 +1,6475 @@
+[
+ {
+  "key": "S1|B_sihlpost_hb|1_PHARMA|base",
+  "design": "S1",
+  "site": "B_sihlpost_hb",
+  "case": "1_PHARMA",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 13.5,
+  "stops": 21,
+  "eup_per_stop": 0.64,
+  "hub": 50.63,
+  "last_mile": 55.92,
+  "chain": 106.56,
+  "road_ref": 139.72,
+  "road_best": 101.85,
+  "mh_ref": 33.16,
+  "mh_best": -4.71,
+  "road_s1_default": 289.91,
+  "road_ref_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 139.72,
+    "lead_time_avg_h": 2.0
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "tours": 4,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 101.85,
+    "lead_time_avg_h": 1.81
+   }
+  ],
+  "lt_road_common": 2.0,
+  "road_trucks_ref": 3,
+  "lt_chain": 2.33,
+  "lt_chain_max": 3.13,
+  "lt_road": 1.96,
+  "cutoff": "03:18",
+  "vehicles": {
+   "cargobike": 0,
+   "evan": 2,
+   "etruck18": 0
+  },
+  "trips": 4,
+  "driver_h": 8.0,
+  "staff": {
+   "hub_work_h": 1.3,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 2,
+   "offhours_share": 1.0
+  },
+  "km": 12.4,
+  "co2_lm": 0.17,
+  "co2_road": 50.86,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.13,
+   "hub_staff_bottom_up": 29.77,
+   "hub_space_staging": 10.12,
+   "hub_infra_and_fleet_parking": 4.07,
+   "lastmile_distance": 0.44,
+   "lastmile_time_driver_vehicle": 35.9,
+   "lastmile_chilled_surcharge": 4.82,
+   "lastmile_offhours_or_night": 10.97,
+   "lastmile_congestion": 3.79,
+   "hub_subtotal": 50.63,
+   "lastmile_subtotal": 55.92,
+   "total_excl_main_haul": 106.56
+  },
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "04:58",
+    "ret": "06:28",
+    "stops": 7,
+    "eup": 4.0,
+    "km": 5.4,
+    "last_drop": "06:26"
+   },
+   {
+    "type": "evan",
+    "dep": "04:59",
+    "ret": "05:45",
+    "stops": 4,
+    "eup": 2.5,
+    "km": 1.2,
+    "last_drop": "05:44"
+   },
+   {
+    "type": "evan",
+    "dep": "05:00",
+    "ret": "07:26",
+    "stops": 7,
+    "eup": 4.0,
+    "km": 4.5,
+    "last_drop": "07:24"
+   },
+   {
+    "type": "evan",
+    "dep": "06:43",
+    "ret": "07:19",
+    "stops": 3,
+    "eup": 3.0,
+    "km": 1.3,
+    "last_drop": "07:17"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (PARALLEL_CHEAPEST_INSERTION+GLS) [vans-only plan cheaper]",
+  "flags": [],
+  "secs": 20.0
+ },
+ {
+  "key": "S1|B_sihlpost_hb|2_PHARMA+POST|base",
+  "design": "S1",
+  "site": "B_sihlpost_hb",
+  "case": "2_PHARMA+POST",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 16.5,
+  "stops": 24,
+  "eup_per_stop": 0.69,
+  "hub": 40.97,
+  "last_mile": 48.4,
+  "chain": 89.37,
+  "road_ref": 144.63,
+  "road_best": 101.01,
+  "mh_ref": 55.26,
+  "mh_best": 11.64,
+  "road_s1_default": 269.42,
+  "road_ref_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 139.72,
+    "lead_time_avg_h": 2.0
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 166.7,
+    "lead_time_avg_h": 1.65
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "tours": 4,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 101.85,
+    "lead_time_avg_h": 1.81
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 97.23,
+    "lead_time_avg_h": 1.64
+   }
+  ],
+  "lt_road_common": 1.93,
+  "road_trucks_ref": 4,
+  "lt_chain": 2.07,
+  "lt_chain_max": 2.88,
+  "lt_road": 1.92,
+  "cutoff": "03:18",
+  "vehicles": {
+   "cargobike": 2,
+   "evan": 1,
+   "etruck18": 0
+  },
+  "trips": 10,
+  "driver_h": 12.0,
+  "staff": {
+   "hub_work_h": 1.6,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 3,
+   "offhours_share": 0.76
+  },
+  "km": 19.3,
+  "co2_lm": 0.1,
+  "co2_road": 47.91,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.1,
+   "hub_staff_bottom_up": 23.19,
+   "hub_space_staging": 8.52,
+   "hub_infra_and_fleet_parking": 2.61,
+   "lastmile_distance": 0.3,
+   "lastmile_time_driver_vehicle": 34.03,
+   "lastmile_chilled_surcharge": 3.08,
+   "lastmile_offhours_or_night": 9.35,
+   "lastmile_congestion": 1.64,
+   "hub_subtotal": 40.97,
+   "lastmile_subtotal": 48.4,
+   "total_excl_main_haul": 89.37
+  },
+  "trip_list": [
+   {
+    "type": "cargobike",
+    "dep": "04:55",
+    "ret": "05:15",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 2.2,
+    "last_drop": "05:11"
+   },
+   {
+    "type": "evan",
+    "dep": "04:58",
+    "ret": "06:16",
+    "stops": 6,
+    "eup": 4.0,
+    "km": 4.9,
+    "last_drop": "06:10"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:12",
+    "ret": "05:22",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 1.0,
+    "last_drop": "05:20"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:35",
+    "ret": "05:53",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 1.5,
+    "last_drop": "05:49"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:06",
+    "ret": "06:20",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 0.9,
+    "last_drop": "06:18"
+   },
+   {
+    "type": "evan",
+    "dep": "06:31",
+    "ret": "07:30",
+    "stops": 5,
+    "eup": 4.0,
+    "km": 2.1,
+    "last_drop": "07:29"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:33",
+    "ret": "06:58",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 3.3,
+    "last_drop": "06:54"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:11",
+    "ret": "07:28",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 1.4,
+    "last_drop": "07:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:41",
+    "ret": "07:49",
+    "stops": 1,
+    "eup": 0.5,
+    "km": 0.6,
+    "last_drop": "07:48"
+   },
+   {
+    "type": "evan",
+    "dep": "07:45",
+    "ret": "08:02",
+    "stops": 1,
+    "eup": 2.0,
+    "km": 1.4,
+    "last_drop": "08:00"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS)",
+  "flags": [],
+  "secs": 20.0
+ },
+ {
+  "key": "S1|B_sihlpost_hb|3_PHARMA+POST+CAFE|base",
+  "design": "S1",
+  "site": "B_sihlpost_hb",
+  "case": "3_PHARMA+POST+CAFE",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 36.5,
+  "stops": 34,
+  "eup_per_stop": 1.07,
+  "hub": 25.26,
+  "last_mile": 47.87,
+  "chain": 73.13,
+  "road_ref": 111.99,
+  "road_best": 87.04,
+  "mh_ref": 38.86,
+  "mh_best": 13.91,
+  "road_s1_default": 193.81,
+  "road_ref_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 85.06,
+    "lead_time_avg_h": 1.77
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 139.72,
+    "lead_time_avg_h": 2.0
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 166.7,
+    "lead_time_avg_h": 1.65
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 5,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 75.51,
+    "lead_time_avg_h": 1.54
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "tours": 4,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 101.85,
+    "lead_time_avg_h": 1.81
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 97.23,
+    "lead_time_avg_h": 1.64
+   }
+  ],
+  "lt_road_common": 1.84,
+  "road_trucks_ref": 7,
+  "lt_chain": 2.0,
+  "lt_chain_max": 2.26,
+  "lt_road": 1.83,
+  "cutoff": "03:17",
+  "vehicles": {
+   "cargobike": 2,
+   "evan": 4,
+   "etruck18": 0
+  },
+  "trips": 17,
+  "driver_h": 24.0,
+  "staff": {
+   "hub_work_h": 3.5,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 6,
+   "offhours_share": 0.93
+  },
+  "km": 43.8,
+  "co2_lm": 0.1,
+  "co2_road": 32.9,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.26,
+   "hub_staff_bottom_up": 11.1,
+   "hub_space_staging": 4.86,
+   "hub_infra_and_fleet_parking": 2.49,
+   "lastmile_distance": 0.29,
+   "lastmile_time_driver_vehicle": 32.24,
+   "lastmile_chilled_surcharge": 2.77,
+   "lastmile_offhours_or_night": 10.11,
+   "lastmile_congestion": 2.47,
+   "hub_subtotal": 25.26,
+   "lastmile_subtotal": 47.87,
+   "total_excl_main_haul": 73.13
+  },
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "04:58",
+    "ret": "05:26",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.3,
+    "last_drop": "05:24"
+   },
+   {
+    "type": "evan",
+    "dep": "04:59",
+    "ret": "05:26",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.1,
+    "last_drop": "05:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "04:59",
+    "ret": "05:12",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 0.6,
+    "last_drop": "05:11"
+   },
+   {
+    "type": "evan",
+    "dep": "05:01",
+    "ret": "05:29",
+    "stops": 2,
+    "eup": 3.0,
+    "km": 1.5,
+    "last_drop": "05:27"
+   },
+   {
+    "type": "evan",
+    "dep": "05:10",
+    "ret": "05:47",
+    "stops": 3,
+    "eup": 3.0,
+    "km": 1.5,
+    "last_drop": "05:46"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:14",
+    "ret": "05:38",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 3.3,
+    "last_drop": "05:34"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:25",
+    "ret": "05:40",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 0.9,
+    "last_drop": "05:38"
+   },
+   {
+    "type": "evan",
+    "dep": "05:44",
+    "ret": "06:11",
+    "stops": 2,
+    "eup": 2.5,
+    "km": 1.6,
+    "last_drop": "06:09"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:51",
+    "ret": "06:10",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 2.0,
+    "last_drop": "06:08"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:53",
+    "ret": "06:19",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 4.7,
+    "last_drop": "06:09"
+   },
+   {
+    "type": "evan",
+    "dep": "06:02",
+    "ret": "06:41",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.7,
+    "last_drop": "06:34"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:23",
+    "ret": "06:51",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 3.9,
+    "last_drop": "06:43"
+   },
+   {
+    "type": "evan",
+    "dep": "06:26",
+    "ret": "07:03",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.3,
+    "last_drop": "07:00"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:32",
+    "ret": "06:56",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 4.2,
+    "last_drop": "06:47"
+   },
+   {
+    "type": "evan",
+    "dep": "06:56",
+    "ret": "07:32",
+    "stops": 3,
+    "eup": 3.0,
+    "km": 1.3,
+    "last_drop": "07:30"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:04",
+    "ret": "07:35",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 4.7,
+    "last_drop": "07:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:09",
+    "ret": "07:29",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 2.2,
+    "last_drop": "07:25"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS)",
+  "flags": [],
+  "secs": 24.0
+ },
+ {
+  "key": "S1|B_sihlpost_hb|0_CAFE_only|base",
+  "design": "S1",
+  "site": "B_sihlpost_hb",
+  "case": "0_CAFE_only",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 20.0,
+  "stops": 10,
+  "eup_per_stop": 2.0,
+  "hub": 38.35,
+  "last_mile": 35.01,
+  "chain": 73.36,
+  "road_ref": 85.06,
+  "road_best": 75.51,
+  "mh_ref": 11.7,
+  "mh_best": 2.15,
+  "road_s1_default": 131.42,
+  "road_ref_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 85.06,
+    "lead_time_avg_h": 1.77
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 5,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 75.51,
+    "lead_time_avg_h": 1.54
+   }
+  ],
+  "lt_road_common": 1.77,
+  "road_trucks_ref": 3,
+  "lt_chain": 2.05,
+  "lt_chain_max": 2.21,
+  "lt_road": 1.76,
+  "cutoff": "03:17",
+  "vehicles": {
+   "cargobike": 0,
+   "evan": 2,
+   "etruck18": 0
+  },
+  "trips": 5,
+  "driver_h": 8.0,
+  "staff": {
+   "hub_work_h": 1.9,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 2,
+   "offhours_share": 1.0
+  },
+  "km": 13.3,
+  "co2_lm": 0.12,
+  "co2_road": 20.52,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.39,
+   "hub_staff_bottom_up": 20.9,
+   "hub_space_staging": 7.77,
+   "hub_infra_and_fleet_parking": 2.74,
+   "lastmile_distance": 0.32,
+   "lastmile_time_driver_vehicle": 22.64,
+   "lastmile_chilled_surcharge": 2.19,
+   "lastmile_offhours_or_night": 7.48,
+   "lastmile_congestion": 2.38,
+   "hub_subtotal": 38.35,
+   "lastmile_subtotal": 35.01,
+   "total_excl_main_haul": 73.36
+  },
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "04:58",
+    "ret": "05:28",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.9,
+    "last_drop": "05:25"
+   },
+   {
+    "type": "evan",
+    "dep": "04:00",
+    "ret": "05:37",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.3,
+    "last_drop": "05:30"
+   },
+   {
+    "type": "evan",
+    "dep": "05:43",
+    "ret": "06:21",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.7,
+    "last_drop": "06:14"
+   },
+   {
+    "type": "evan",
+    "dep": "05:52",
+    "ret": "06:19",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.1,
+    "last_drop": "06:17"
+   },
+   {
+    "type": "evan",
+    "dep": "06:34",
+    "ret": "07:02",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.3,
+    "last_drop": "07:00"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (PARALLEL_CHEAPEST_INSERTION+GLS)",
+  "flags": [],
+  "secs": 20.0
+ },
+ {
+  "key": "S1|A2_pfingstweid|1_PHARMA|base",
+  "design": "S1",
+  "site": "A2_pfingstweid",
+  "case": "1_PHARMA",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 13.5,
+  "stops": 21,
+  "eup_per_stop": 0.64,
+  "hub": 46.93,
+  "last_mile": 82.46,
+  "chain": 129.4,
+  "road_ref": 139.72,
+  "road_best": 101.85,
+  "mh_ref": 10.32,
+  "mh_best": -27.55,
+  "road_s1_default": 289.91,
+  "road_ref_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 139.72,
+    "lead_time_avg_h": 2.0
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "tours": 4,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 101.85,
+    "lead_time_avg_h": 1.81
+   }
+  ],
+  "lt_road_common": 2.0,
+  "road_trucks_ref": 3,
+  "lt_chain": 2.5,
+  "lt_chain_max": 3.15,
+  "lt_road": 1.96,
+  "cutoff": "03:07",
+  "vehicles": {
+   "cargobike": 0,
+   "evan": 3,
+   "etruck18": 0
+  },
+  "trips": 4,
+  "driver_h": 12.0,
+  "staff": {
+   "hub_work_h": 1.3,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 3,
+   "offhours_share": 1.0
+  },
+  "km": 41.1,
+  "co2_lm": 0.55,
+  "co2_road": 50.86,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.13,
+   "hub_staff_bottom_up": 29.77,
+   "hub_space_staging": 6.37,
+   "hub_infra_and_fleet_parking": 4.11,
+   "lastmile_distance": 1.46,
+   "lastmile_time_driver_vehicle": 51.68,
+   "lastmile_chilled_surcharge": 6.49,
+   "lastmile_offhours_or_night": 17.24,
+   "lastmile_congestion": 5.6,
+   "hub_subtotal": 46.93,
+   "lastmile_subtotal": 82.46,
+   "total_excl_main_haul": 129.4
+  },
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "04:47",
+    "ret": "06:21",
+    "stops": 6,
+    "eup": 4.0,
+    "km": 10.3,
+    "last_drop": "06:09"
+   },
+   {
+    "type": "evan",
+    "dep": "04:48",
+    "ret": "06:30",
+    "stops": 7,
+    "eup": 3.5,
+    "km": 9.7,
+    "last_drop": "06:17"
+   },
+   {
+    "type": "evan",
+    "dep": "05:02",
+    "ret": "05:50",
+    "stops": 2,
+    "eup": 2.0,
+    "km": 8.7,
+    "last_drop": "05:37"
+   },
+   {
+    "type": "evan",
+    "dep": "06:05",
+    "ret": "07:45",
+    "stops": 6,
+    "eup": 4.0,
+    "km": 12.4,
+    "last_drop": "07:30"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS) [vans-only plan cheaper]",
+  "flags": [],
+  "secs": 20.0
+ },
+ {
+  "key": "S1|A2_pfingstweid|2_PHARMA+POST|base",
+  "design": "S1",
+  "site": "A2_pfingstweid",
+  "case": "2_PHARMA+POST",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 16.5,
+  "stops": 24,
+  "eup_per_stop": 0.69,
+  "hub": 39.65,
+  "last_mile": 71.31,
+  "chain": 110.95,
+  "road_ref": 144.63,
+  "road_best": 101.01,
+  "mh_ref": 33.68,
+  "mh_best": -9.94,
+  "road_s1_default": 269.42,
+  "road_ref_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 139.72,
+    "lead_time_avg_h": 2.0
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 166.7,
+    "lead_time_avg_h": 1.65
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "tours": 4,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 101.85,
+    "lead_time_avg_h": 1.81
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 97.23,
+    "lead_time_avg_h": 1.64
+   }
+  ],
+  "lt_road_common": 1.93,
+  "road_trucks_ref": 4,
+  "lt_chain": 2.5,
+  "lt_chain_max": 3.37,
+  "lt_road": 1.92,
+  "cutoff": "03:07",
+  "vehicles": {
+   "cargobike": 0,
+   "evan": 3,
+   "etruck18": 0
+  },
+  "trips": 5,
+  "driver_h": 12.0,
+  "staff": {
+   "hub_work_h": 1.6,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 3,
+   "offhours_share": 1.0
+  },
+  "km": 50.1,
+  "co2_lm": 0.55,
+  "co2_road": 47.91,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.1,
+   "hub_staff_bottom_up": 24.28,
+   "hub_space_staging": 5.35,
+   "hub_infra_and_fleet_parking": 3.37,
+   "lastmile_distance": 1.46,
+   "lastmile_time_driver_vehicle": 44.12,
+   "lastmile_chilled_surcharge": 6.28,
+   "lastmile_offhours_or_night": 14.61,
+   "lastmile_congestion": 4.84,
+   "hub_subtotal": 39.65,
+   "lastmile_subtotal": 71.31,
+   "total_excl_main_haul": 110.95
+  },
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "04:47",
+    "ret": "06:07",
+    "stops": 5,
+    "eup": 4.0,
+    "km": 9.0,
+    "last_drop": "05:55"
+   },
+   {
+    "type": "evan",
+    "dep": "04:48",
+    "ret": "06:42",
+    "stops": 8,
+    "eup": 4.0,
+    "km": 10.3,
+    "last_drop": "06:29"
+   },
+   {
+    "type": "evan",
+    "dep": "04:48",
+    "ret": "05:23",
+    "stops": 1,
+    "eup": 0.5,
+    "km": 8.2,
+    "last_drop": "05:10"
+   },
+   {
+    "type": "evan",
+    "dep": "05:38",
+    "ret": "07:18",
+    "stops": 6,
+    "eup": 4.0,
+    "km": 12.4,
+    "last_drop": "07:01"
+   },
+   {
+    "type": "evan",
+    "dep": "06:22",
+    "ret": "07:37",
+    "stops": 4,
+    "eup": 4.0,
+    "km": 10.2,
+    "last_drop": "07:24"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (PARALLEL_CHEAPEST_INSERTION+GLS) [vans-only plan cheaper]",
+  "flags": [],
+  "secs": 20.0
+ },
+ {
+  "key": "S1|A2_pfingstweid|3_PHARMA+POST+CAFE|base",
+  "design": "S1",
+  "site": "A2_pfingstweid",
+  "case": "3_PHARMA+POST+CAFE",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 36.5,
+  "stops": 34,
+  "eup_per_stop": 1.07,
+  "hub": 23.37,
+  "last_mile": 54.14,
+  "chain": 77.51,
+  "road_ref": 111.99,
+  "road_best": 87.04,
+  "mh_ref": 34.48,
+  "mh_best": 9.53,
+  "road_s1_default": 193.81,
+  "road_ref_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 85.06,
+    "lead_time_avg_h": 1.77
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 139.72,
+    "lead_time_avg_h": 2.0
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 166.7,
+    "lead_time_avg_h": 1.65
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 5,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 75.51,
+    "lead_time_avg_h": 1.54
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "tours": 4,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 101.85,
+    "lead_time_avg_h": 1.81
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 97.23,
+    "lead_time_avg_h": 1.64
+   }
+  ],
+  "lt_road_common": 1.84,
+  "road_trucks_ref": 7,
+  "lt_chain": 2.75,
+  "lt_chain_max": 4.14,
+  "lt_road": 1.83,
+  "cutoff": "02:58",
+  "vehicles": {
+   "cargobike": 1,
+   "evan": 3,
+   "etruck18": 1
+  },
+  "trips": 8,
+  "driver_h": 20.0,
+  "staff": {
+   "hub_work_h": 3.5,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 5,
+   "offhours_share": 1.0
+  },
+  "km": 82.1,
+  "co2_lm": 0.39,
+  "co2_road": 32.9,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.26,
+   "hub_staff_bottom_up": 11.24,
+   "hub_space_staging": 3.1,
+   "hub_infra_and_fleet_parking": 2.22,
+   "lastmile_distance": 1.15,
+   "lastmile_time_driver_vehicle": 33.73,
+   "lastmile_chilled_surcharge": 4.62,
+   "lastmile_offhours_or_night": 11.36,
+   "lastmile_congestion": 3.28,
+   "hub_subtotal": 23.37,
+   "lastmile_subtotal": 54.14,
+   "total_excl_main_haul": 77.51
+  },
+  "trip_list": [
+   {
+    "type": "cargobike",
+    "dep": "04:42",
+    "ret": "05:29",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 8.3,
+    "last_drop": "05:11"
+   },
+   {
+    "type": "evan",
+    "dep": "04:43",
+    "ret": "06:04",
+    "stops": 4,
+    "eup": 4.0,
+    "km": 12.5,
+    "last_drop": "05:45"
+   },
+   {
+    "type": "evan",
+    "dep": "04:47",
+    "ret": "05:58",
+    "stops": 4,
+    "eup": 4.0,
+    "km": 9.4,
+    "last_drop": "05:45"
+   },
+   {
+    "type": "evan",
+    "dep": "04:48",
+    "ret": "05:00",
+    "stops": 4,
+    "eup": 4.0,
+    "km": 9.5,
+    "last_drop": "05:47"
+   },
+   {
+    "type": "etruck18",
+    "dep": "05:00",
+    "ret": "07:26",
+    "stops": 9,
+    "eup": 15.0,
+    "km": 12.6,
+    "last_drop": "07:07"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:42",
+    "ret": "06:30",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 8.7,
+    "last_drop": "06:12"
+   },
+   {
+    "type": "evan",
+    "dep": "06:13",
+    "ret": "07:25",
+    "stops": 4,
+    "eup": 3.5,
+    "km": 9.4,
+    "last_drop": "07:12"
+   },
+   {
+    "type": "evan",
+    "dep": "06:19",
+    "ret": "07:49",
+    "stops": 5,
+    "eup": 4.0,
+    "km": 11.9,
+    "last_drop": "07:35"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS)",
+  "flags": [],
+  "secs": 24.0
+ },
+ {
+  "key": "S1|A2_pfingstweid|0_CAFE_only|base",
+  "design": "S1",
+  "site": "A2_pfingstweid",
+  "case": "0_CAFE_only",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 20.0,
+  "stops": 10,
+  "eup_per_stop": 2.0,
+  "hub": 35.75,
+  "last_mile": 46.35,
+  "chain": 82.1,
+  "road_ref": 85.06,
+  "road_best": 75.51,
+  "mh_ref": 2.96,
+  "mh_best": -6.59,
+  "road_s1_default": 131.42,
+  "road_ref_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 85.06,
+    "lead_time_avg_h": 1.77
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 5,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 75.51,
+    "lead_time_avg_h": 1.54
+   }
+  ],
+  "lt_road_common": 1.77,
+  "road_trucks_ref": 3,
+  "lt_chain": 2.71,
+  "lt_chain_max": 3.63,
+  "lt_road": 1.76,
+  "cutoff": "03:01",
+  "vehicles": {
+   "cargobike": 0,
+   "evan": 1,
+   "etruck18": 1
+  },
+  "trips": 3,
+  "driver_h": 8.0,
+  "staff": {
+   "hub_work_h": 1.9,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 2,
+   "offhours_share": 1.0
+  },
+  "km": 29.6,
+  "co2_lm": 0.37,
+  "co2_road": 20.52,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.39,
+   "hub_staff_bottom_up": 20.9,
+   "hub_space_staging": 5.0,
+   "hub_infra_and_fleet_parking": 2.9,
+   "lastmile_distance": 1.17,
+   "lastmile_time_driver_vehicle": 28.4,
+   "lastmile_chilled_surcharge": 3.58,
+   "lastmile_offhours_or_night": 10.06,
+   "lastmile_congestion": 3.15,
+   "hub_subtotal": 35.75,
+   "lastmile_subtotal": 46.35,
+   "total_excl_main_haul": 82.1
+  },
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "04:47",
+    "ret": "05:37",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 8.6,
+    "last_drop": "05:24"
+   },
+   {
+    "type": "etruck18",
+    "dep": "05:00",
+    "ret": "06:53",
+    "stops": 6,
+    "eup": 12.0,
+    "km": 12.4,
+    "last_drop": "06:38"
+   },
+   {
+    "type": "evan",
+    "dep": "05:52",
+    "ret": "06:42",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 8.6,
+    "last_drop": "06:30"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS)",
+  "flags": [],
+  "secs": 20.0
+ },
+ {
+  "key": "S1|BINZ_c|1_PHARMA|base",
+  "design": "S1",
+  "site": "BINZ_c",
+  "case": "1_PHARMA",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 13.5,
+  "stops": 21,
+  "eup_per_stop": 0.64,
+  "hub": 47.46,
+  "last_mile": 76.96,
+  "chain": 124.42,
+  "road_ref": 139.72,
+  "road_best": 101.85,
+  "mh_ref": 15.3,
+  "mh_best": -22.57,
+  "road_s1_default": 289.91,
+  "road_ref_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 139.72,
+    "lead_time_avg_h": 2.0
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "tours": 4,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 101.85,
+    "lead_time_avg_h": 1.81
+   }
+  ],
+  "lt_road_common": 2.0,
+  "road_trucks_ref": 3,
+  "lt_chain": 2.46,
+  "lt_chain_max": 3.01,
+  "lt_road": 1.96,
+  "cutoff": "03:09",
+  "vehicles": {
+   "cargobike": 0,
+   "evan": 3,
+   "etruck18": 0
+  },
+  "trips": 4,
+  "driver_h": 12.0,
+  "staff": {
+   "hub_work_h": 1.3,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 3,
+   "offhours_share": 1.0
+  },
+  "km": 32.6,
+  "co2_lm": 0.44,
+  "co2_road": 50.86,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.13,
+   "hub_staff_bottom_up": 29.77,
+   "hub_space_staging": 6.77,
+   "hub_infra_and_fleet_parking": 4.25,
+   "lastmile_distance": 1.16,
+   "lastmile_time_driver_vehicle": 50.97,
+   "lastmile_chilled_surcharge": 5.99,
+   "lastmile_offhours_or_night": 13.61,
+   "lastmile_congestion": 5.22,
+   "hub_subtotal": 47.46,
+   "lastmile_subtotal": 76.96,
+   "total_excl_main_haul": 124.42
+  },
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "04:50",
+    "ret": "06:16",
+    "stops": 6,
+    "eup": 4.0,
+    "km": 8.0,
+    "last_drop": "06:06"
+   },
+   {
+    "type": "evan",
+    "dep": "05:03",
+    "ret": "06:33",
+    "stops": 6,
+    "eup": 4.0,
+    "km": 9.2,
+    "last_drop": "06:23"
+   },
+   {
+    "type": "evan",
+    "dep": "06:12",
+    "ret": "07:41",
+    "stops": 6,
+    "eup": 4.0,
+    "km": 8.7,
+    "last_drop": "07:30"
+   },
+   {
+    "type": "evan",
+    "dep": "06:48",
+    "ret": "07:40",
+    "stops": 3,
+    "eup": 1.5,
+    "km": 6.7,
+    "last_drop": "07:30"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS) [vans-only plan cheaper]",
+  "flags": [],
+  "secs": 20.0
+ },
+ {
+  "key": "S1|BINZ_c|2_PHARMA+POST|base",
+  "design": "S1",
+  "site": "BINZ_c",
+  "case": "2_PHARMA+POST",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 16.5,
+  "stops": 24,
+  "eup_per_stop": 0.69,
+  "hub": 39.58,
+  "last_mile": 67.75,
+  "chain": 107.32,
+  "road_ref": 144.63,
+  "road_best": 101.01,
+  "mh_ref": 37.31,
+  "mh_best": -6.31,
+  "road_s1_default": 269.42,
+  "road_ref_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 139.72,
+    "lead_time_avg_h": 2.0
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 166.7,
+    "lead_time_avg_h": 1.65
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "tours": 4,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 101.85,
+    "lead_time_avg_h": 1.81
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 97.23,
+    "lead_time_avg_h": 1.64
+   }
+  ],
+  "lt_road_common": 1.93,
+  "road_trucks_ref": 4,
+  "lt_chain": 2.28,
+  "lt_chain_max": 2.96,
+  "lt_road": 1.92,
+  "cutoff": "03:09",
+  "vehicles": {
+   "cargobike": 2,
+   "evan": 2,
+   "etruck18": 0
+  },
+  "trips": 8,
+  "driver_h": 16.0,
+  "staff": {
+   "hub_work_h": 1.6,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 4,
+   "offhours_share": 1.0
+  },
+  "km": 61.8,
+  "co2_lm": 0.29,
+  "co2_road": 47.91,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.1,
+   "hub_staff_bottom_up": 24.28,
+   "hub_space_staging": 5.69,
+   "hub_infra_and_fleet_parking": 2.96,
+   "lastmile_distance": 0.89,
+   "lastmile_time_driver_vehicle": 46.81,
+   "lastmile_chilled_surcharge": 5.34,
+   "lastmile_offhours_or_night": 11.87,
+   "lastmile_congestion": 2.85,
+   "hub_subtotal": 39.58,
+   "lastmile_subtotal": 67.75,
+   "total_excl_main_haul": 107.32
+  },
+  "trip_list": [
+   {
+    "type": "cargobike",
+    "dep": "04:45",
+    "ret": "05:26",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 6.9,
+    "last_drop": "05:11"
+   },
+   {
+    "type": "evan",
+    "dep": "04:50",
+    "ret": "05:55",
+    "stops": 4,
+    "eup": 3.5,
+    "km": 7.3,
+    "last_drop": "05:46"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:09",
+    "ret": "05:47",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 6.5,
+    "last_drop": "05:34"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:39",
+    "ret": "06:25",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 8.2,
+    "last_drop": "06:11"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:00",
+    "ret": "06:43",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 7.3,
+    "last_drop": "06:27"
+   },
+   {
+    "type": "evan",
+    "dep": "06:10",
+    "ret": "07:18",
+    "stops": 4,
+    "eup": 4.0,
+    "km": 8.2,
+    "last_drop": "07:07"
+   },
+   {
+    "type": "evan",
+    "dep": "06:13",
+    "ret": "07:42",
+    "stops": 6,
+    "eup": 4.0,
+    "km": 8.7,
+    "last_drop": "07:30"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:56",
+    "ret": "07:43",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 8.6,
+    "last_drop": "07:25"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS)",
+  "flags": [],
+  "secs": 20.0
+ },
+ {
+  "key": "S1|BINZ_c|3_PHARMA+POST+CAFE|base",
+  "design": "S1",
+  "site": "BINZ_c",
+  "case": "3_PHARMA+POST+CAFE",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 36.5,
+  "stops": 34,
+  "eup_per_stop": 1.07,
+  "hub": 23.48,
+  "last_mile": 47.48,
+  "chain": 70.96,
+  "road_ref": 111.99,
+  "road_best": 87.04,
+  "mh_ref": 41.03,
+  "mh_best": 16.08,
+  "road_s1_default": 193.81,
+  "road_ref_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 85.06,
+    "lead_time_avg_h": 1.77
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 139.72,
+    "lead_time_avg_h": 2.0
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 166.7,
+    "lead_time_avg_h": 1.65
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 5,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 75.51,
+    "lead_time_avg_h": 1.54
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "tours": 4,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 101.85,
+    "lead_time_avg_h": 1.81
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 97.23,
+    "lead_time_avg_h": 1.64
+   }
+  ],
+  "lt_road_common": 1.84,
+  "road_trucks_ref": 7,
+  "lt_chain": 2.57,
+  "lt_chain_max": 4.05,
+  "lt_road": 1.83,
+  "cutoff": "03:09",
+  "vehicles": {
+   "cargobike": 2,
+   "evan": 2,
+   "etruck18": 1
+  },
+  "trips": 11,
+  "driver_h": 20.0,
+  "staff": {
+   "hub_work_h": 3.5,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 5,
+   "offhours_share": 0.95
+  },
+  "km": 85.2,
+  "co2_lm": 0.26,
+  "co2_road": 32.9,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.26,
+   "hub_staff_bottom_up": 11.13,
+   "hub_space_staging": 3.26,
+   "hub_infra_and_fleet_parking": 2.28,
+   "lastmile_distance": 0.82,
+   "lastmile_time_driver_vehicle": 31.22,
+   "lastmile_chilled_surcharge": 4.13,
+   "lastmile_offhours_or_night": 8.88,
+   "lastmile_congestion": 2.44,
+   "hub_subtotal": 23.48,
+   "lastmile_subtotal": 47.48,
+   "total_excl_main_haul": 70.96
+  },
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "05:00",
+    "ret": "05:59",
+    "stops": 3,
+    "eup": 4.0,
+    "km": 8.3,
+    "last_drop": "05:47"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:06",
+    "ret": "05:47",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 6.9,
+    "last_drop": "05:32"
+   },
+   {
+    "type": "etruck18",
+    "dep": "05:11",
+    "ret": "07:24",
+    "stops": 9,
+    "eup": 14.5,
+    "km": 8.6,
+    "last_drop": "07:12"
+   },
+   {
+    "type": "evan",
+    "dep": "05:18",
+    "ret": "06:05",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 7.9,
+    "last_drop": "05:54"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:19",
+    "ret": "05:59",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 6.8,
+    "last_drop": "05:44"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:00",
+    "ret": "06:46",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 8.2,
+    "last_drop": "06:28"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:12",
+    "ret": "06:50",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 6.5,
+    "last_drop": "06:37"
+   },
+   {
+    "type": "evan",
+    "dep": "06:14",
+    "ret": "07:12",
+    "stops": 3,
+    "eup": 4.0,
+    "km": 8.2,
+    "last_drop": "07:00"
+   },
+   {
+    "type": "evan",
+    "dep": "06:20",
+    "ret": "07:41",
+    "stops": 5,
+    "eup": 4.0,
+    "km": 8.9,
+    "last_drop": "07:30"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:59",
+    "ret": "07:40",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 7.1,
+    "last_drop": "07:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:03",
+    "ret": "07:48",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 7.8,
+    "last_drop": "07:31"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS)",
+  "flags": [],
+  "secs": 24.0
+ },
+ {
+  "key": "S1|BINZ_c|0_CAFE_only|base",
+  "design": "S1",
+  "site": "BINZ_c",
+  "case": "0_CAFE_only",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 20.0,
+  "stops": 10,
+  "eup_per_stop": 2.0,
+  "hub": 36.06,
+  "last_mile": 43.92,
+  "chain": 79.98,
+  "road_ref": 85.06,
+  "road_best": 75.51,
+  "mh_ref": 5.08,
+  "mh_best": -4.47,
+  "road_s1_default": 131.42,
+  "road_ref_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 85.06,
+    "lead_time_avg_h": 1.77
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 5,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 75.51,
+    "lead_time_avg_h": 1.54
+   }
+  ],
+  "lt_road_common": 1.77,
+  "road_trucks_ref": 3,
+  "lt_chain": 2.63,
+  "lt_chain_max": 3.44,
+  "lt_road": 1.76,
+  "cutoff": "03:07",
+  "vehicles": {
+   "cargobike": 0,
+   "evan": 1,
+   "etruck18": 1
+  },
+  "trips": 3,
+  "driver_h": 8.0,
+  "staff": {
+   "hub_work_h": 1.9,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 2,
+   "offhours_share": 1.0
+  },
+  "km": 25.3,
+  "co2_lm": 0.3,
+  "co2_road": 20.52,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.39,
+   "hub_staff_bottom_up": 20.9,
+   "hub_space_staging": 5.22,
+   "hub_infra_and_fleet_parking": 2.99,
+   "lastmile_distance": 0.92,
+   "lastmile_time_driver_vehicle": 28.0,
+   "lastmile_chilled_surcharge": 3.31,
+   "lastmile_offhours_or_night": 8.7,
+   "lastmile_congestion": 2.98,
+   "hub_subtotal": 36.06,
+   "lastmile_subtotal": 43.92,
+   "total_excl_main_haul": 79.98
+  },
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "04:48",
+    "ret": "05:36",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 8.1,
+    "last_drop": "05:25"
+   },
+   {
+    "type": "etruck18",
+    "dep": "05:33",
+    "ret": "07:13",
+    "stops": 6,
+    "eup": 12.0,
+    "km": 8.5,
+    "last_drop": "07:00"
+   },
+   {
+    "type": "evan",
+    "dep": "05:52",
+    "ret": "06:41",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 8.7,
+    "last_drop": "06:31"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS)",
+  "flags": [],
+  "secs": 20.0
+ },
+ {
+  "key": "S1|B_sihlpost_hb|3_PHARMA+POST+CAFE|SENS chilled passive covers",
+  "design": "S1",
+  "site": "B_sihlpost_hb",
+  "case": "3_PHARMA+POST+CAFE",
+  "overrides": {
+   "chilled_mode": "passive",
+   "detour_factor": 1.5
+  },
+  "eup": 36.5,
+  "stops": 34,
+  "eup_per_stop": 1.07,
+  "hub": 25.26,
+  "last_mile": 43.35,
+  "chain": 68.61,
+  "road_ref": 111.99,
+  "road_best": 87.04,
+  "mh_ref": 43.38,
+  "mh_best": 18.43,
+  "road_s1_default": 193.81,
+  "road_ref_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 85.06,
+    "lead_time_avg_h": 1.77
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 139.72,
+    "lead_time_avg_h": 2.0
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 166.7,
+    "lead_time_avg_h": 1.65
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 5,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 75.51,
+    "lead_time_avg_h": 1.54
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "tours": 4,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 101.85,
+    "lead_time_avg_h": 1.81
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 97.23,
+    "lead_time_avg_h": 1.64
+   }
+  ],
+  "lt_road_common": 1.84,
+  "road_trucks_ref": 7,
+  "lt_chain": 2.01,
+  "lt_chain_max": 2.27,
+  "lt_road": 1.83,
+  "cutoff": "03:17",
+  "vehicles": {
+   "cargobike": 2,
+   "evan": 4,
+   "etruck18": 0
+  },
+  "trips": 17,
+  "driver_h": 24.0,
+  "staff": {
+   "hub_work_h": 3.5,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 6,
+   "offhours_share": 0.93
+  },
+  "km": 43.7,
+  "co2_lm": 0.09,
+  "co2_road": 32.9,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.26,
+   "hub_staff_bottom_up": 11.1,
+   "hub_space_staging": 4.86,
+   "hub_infra_and_fleet_parking": 2.49,
+   "lastmile_distance": 0.28,
+   "lastmile_time_driver_vehicle": 32.24,
+   "lastmile_chilled_surcharge": 0.4,
+   "lastmile_offhours_or_night": 8.24,
+   "lastmile_congestion": 2.19,
+   "hub_subtotal": 25.26,
+   "lastmile_subtotal": 43.35,
+   "total_excl_main_haul": 68.61
+  },
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "04:59",
+    "ret": "05:26",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.1,
+    "last_drop": "05:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "04:59",
+    "ret": "05:12",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 0.6,
+    "last_drop": "05:11"
+   },
+   {
+    "type": "evan",
+    "dep": "05:01",
+    "ret": "05:29",
+    "stops": 2,
+    "eup": 3.0,
+    "km": 1.5,
+    "last_drop": "05:27"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:14",
+    "ret": "05:38",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 3.3,
+    "last_drop": "05:34"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:25",
+    "ret": "05:40",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 0.9,
+    "last_drop": "05:38"
+   },
+   {
+    "type": "evan",
+    "dep": "05:31",
+    "ret": "06:09",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.7,
+    "last_drop": "06:02"
+   },
+   {
+    "type": "evan",
+    "dep": "05:41",
+    "ret": "06:07",
+    "stops": 2,
+    "eup": 3.0,
+    "km": 1.2,
+    "last_drop": "06:06"
+   },
+   {
+    "type": "evan",
+    "dep": "05:44",
+    "ret": "06:11",
+    "stops": 2,
+    "eup": 2.5,
+    "km": 1.6,
+    "last_drop": "06:09"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:51",
+    "ret": "06:10",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 2.0,
+    "last_drop": "06:08"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:53",
+    "ret": "06:19",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 4.7,
+    "last_drop": "06:09"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:23",
+    "ret": "06:51",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 3.9,
+    "last_drop": "06:43"
+   },
+   {
+    "type": "evan",
+    "dep": "06:24",
+    "ret": "07:02",
+    "stops": 3,
+    "eup": 4.0,
+    "km": 1.3,
+    "last_drop": "07:00"
+   },
+   {
+    "type": "evan",
+    "dep": "06:26",
+    "ret": "07:03",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.3,
+    "last_drop": "07:00"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:32",
+    "ret": "06:56",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 4.2,
+    "last_drop": "06:47"
+   },
+   {
+    "type": "evan",
+    "dep": "06:36",
+    "ret": "07:13",
+    "stops": 3,
+    "eup": 3.0,
+    "km": 1.5,
+    "last_drop": "07:11"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:04",
+    "ret": "07:35",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 4.7,
+    "last_drop": "07:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:09",
+    "ret": "07:29",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 2.2,
+    "last_drop": "07:25"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS)",
+  "flags": [],
+  "secs": 24.0
+ },
+ {
+  "key": "S1|B_sihlpost_hb|3_PHARMA+POST+CAFE|SENS staff 94 CHF/h (market)",
+  "design": "S1",
+  "site": "B_sihlpost_hb",
+  "case": "3_PHARMA+POST+CAFE",
+  "overrides": {
+   "staff_rate_chf_h": 94.0,
+   "detour_factor": 1.5
+  },
+  "eup": 36.5,
+  "stops": 34,
+  "eup_per_stop": 1.07,
+  "hub": 42.73,
+  "last_mile": 45.86,
+  "chain": 88.58,
+  "road_ref": 111.99,
+  "road_best": 87.04,
+  "mh_ref": 23.41,
+  "mh_best": -1.54,
+  "road_s1_default": 193.81,
+  "road_ref_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 85.06,
+    "lead_time_avg_h": 1.77
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 139.72,
+    "lead_time_avg_h": 2.0
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 166.7,
+    "lead_time_avg_h": 1.65
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 5,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 75.51,
+    "lead_time_avg_h": 1.54
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "tours": 4,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 101.85,
+    "lead_time_avg_h": 1.81
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 97.23,
+    "lead_time_avg_h": 1.64
+   }
+  ],
+  "lt_road_common": 1.84,
+  "road_trucks_ref": 7,
+  "lt_chain": 2.01,
+  "lt_chain_max": 2.27,
+  "lt_road": 1.83,
+  "cutoff": "03:17",
+  "vehicles": {
+   "cargobike": 2,
+   "evan": 4,
+   "etruck18": 0
+  },
+  "trips": 17,
+  "driver_h": 24.0,
+  "staff": {
+   "hub_work_h": 3.5,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 6,
+   "offhours_share": 0.93
+  },
+  "km": 43.7,
+  "co2_lm": 0.09,
+  "co2_road": 32.9,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.26,
+   "hub_staff_bottom_up": 28.57,
+   "hub_space_staging": 4.86,
+   "hub_infra_and_fleet_parking": 2.49,
+   "lastmile_distance": 0.28,
+   "lastmile_time_driver_vehicle": 32.24,
+   "lastmile_chilled_surcharge": 2.76,
+   "lastmile_offhours_or_night": 8.24,
+   "lastmile_congestion": 2.33,
+   "hub_subtotal": 42.73,
+   "lastmile_subtotal": 45.86,
+   "total_excl_main_haul": 88.58
+  },
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "04:59",
+    "ret": "05:26",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.1,
+    "last_drop": "05:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "04:59",
+    "ret": "05:12",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 0.6,
+    "last_drop": "05:11"
+   },
+   {
+    "type": "evan",
+    "dep": "05:01",
+    "ret": "05:29",
+    "stops": 2,
+    "eup": 3.0,
+    "km": 1.5,
+    "last_drop": "05:27"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:14",
+    "ret": "05:38",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 3.3,
+    "last_drop": "05:34"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:25",
+    "ret": "05:40",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 0.9,
+    "last_drop": "05:38"
+   },
+   {
+    "type": "evan",
+    "dep": "05:31",
+    "ret": "06:09",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.7,
+    "last_drop": "06:02"
+   },
+   {
+    "type": "evan",
+    "dep": "05:41",
+    "ret": "06:07",
+    "stops": 2,
+    "eup": 3.0,
+    "km": 1.2,
+    "last_drop": "06:06"
+   },
+   {
+    "type": "evan",
+    "dep": "05:44",
+    "ret": "06:11",
+    "stops": 2,
+    "eup": 2.5,
+    "km": 1.6,
+    "last_drop": "06:09"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:51",
+    "ret": "06:10",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 2.0,
+    "last_drop": "06:08"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:53",
+    "ret": "06:19",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 4.7,
+    "last_drop": "06:09"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:23",
+    "ret": "06:51",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 3.9,
+    "last_drop": "06:43"
+   },
+   {
+    "type": "evan",
+    "dep": "06:24",
+    "ret": "07:02",
+    "stops": 3,
+    "eup": 4.0,
+    "km": 1.3,
+    "last_drop": "07:00"
+   },
+   {
+    "type": "evan",
+    "dep": "06:26",
+    "ret": "07:03",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.3,
+    "last_drop": "07:00"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:32",
+    "ret": "06:56",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 4.2,
+    "last_drop": "06:47"
+   },
+   {
+    "type": "evan",
+    "dep": "06:36",
+    "ret": "07:13",
+    "stops": 3,
+    "eup": 3.0,
+    "km": 1.5,
+    "last_drop": "07:11"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:04",
+    "ret": "07:35",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 4.7,
+    "last_drop": "07:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:09",
+    "ret": "07:29",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 2.2,
+    "last_drop": "07:25"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS)",
+  "flags": [],
+  "secs": 24.0
+ },
+ {
+  "key": "S1|B_sihlpost_hb|3_PHARMA+POST+CAFE|SENS off-hours legal 10% (both sides)",
+  "design": "S1",
+  "site": "B_sihlpost_hb",
+  "case": "3_PHARMA+POST+CAFE",
+  "overrides": {
+   "offhours_mode": "legal",
+   "detour_factor": 1.5
+  },
+  "eup": 36.5,
+  "stops": 34,
+  "eup_per_stop": 1.07,
+  "hub": 23.5,
+  "last_mile": 37.75,
+  "chain": 61.24,
+  "road_ref": 94.46,
+  "road_best": 71.74,
+  "mh_ref": 33.22,
+  "mh_best": 10.5,
+  "road_s1_default": 165.74,
+  "road_ref_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 70.41,
+    "lead_time_avg_h": 1.77
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 117.5,
+    "lead_time_avg_h": 2.0
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 151.12,
+    "lead_time_avg_h": 1.65
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 5,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 61.04,
+    "lead_time_avg_h": 1.54
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "tours": 4,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 84.34,
+    "lead_time_avg_h": 1.81
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 86.36,
+    "lead_time_avg_h": 1.64
+   }
+  ],
+  "lt_road_common": 1.84,
+  "road_trucks_ref": 7,
+  "lt_chain": 2.01,
+  "lt_chain_max": 2.27,
+  "lt_road": 1.83,
+  "cutoff": "03:17",
+  "vehicles": {
+   "cargobike": 2,
+   "evan": 4,
+   "etruck18": 0
+  },
+  "trips": 17,
+  "driver_h": 24.0,
+  "staff": {
+   "hub_work_h": 3.5,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 6,
+   "offhours_share": 0.93
+  },
+  "km": 43.7,
+  "co2_lm": 0.09,
+  "co2_road": 32.9,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.26,
+   "hub_staff_bottom_up": 9.34,
+   "hub_space_staging": 4.86,
+   "hub_infra_and_fleet_parking": 2.49,
+   "lastmile_distance": 0.28,
+   "lastmile_time_driver_vehicle": 32.24,
+   "lastmile_chilled_surcharge": 2.76,
+   "lastmile_offhours_or_night": 0.55,
+   "lastmile_congestion": 1.91,
+   "hub_subtotal": 23.5,
+   "lastmile_subtotal": 37.75,
+   "total_excl_main_haul": 61.24
+  },
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "04:59",
+    "ret": "05:26",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.1,
+    "last_drop": "05:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "04:59",
+    "ret": "05:12",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 0.6,
+    "last_drop": "05:11"
+   },
+   {
+    "type": "evan",
+    "dep": "05:01",
+    "ret": "05:29",
+    "stops": 2,
+    "eup": 3.0,
+    "km": 1.5,
+    "last_drop": "05:27"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:14",
+    "ret": "05:38",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 3.3,
+    "last_drop": "05:34"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:25",
+    "ret": "05:40",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 0.9,
+    "last_drop": "05:38"
+   },
+   {
+    "type": "evan",
+    "dep": "05:31",
+    "ret": "06:09",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.7,
+    "last_drop": "06:02"
+   },
+   {
+    "type": "evan",
+    "dep": "05:41",
+    "ret": "06:07",
+    "stops": 2,
+    "eup": 3.0,
+    "km": 1.2,
+    "last_drop": "06:06"
+   },
+   {
+    "type": "evan",
+    "dep": "05:44",
+    "ret": "06:11",
+    "stops": 2,
+    "eup": 2.5,
+    "km": 1.6,
+    "last_drop": "06:09"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:51",
+    "ret": "06:10",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 2.0,
+    "last_drop": "06:08"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:53",
+    "ret": "06:19",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 4.7,
+    "last_drop": "06:09"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:23",
+    "ret": "06:51",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 3.9,
+    "last_drop": "06:43"
+   },
+   {
+    "type": "evan",
+    "dep": "06:24",
+    "ret": "07:02",
+    "stops": 3,
+    "eup": 4.0,
+    "km": 1.3,
+    "last_drop": "07:00"
+   },
+   {
+    "type": "evan",
+    "dep": "06:26",
+    "ret": "07:03",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.3,
+    "last_drop": "07:00"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:32",
+    "ret": "06:56",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 4.2,
+    "last_drop": "06:47"
+   },
+   {
+    "type": "evan",
+    "dep": "06:36",
+    "ret": "07:13",
+    "stops": 3,
+    "eup": 3.0,
+    "km": 1.5,
+    "last_drop": "07:11"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:04",
+    "ret": "07:35",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 4.7,
+    "last_drop": "07:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:09",
+    "ret": "07:29",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 2.2,
+    "last_drop": "07:25"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS)",
+  "flags": [],
+  "secs": 24.0
+ },
+ {
+  "key": "S1|B_sihlpost_hb|3_PHARMA+POST+CAFE|SENS handling level high",
+  "design": "S1",
+  "site": "B_sihlpost_hb",
+  "case": "3_PHARMA+POST+CAFE",
+  "overrides": {
+   "level": "high",
+   "detour_factor": 1.5
+  },
+  "eup": 36.5,
+  "stops": 34,
+  "eup_per_stop": 1.07,
+  "hub": 43.07,
+  "last_mile": 47.87,
+  "chain": 90.94,
+  "road_ref": 111.99,
+  "road_best": 87.04,
+  "mh_ref": 21.05,
+  "mh_best": -3.9,
+  "road_s1_default": 193.81,
+  "road_ref_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 85.06,
+    "lead_time_avg_h": 1.77
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 139.72,
+    "lead_time_avg_h": 2.0
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 166.7,
+    "lead_time_avg_h": 1.65
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 5,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 75.51,
+    "lead_time_avg_h": 1.54
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "tours": 4,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 101.85,
+    "lead_time_avg_h": 1.81
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 97.23,
+    "lead_time_avg_h": 1.64
+   }
+  ],
+  "lt_road_common": 1.84,
+  "road_trucks_ref": 7,
+  "lt_chain": 2.22,
+  "lt_chain_max": 2.48,
+  "lt_road": 1.83,
+  "cutoff": "03:04",
+  "vehicles": {
+   "cargobike": 2,
+   "evan": 4,
+   "etruck18": 0
+  },
+  "trips": 17,
+  "driver_h": 24.0,
+  "staff": {
+   "hub_work_h": 7.7,
+   "hub_paid_h": 7.7,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 6,
+   "offhours_share": 0.95
+  },
+  "km": 43.8,
+  "co2_lm": 0.1,
+  "co2_road": 32.9,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 10.8,
+   "hub_chilled_handling_rates": 0.76,
+   "hub_staff_bottom_up": 17.36,
+   "hub_space_staging": 9.32,
+   "hub_infra_and_fleet_parking": 4.84,
+   "lastmile_distance": 0.29,
+   "lastmile_time_driver_vehicle": 32.24,
+   "lastmile_chilled_surcharge": 2.77,
+   "lastmile_offhours_or_night": 10.11,
+   "lastmile_congestion": 2.47,
+   "hub_subtotal": 43.07,
+   "lastmile_subtotal": 47.87,
+   "total_excl_main_haul": 90.94
+  },
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "04:58",
+    "ret": "05:26",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.3,
+    "last_drop": "05:24"
+   },
+   {
+    "type": "evan",
+    "dep": "04:59",
+    "ret": "05:26",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.1,
+    "last_drop": "05:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "04:59",
+    "ret": "05:12",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 0.6,
+    "last_drop": "05:11"
+   },
+   {
+    "type": "evan",
+    "dep": "05:01",
+    "ret": "05:29",
+    "stops": 2,
+    "eup": 3.0,
+    "km": 1.5,
+    "last_drop": "05:27"
+   },
+   {
+    "type": "evan",
+    "dep": "05:10",
+    "ret": "05:47",
+    "stops": 3,
+    "eup": 3.0,
+    "km": 1.5,
+    "last_drop": "05:46"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:14",
+    "ret": "05:38",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 3.3,
+    "last_drop": "05:34"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:25",
+    "ret": "05:40",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 0.9,
+    "last_drop": "05:38"
+   },
+   {
+    "type": "evan",
+    "dep": "05:44",
+    "ret": "06:11",
+    "stops": 2,
+    "eup": 2.5,
+    "km": 1.6,
+    "last_drop": "06:09"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:51",
+    "ret": "06:10",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 2.0,
+    "last_drop": "06:08"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:53",
+    "ret": "06:19",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 4.7,
+    "last_drop": "06:09"
+   },
+   {
+    "type": "evan",
+    "dep": "06:02",
+    "ret": "06:41",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.7,
+    "last_drop": "06:34"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:23",
+    "ret": "06:51",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 3.9,
+    "last_drop": "06:43"
+   },
+   {
+    "type": "evan",
+    "dep": "06:26",
+    "ret": "07:03",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.3,
+    "last_drop": "07:00"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:32",
+    "ret": "06:56",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 4.2,
+    "last_drop": "06:47"
+   },
+   {
+    "type": "evan",
+    "dep": "06:56",
+    "ret": "07:32",
+    "stops": 3,
+    "eup": 3.0,
+    "km": 1.3,
+    "last_drop": "07:30"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:04",
+    "ret": "07:35",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 4.7,
+    "last_drop": "07:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:09",
+    "ret": "07:29",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 2.2,
+    "last_drop": "07:25"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS)",
+  "flags": [],
+  "secs": 0.0
+ },
+ {
+  "key": "S1|B_sihlpost_hb|3_PHARMA+POST+CAFE|SENS detour 1.7",
+  "design": "S1",
+  "site": "B_sihlpost_hb",
+  "case": "3_PHARMA+POST+CAFE",
+  "overrides": {
+   "detour_factor": 1.7
+  },
+  "eup": 36.5,
+  "stops": 34,
+  "eup_per_stop": 1.07,
+  "hub": 25.17,
+  "last_mile": 39.6,
+  "chain": 64.76,
+  "road_ref": 111.99,
+  "road_best": 87.04,
+  "mh_ref": 47.23,
+  "mh_best": 22.28,
+  "road_s1_default": 193.81,
+  "road_ref_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 85.06,
+    "lead_time_avg_h": 1.77
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 139.72,
+    "lead_time_avg_h": 2.0
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 166.7,
+    "lead_time_avg_h": 1.65
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 5,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 75.51,
+    "lead_time_avg_h": 1.54
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "tours": 4,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 101.85,
+    "lead_time_avg_h": 1.81
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 97.23,
+    "lead_time_avg_h": 1.64
+   }
+  ],
+  "lt_road_common": 1.84,
+  "road_trucks_ref": 7,
+  "lt_chain": 2.16,
+  "lt_chain_max": 2.78,
+  "lt_road": 1.83,
+  "cutoff": "03:22",
+  "vehicles": {
+   "cargobike": 0,
+   "evan": 4,
+   "etruck18": 0
+  },
+  "trips": 10,
+  "driver_h": 16.0,
+  "staff": {
+   "hub_work_h": 3.5,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 4,
+   "offhours_share": 0.94
+  },
+  "km": 28.2,
+  "co2_lm": 0.14,
+  "co2_road": 32.9,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.26,
+   "hub_staff_bottom_up": 11.12,
+   "hub_space_staging": 4.86,
+   "hub_infra_and_fleet_parking": 2.38,
+   "lastmile_distance": 0.37,
+   "lastmile_time_driver_vehicle": 26.3,
+   "lastmile_chilled_surcharge": 3.07,
+   "lastmile_offhours_or_night": 7.18,
+   "lastmile_congestion": 2.69,
+   "hub_subtotal": 25.17,
+   "lastmile_subtotal": 39.6,
+   "total_excl_main_haul": 64.76
+  },
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "05:03",
+    "ret": "05:54",
+    "stops": 4,
+    "eup": 4.0,
+    "km": 2.4,
+    "last_drop": "05:52"
+   },
+   {
+    "type": "evan",
+    "dep": "05:10",
+    "ret": "05:25",
+    "stops": 1,
+    "eup": 2.0,
+    "km": 0.9,
+    "last_drop": "05:24"
+   },
+   {
+    "type": "evan",
+    "dep": "05:16",
+    "ret": "06:15",
+    "stops": 4,
+    "eup": 4.0,
+    "km": 5.0,
+    "last_drop": "06:09"
+   },
+   {
+    "type": "evan",
+    "dep": "05:28",
+    "ret": "06:16",
+    "stops": 4,
+    "eup": 4.0,
+    "km": 1.6,
+    "last_drop": "06:15"
+   },
+   {
+    "type": "evan",
+    "dep": "05:40",
+    "ret": "06:18",
+    "stops": 3,
+    "eup": 4.0,
+    "km": 1.5,
+    "last_drop": "06:16"
+   },
+   {
+    "type": "evan",
+    "dep": "06:09",
+    "ret": "07:18",
+    "stops": 5,
+    "eup": 4.0,
+    "km": 5.3,
+    "last_drop": "07:14"
+   },
+   {
+    "type": "evan",
+    "dep": "06:30",
+    "ret": "07:30",
+    "stops": 4,
+    "eup": 4.0,
+    "km": 5.6,
+    "last_drop": "07:22"
+   },
+   {
+    "type": "evan",
+    "dep": "06:31",
+    "ret": "07:32",
+    "stops": 5,
+    "eup": 4.0,
+    "km": 2.2,
+    "last_drop": "07:30"
+   },
+   {
+    "type": "evan",
+    "dep": "06:33",
+    "ret": "07:03",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 2.2,
+    "last_drop": "07:00"
+   },
+   {
+    "type": "evan",
+    "dep": "07:33",
+    "ret": "08:01",
+    "stops": 2,
+    "eup": 2.5,
+    "km": 1.7,
+    "last_drop": "07:00"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS) [vans-only plan cheaper]",
+  "flags": [],
+  "secs": 24.0
+ },
+ {
+  "key": "S1|B_sihlpost_hb|3_PHARMA+POST+CAFE|SENS main haul 30 km",
+  "design": "S1",
+  "site": "B_sihlpost_hb",
+  "case": "3_PHARMA+POST+CAFE",
+  "overrides": {
+   "main_haul_km": 30.0,
+   "detour_factor": 1.5
+  },
+  "eup": 36.5,
+  "stops": 34,
+  "eup_per_stop": 1.07,
+  "hub": 25.26,
+  "last_mile": 45.86,
+  "chain": 71.11,
+  "road_ref": 74.24,
+  "road_best": 58.95,
+  "mh_ref": 3.13,
+  "mh_best": -12.16,
+  "road_s1_default": 125.34,
+  "road_ref_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 2,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 47.77,
+    "lead_time_avg_h": 1.64
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 104.61,
+    "lead_time_avg_h": 1.87
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 114.03,
+    "lead_time_avg_h": 1.29
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "truck18_electric",
+    "tours": 2,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 46.23,
+    "lead_time_avg_h": 1.64
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "tours": 4,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 75.8,
+    "lead_time_avg_h": 1.45
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 67.92,
+    "lead_time_avg_h": 1.28
+   }
+  ],
+  "lt_road_common": 1.7,
+  "road_trucks_ref": 6,
+  "lt_chain": 1.45,
+  "lt_chain_max": 1.72,
+  "lt_road": 1.6,
+  "cutoff": "03:51",
+  "vehicles": {
+   "cargobike": 2,
+   "evan": 4,
+   "etruck18": 0
+  },
+  "trips": 17,
+  "driver_h": 24.0,
+  "staff": {
+   "hub_work_h": 3.5,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 6,
+   "offhours_share": 0.93
+  },
+  "km": 43.7,
+  "co2_lm": 0.09,
+  "co2_road": 16.95,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.26,
+   "hub_staff_bottom_up": 11.1,
+   "hub_space_staging": 4.86,
+   "hub_infra_and_fleet_parking": 2.49,
+   "lastmile_distance": 0.28,
+   "lastmile_time_driver_vehicle": 32.24,
+   "lastmile_chilled_surcharge": 2.76,
+   "lastmile_offhours_or_night": 8.24,
+   "lastmile_congestion": 2.33,
+   "hub_subtotal": 25.26,
+   "lastmile_subtotal": 45.86,
+   "total_excl_main_haul": 71.11
+  },
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "04:59",
+    "ret": "05:26",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.1,
+    "last_drop": "05:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "04:59",
+    "ret": "05:12",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 0.6,
+    "last_drop": "05:11"
+   },
+   {
+    "type": "evan",
+    "dep": "05:01",
+    "ret": "05:29",
+    "stops": 2,
+    "eup": 3.0,
+    "km": 1.5,
+    "last_drop": "05:27"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:14",
+    "ret": "05:38",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 3.3,
+    "last_drop": "05:34"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:25",
+    "ret": "05:40",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 0.9,
+    "last_drop": "05:38"
+   },
+   {
+    "type": "evan",
+    "dep": "05:31",
+    "ret": "06:09",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.7,
+    "last_drop": "06:02"
+   },
+   {
+    "type": "evan",
+    "dep": "05:41",
+    "ret": "06:07",
+    "stops": 2,
+    "eup": 3.0,
+    "km": 1.2,
+    "last_drop": "06:06"
+   },
+   {
+    "type": "evan",
+    "dep": "05:44",
+    "ret": "06:11",
+    "stops": 2,
+    "eup": 2.5,
+    "km": 1.6,
+    "last_drop": "06:09"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:51",
+    "ret": "06:10",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 2.0,
+    "last_drop": "06:08"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:53",
+    "ret": "06:19",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 4.7,
+    "last_drop": "06:09"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:23",
+    "ret": "06:51",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 3.9,
+    "last_drop": "06:43"
+   },
+   {
+    "type": "evan",
+    "dep": "06:24",
+    "ret": "07:02",
+    "stops": 3,
+    "eup": 4.0,
+    "km": 1.3,
+    "last_drop": "07:00"
+   },
+   {
+    "type": "evan",
+    "dep": "06:26",
+    "ret": "07:03",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.3,
+    "last_drop": "07:00"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:32",
+    "ret": "06:56",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 4.2,
+    "last_drop": "06:47"
+   },
+   {
+    "type": "evan",
+    "dep": "06:36",
+    "ret": "07:13",
+    "stops": 3,
+    "eup": 3.0,
+    "km": 1.5,
+    "last_drop": "07:11"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:04",
+    "ret": "07:35",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 4.7,
+    "last_drop": "07:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:09",
+    "ret": "07:29",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 2.2,
+    "last_drop": "07:25"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS)",
+  "flags": [],
+  "secs": 0.0
+ },
+ {
+  "key": "S1|B_sihlpost_hb|3_PHARMA+POST+CAFE|SENS pharma 1 EUP per pharmacy (x2)",
+  "design": "S1",
+  "site": "B_sihlpost_hb",
+  "case": "3_PHARMA+POST+CAFE",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 50.0,
+  "stops": 34,
+  "eup_per_stop": 1.47,
+  "hub": 21.31,
+  "last_mile": 33.38,
+  "chain": 54.7,
+  "road_ref": 82.81,
+  "road_best": 73.3,
+  "mh_ref": 28.11,
+  "mh_best": 18.6,
+  "road_s1_default": 116.8,
+  "road_ref_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 85.06,
+    "lead_time_avg_h": 1.77
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 71.83,
+    "lead_time_avg_h": 2.09
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 166.7,
+    "lead_time_avg_h": 1.65
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 5,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 75.51,
+    "lead_time_avg_h": 1.54
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_electric",
+    "tours": 3,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 69.0,
+    "lead_time_avg_h": 2.09
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 97.23,
+    "lead_time_avg_h": 1.64
+   }
+  ],
+  "lt_road_common": 1.94,
+  "road_trucks_ref": 7,
+  "lt_chain": 1.95,
+  "lt_chain_max": 2.2,
+  "lt_road": 1.92,
+  "cutoff": "03:18",
+  "vehicles": {
+   "cargobike": 3,
+   "evan": 3,
+   "etruck18": 0
+  },
+  "trips": 25,
+  "driver_h": 24.0,
+  "staff": {
+   "hub_work_h": 4.8,
+   "hub_paid_h": 4.8,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 6,
+   "offhours_share": 0.92
+  },
+  "km": 55.2,
+  "co2_lm": 0.09,
+  "co2_road": 19.44,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.23,
+   "hub_staff_bottom_up": 8.88,
+   "hub_space_staging": 3.94,
+   "hub_infra_and_fleet_parking": 1.72,
+   "lastmile_distance": 0.26,
+   "lastmile_time_driver_vehicle": 23.18,
+   "lastmile_chilled_surcharge": 2.12,
+   "lastmile_offhours_or_night": 6.37,
+   "lastmile_congestion": 1.45,
+   "hub_subtotal": 21.31,
+   "lastmile_subtotal": 33.38,
+   "total_excl_main_haul": 54.7
+  },
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "04:58",
+    "ret": "05:25",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.0,
+    "last_drop": "05:24"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:00",
+    "ret": "05:17",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 2.7,
+    "last_drop": "05:12"
+   },
+   {
+    "type": "evan",
+    "dep": "05:03",
+    "ret": "05:18",
+    "stops": 1,
+    "eup": 2.0,
+    "km": 0.8,
+    "last_drop": "05:16"
+   },
+   {
+    "type": "evan",
+    "dep": "05:05",
+    "ret": "05:32",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.2,
+    "last_drop": "05:30"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:10",
+    "ret": "05:21",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 1.4,
+    "last_drop": "05:18"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:30",
+    "ret": "05:42",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 1.5,
+    "last_drop": "05:39"
+   },
+   {
+    "type": "evan",
+    "dep": "05:33",
+    "ret": "06:09",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.2,
+    "last_drop": "06:02"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:34",
+    "ret": "05:43",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 0.6,
+    "last_drop": "05:41"
+   },
+   {
+    "type": "evan",
+    "dep": "05:40",
+    "ret": "06:10",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.9,
+    "last_drop": "06:08"
+   },
+   {
+    "type": "evan",
+    "dep": "05:47",
+    "ret": "06:14",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.3,
+    "last_drop": "06:13"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:55",
+    "ret": "06:06",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 1.1,
+    "last_drop": "06:04"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:55",
+    "ret": "06:10",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 2.1,
+    "last_drop": "06:06"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:56",
+    "ret": "06:05",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 0.9,
+    "last_drop": "06:03"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:18",
+    "ret": "06:29",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 1.2,
+    "last_drop": "06:27"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:19",
+    "ret": "06:41",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 3.9,
+    "last_drop": "06:33"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:23",
+    "ret": "06:37",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 1.9,
+    "last_drop": "06:33"
+   },
+   {
+    "type": "evan",
+    "dep": "06:24",
+    "ret": "07:02",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.9,
+    "last_drop": "06:55"
+   },
+   {
+    "type": "evan",
+    "dep": "06:29",
+    "ret": "07:06",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.3,
+    "last_drop": "07:00"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:42",
+    "ret": "06:56",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 1.9,
+    "last_drop": "06:52"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:50",
+    "ret": "07:05",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 2.1,
+    "last_drop": "07:00"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:54",
+    "ret": "07:17",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 3.9,
+    "last_drop": "07:08"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:09",
+    "ret": "07:35",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 4.7,
+    "last_drop": "07:25"
+   },
+   {
+    "type": "evan",
+    "dep": "07:17",
+    "ret": "07:45",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.5,
+    "last_drop": "07:43"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:18",
+    "ret": "07:26",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 0.6,
+    "last_drop": "07:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:30",
+    "ret": "07:56",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 3.6,
+    "last_drop": "07:55"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS)",
+  "flags": [],
+  "secs": 24.1
+ },
+ {
+  "key": "S1|B_sihlpost_hb|3_PHARMA+POST+CAFE|SENS pharma 0.25 EUP per pharmacy (/2)",
+  "design": "S1",
+  "site": "B_sihlpost_hb",
+  "case": "3_PHARMA+POST+CAFE",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 29.8,
+  "stops": 34,
+  "eup_per_stop": 0.88,
+  "hub": 28.17,
+  "last_mile": 36.99,
+  "chain": 65.16,
+  "road_ref": 136.51,
+  "road_best": 90.88,
+  "mh_ref": 71.35,
+  "mh_best": 25.72,
+  "road_s1_default": 172.0,
+  "road_ref_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 85.06,
+    "lead_time_avg_h": 1.77
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 275.51,
+    "lead_time_avg_h": 1.95
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 166.7,
+    "lead_time_avg_h": 1.65
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 5,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 75.51,
+    "lead_time_avg_h": 1.54
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "tours": 2,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 133.63,
+    "lead_time_avg_h": 2.28
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 97.23,
+    "lead_time_avg_h": 1.64
+   }
+  ],
+  "lt_road_common": 1.8,
+  "road_trucks_ref": 7,
+  "lt_chain": 2.01,
+  "lt_chain_max": 2.34,
+  "lt_road": 1.8,
+  "cutoff": "03:18",
+  "vehicles": {
+   "cargobike": 2,
+   "evan": 2,
+   "etruck18": 0
+  },
+  "trips": 12,
+  "driver_h": 16.0,
+  "staff": {
+   "hub_work_h": 2.8,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 4,
+   "offhours_share": 0.95
+  },
+  "km": 31.1,
+  "co2_lm": 0.1,
+  "co2_road": 28.83,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.29,
+   "hub_staff_bottom_up": 13.71,
+   "hub_space_staging": 5.64,
+   "hub_infra_and_fleet_parking": 1.98,
+   "lastmile_distance": 0.28,
+   "lastmile_time_driver_vehicle": 25.95,
+   "lastmile_chilled_surcharge": 2.36,
+   "lastmile_offhours_or_night": 6.78,
+   "lastmile_congestion": 1.62,
+   "hub_subtotal": 28.17,
+   "lastmile_subtotal": 36.99,
+   "total_excl_main_haul": 65.16
+  },
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "04:59",
+    "ret": "05:26",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.1,
+    "last_drop": "05:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:02",
+    "ret": "05:49",
+    "stops": 6,
+    "eup": 1.5,
+    "km": 3.5,
+    "last_drop": "05:46"
+   },
+   {
+    "type": "evan",
+    "dep": "05:05",
+    "ret": "05:42",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.3,
+    "last_drop": "05:36"
+   },
+   {
+    "type": "evan",
+    "dep": "05:41",
+    "ret": "06:09",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.3,
+    "last_drop": "06:07"
+   },
+   {
+    "type": "evan",
+    "dep": "05:57",
+    "ret": "06:14",
+    "stops": 1,
+    "eup": 2.0,
+    "km": 1.4,
+    "last_drop": "06:12"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:02",
+    "ret": "06:40",
+    "stops": 4,
+    "eup": 1.25,
+    "km": 4.0,
+    "last_drop": "06:33"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:18",
+    "ret": "06:46",
+    "stops": 4,
+    "eup": 1.5,
+    "km": 1.7,
+    "last_drop": "06:44"
+   },
+   {
+    "type": "evan",
+    "dep": "06:24",
+    "ret": "06:54",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.9,
+    "last_drop": "06:52"
+   },
+   {
+    "type": "evan",
+    "dep": "06:29",
+    "ret": "07:07",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.7,
+    "last_drop": "07:00"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:53",
+    "ret": "07:35",
+    "stops": 4,
+    "eup": 1.5,
+    "km": 4.8,
+    "last_drop": "07:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:59",
+    "ret": "07:27",
+    "stops": 4,
+    "eup": 1.5,
+    "km": 1.6,
+    "last_drop": "07:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:48",
+    "ret": "07:56",
+    "stops": 1,
+    "eup": 0.5,
+    "km": 0.6,
+    "last_drop": "07:55"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS)",
+  "flags": [],
+  "secs": 24.0
+ },
+ {
+  "key": "S1|B_sihlpost_hb|3_PHARMA+POST+CAFE|SENS pharma daytime wave 11:00-14:00",
+  "design": "S1",
+  "site": "B_sihlpost_hb",
+  "case": "3_PHARMA+POST+CAFE",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 36.5,
+  "stops": 34,
+  "eup_per_stop": 1.07,
+  "hub": 23.74,
+  "last_mile": 35.0,
+  "chain": 58.74,
+  "road_ref": 93.02,
+  "road_best": 80.2,
+  "mh_ref": 34.28,
+  "mh_best": 21.46,
+  "road_s1_default": 151.66,
+  "road_ref_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 85.06,
+    "lead_time_avg_h": 1.77
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 166.7,
+    "lead_time_avg_h": 1.65
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     11.0,
+     14.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 2,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 88.42,
+    "lead_time_avg_h": 2.53
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 5,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 75.51,
+    "lead_time_avg_h": 1.54
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 97.23,
+    "lead_time_avg_h": 1.64
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     11.0,
+     14.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 4,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 83.36,
+    "lead_time_avg_h": 1.81
+   }
+  ],
+  "lt_road_common": 2.04,
+  "road_trucks_ref": 6,
+  "lt_chain": 1.94,
+  "lt_chain_max": 2.21,
+  "lt_road": 2.11,
+  "cutoff": "03:24",
+  "vehicles": {
+   "cargobike": 3,
+   "evan": 2,
+   "etruck18": 0
+  },
+  "trips": 21,
+  "driver_h": 21.6,
+  "staff": {
+   "hub_work_h": 3.5,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 5,
+   "offhours_share": 0.6
+  },
+  "km": 49.8,
+  "co2_lm": 0.09,
+  "co2_road": 26.11,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.26,
+   "hub_staff_bottom_up": 10.4,
+   "hub_space_staging": 4.86,
+   "hub_infra_and_fleet_parking": 1.67,
+   "lastmile_distance": 0.27,
+   "lastmile_time_driver_vehicle": 27.27,
+   "lastmile_chilled_surcharge": 2.28,
+   "lastmile_offhours_or_night": 3.87,
+   "lastmile_congestion": 1.31,
+   "hub_subtotal": 23.74,
+   "lastmile_subtotal": 35.0,
+   "total_excl_main_haul": 58.74
+  },
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "05:05",
+    "ret": "05:42",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.3,
+    "last_drop": "05:36"
+   },
+   {
+    "type": "evan",
+    "dep": "05:07",
+    "ret": "05:34",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.1,
+    "last_drop": "05:33"
+   },
+   {
+    "type": "evan",
+    "dep": "05:49",
+    "ret": "06:19",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.9,
+    "last_drop": "06:17"
+   },
+   {
+    "type": "evan",
+    "dep": "05:57",
+    "ret": "06:14",
+    "stops": 1,
+    "eup": 2.0,
+    "km": 1.4,
+    "last_drop": "06:12"
+   },
+   {
+    "type": "evan",
+    "dep": "06:29",
+    "ret": "07:07",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.7,
+    "last_drop": "07:00"
+   },
+   {
+    "type": "evan",
+    "dep": "06:34",
+    "ret": "07:02",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.3,
+    "last_drop": "07:00"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:36",
+    "ret": "08:03",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 3.6,
+    "last_drop": "07:55"
+   },
+   {
+    "type": "cargobike",
+    "dep": "10:50",
+    "ret": "11:21",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 4.7,
+    "last_drop": "11:13"
+   },
+   {
+    "type": "cargobike",
+    "dep": "11:05",
+    "ret": "11:13",
+    "stops": 1,
+    "eup": 0.5,
+    "km": 0.6,
+    "last_drop": "11:11"
+   },
+   {
+    "type": "cargobike",
+    "dep": "11:26",
+    "ret": "11:36",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 1.0,
+    "last_drop": "11:33"
+   },
+   {
+    "type": "cargobike",
+    "dep": "11:34",
+    "ret": "12:02",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 4.0,
+    "last_drop": "11:53"
+   },
+   {
+    "type": "cargobike",
+    "dep": "11:49",
+    "ret": "12:10",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 2.5,
+    "last_drop": "12:06"
+   },
+   {
+    "type": "cargobike",
+    "dep": "12:15",
+    "ret": "12:30",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 1.2,
+    "last_drop": "12:29"
+   },
+   {
+    "type": "cargobike",
+    "dep": "12:23",
+    "ret": "12:49",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 4.7,
+    "last_drop": "12:39"
+   },
+   {
+    "type": "cargobike",
+    "dep": "12:31",
+    "ret": "12:42",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 1.1,
+    "last_drop": "12:40"
+   },
+   {
+    "type": "cargobike",
+    "dep": "12:43",
+    "ret": "13:02",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 1.9,
+    "last_drop": "12:59"
+   },
+   {
+    "type": "cargobike",
+    "dep": "12:55",
+    "ret": "13:05",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 1.0,
+    "last_drop": "13:03"
+   },
+   {
+    "type": "cargobike",
+    "dep": "13:02",
+    "ret": "13:26",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 4.2,
+    "last_drop": "13:17"
+   },
+   {
+    "type": "cargobike",
+    "dep": "13:18",
+    "ret": "13:29",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 1.1,
+    "last_drop": "13:26"
+   },
+   {
+    "type": "cargobike",
+    "dep": "13:39",
+    "ret": "13:59",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 2.2,
+    "last_drop": "13:55"
+   },
+   {
+    "type": "cargobike",
+    "dep": "13:42",
+    "ret": "13:57",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 1.2,
+    "last_drop": "13:55"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS)",
+  "flags": [],
+  "secs": 24.0
+ },
+ {
+  "key": "S1|B_sihlpost_hb|3_PHARMA+POST+CAFE|SENS vehicles charged full day",
+  "design": "S1",
+  "site": "B_sihlpost_hb",
+  "case": "3_PHARMA+POST+CAFE",
+  "overrides": {
+   "vehicle_fixed_basis": "full_day",
+   "detour_factor": 1.5
+  },
+  "eup": 36.5,
+  "stops": 34,
+  "eup_per_stop": 1.07,
+  "hub": 25.26,
+  "last_mile": 63.13,
+  "chain": 88.38,
+  "road_ref": 111.99,
+  "road_best": 87.04,
+  "mh_ref": 23.61,
+  "mh_best": -1.34,
+  "road_s1_default": 193.81,
+  "road_ref_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 85.06,
+    "lead_time_avg_h": 1.77
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 139.72,
+    "lead_time_avg_h": 2.0
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 166.7,
+    "lead_time_avg_h": 1.65
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 5,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 75.51,
+    "lead_time_avg_h": 1.54
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "tours": 4,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 101.85,
+    "lead_time_avg_h": 1.81
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 97.23,
+    "lead_time_avg_h": 1.64
+   }
+  ],
+  "lt_road_common": 1.84,
+  "road_trucks_ref": 7,
+  "lt_chain": 2.0,
+  "lt_chain_max": 2.26,
+  "lt_road": 1.83,
+  "cutoff": "03:17",
+  "vehicles": {
+   "cargobike": 2,
+   "evan": 4,
+   "etruck18": 0
+  },
+  "trips": 17,
+  "driver_h": 24.0,
+  "staff": {
+   "hub_work_h": 3.5,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 6,
+   "offhours_share": 0.93
+  },
+  "km": 43.8,
+  "co2_lm": 0.1,
+  "co2_road": 32.9,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.26,
+   "hub_staff_bottom_up": 11.1,
+   "hub_space_staging": 4.86,
+   "hub_infra_and_fleet_parking": 2.49,
+   "lastmile_distance": 0.29,
+   "lastmile_time_driver_vehicle": 46.51,
+   "lastmile_chilled_surcharge": 2.77,
+   "lastmile_offhours_or_night": 10.11,
+   "lastmile_congestion": 3.45,
+   "hub_subtotal": 25.26,
+   "lastmile_subtotal": 63.13,
+   "total_excl_main_haul": 88.38
+  },
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "04:58",
+    "ret": "05:26",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.3,
+    "last_drop": "05:24"
+   },
+   {
+    "type": "evan",
+    "dep": "04:59",
+    "ret": "05:26",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.1,
+    "last_drop": "05:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "04:59",
+    "ret": "05:12",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 0.6,
+    "last_drop": "05:11"
+   },
+   {
+    "type": "evan",
+    "dep": "05:01",
+    "ret": "05:29",
+    "stops": 2,
+    "eup": 3.0,
+    "km": 1.5,
+    "last_drop": "05:27"
+   },
+   {
+    "type": "evan",
+    "dep": "05:10",
+    "ret": "05:47",
+    "stops": 3,
+    "eup": 3.0,
+    "km": 1.5,
+    "last_drop": "05:46"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:14",
+    "ret": "05:38",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 3.3,
+    "last_drop": "05:34"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:25",
+    "ret": "05:40",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 0.9,
+    "last_drop": "05:38"
+   },
+   {
+    "type": "evan",
+    "dep": "05:44",
+    "ret": "06:11",
+    "stops": 2,
+    "eup": 2.5,
+    "km": 1.6,
+    "last_drop": "06:09"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:51",
+    "ret": "06:10",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 2.0,
+    "last_drop": "06:08"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:53",
+    "ret": "06:19",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 4.7,
+    "last_drop": "06:09"
+   },
+   {
+    "type": "evan",
+    "dep": "06:02",
+    "ret": "06:41",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.7,
+    "last_drop": "06:34"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:23",
+    "ret": "06:51",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 3.9,
+    "last_drop": "06:43"
+   },
+   {
+    "type": "evan",
+    "dep": "06:26",
+    "ret": "07:03",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.3,
+    "last_drop": "07:00"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:32",
+    "ret": "06:56",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 4.2,
+    "last_drop": "06:47"
+   },
+   {
+    "type": "evan",
+    "dep": "06:56",
+    "ret": "07:32",
+    "stops": 3,
+    "eup": 3.0,
+    "km": 1.3,
+    "last_drop": "07:30"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:04",
+    "ret": "07:35",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 4.7,
+    "last_drop": "07:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:09",
+    "ret": "07:29",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 2.2,
+    "last_drop": "07:25"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS)",
+  "flags": [],
+  "secs": 0.0
+ },
+ {
+  "key": "S1|B_sihlpost_hb|3_PHARMA+POST+CAFE|SENS road trucks exempt from night ban",
+  "design": "S1",
+  "site": "B_sihlpost_hb",
+  "case": "3_PHARMA+POST+CAFE",
+  "overrides": {
+   "road_night_ban_exempt": true,
+   "detour_factor": 1.5
+  },
+  "eup": 36.5,
+  "stops": 34,
+  "eup_per_stop": 1.07,
+  "hub": 25.26,
+  "last_mile": 47.87,
+  "chain": 73.13,
+  "road_ref": 89.12,
+  "road_best": 79.11,
+  "mh_ref": 15.99,
+  "mh_best": 5.98,
+  "road_s1_default": 193.81,
+  "road_ref_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 2,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 63.57,
+    "lead_time_avg_h": 2.24
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 2,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 109.73,
+    "lead_time_avg_h": 2.39
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 166.7,
+    "lead_time_avg_h": 1.65
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "truck18_electric",
+    "tours": 2,
+    "inter_stop_km": 0.44,
+    "cost_per_eup": 61.04,
+    "lead_time_avg_h": 2.24
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "tours": 4,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 101.85,
+    "lead_time_avg_h": 1.81
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 1,
+    "inter_stop_km": 0.97,
+    "cost_per_eup": 97.23,
+    "lead_time_avg_h": 1.64
+   }
+  ],
+  "lt_road_common": 2.25,
+  "road_trucks_ref": 5,
+  "lt_chain": 2.0,
+  "lt_chain_max": 2.26,
+  "lt_road": 1.83,
+  "cutoff": "03:17",
+  "vehicles": {
+   "cargobike": 2,
+   "evan": 4,
+   "etruck18": 0
+  },
+  "trips": 17,
+  "driver_h": 24.0,
+  "staff": {
+   "hub_work_h": 3.5,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 6,
+   "offhours_share": 0.93
+  },
+  "km": 43.8,
+  "co2_lm": 0.1,
+  "co2_road": 32.9,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.26,
+   "hub_staff_bottom_up": 11.1,
+   "hub_space_staging": 4.86,
+   "hub_infra_and_fleet_parking": 2.49,
+   "lastmile_distance": 0.29,
+   "lastmile_time_driver_vehicle": 32.24,
+   "lastmile_chilled_surcharge": 2.77,
+   "lastmile_offhours_or_night": 10.11,
+   "lastmile_congestion": 2.47,
+   "hub_subtotal": 25.26,
+   "lastmile_subtotal": 47.87,
+   "total_excl_main_haul": 73.13
+  },
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "04:58",
+    "ret": "05:26",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.3,
+    "last_drop": "05:24"
+   },
+   {
+    "type": "evan",
+    "dep": "04:59",
+    "ret": "05:26",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.1,
+    "last_drop": "05:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "04:59",
+    "ret": "05:12",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 0.6,
+    "last_drop": "05:11"
+   },
+   {
+    "type": "evan",
+    "dep": "05:01",
+    "ret": "05:29",
+    "stops": 2,
+    "eup": 3.0,
+    "km": 1.5,
+    "last_drop": "05:27"
+   },
+   {
+    "type": "evan",
+    "dep": "05:10",
+    "ret": "05:47",
+    "stops": 3,
+    "eup": 3.0,
+    "km": 1.5,
+    "last_drop": "05:46"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:14",
+    "ret": "05:38",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 3.3,
+    "last_drop": "05:34"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:25",
+    "ret": "05:40",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 0.9,
+    "last_drop": "05:38"
+   },
+   {
+    "type": "evan",
+    "dep": "05:44",
+    "ret": "06:11",
+    "stops": 2,
+    "eup": 2.5,
+    "km": 1.6,
+    "last_drop": "06:09"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:51",
+    "ret": "06:10",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 2.0,
+    "last_drop": "06:08"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:53",
+    "ret": "06:19",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 4.7,
+    "last_drop": "06:09"
+   },
+   {
+    "type": "evan",
+    "dep": "06:02",
+    "ret": "06:41",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.7,
+    "last_drop": "06:34"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:23",
+    "ret": "06:51",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 3.9,
+    "last_drop": "06:43"
+   },
+   {
+    "type": "evan",
+    "dep": "06:26",
+    "ret": "07:03",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 4.3,
+    "last_drop": "07:00"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:32",
+    "ret": "06:56",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 4.2,
+    "last_drop": "06:47"
+   },
+   {
+    "type": "evan",
+    "dep": "06:56",
+    "ret": "07:32",
+    "stops": 3,
+    "eup": 3.0,
+    "km": 1.3,
+    "last_drop": "07:30"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:04",
+    "ret": "07:35",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 4.7,
+    "last_drop": "07:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:09",
+    "ret": "07:29",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 2.2,
+    "last_drop": "07:25"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS)",
+  "flags": [],
+  "secs": 0.0
+ },
+ {
+  "key": "S1|B_sihlpost_hb|1_PHARMA|SENS pharma 1 EUP per pharmacy (x2)",
+  "design": "S1",
+  "site": "B_sihlpost_hb",
+  "case": "1_PHARMA",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 27.0,
+  "stops": 21,
+  "eup_per_stop": 1.29,
+  "hub": 29.11,
+  "last_mile": 36.67,
+  "chain": 65.78,
+  "road_ref": 71.83,
+  "road_best": 69.0,
+  "mh_ref": 6.05,
+  "mh_best": 3.22,
+  "road_s1_default": 99.26,
+  "road_ref_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 71.83,
+    "lead_time_avg_h": 2.09
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_electric",
+    "tours": 3,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 69.0,
+    "lead_time_avg_h": 2.09
+   }
+  ],
+  "lt_road_common": 2.09,
+  "road_trucks_ref": 3,
+  "lt_chain": 1.92,
+  "lt_chain_max": 2.35,
+  "lt_road": 2.05,
+  "cutoff": "03:33",
+  "vehicles": {
+   "cargobike": 2,
+   "evan": 2,
+   "etruck18": 0
+  },
+  "trips": 16,
+  "driver_h": 16.0,
+  "staff": {
+   "hub_work_h": 2.6,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 4,
+   "offhours_share": 0.83
+  },
+  "km": 29.6,
+  "co2_lm": 0.09,
+  "co2_road": 16.95,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.13,
+   "hub_staff_bottom_up": 14.42,
+   "hub_space_staging": 5.83,
+   "hub_infra_and_fleet_parking": 2.18,
+   "lastmile_distance": 0.26,
+   "lastmile_time_driver_vehicle": 27.57,
+   "lastmile_chilled_surcharge": 2.19,
+   "lastmile_offhours_or_night": 5.19,
+   "lastmile_congestion": 1.47,
+   "hub_subtotal": 29.11,
+   "lastmile_subtotal": 36.67,
+   "total_excl_main_haul": 65.78
+  },
+  "trip_list": [
+   {
+    "type": "cargobike",
+    "dep": "05:10",
+    "ret": "05:24",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 1.9,
+    "last_drop": "05:19"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:13",
+    "ret": "05:25",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 1.4,
+    "last_drop": "05:22"
+   },
+   {
+    "type": "evan",
+    "dep": "05:17",
+    "ret": "05:44",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.3,
+    "last_drop": "05:42"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:37",
+    "ret": "05:45",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 0.6,
+    "last_drop": "05:44"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:38",
+    "ret": "05:46",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 0.6,
+    "last_drop": "05:45"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:58",
+    "ret": "06:12",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 1.9,
+    "last_drop": "06:08"
+   },
+   {
+    "type": "evan",
+    "dep": "05:59",
+    "ret": "06:46",
+    "stops": 3,
+    "eup": 4.0,
+    "km": 4.8,
+    "last_drop": "06:39"
+   },
+   {
+    "type": "cargobike",
+    "dep": "05:59",
+    "ret": "06:09",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 0.9,
+    "last_drop": "06:07"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:22",
+    "ret": "06:33",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 1.2,
+    "last_drop": "06:30"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:25",
+    "ret": "06:35",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 1.1,
+    "last_drop": "06:33"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:46",
+    "ret": "07:01",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 2.1,
+    "last_drop": "06:56"
+   },
+   {
+    "type": "cargobike",
+    "dep": "06:48",
+    "ret": "07:03",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 2.1,
+    "last_drop": "06:59"
+   },
+   {
+    "type": "evan",
+    "dep": "07:01",
+    "ret": "07:36",
+    "stops": 2,
+    "eup": 3.0,
+    "km": 4.2,
+    "last_drop": "07:30"
+   },
+   {
+    "type": "evan",
+    "dep": "07:05",
+    "ret": "07:31",
+    "stops": 2,
+    "eup": 4.0,
+    "km": 1.3,
+    "last_drop": "07:30"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:14",
+    "ret": "07:31",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 2.7,
+    "last_drop": "07:25"
+   },
+   {
+    "type": "cargobike",
+    "dep": "07:16",
+    "ret": "07:28",
+    "stops": 1,
+    "eup": 1.0,
+    "km": 1.5,
+    "last_drop": "07:25"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS)",
+  "flags": [],
+  "secs": 20.0
+ },
+ {
+  "key": "S1|B_sihlpost_hb|1_PHARMA|SENS pharma daytime wave 11:00-14:00",
+  "design": "S1",
+  "site": "B_sihlpost_hb",
+  "case": "1_PHARMA",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 13.5,
+  "stops": 21,
+  "eup_per_stop": 0.64,
+  "hub": 44.97,
+  "last_mile": 34.33,
+  "chain": 79.3,
+  "road_ref": 88.42,
+  "road_best": 83.36,
+  "mh_ref": 9.12,
+  "mh_best": 4.06,
+  "road_s1_default": 175.96,
+  "road_ref_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     11.0,
+     14.0
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 2,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 88.42,
+    "lead_time_avg_h": 2.53
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     11.0,
+     14.0
+    ],
+    "vehicle": "van_electric",
+    "tours": 4,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 83.36,
+    "lead_time_avg_h": 1.81
+   }
+  ],
+  "lt_road_common": 2.53,
+  "road_trucks_ref": 2,
+  "lt_chain": 2.04,
+  "lt_chain_max": 2.69,
+  "lt_road": 2.73,
+  "cutoff": "09:26",
+  "vehicles": {
+   "cargobike": 1,
+   "evan": 1,
+   "etruck18": 0
+  },
+  "trips": 8,
+  "driver_h": 8.0,
+  "staff": {
+   "hub_work_h": 1.3,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 2,
+   "offhours_share": 0.16
+  },
+  "km": 17.6,
+  "co2_lm": 0.1,
+  "co2_road": 32.5,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.13,
+   "hub_staff_bottom_up": 25.15,
+   "hub_space_staging": 10.12,
+   "hub_infra_and_fleet_parking": 3.03,
+   "lastmile_distance": 0.29,
+   "lastmile_time_driver_vehicle": 29.12,
+   "lastmile_chilled_surcharge": 3.47,
+   "lastmile_offhours_or_night": 0.0,
+   "lastmile_congestion": 1.45,
+   "hub_subtotal": 44.97,
+   "lastmile_subtotal": 34.33,
+   "total_excl_main_haul": 79.3
+  },
+  "trip_list": [
+   {
+    "type": "cargobike",
+    "dep": "11:02",
+    "ret": "11:21",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 2.0,
+    "last_drop": "11:19"
+   },
+   {
+    "type": "cargobike",
+    "dep": "11:34",
+    "ret": "11:59",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 3.3,
+    "last_drop": "11:54"
+   },
+   {
+    "type": "evan",
+    "dep": "11:56",
+    "ret": "12:44",
+    "stops": 4,
+    "eup": 4.0,
+    "km": 1.5,
+    "last_drop": "12:42"
+   },
+   {
+    "type": "cargobike",
+    "dep": "12:12",
+    "ret": "12:29",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 1.4,
+    "last_drop": "12:27"
+   },
+   {
+    "type": "cargobike",
+    "dep": "12:42",
+    "ret": "12:56",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 0.9,
+    "last_drop": "12:54"
+   },
+   {
+    "type": "evan",
+    "dep": "12:59",
+    "ret": "14:06",
+    "stops": 5,
+    "eup": 3.5,
+    "km": 4.9,
+    "last_drop": "13:00"
+   },
+   {
+    "type": "cargobike",
+    "dep": "13:09",
+    "ret": "13:27",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 1.5,
+    "last_drop": "13:23"
+   },
+   {
+    "type": "cargobike",
+    "dep": "13:40",
+    "ret": "13:00",
+    "stops": 2,
+    "eup": 1.0,
+    "km": 2.2,
+    "last_drop": "13:55"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS)",
+  "flags": [],
+  "secs": 20.0
+ },
+ {
+  "key": "S1|B_sihlpost_hb|1_PHARMA|SENS chilled passive covers",
+  "design": "S1",
+  "site": "B_sihlpost_hb",
+  "case": "1_PHARMA",
+  "overrides": {
+   "chilled_mode": "passive",
+   "detour_factor": 1.5
+  },
+  "eup": 13.5,
+  "stops": 21,
+  "eup_per_stop": 0.64,
+  "hub": 50.63,
+  "last_mile": 50.82,
+  "chain": 101.45,
+  "road_ref": 139.72,
+  "road_best": 101.85,
+  "mh_ref": 38.27,
+  "mh_best": 0.4,
+  "road_s1_default": 289.91,
+  "road_ref_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 3,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 139.72,
+    "lead_time_avg_h": 2.0
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "tours": 4,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 101.85,
+    "lead_time_avg_h": 1.81
+   }
+  ],
+  "lt_road_common": 2.0,
+  "road_trucks_ref": 3,
+  "lt_chain": 2.31,
+  "lt_chain_max": 2.9,
+  "lt_road": 1.96,
+  "cutoff": "03:19",
+  "vehicles": {
+   "cargobike": 0,
+   "evan": 2,
+   "etruck18": 0
+  },
+  "trips": 4,
+  "driver_h": 8.0,
+  "staff": {
+   "hub_work_h": 1.3,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 2,
+   "offhours_share": 1.0
+  },
+  "km": 11.4,
+  "co2_lm": 0.15,
+  "co2_road": 50.86,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.13,
+   "hub_staff_bottom_up": 29.77,
+   "hub_space_staging": 10.12,
+   "hub_infra_and_fleet_parking": 4.07,
+   "lastmile_distance": 0.4,
+   "lastmile_time_driver_vehicle": 35.8,
+   "lastmile_chilled_surcharge": 0.19,
+   "lastmile_offhours_or_night": 10.98,
+   "lastmile_congestion": 3.44,
+   "hub_subtotal": 50.63,
+   "lastmile_subtotal": 50.82,
+   "total_excl_main_haul": 101.45
+  },
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "04:58",
+    "ret": "05:57",
+    "stops": 5,
+    "eup": 2.5,
+    "km": 2.3,
+    "last_drop": "05:56"
+   },
+   {
+    "type": "evan",
+    "dep": "04:59",
+    "ret": "05:56",
+    "stops": 5,
+    "eup": 4.0,
+    "km": 1.4,
+    "last_drop": "05:55"
+   },
+   {
+    "type": "evan",
+    "dep": "06:11",
+    "ret": "07:12",
+    "stops": 5,
+    "eup": 3.0,
+    "km": 2.8,
+    "last_drop": "07:10"
+   },
+   {
+    "type": "evan",
+    "dep": "06:12",
+    "ret": "07:30",
+    "stops": 6,
+    "eup": 4.0,
+    "km": 4.9,
+    "last_drop": "07:26"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (PARALLEL_CHEAPEST_INSERTION+GLS) [vans-only plan cheaper]",
+  "flags": [],
+  "secs": 20.0
+ },
+ {
+  "key": "S1|B_sihlpost_hb|1_PHARMA|SENS road trucks exempt from night ban",
+  "design": "S1",
+  "site": "B_sihlpost_hb",
+  "case": "1_PHARMA",
+  "overrides": {
+   "road_night_ban_exempt": true,
+   "detour_factor": 1.5
+  },
+  "eup": 13.5,
+  "stops": 21,
+  "eup_per_stop": 0.64,
+  "hub": 50.63,
+  "last_mile": 55.69,
+  "chain": 106.32,
+  "road_ref": 109.73,
+  "road_best": 101.85,
+  "mh_ref": 3.41,
+  "mh_best": -4.47,
+  "road_s1_default": 289.91,
+  "road_ref_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "truck18_diesel",
+    "tours": 2,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 109.73,
+    "lead_time_avg_h": 2.39
+   }
+  ],
+  "road_best_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "tours": 4,
+    "inter_stop_km": 0.32,
+    "cost_per_eup": 101.85,
+    "lead_time_avg_h": 1.81
+   }
+  ],
+  "lt_road_common": 2.39,
+  "road_trucks_ref": 2,
+  "lt_chain": 2.3,
+  "lt_chain_max": 2.98,
+  "lt_road": 1.96,
+  "cutoff": "03:19",
+  "vehicles": {
+   "cargobike": 0,
+   "evan": 2,
+   "etruck18": 0
+  },
+  "trips": 4,
+  "driver_h": 8.0,
+  "staff": {
+   "hub_work_h": 1.3,
+   "hub_paid_h": 4.0,
+   "hub_workers": 1,
+   "dispatcher_h": 4.0,
+   "drivers": 2,
+   "offhours_share": 1.0
+  },
+  "km": 11.2,
+  "co2_lm": 0.15,
+  "co2_road": 50.86,
+  "cost_detail": {
+   "hub_unload+load_rates_excl_staff": 6.55,
+   "hub_chilled_handling_rates": 0.13,
+   "hub_staff_bottom_up": 29.77,
+   "hub_space_staging": 10.12,
+   "hub_infra_and_fleet_parking": 4.07,
+   "lastmile_distance": 0.4,
+   "lastmile_time_driver_vehicle": 35.8,
+   "lastmile_chilled_surcharge": 4.74,
+   "lastmile_offhours_or_night": 10.97,
+   "lastmile_congestion": 3.78,
+   "hub_subtotal": 50.63,
+   "lastmile_subtotal": 55.69,
+   "total_excl_main_haul": 106.32
+  },
+  "trip_list": [
+   {
+    "type": "evan",
+    "dep": "04:59",
+    "ret": "06:19",
+    "stops": 7,
+    "eup": 3.5,
+    "km": 2.4,
+    "last_drop": "06:18"
+   },
+   {
+    "type": "evan",
+    "dep": "04:59",
+    "ret": "05:00",
+    "stops": 5,
+    "eup": 3.5,
+    "km": 2.6,
+    "last_drop": "05:58"
+   },
+   {
+    "type": "evan",
+    "dep": "06:15",
+    "ret": "07:32",
+    "stops": 6,
+    "eup": 4.0,
+    "km": 4.9,
+    "last_drop": "07:28"
+   },
+   {
+    "type": "evan",
+    "dep": "06:34",
+    "ret": "07:09",
+    "stops": 3,
+    "eup": 2.5,
+    "km": 1.2,
+    "last_drop": "07:07"
+   }
+  ],
+  "solver": "ortools_multitrip_vrptw (SAVINGS+GLS) [vans-only plan cheaper]",
+  "flags": [],
+  "secs": 20.0
+ },
+ {
+  "key": "S0|HB_c|1_PHARMA|base",
+  "design": "S0",
+  "site": "HB_c",
+  "case": "1_PHARMA",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 13.5,
+  "chain": 80.6,
+  "road_ref": 139.72,
+  "road_best": 101.85,
+  "mh_ref": 59.12,
+  "mh_best": 21.25,
+  "road_best_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "cost_per_eup": 101.85
+   }
+  ],
+  "lt_chain": 2.15,
+  "lt_road": 2.0,
+  "vehicles": {
+   "bike": 3
+  },
+  "staff": {
+   "drivers_riders": 3,
+   "portal_peak_workers": 1,
+   "portal_staff_hours": 3.0,
+   "portal_shift": "4.25-7.25",
+   "night_share_portal": 0.92
+  },
+  "co2": {
+   "s0": 0.08,
+   "road": 22.39
+  },
+  "fleet_plan": "per-wave cheapest",
+  "late_eup": 0,
+  "secs": 0.0
+ },
+ {
+  "key": "S0|HB_c|2_PHARMA+POST|base",
+  "design": "S0",
+  "site": "HB_c",
+  "case": "2_PHARMA+POST",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 16.5,
+  "chain": 88.21,
+  "road_ref": 144.63,
+  "road_best": 101.01,
+  "mh_ref": 56.42,
+  "mh_best": 12.8,
+  "road_best_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "cost_per_eup": 101.85
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "van_electric",
+    "cost_per_eup": 97.23
+   }
+  ],
+  "lt_chain": 3.7,
+  "lt_road": 1.93,
+  "vehicles": {
+   "etruck75": 2
+  },
+  "staff": {
+   "drivers_riders": 2,
+   "portal_peak_workers": 1,
+   "portal_staff_hours": 3.0,
+   "portal_shift": "4.00-5.00",
+   "night_share_portal": 1.0
+  },
+  "co2": {
+   "s0": 0.25,
+   "road": 24.43
+  },
+  "fleet_plan": "per-wave cheapest",
+  "late_eup": 0,
+  "secs": 0.0
+ },
+ {
+  "key": "S0|HB_c|3_PHARMA+POST+CAFE|base",
+  "design": "S0",
+  "site": "HB_c",
+  "case": "3_PHARMA+POST+CAFE",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 36.5,
+  "chain": 65.45,
+  "road_ref": 111.99,
+  "road_best": 87.04,
+  "mh_ref": 46.53,
+  "mh_best": 21.58,
+  "road_best_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "van_electric",
+    "cost_per_eup": 75.51
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "cost_per_eup": 101.85
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "van_electric",
+    "cost_per_eup": 97.23
+   }
+  ],
+  "lt_chain": 2.29,
+  "lt_road": 1.84,
+  "vehicles": {
+   "bike": 3,
+   "evan": 2
+  },
+  "staff": {
+   "drivers_riders": 5,
+   "portal_peak_workers": 2,
+   "portal_staff_hours": 6.0,
+   "portal_shift": "4.25-7.50",
+   "night_share_portal": 0.86
+  },
+  "co2": {
+   "s0": 0.16,
+   "road": 19.26
+  },
+  "fleet_plan": "per-wave cheapest",
+  "late_eup": 0,
+  "secs": 0.1
+ },
+ {
+  "key": "S0|HB_c|0_CAFE_only|base",
+  "design": "S0",
+  "site": "HB_c",
+  "case": "0_CAFE_only",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 20.0,
+  "chain": 65.94,
+  "road_ref": 85.06,
+  "road_best": 75.51,
+  "mh_ref": 19.12,
+  "mh_best": 9.57,
+  "road_best_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "van_electric",
+    "cost_per_eup": 75.51
+   }
+  ],
+  "lt_chain": 2.39,
+  "lt_road": 1.77,
+  "vehicles": {
+   "evan": 2
+  },
+  "staff": {
+   "drivers_riders": 2,
+   "portal_peak_workers": 1,
+   "portal_staff_hours": 3.0,
+   "portal_shift": "4.25-6.75",
+   "night_share_portal": 1.0
+  },
+  "co2": {
+   "s0": 0.21,
+   "road": 14.99
+  },
+  "fleet_plan": "per-wave cheapest",
+  "late_eup": 0,
+  "secs": 0.0
+ },
+ {
+  "key": "S0|BINZ_c|1_PHARMA|base",
+  "design": "S0",
+  "site": "BINZ_c",
+  "case": "1_PHARMA",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 13.5,
+  "chain": 101.2,
+  "road_ref": 139.72,
+  "road_best": 101.85,
+  "mh_ref": 38.53,
+  "mh_best": 0.65,
+  "road_best_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "cost_per_eup": 101.85
+   }
+  ],
+  "lt_chain": 3.68,
+  "lt_road": 2.0,
+  "vehicles": {
+   "etruck75": 2
+  },
+  "staff": {
+   "drivers_riders": 2,
+   "portal_peak_workers": 1,
+   "portal_staff_hours": 3.0,
+   "portal_shift": "4.00-5.00",
+   "night_share_portal": 1.0
+  },
+  "co2": {
+   "s0": 0.41,
+   "road": 22.39
+  },
+  "fleet_plan": "per-wave cheapest",
+  "late_eup": 0,
+  "secs": 0.0
+ },
+ {
+  "key": "S0|BINZ_c|2_PHARMA+POST|base",
+  "design": "S0",
+  "site": "BINZ_c",
+  "case": "2_PHARMA+POST",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 16.5,
+  "chain": 96.88,
+  "road_ref": 144.63,
+  "road_best": 101.01,
+  "mh_ref": 47.74,
+  "mh_best": 4.13,
+  "road_best_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "cost_per_eup": 101.85
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "van_electric",
+    "cost_per_eup": 97.23
+   }
+  ],
+  "lt_chain": 2.46,
+  "lt_road": 1.93,
+  "vehicles": {
+   "bike": 3,
+   "evan": 1
+  },
+  "staff": {
+   "drivers_riders": 4,
+   "portal_peak_workers": 1,
+   "portal_staff_hours": 3.0,
+   "portal_shift": "4.25-6.75",
+   "night_share_portal": 1.0
+  },
+  "co2": {
+   "s0": 0.28,
+   "road": 24.43
+  },
+  "fleet_plan": "per-wave cheapest",
+  "late_eup": 0,
+  "secs": 0.0
+ },
+ {
+  "key": "S0|BINZ_c|3_PHARMA+POST+CAFE|base",
+  "design": "S0",
+  "site": "BINZ_c",
+  "case": "3_PHARMA+POST+CAFE",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 36.5,
+  "chain": 73.32,
+  "road_ref": 111.99,
+  "road_best": 87.04,
+  "mh_ref": 38.67,
+  "mh_best": 13.72,
+  "road_best_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "van_electric",
+    "cost_per_eup": 75.51
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "cost_per_eup": 101.85
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "van_electric",
+    "cost_per_eup": 97.23
+   }
+  ],
+  "lt_chain": 3.69,
+  "lt_road": 1.84,
+  "vehicles": {
+   "etruck75": 4
+  },
+  "staff": {
+   "drivers_riders": 4,
+   "portal_peak_workers": 1,
+   "portal_staff_hours": 3.0,
+   "portal_shift": "3.75-5.00",
+   "night_share_portal": 1.0
+  },
+  "co2": {
+   "s0": 0.28,
+   "road": 19.26
+  },
+  "fleet_plan": "per-wave cheapest",
+  "late_eup": 0,
+  "secs": 0.1
+ },
+ {
+  "key": "S0|BINZ_c|0_CAFE_only|base",
+  "design": "S0",
+  "site": "BINZ_c",
+  "case": "0_CAFE_only",
+  "overrides": {
+   "detour_factor": 1.5
+  },
+  "eup": 20.0,
+  "chain": 72.14,
+  "road_ref": 85.06,
+  "road_best": 75.51,
+  "mh_ref": 12.93,
+  "mh_best": 3.37,
+  "road_best_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "van_electric",
+    "cost_per_eup": 75.51
+   }
+  ],
+  "lt_chain": 3.42,
+  "lt_road": 1.77,
+  "vehicles": {
+   "etruck75": 2
+  },
+  "staff": {
+   "drivers_riders": 2,
+   "portal_peak_workers": 1,
+   "portal_staff_hours": 3.0,
+   "portal_shift": "3.75-5.00",
+   "night_share_portal": 1.0
+  },
+  "co2": {
+   "s0": 0.25,
+   "road": 14.99
+  },
+  "fleet_plan": "per-wave cheapest",
+  "late_eup": 0,
+  "secs": 0.0
+ },
+ {
+  "key": "S0|HB_c|3_PHARMA+POST+CAFE|SENS roll containers 1 step",
+  "design": "S0",
+  "site": "HB_c",
+  "case": "3_PHARMA+POST+CAFE",
+  "overrides": {
+   "handling_mode": "roll",
+   "detour_factor": 1.5
+  },
+  "eup": 36.5,
+  "chain": 58.13,
+  "road_ref": 111.99,
+  "road_best": 87.04,
+  "mh_ref": 53.86,
+  "mh_best": 28.91,
+  "road_best_groups": [
+   {
+    "shipper": "CAFE",
+    "window": [
+     5.0,
+     7.0
+    ],
+    "vehicle": "van_electric",
+    "cost_per_eup": 75.51
+   },
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "cost_per_eup": 101.85
+   },
+   {
+    "shipper": "POST",
+    "window": [
+     5.0,
+     8.0
+    ],
+    "vehicle": "van_electric",
+    "cost_per_eup": 97.23
+   }
+  ],
+  "lt_chain": 2.29,
+  "lt_road": 1.84,
+  "vehicles": {
+   "bike": 3,
+   "evan": 2
+  },
+  "staff": {
+   "drivers_riders": 5,
+   "portal_peak_workers": 1,
+   "portal_staff_hours": 3.2,
+   "portal_shift": "4.25-7.50",
+   "night_share_portal": 0.85
+  },
+  "co2": {
+   "s0": 0.16,
+   "road": 19.26
+  },
+  "fleet_plan": "per-wave cheapest",
+  "late_eup": 0,
+  "secs": 0.1
+ },
+ {
+  "key": "S0|HB_c|1_PHARMA|SENS roll containers 1 step",
+  "design": "S0",
+  "site": "HB_c",
+  "case": "1_PHARMA",
+  "overrides": {
+   "handling_mode": "roll",
+   "detour_factor": 1.5
+  },
+  "eup": 13.5,
+  "chain": 76.94,
+  "road_ref": 139.72,
+  "road_best": 101.85,
+  "mh_ref": 62.78,
+  "mh_best": 24.91,
+  "road_best_groups": [
+   {
+    "shipper": "PHARMA",
+    "window": [
+     5.0,
+     7.5
+    ],
+    "vehicle": "van_electric",
+    "cost_per_eup": 101.85
+   }
+  ],
+  "lt_chain": 2.15,
+  "lt_road": 2.0,
+  "vehicles": {
+   "bike": 3
+  },
+  "staff": {
+   "drivers_riders": 3,
+   "portal_peak_workers": 1,
+   "portal_staff_hours": 3.0,
+   "portal_shift": "4.25-7.25",
+   "night_share_portal": 0.92
+  },
+  "co2": {
+   "s0": 0.08,
+   "road": 22.39
+  },
+  "fleet_plan": "per-wave cheapest",
+  "late_eup": 0,
+  "secs": 0.0
+ }
+]

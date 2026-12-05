@@ -1,0 +1,68 @@
+<style>
+.sg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,330px);gap:clamp(18px,3vw,36px);align-items:start}
+@media(max-width:900px){.sg{grid-template-columns:minmax(0,1fr)}}
+.sg2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,36px);margin-top:22px}
+@media(max-width:760px){.sg2{grid-template-columns:minmax(0,1fr)}}
+.lk{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:14px}
+.lk div{background:var(--bg);padding:10px 12px}.lk b{display:block;font:600 22px "Inter Tight",Inter,sans-serif}.lk span{font-size:13px;color:var(--mute)}
+.lk .hi b{color:var(--cst)}
+.sg h3{font-size:19px}
+.sgt{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}
+.sgt th{text-align:right;font-weight:600;font-size:13px;color:var(--mute);padding:6px 8px;border-bottom:1px solid var(--line)}
+.sgt th:first-child,.sgt td:first-child{text-align:left}
+.sgt td{text-align:right;padding:8px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;white-space:nowrap}
+.sgt td:first-child{white-space:normal}
+.sgt .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:7px;vertical-align:0}
+.sgt tfoot td{font-weight:600;border-bottom:0}
+.sgleg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mute);margin-top:6px}
+.sgleg i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+#sgF{width:100%;accent-color:var(--cst);min-height:44px}
+</style>
+<section class="band" style="border-top:1px solid var(--line);background:color-mix(in srgb,var(--cst) 6%,var(--bg))" id="continuous">
+ <div class="wrap">
+  <h2 id="sgTitle">Little but constantly: each business at its own rhythm</h2>
+  <p class="mute" style="margin:6px 0 0;max-width:80ch">Pharmacies, post offices and restaurants do not want the same frequency. Pharmacies gain from passes every 2–3 hours; post offices take a morning drop and an afternoon pickup; restaurants want their supplies once, before lunch prep. The model gives every segment its own schedule, its own loops and its own road comparison, and lets them share the CST hub, the hub staff and a city-wide pool of bikes, vans and e-trucks.</p>
+  <div class="lk" id="sgK"><div><b>…</b><span>loading the scenarios</span></div></div>
+  <div class="sg" style="margin-top:22px">
+   <div>
+    <h3>Per segment, each at its own frequency</h3>
+    <div class="scroll"><table class="sgt" id="sgTab"></table></div>
+    <p class="hint" id="sgTabNote"></p>
+   </div>
+   <form class="ctl" onsubmit="return false">
+    <fieldset><legend>Stops on the network</legend><div class="seg" id="sgSet"></div></fieldset>
+    <fieldset><legend>Pharmacy passes a day: <span class="val nums" id="sgFV"></span></legend>
+     <input type="range" id="sgF" min="1" max="12" step="1" value="4" aria-label="Pharmacy passes a day">
+     <p class="hint">Evenly spaced from 07:00 to 19:00. <span class="tag">OURS</span></p></fieldset>
+    <fieldset><legend>Post offices</legend><div class="seg" id="sgPost"></div>
+     <p class="hint">Morning drop; with 2, an afternoon drop and pickup. <span class="tag">OURS</span></p></fieldset>
+    <fieldset><legend>Gastro supplies</legend><div class="seg" id="sgGas"></div>
+     <p class="hint">Before lunch prep, optionally a second drop before dinner. <span class="tag">OURS</span></p></fieldset>
+    <fieldset><legend>Extra pharmacy volume with continuous service</legend><div class="seg" id="sgUp"></div>
+     <p class="hint">Restocks, cold chain, returns that join from 4 passes a day. <span class="tag">OURS</span></p></fieldset>
+    <fieldset><legend>Pharmacy road reference</legend><div class="seg" id="sgRef"></div></fieldset>
+    <fieldset style="margin:0"><legend>Value of frequency per pharmacy</legend><div class="seg" id="sgVal"></div>
+     <p class="hint">CHF a year for 2 → 4 passes (mentor brief, labelled). <span class="tag">OURS</span></p></fieldset>
+   </form>
+  </div>
+  <div class="sg2">
+   <div>
+    <h3>Pharmacy cost per pallet as passes rise</h3>
+    <p class="mute" style="margin:4px 0 8px;font-size:14px">CST loops against road at the same number of waves; post and gastro stay at their own schedule. The shaded gap is what each pharmacy pallet leaves for the main haul.</p>
+    <div class="fig" style="height:280px"><svg id="sgCost" role="img" aria-label="Pharmacy cost per pallet versus passes per day, CST loops and road"></svg></div>
+   </div>
+   <div>
+    <h3>Containers per hour, by segment</h3>
+    <p class="mute" style="margin:4px 0 8px;font-size:14px">Leaving the consolidation hub (above the axis) and going back up the line (below). Gastro and post sit in the morning, pharmacies spread over the day.</p>
+    <div class="fig" style="height:280px"><svg id="sgDay" role="img" aria-label="Hourly containers in and out of the city by segment"></svg></div>
+    <div class="sgleg" id="sgLeg"></div>
+   </div>
+  </div>
+  <div style="margin-top:22px">
+   <h3>Margin a day against today's road</h3>
+   <p class="mute" style="margin:4px 0 8px;font-size:14px">Pharmacies: today's road at 2 waves for the same volume + value of the extra frequency − CST loops. Post and gastro: road at their own frequency − CST loops. The daily budget for the funicular, by pharmacy passes.</p>
+   <div class="fig" style="height:240px"><svg id="sgMargin" role="img" aria-label="Daily margin for the funicular versus pharmacy passes per day"></svg></div>
+  </div>
+  <p class="note" id="sgNote"></p>
+ </div>
+</section>

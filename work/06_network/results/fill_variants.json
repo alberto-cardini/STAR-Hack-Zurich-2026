@@ -1,0 +1,57 @@
+[
+ {
+  "product": "pharmacy",
+  "variant": "base 06:00-08:00",
+  "cst": 83.7,
+  "road": 130.4,
+  "delta": 46.7,
+  "fill_out": 0.42,
+  "hub_vehicles": "{'e-truck 18t': 8}",
+  "road_vehicles": "{'diesel truck 18t': 8}",
+  "lead_cst": 176
+ },
+ {
+  "product": "pharmacy",
+  "variant": "window 05:00-08:00",
+  "cst": 76.9,
+  "road": 125.5,
+  "delta": 48.6,
+  "fill_out": 0.56,
+  "hub_vehicles": "{'e-truck 18t': 6}",
+  "road_vehicles": "{'e-van 3.5t': 1, 'diesel truck 18t': 7}",
+  "lead_cst": 200
+ },
+ {
+  "product": "pharmacy",
+  "variant": "window 04:30-08:30",
+  "cst": 73.7,
+  "road": 107.7,
+  "delta": 34.1,
+  "fill_out": 0.67,
+  "hub_vehicles": "{'e-truck 18t': 5}",
+  "road_vehicles": "{'diesel truck 18t': 6}",
+  "lead_cst": 210
+ },
+ {
+  "product": "pharmacy",
+  "variant": "e-vans + bikes only, 05:00-08:00",
+  "cst": 103.4,
+  "road": 125.5,
+  "delta": 22.1,
+  "fill_out": 1.0,
+  "hub_vehicles": "{'e-cargo bike': 1, 'e-van 3.5t': 20}",
+  "road_vehicles": "{'e-van 3.5t': 1, 'diesel truck 18t': 7}",
+  "lead_cst": 142
+ },
+ {
+  "product": "parcels",
+  "variant": "window 04:30-09:00",
+  "cst": 34.9,
+  "road": 47.6,
+  "delta": 12.7,
+  "fill_out": 0.8,
+  "hub_vehicles": "{'e-truck 18t': 12}",
+  "road_vehicles": "{'diesel truck 18t': 12}",
+  "lead_cst": 144
+ }
+]

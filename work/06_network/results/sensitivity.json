@@ -1,0 +1,2001 @@
+{
+ "about": "A2 sensitivity, K = 3 hubs, pharmacy 2 passes, base road variant (c where a platform exists, else a), CHF per EUP excl. VAT, cost basis, main haul excluded",
+ "top3_segments": [
+  "nonfood",
+  "food_chain",
+  "bakery"
+ ],
+ "table": [
+  {
+   "case": "base",
+   "city_margin_per_eup": 18.62,
+   "city_margin_day": 64815,
+   "eup_day": 3480.9,
+   "cst_vehicles": 334,
+   "nonfood_margin": 42.17,
+   "food_chain_margin": 11.56,
+   "bakery_margin": 42.01
+  },
+  {
+   "case": "pallets per stop x0.5",
+   "city_margin_per_eup": 23.28,
+   "city_margin_day": 40520,
+   "eup_day": 1740.3,
+   "cst_vehicles": 340,
+   "nonfood_margin": 16.15,
+   "food_chain_margin": 17.47,
+   "bakery_margin": 63.07
+  },
+  {
+   "case": "pallets per stop x0.75",
+   "city_margin_per_eup": 19.31,
+   "city_margin_day": 50424,
+   "eup_day": 2610.8,
+   "cst_vehicles": 323,
+   "nonfood_margin": 30.64,
+   "food_chain_margin": 12.09,
+   "bakery_margin": 55.36
+  },
+  {
+   "case": "pallets per stop x1.5",
+   "city_margin_per_eup": 20.13,
+   "city_margin_day": 105112,
+   "eup_day": 5221.6,
+   "cst_vehicles": 392,
+   "nonfood_margin": 38.56,
+   "food_chain_margin": 14.37,
+   "bakery_margin": 29.97
+  },
+  {
+   "case": "pallets per stop x2.0",
+   "city_margin_per_eup": 22.84,
+   "city_margin_day": 159010,
+   "eup_day": 6962.0,
+   "cst_vehicles": 520,
+   "nonfood_margin": 49.13,
+   "food_chain_margin": 16.5,
+   "bakery_margin": 33.84
+  },
+  {
+   "case": "wage -20%",
+   "city_margin_per_eup": 18.16,
+   "city_margin_day": 63230,
+   "eup_day": 3480.9,
+   "cst_vehicles": 332,
+   "nonfood_margin": 41.19,
+   "food_chain_margin": 11.16,
+   "bakery_margin": 42.06
+  },
+  {
+   "case": "wage -10%",
+   "city_margin_per_eup": 18.44,
+   "city_margin_day": 64201,
+   "eup_day": 3480.9,
+   "cst_vehicles": 332,
+   "nonfood_margin": 41.85,
+   "food_chain_margin": 11.39,
+   "bakery_margin": 42.14
+  },
+  {
+   "case": "wage +10%",
+   "city_margin_per_eup": 18.95,
+   "city_margin_day": 65974,
+   "eup_day": 3480.9,
+   "cst_vehicles": 334,
+   "nonfood_margin": 43.01,
+   "food_chain_margin": 11.77,
+   "bakery_margin": 42.37
+  },
+  {
+   "case": "wage +20%",
+   "city_margin_per_eup": 19.29,
+   "city_margin_day": 67132,
+   "eup_day": 3480.9,
+   "cst_vehicles": 334,
+   "nonfood_margin": 43.84,
+   "food_chain_margin": 11.99,
+   "bakery_margin": 42.73
+  },
+  {
+   "case": "wage +30%",
+   "city_margin_per_eup": 19.61,
+   "city_margin_day": 68274,
+   "eup_day": 3480.9,
+   "cst_vehicles": 334,
+   "nonfood_margin": 44.67,
+   "food_chain_margin": 12.2,
+   "bakery_margin": 43.09
+  },
+  {
+   "case": "daily volume x0.5",
+   "city_margin_per_eup": 15.59,
+   "city_margin_day": 27037,
+   "eup_day": 1734.8,
+   "cst_vehicles": 182,
+   "nonfood_margin": 36.83,
+   "food_chain_margin": 9.5,
+   "bakery_margin": 27.0
+  },
+  {
+   "case": "daily volume x0.75",
+   "city_margin_per_eup": 17.8,
+   "city_margin_day": 45940,
+   "eup_day": 2580.3,
+   "cst_vehicles": 252,
+   "nonfood_margin": 40.48,
+   "food_chain_margin": 9.22,
+   "bakery_margin": 40.63
+  },
+  {
+   "case": "daily volume x1.5",
+   "city_margin_per_eup": 18.58,
+   "city_margin_day": 97481,
+   "eup_day": 5247.7,
+   "cst_vehicles": 517,
+   "nonfood_margin": 41.22,
+   "food_chain_margin": 15.29,
+   "bakery_margin": 36.2
+  },
+  {
+   "case": "daily volume x2.0",
+   "city_margin_per_eup": 20.69,
+   "city_margin_day": 144050,
+   "eup_day": 6962.0,
+   "cst_vehicles": 660,
+   "nonfood_margin": 45.1,
+   "food_chain_margin": 15.13,
+   "bakery_margin": 44.77
+  },
+  {
+   "case": "consolidation hub 30.0 km",
+   "city_margin_per_eup": 11.44,
+   "city_margin_day": 39805,
+   "eup_day": 3480.9,
+   "cst_vehicles": 334,
+   "nonfood_margin": 37.78,
+   "food_chain_margin": 11.56,
+   "bakery_margin": 31.35
+  },
+  {
+   "case": "consolidation hub 70.0 km",
+   "city_margin_per_eup": 26.14,
+   "city_margin_day": 90992,
+   "eup_day": 3480.9,
+   "cst_vehicles": 334,
+   "nonfood_margin": 46.55,
+   "food_chain_margin": 11.56,
+   "bakery_margin": 59.68
+  },
+  {
+   "case": "4.25 t e-van added",
+   "city_margin_per_eup": 20.4,
+   "city_margin_day": 70994,
+   "eup_day": 3480.9,
+   "cst_vehicles": 358,
+   "nonfood_margin": 44.69,
+   "food_chain_margin": 11.9,
+   "bakery_margin": 43.3
+  }
+ ],
+ "cases": [
+  {
+   "knobs": {
+    "name": "base"
+   },
+   "segments": {
+    "bakery": {
+     "eup_day": 164.2,
+     "cst": 58.71,
+     "road": 100.72,
+     "margin": 42.01,
+     "margin_day": 6900
+    },
+    "construction": {
+     "eup_day": 302.4,
+     "cst": 75.41,
+     "road": 86.81,
+     "margin": 11.4,
+     "margin_day": 3447
+    },
+    "food_chain": {
+     "eup_day": 971.7,
+     "cst": 52.33,
+     "road": 63.89,
+     "margin": 11.56,
+     "margin_day": 11233
+    },
+    "food_indep": {
+     "eup_day": 115.1,
+     "cst": 63.17,
+     "road": 86.35,
+     "margin": 23.18,
+     "margin_day": 2668
+    },
+    "fresh": {
+     "eup_day": 62.1,
+     "cst": 68.89,
+     "road": 82.32,
+     "margin": 13.43,
+     "margin_day": 834
+    },
+    "gastro": {
+     "eup_day": 1012.9,
+     "cst": 72.43,
+     "road": 78.08,
+     "margin": 5.65,
+     "margin_day": 5723
+    },
+    "nonfood": {
+     "eup_day": 658.0,
+     "cst": 72.17,
+     "road": 114.34,
+     "margin": 42.17,
+     "margin_day": 27747
+    },
+    "pharmacy": {
+     "eup_day": 50.5,
+     "cst": 113.81,
+     "road": 164.83,
+     "margin": 51.02,
+     "margin_day": 2576
+    },
+    "post": {
+     "eup_day": 144.0,
+     "cst": 40.84,
+     "road": 66.45,
+     "margin": 25.61,
+     "margin_day": 3687
+    }
+   },
+   "city": {
+    "eup_day": 3480.9,
+    "margin_day": 64815,
+    "margin_per_eup": 18.62
+   },
+   "vehicles": 334,
+   "fleet": {
+    "way/28453108": {
+     "e-truck 18t": 96,
+     "e-van 3.5t": 77
+    },
+    "Schlachthofareal": {
+     "e-truck 18t": 68,
+     "e-van 3.5t": 33
+    },
+    "way/426426108": {
+     "e-truck 18t": 47,
+     "e-van 3.5t": 13
+    }
+   },
+   "cst_day": 227334
+  },
+  {
+   "knobs": {
+    "name": "pallets per stop x0.5",
+    "eup_per_stop": 0.5
+   },
+   "segments": {
+    "bakery": {
+     "eup_day": 82.1,
+     "cst": 69.24,
+     "road": 132.31,
+     "margin": 63.07,
+     "margin_day": 5179
+    },
+    "construction": {
+     "eup_day": 151.2,
+     "cst": 115.72,
+     "road": 142.53,
+     "margin": 26.81,
+     "margin_day": 4054
+    },
+    "food_chain": {
+     "eup_day": 485.8,
+     "cst": 69.09,
+     "road": 86.56,
+     "margin": 17.47,
+     "margin_day": 8488
+    },
+    "food_indep": {
+     "eup_day": 57.5,
+     "cst": 95.9,
+     "road": 132.97,
+     "margin": 37.07,
+     "margin_day": 2133
+    },
+    "fresh": {
+     "eup_day": 31.1,
+     "cst": 103.3,
+     "road": 136.69,
+     "margin": 33.39,
+     "margin_day": 1037
+    },
+    "gastro": {
+     "eup_day": 506.4,
+     "cst": 107.32,
+     "road": 129.33,
+     "margin": 22.01,
+     "margin_day": 11147
+    },
+    "nonfood": {
+     "eup_day": 329.0,
+     "cst": 121.78,
+     "road": 137.93,
+     "margin": 16.15,
+     "margin_day": 5313
+    },
+    "pharmacy": {
+     "eup_day": 25.2,
+     "cst": 238.76,
+     "road": 267.87,
+     "margin": 29.11,
+     "margin_day": 735
+    },
+    "post": {
+     "eup_day": 72.0,
+     "cst": 54.01,
+     "road": 87.81,
+     "margin": 33.8,
+     "margin_day": 2434
+    }
+   },
+   "city": {
+    "eup_day": 1740.3,
+    "margin_day": 40520,
+    "margin_per_eup": 23.28
+   },
+   "vehicles": 340,
+   "fleet": {
+    "way/28453108": {
+     "e-cargo bike": 13,
+     "e-truck 18t": 25,
+     "e-van 3.5t": 138
+    },
+    "Schlachthofareal": {
+     "e-cargo bike": 6,
+     "e-truck 18t": 51,
+     "e-van 3.5t": 44
+    },
+    "way/426426108": {
+     "e-cargo bike": 6,
+     "e-truck 18t": 32,
+     "e-van 3.5t": 25
+    }
+   },
+   "cst_day": 169817
+  },
+  {
+   "knobs": {
+    "name": "pallets per stop x0.75",
+    "eup_per_stop": 0.75
+   },
+   "segments": {
+    "bakery": {
+     "eup_day": 123.2,
+     "cst": 61.41,
+     "road": 116.77,
+     "margin": 55.36,
+     "margin_day": 6820
+    },
+    "construction": {
+     "eup_day": 226.8,
+     "cst": 89.77,
+     "road": 105.75,
+     "margin": 15.98,
+     "margin_day": 3624
+    },
+    "food_chain": {
+     "eup_day": 728.8,
+     "cst": 57.2,
+     "road": 69.29,
+     "margin": 12.09,
+     "margin_day": 8811
+    },
+    "food_indep": {
+     "eup_day": 86.3,
+     "cst": 73.25,
+     "road": 104.51,
+     "margin": 31.26,
+     "margin_day": 2699
+    },
+    "fresh": {
+     "eup_day": 46.6,
+     "cst": 86.37,
+     "road": 106.54,
+     "margin": 20.17,
+     "margin_day": 940
+    },
+    "gastro": {
+     "eup_day": 759.7,
+     "cst": 85.14,
+     "road": 93.93,
+     "margin": 8.79,
+     "margin_day": 6678
+    },
+    "nonfood": {
+     "eup_day": 493.5,
+     "cst": 86.81,
+     "road": 117.45,
+     "margin": 30.64,
+     "margin_day": 15119
+    },
+    "pharmacy": {
+     "eup_day": 37.9,
+     "cst": 142.08,
+     "road": 210.33,
+     "margin": 68.25,
+     "margin_day": 2585
+    },
+    "post": {
+     "eup_day": 108.0,
+     "cst": 45.56,
+     "road": 74.71,
+     "margin": 29.15,
+     "margin_day": 3148
+    }
+   },
+   "city": {
+    "eup_day": 2610.8,
+    "margin_day": 50424,
+    "margin_per_eup": 19.31
+   },
+   "vehicles": 323,
+   "fleet": {
+    "way/28453108": {
+     "e-truck 18t": 82,
+     "e-van 3.5t": 75
+    },
+    "Schlachthofareal": {
+     "e-truck 18t": 65,
+     "e-van 3.5t": 40
+    },
+    "way/426426108": {
+     "e-truck 18t": 46,
+     "e-van 3.5t": 15
+    }
+   },
+   "cst_day": 197782
+  },
+  {
+   "knobs": {
+    "name": "pallets per stop x1.5",
+    "eup_per_stop": 1.5
+   },
+   "segments": {
+    "bakery": {
+     "eup_day": 246.4,
+     "cst": 57.44,
+     "road": 87.41,
+     "margin": 29.97,
+     "margin_day": 7384
+    },
+    "construction": {
+     "eup_day": 453.6,
+     "cst": 62.75,
+     "road": 76.57,
+     "margin": 13.82,
+     "margin_day": 6269
+    },
+    "food_chain": {
+     "eup_day": 1457.5,
+     "cst": 47.05,
+     "road": 61.42,
+     "margin": 14.37,
+     "margin_day": 20945
+    },
+    "food_indep": {
+     "eup_day": 172.7,
+     "cst": 53.13,
+     "road": 67.32,
+     "margin": 14.19,
+     "margin_day": 2450
+    },
+    "fresh": {
+     "eup_day": 93.2,
+     "cst": 60.14,
+     "road": 69.94,
+     "margin": 9.8,
+     "margin_day": 913
+    },
+    "gastro": {
+     "eup_day": 1519.3,
+     "cst": 60.59,
+     "road": 73.08,
+     "margin": 12.49,
+     "margin_day": 18977
+    },
+    "nonfood": {
+     "eup_day": 987.1,
+     "cst": 56.63,
+     "road": 95.19,
+     "margin": 38.56,
+     "margin_day": 38058
+    },
+    "pharmacy": {
+     "eup_day": 75.8,
+     "cst": 88.97,
+     "road": 151.03,
+     "margin": 62.06,
+     "margin_day": 4701
+    },
+    "post": {
+     "eup_day": 216.0,
+     "cst": 36.13,
+     "road": 61.2,
+     "margin": 25.07,
+     "margin_day": 5415
+    }
+   },
+   "city": {
+    "eup_day": 5221.6,
+    "margin_day": 105112,
+    "margin_per_eup": 20.13
+   },
+   "vehicles": 392,
+   "fleet": {
+    "way/28453108": {
+     "e-truck 18t": 116,
+     "e-van 3.5t": 77
+    },
+    "Schlachthofareal": {
+     "e-truck 18t": 89,
+     "e-van 3.5t": 35
+    },
+    "way/426426108": {
+     "e-truck 18t": 54,
+     "e-van 3.5t": 21
+    }
+   },
+   "cst_day": 288464
+  },
+  {
+   "knobs": {
+    "name": "pallets per stop x2.0",
+    "eup_per_stop": 2.0
+   },
+   "segments": {
+    "bakery": {
+     "eup_day": 328.5,
+     "cst": 53.38,
+     "road": 87.22,
+     "margin": 33.84,
+     "margin_day": 11116
+    },
+    "construction": {
+     "eup_day": 604.8,
+     "cst": 60.36,
+     "road": 76.02,
+     "margin": 15.66,
+     "margin_day": 9471
+    },
+    "food_chain": {
+     "eup_day": 1943.4,
+     "cst": 47.45,
+     "road": 63.95,
+     "margin": 16.5,
+     "margin_day": 32066
+    },
+    "food_indep": {
+     "eup_day": 230.2,
+     "cst": 50.64,
+     "road": 57.79,
+     "margin": 7.15,
+     "margin_day": 1646
+    },
+    "fresh": {
+     "eup_day": 124.2,
+     "cst": 55.24,
+     "road": 59.74,
+     "margin": 4.5,
+     "margin_day": 559
+    },
+    "gastro": {
+     "eup_day": 2025.8,
+     "cst": 57.93,
+     "road": 71.59,
+     "margin": 13.66,
+     "margin_day": 27672
+    },
+    "nonfood": {
+     "eup_day": 1316.1,
+     "cst": 55.45,
+     "road": 104.58,
+     "margin": 49.13,
+     "margin_day": 64654
+    },
+    "pharmacy": {
+     "eup_day": 101.0,
+     "cst": 85.65,
+     "road": 140.5,
+     "margin": 54.85,
+     "margin_day": 5540
+    },
+    "post": {
+     "eup_day": 288.0,
+     "cst": 35.12,
+     "road": 56.95,
+     "margin": 21.83,
+     "margin_day": 6286
+    }
+   },
+   "city": {
+    "eup_day": 6962.0,
+    "margin_day": 159010,
+    "margin_per_eup": 22.84
+   },
+   "vehicles": 520,
+   "fleet": {
+    "way/28453108": {
+     "e-truck 18t": 169,
+     "e-van 3.5t": 79
+    },
+    "Schlachthofareal": {
+     "e-truck 18t": 125,
+     "e-van 3.5t": 49
+    },
+    "way/426426108": {
+     "e-truck 18t": 73,
+     "e-van 3.5t": 25
+    }
+   },
+   "cst_day": 373881
+  },
+  {
+   "knobs": {
+    "name": "wage -20%",
+    "wage": -0.2
+   },
+   "segments": {
+    "bakery": {
+     "eup_day": 164.2,
+     "cst": 53.0,
+     "road": 95.06,
+     "margin": 42.06,
+     "margin_day": 6908
+    },
+    "construction": {
+     "eup_day": 302.4,
+     "cst": 70.2,
+     "road": 81.48,
+     "margin": 11.28,
+     "margin_day": 3411
+    },
+    "food_chain": {
+     "eup_day": 971.7,
+     "cst": 48.83,
+     "road": 59.99,
+     "margin": 11.16,
+     "margin_day": 10844
+    },
+    "food_indep": {
+     "eup_day": 115.1,
+     "cst": 58.97,
+     "road": 81.28,
+     "margin": 22.31,
+     "margin_day": 2568
+    },
+    "fresh": {
+     "eup_day": 62.1,
+     "cst": 64.79,
+     "road": 77.46,
+     "margin": 12.67,
+     "margin_day": 787
+    },
+    "gastro": {
+     "eup_day": 1012.9,
+     "cst": 67.63,
+     "road": 73.27,
+     "margin": 5.64,
+     "margin_day": 5713
+    },
+    "nonfood": {
+     "eup_day": 658.0,
+     "cst": 65.23,
+     "road": 106.42,
+     "margin": 41.19,
+     "margin_day": 27104
+    },
+    "pharmacy": {
+     "eup_day": 50.5,
+     "cst": 101.79,
+     "road": 150.03,
+     "margin": 48.24,
+     "margin_day": 2436
+    },
+    "post": {
+     "eup_day": 144.0,
+     "cst": 38.15,
+     "road": 62.17,
+     "margin": 24.02,
+     "margin_day": 3459
+    }
+   },
+   "city": {
+    "eup_day": 3480.9,
+    "margin_day": 63230,
+    "margin_per_eup": 18.16
+   },
+   "vehicles": 332,
+   "fleet": {
+    "way/28453108": {
+     "e-truck 18t": 96,
+     "e-van 3.5t": 77
+    },
+    "Schlachthofareal": {
+     "e-truck 18t": 65,
+     "e-van 3.5t": 34
+    },
+    "way/426426108": {
+     "e-truck 18t": 47,
+     "e-van 3.5t": 13
+    }
+   },
+   "cst_day": 210259
+  },
+  {
+   "knobs": {
+    "name": "wage -10%",
+    "wage": -0.1
+   },
+   "segments": {
+    "bakery": {
+     "eup_day": 164.2,
+     "cst": 55.75,
+     "road": 97.89,
+     "margin": 42.14,
+     "margin_day": 6921
+    },
+    "construction": {
+     "eup_day": 302.4,
+     "cst": 72.74,
+     "road": 84.15,
+     "margin": 11.41,
+     "margin_day": 3450
+    },
+    "food_chain": {
+     "eup_day": 971.7,
+     "cst": 50.55,
+     "road": 61.94,
+     "margin": 11.39,
+     "margin_day": 11068
+    },
+    "food_indep": {
+     "eup_day": 115.1,
+     "cst": 61.03,
+     "road": 83.82,
+     "margin": 22.79,
+     "margin_day": 2623
+    },
+    "fresh": {
+     "eup_day": 62.1,
+     "cst": 67.7,
+     "road": 79.89,
+     "margin": 12.19,
+     "margin_day": 757
+    },
+    "gastro": {
+     "eup_day": 1012.9,
+     "cst": 69.99,
+     "road": 75.67,
+     "margin": 5.68,
+     "margin_day": 5753
+    },
+    "nonfood": {
+     "eup_day": 658.0,
+     "cst": 68.53,
+     "road": 110.38,
+     "margin": 41.85,
+     "margin_day": 27538
+    },
+    "pharmacy": {
+     "eup_day": 50.5,
+     "cst": 107.81,
+     "road": 157.43,
+     "margin": 49.62,
+     "margin_day": 2506
+    },
+    "post": {
+     "eup_day": 144.0,
+     "cst": 39.41,
+     "road": 64.3,
+     "margin": 24.89,
+     "margin_day": 3585
+    }
+   },
+   "city": {
+    "eup_day": 3480.9,
+    "margin_day": 64201,
+    "margin_per_eup": 18.44
+   },
+   "vehicles": 332,
+   "fleet": {
+    "way/28453108": {
+     "e-truck 18t": 96,
+     "e-van 3.5t": 77
+    },
+    "Schlachthofareal": {
+     "e-truck 18t": 65,
+     "e-van 3.5t": 34
+    },
+    "way/426426108": {
+     "e-truck 18t": 47,
+     "e-van 3.5t": 13
+    }
+   },
+   "cst_day": 218607
+  },
+  {
+   "knobs": {
+    "name": "wage +10%",
+    "wage": 0.1
+   },
+   "segments": {
+    "bakery": {
+     "eup_day": 164.2,
+     "cst": 61.19,
+     "road": 103.56,
+     "margin": 42.37,
+     "margin_day": 6959
+    },
+    "construction": {
+     "eup_day": 302.4,
+     "cst": 78.0,
+     "road": 89.48,
+     "margin": 11.48,
+     "margin_day": 3472
+    },
+    "food_chain": {
+     "eup_day": 971.7,
+     "cst": 54.07,
+     "road": 65.84,
+     "margin": 11.77,
+     "margin_day": 11437
+    },
+    "food_indep": {
+     "eup_day": 115.1,
+     "cst": 65.25,
+     "road": 88.88,
+     "margin": 23.63,
+     "margin_day": 2720
+    },
+    "fresh": {
+     "eup_day": 62.1,
+     "cst": 71.17,
+     "road": 84.75,
+     "margin": 13.58,
+     "margin_day": 843
+    },
+    "gastro": {
+     "eup_day": 1012.9,
+     "cst": 74.8,
+     "road": 80.48,
+     "margin": 5.68,
+     "margin_day": 5753
+    },
+    "nonfood": {
+     "eup_day": 658.0,
+     "cst": 75.29,
+     "road": 118.3,
+     "margin": 43.01,
+     "margin_day": 28306
+    },
+    "pharmacy": {
+     "eup_day": 50.5,
+     "cst": 118.98,
+     "road": 172.24,
+     "margin": 53.26,
+     "margin_day": 2689
+    },
+    "post": {
+     "eup_day": 144.0,
+     "cst": 42.22,
+     "road": 68.58,
+     "margin": 26.36,
+     "margin_day": 3795
+    }
+   },
+   "city": {
+    "eup_day": 3480.9,
+    "margin_day": 65974,
+    "margin_per_eup": 18.95
+   },
+   "vehicles": 334,
+   "fleet": {
+    "way/28453108": {
+     "e-truck 18t": 96,
+     "e-van 3.5t": 77
+    },
+    "Schlachthofareal": {
+     "e-truck 18t": 68,
+     "e-van 3.5t": 33
+    },
+    "way/426426108": {
+     "e-truck 18t": 47,
+     "e-van 3.5t": 13
+    }
+   },
+   "cst_day": 235507
+  },
+  {
+   "knobs": {
+    "name": "wage +20%",
+    "wage": 0.2
+   },
+   "segments": {
+    "bakery": {
+     "eup_day": 164.2,
+     "cst": 63.66,
+     "road": 106.39,
+     "margin": 42.73,
+     "margin_day": 7018
+    },
+    "construction": {
+     "eup_day": 302.4,
+     "cst": 80.59,
+     "road": 92.15,
+     "margin": 11.56,
+     "margin_day": 3496
+    },
+    "food_chain": {
+     "eup_day": 971.7,
+     "cst": 55.8,
+     "road": 67.79,
+     "margin": 11.99,
+     "margin_day": 11651
+    },
+    "food_indep": {
+     "eup_day": 115.1,
+     "cst": 67.32,
+     "road": 91.42,
+     "margin": 24.1,
+     "margin_day": 2774
+    },
+    "fresh": {
+     "eup_day": 62.1,
+     "cst": 73.44,
+     "road": 87.18,
+     "margin": 13.74,
+     "margin_day": 853
+    },
+    "gastro": {
+     "eup_day": 1012.9,
+     "cst": 77.17,
+     "road": 82.88,
+     "margin": 5.71,
+     "margin_day": 5784
+    },
+    "nonfood": {
+     "eup_day": 658.0,
+     "cst": 78.42,
+     "road": 122.26,
+     "margin": 43.84,
+     "margin_day": 28851
+    },
+    "pharmacy": {
+     "eup_day": 50.5,
+     "cst": 124.16,
+     "road": 179.64,
+     "margin": 55.48,
+     "margin_day": 2802
+    },
+    "post": {
+     "eup_day": 144.0,
+     "cst": 43.61,
+     "road": 70.72,
+     "margin": 27.11,
+     "margin_day": 3903
+    }
+   },
+   "city": {
+    "eup_day": 3480.9,
+    "margin_day": 67132,
+    "margin_per_eup": 19.29
+   },
+   "vehicles": 334,
+   "fleet": {
+    "way/28453108": {
+     "e-truck 18t": 96,
+     "e-van 3.5t": 77
+    },
+    "Schlachthofareal": {
+     "e-truck 18t": 68,
+     "e-van 3.5t": 33
+    },
+    "way/426426108": {
+     "e-truck 18t": 47,
+     "e-van 3.5t": 13
+    }
+   },
+   "cst_day": 243679
+  },
+  {
+   "knobs": {
+    "name": "wage +30%",
+    "wage": 0.3
+   },
+   "segments": {
+    "bakery": {
+     "eup_day": 164.2,
+     "cst": 66.14,
+     "road": 109.23,
+     "margin": 43.09,
+     "margin_day": 7077
+    },
+    "construction": {
+     "eup_day": 302.4,
+     "cst": 83.18,
+     "road": 94.81,
+     "margin": 11.63,
+     "margin_day": 3517
+    },
+    "food_chain": {
+     "eup_day": 971.7,
+     "cst": 57.54,
+     "road": 69.74,
+     "margin": 12.2,
+     "margin_day": 11855
+    },
+    "food_indep": {
+     "eup_day": 115.1,
+     "cst": 69.4,
+     "road": 93.95,
+     "margin": 24.55,
+     "margin_day": 2826
+    },
+    "fresh": {
+     "eup_day": 62.1,
+     "cst": 75.71,
+     "road": 89.61,
+     "margin": 13.9,
+     "margin_day": 863
+    },
+    "gastro": {
+     "eup_day": 1012.9,
+     "cst": 79.54,
+     "road": 85.28,
+     "margin": 5.74,
+     "margin_day": 5814
+    },
+    "nonfood": {
+     "eup_day": 658.0,
+     "cst": 81.55,
+     "road": 126.22,
+     "margin": 44.67,
+     "margin_day": 29396
+    },
+    "pharmacy": {
+     "eup_day": 50.5,
+     "cst": 129.33,
+     "road": 187.04,
+     "margin": 57.71,
+     "margin_day": 2914
+    },
+    "post": {
+     "eup_day": 144.0,
+     "cst": 44.99,
+     "road": 72.85,
+     "margin": 27.86,
+     "margin_day": 4012
+    }
+   },
+   "city": {
+    "eup_day": 3480.9,
+    "margin_day": 68274,
+    "margin_per_eup": 19.61
+   },
+   "vehicles": 334,
+   "fleet": {
+    "way/28453108": {
+     "e-truck 18t": 96,
+     "e-van 3.5t": 77
+    },
+    "Schlachthofareal": {
+     "e-truck 18t": 68,
+     "e-van 3.5t": 33
+    },
+    "way/426426108": {
+     "e-truck 18t": 47,
+     "e-van 3.5t": 13
+    }
+   },
+   "cst_day": 251852
+  },
+  {
+   "knobs": {
+    "name": "daily volume x0.5",
+    "volume": 0.5
+   },
+   "segments": {
+    "bakery": {
+     "eup_day": 73.2,
+     "cst": 62.33,
+     "road": 89.33,
+     "margin": 27.0,
+     "margin_day": 1975
+    },
+    "construction": {
+     "eup_day": 156.6,
+     "cst": 78.6,
+     "road": 86.27,
+     "margin": 7.67,
+     "margin_day": 1201
+    },
+    "food_chain": {
+     "eup_day": 459.6,
+     "cst": 53.18,
+     "road": 62.68,
+     "margin": 9.5,
+     "margin_day": 4366
+    },
+    "food_indep": {
+     "eup_day": 65.4,
+     "cst": 78.47,
+     "road": 88.01,
+     "margin": 9.54,
+     "margin_day": 624
+    },
+    "fresh": {
+     "eup_day": 36.6,
+     "cst": 72.5,
+     "road": 90.35,
+     "margin": 17.85,
+     "margin_day": 653
+    },
+    "gastro": {
+     "eup_day": 512.2,
+     "cst": 71.61,
+     "road": 76.24,
+     "margin": 4.63,
+     "margin_day": 2372
+    },
+    "nonfood": {
+     "eup_day": 341.2,
+     "cst": 77.32,
+     "road": 114.15,
+     "margin": 36.83,
+     "margin_day": 12567
+    },
+    "pharmacy": {
+     "eup_day": 26.0,
+     "cst": 124.31,
+     "road": 192.4,
+     "margin": 68.09,
+     "margin_day": 1770
+    },
+    "post": {
+     "eup_day": 64.0,
+     "cst": 44.72,
+     "road": 68.29,
+     "margin": 23.57,
+     "margin_day": 1509
+    }
+   },
+   "city": {
+    "eup_day": 1734.8,
+    "margin_day": 27037,
+    "margin_per_eup": 15.59
+   },
+   "vehicles": 182,
+   "fleet": {
+    "way/28453108": {
+     "e-truck 18t": 48,
+     "e-van 3.5t": 45
+    },
+    "Schlachthofareal": {
+     "e-truck 18t": 32,
+     "e-van 3.5t": 18
+    },
+    "way/426426108": {
+     "e-truck 18t": 23,
+     "e-van 3.5t": 16
+    }
+   },
+   "cst_day": 118256
+  },
+  {
+   "knobs": {
+    "name": "daily volume x0.75",
+    "volume": 0.75
+   },
+   "segments": {
+    "bakery": {
+     "eup_day": 115.9,
+     "cst": 58.69,
+     "road": 99.32,
+     "margin": 40.63,
+     "margin_day": 4711
+    },
+    "construction": {
+     "eup_day": 235.8,
+     "cst": 76.09,
+     "road": 86.39,
+     "margin": 10.3,
+     "margin_day": 2429
+    },
+    "food_chain": {
+     "eup_day": 705.3,
+     "cst": 52.5,
+     "road": 61.72,
+     "margin": 9.22,
+     "margin_day": 6503
+    },
+    "food_indep": {
+     "eup_day": 88.6,
+     "cst": 64.57,
+     "road": 85.29,
+     "margin": 20.72,
+     "margin_day": 1836
+    },
+    "fresh": {
+     "eup_day": 47.6,
+     "cst": 76.8,
+     "road": 88.61,
+     "margin": 11.81,
+     "margin_day": 562
+    },
+    "gastro": {
+     "eup_day": 754.9,
+     "cst": 72.15,
+     "road": 78.57,
+     "margin": 6.42,
+     "margin_day": 4846
+    },
+    "nonfood": {
+     "eup_day": 492.2,
+     "cst": 71.52,
+     "road": 112.0,
+     "margin": 40.48,
+     "margin_day": 19924
+    },
+    "pharmacy": {
+     "eup_day": 40.0,
+     "cst": 119.65,
+     "road": 173.33,
+     "margin": 53.68,
+     "margin_day": 2147
+    },
+    "post": {
+     "eup_day": 100.0,
+     "cst": 42.56,
+     "road": 72.38,
+     "margin": 29.82,
+     "margin_day": 2982
+    }
+   },
+   "city": {
+    "eup_day": 2580.3,
+    "margin_day": 45940,
+    "margin_per_eup": 17.8
+   },
+   "vehicles": 252,
+   "fleet": {
+    "way/28453108": {
+     "e-truck 18t": 70,
+     "e-van 3.5t": 58
+    },
+    "Schlachthofareal": {
+     "e-truck 18t": 49,
+     "e-van 3.5t": 28
+    },
+    "way/426426108": {
+     "e-truck 18t": 34,
+     "e-van 3.5t": 13
+    }
+   },
+   "cst_day": 169862
+  },
+  {
+   "knobs": {
+    "name": "daily volume x1.5",
+    "volume": 1.5
+   },
+   "segments": {
+    "bakery": {
+     "eup_day": 242.9,
+     "cst": 58.83,
+     "road": 95.03,
+     "margin": 36.2,
+     "margin_day": 8794
+    },
+    "construction": {
+     "eup_day": 450.0,
+     "cst": 75.97,
+     "road": 84.8,
+     "margin": 8.83,
+     "margin_day": 3973
+    },
+    "food_chain": {
+     "eup_day": 1465.8,
+     "cst": 52.78,
+     "road": 68.07,
+     "margin": 15.29,
+     "margin_day": 22412
+    },
+    "food_indep": {
+     "eup_day": 173.1,
+     "cst": 61.99,
+     "road": 81.64,
+     "margin": 19.65,
+     "margin_day": 3401
+    },
+    "fresh": {
+     "eup_day": 90.4,
+     "cst": 66.17,
+     "road": 82.64,
+     "margin": 16.47,
+     "margin_day": 1489
+    },
+    "gastro": {
+     "eup_day": 1523.4,
+     "cst": 73.58,
+     "road": 77.66,
+     "margin": 4.08,
+     "margin_day": 6215
+    },
+    "nonfood": {
+     "eup_day": 1002.6,
+     "cst": 73.72,
+     "road": 114.94,
+     "margin": 41.22,
+     "margin_day": 41324
+    },
+    "pharmacy": {
+     "eup_day": 75.5,
+     "cst": 106.11,
+     "road": 166.02,
+     "margin": 59.91,
+     "margin_day": 4523
+    },
+    "post": {
+     "eup_day": 224.0,
+     "cst": 39.21,
+     "road": 63.1,
+     "margin": 23.89,
+     "margin_day": 5350
+    }
+   },
+   "city": {
+    "eup_day": 5247.7,
+    "margin_day": 97481,
+    "margin_per_eup": 18.58
+   },
+   "vehicles": 517,
+   "fleet": {
+    "way/28453108": {
+     "e-truck 18t": 153,
+     "e-van 3.5t": 123
+    },
+    "Schlachthofareal": {
+     "e-truck 18t": 103,
+     "e-van 3.5t": 48
+    },
+    "way/426426108": {
+     "e-truck 18t": 70,
+     "e-van 3.5t": 20
+    }
+   },
+   "cst_day": 345338
+  },
+  {
+   "knobs": {
+    "name": "daily volume x2.0",
+    "volume": 2.0
+   },
+   "segments": {
+    "bakery": {
+     "eup_day": 328.5,
+     "cst": 57.94,
+     "road": 102.71,
+     "margin": 44.77,
+     "margin_day": 14706
+    },
+    "construction": {
+     "eup_day": 604.8,
+     "cst": 75.26,
+     "road": 86.12,
+     "margin": 10.86,
+     "margin_day": 6568
+    },
+    "food_chain": {
+     "eup_day": 1943.4,
+     "cst": 51.8,
+     "road": 66.93,
+     "margin": 15.13,
+     "margin_day": 29403
+    },
+    "food_indep": {
+     "eup_day": 230.2,
+     "cst": 60.74,
+     "road": 79.89,
+     "margin": 19.15,
+     "margin_day": 4409
+    },
+    "fresh": {
+     "eup_day": 124.2,
+     "cst": 64.15,
+     "road": 80.82,
+     "margin": 16.67,
+     "margin_day": 2071
+    },
+    "gastro": {
+     "eup_day": 2025.8,
+     "cst": 72.25,
+     "road": 78.5,
+     "margin": 6.25,
+     "margin_day": 12661
+    },
+    "nonfood": {
+     "eup_day": 1316.1,
+     "cst": 71.32,
+     "road": 116.42,
+     "margin": 45.1,
+     "margin_day": 59351
+    },
+    "pharmacy": {
+     "eup_day": 101.0,
+     "cst": 99.54,
+     "road": 160.21,
+     "margin": 60.67,
+     "margin_day": 6127
+    },
+    "post": {
+     "eup_day": 288.0,
+     "cst": 37.31,
+     "road": 67.71,
+     "margin": 30.4,
+     "margin_day": 8754
+    }
+   },
+   "city": {
+    "eup_day": 6962.0,
+    "margin_day": 144050,
+    "margin_per_eup": 20.69
+   },
+   "vehicles": 660,
+   "fleet": {
+    "way/28453108": {
+     "e-truck 18t": 188,
+     "e-van 3.5t": 140
+    },
+    "Schlachthofareal": {
+     "e-truck 18t": 144,
+     "e-van 3.5t": 72
+    },
+    "way/426426108": {
+     "e-truck 18t": 92,
+     "e-van 3.5t": 24
+    }
+   },
+   "cst_day": 448186
+  },
+  {
+   "knobs": {
+    "name": "consolidation hub 30.0 km",
+    "cons_km": 30.0
+   },
+   "segments": {
+    "bakery": {
+     "eup_day": 164.2,
+     "cst": 58.71,
+     "road": 90.06,
+     "margin": 31.35,
+     "margin_day": 5149
+    },
+    "construction": {
+     "eup_day": 302.4,
+     "cst": 75.41,
+     "road": 73.03,
+     "margin": -2.38,
+     "margin_day": -720
+    },
+    "food_chain": {
+     "eup_day": 971.7,
+     "cst": 52.33,
+     "road": 63.89,
+     "margin": 11.56,
+     "margin_day": 11233
+    },
+    "food_indep": {
+     "eup_day": 115.1,
+     "cst": 63.17,
+     "road": 71.18,
+     "margin": 8.01,
+     "margin_day": 922
+    },
+    "fresh": {
+     "eup_day": 62.1,
+     "cst": 68.89,
+     "road": 68.11,
+     "margin": -0.78,
+     "margin_day": -48
+    },
+    "gastro": {
+     "eup_day": 1012.9,
+     "cst": 72.43,
+     "road": 65.87,
+     "margin": -6.56,
+     "margin_day": -6645
+    },
+    "nonfood": {
+     "eup_day": 658.0,
+     "cst": 72.17,
+     "road": 109.95,
+     "margin": 37.78,
+     "margin_day": 24862
+    },
+    "pharmacy": {
+     "eup_day": 50.5,
+     "cst": 113.81,
+     "road": 157.97,
+     "margin": 44.16,
+     "margin_day": 2230
+    },
+    "post": {
+     "eup_day": 144.0,
+     "cst": 40.84,
+     "road": 60.43,
+     "margin": 19.59,
+     "margin_day": 2822
+    }
+   },
+   "city": {
+    "eup_day": 3480.9,
+    "margin_day": 39805,
+    "margin_per_eup": 11.44
+   },
+   "vehicles": 334,
+   "fleet": {
+    "way/28453108": {
+     "e-truck 18t": 96,
+     "e-van 3.5t": 77
+    },
+    "Schlachthofareal": {
+     "e-truck 18t": 68,
+     "e-van 3.5t": 33
+    },
+    "way/426426108": {
+     "e-truck 18t": 47,
+     "e-van 3.5t": 13
+    }
+   },
+   "cst_day": 227334
+  },
+  {
+   "knobs": {
+    "name": "consolidation hub 70.0 km",
+    "cons_km": 70.0
+   },
+   "segments": {
+    "bakery": {
+     "eup_day": 164.2,
+     "cst": 58.71,
+     "road": 118.39,
+     "margin": 59.68,
+     "margin_day": 9802
+    },
+    "construction": {
+     "eup_day": 302.4,
+     "cst": 75.41,
+     "road": 100.6,
+     "margin": 25.19,
+     "margin_day": 7617
+    },
+    "food_chain": {
+     "eup_day": 971.7,
+     "cst": 52.33,
+     "road": 63.89,
+     "margin": 11.56,
+     "margin_day": 11233
+    },
+    "food_indep": {
+     "eup_day": 115.1,
+     "cst": 63.17,
+     "road": 101.69,
+     "margin": 38.52,
+     "margin_day": 4434
+    },
+    "fresh": {
+     "eup_day": 62.1,
+     "cst": 68.89,
+     "road": 96.53,
+     "margin": 27.64,
+     "margin_day": 1717
+    },
+    "gastro": {
+     "eup_day": 1012.9,
+     "cst": 72.43,
+     "road": 90.28,
+     "margin": 17.85,
+     "margin_day": 18080
+    },
+    "nonfood": {
+     "eup_day": 658.0,
+     "cst": 72.17,
+     "road": 118.72,
+     "margin": 46.55,
+     "margin_day": 30633
+    },
+    "pharmacy": {
+     "eup_day": 50.5,
+     "cst": 113.81,
+     "road": 171.68,
+     "margin": 57.87,
+     "margin_day": 2923
+    },
+    "post": {
+     "eup_day": 144.0,
+     "cst": 40.84,
+     "road": 72.46,
+     "margin": 31.62,
+     "margin_day": 4553
+    }
+   },
+   "city": {
+    "eup_day": 3480.9,
+    "margin_day": 90992,
+    "margin_per_eup": 26.14
+   },
+   "vehicles": 334,
+   "fleet": {
+    "way/28453108": {
+     "e-truck 18t": 96,
+     "e-van 3.5t": 77
+    },
+    "Schlachthofareal": {
+     "e-truck 18t": 68,
+     "e-van 3.5t": 33
+    },
+    "way/426426108": {
+     "e-truck 18t": 47,
+     "e-van 3.5t": 13
+    }
+   },
+   "cst_day": 227334
+  },
+  {
+   "knobs": {
+    "name": "4.25 t e-van added",
+    "van425": true
+   },
+   "segments": {
+    "bakery": {
+     "eup_day": 164.2,
+     "cst": 57.42,
+     "road": 100.72,
+     "margin": 43.3,
+     "margin_day": 7112
+    },
+    "construction": {
+     "eup_day": 302.4,
+     "cst": 75.95,
+     "road": 86.81,
+     "margin": 10.86,
+     "margin_day": 3284
+    },
+    "food_chain": {
+     "eup_day": 971.7,
+     "cst": 51.99,
+     "road": 63.89,
+     "margin": 11.9,
+     "margin_day": 11563
+    },
+    "food_indep": {
+     "eup_day": 115.1,
+     "cst": 59.65,
+     "road": 86.35,
+     "margin": 26.7,
+     "margin_day": 3073
+    },
+    "fresh": {
+     "eup_day": 62.1,
+     "cst": 62.88,
+     "road": 82.32,
+     "margin": 19.44,
+     "margin_day": 1207
+    },
+    "gastro": {
+     "eup_day": 1012.9,
+     "cst": 69.28,
+     "road": 78.08,
+     "margin": 8.8,
+     "margin_day": 8914
+    },
+    "nonfood": {
+     "eup_day": 658.0,
+     "cst": 69.65,
+     "road": 114.34,
+     "margin": 44.69,
+     "margin_day": 29405
+    },
+    "pharmacy": {
+     "eup_day": 50.5,
+     "cst": 110.96,
+     "road": 164.83,
+     "margin": 53.87,
+     "margin_day": 2720
+    },
+    "post": {
+     "eup_day": 144.0,
+     "cst": 40.64,
+     "road": 66.45,
+     "margin": 25.81,
+     "margin_day": 3716
+    }
+   },
+   "city": {
+    "eup_day": 3480.9,
+    "margin_day": 70994,
+    "margin_per_eup": 20.4
+   },
+   "vehicles": 358,
+   "fleet": {
+    "way/28453108": {
+     "e-truck 18t": 35,
+     "e-van 3.5t": 77,
+     "e-van 4.25t": 78
+    },
+    "Schlachthofareal": {
+     "e-truck 18t": 59,
+     "e-van 3.5t": 23,
+     "e-van 4.25t": 25
+    },
+    "way/426426108": {
+     "e-truck 18t": 44,
+     "e-van 3.5t": 9,
+     "e-van 4.25t": 8
+    }
+   },
+   "cst_day": 221146
+  }
+ ],
+ "checks": {
+  "bigger_vehicle": [
+   {
+    "seg": "bakery",
+    "base": 100.72,
+    "bigger": 100.72,
+    "ok": true
+   },
+   {
+    "seg": "construction",
+    "base": 86.81,
+    "bigger": 86.81,
+    "ok": true
+   },
+   {
+    "seg": "food_chain",
+    "base": 63.89,
+    "bigger": 63.89,
+    "ok": true
+   },
+   {
+    "seg": "food_indep",
+    "base": 86.35,
+    "bigger": 86.35,
+    "ok": true
+   },
+   {
+    "seg": "fresh",
+    "base": 82.32,
+    "bigger": 82.32,
+    "ok": true
+   },
+   {
+    "seg": "gastro",
+    "base": 78.08,
+    "bigger": 76.34,
+    "ok": true
+   },
+   {
+    "seg": "nonfood",
+    "base": 115.39,
+    "bigger": 115.39,
+    "ok": true
+   },
+   {
+    "seg": "pharmacy",
+    "base": 193.71,
+    "bigger": 193.71,
+    "ok": true
+   },
+   {
+    "seg": "post",
+    "base": 59.03,
+    "bigger": 59.03,
+    "ok": true
+   }
+  ],
+  "wider_window": [
+   {
+    "seg": "bakery",
+    "base": 100.72,
+    "wider": 59.75,
+    "ok": true
+   },
+   {
+    "seg": "construction",
+    "base": 86.81,
+    "wider": 82.28,
+    "ok": true
+   },
+   {
+    "seg": "food_chain",
+    "base": 63.89,
+    "wider": 59.4,
+    "ok": true
+   },
+   {
+    "seg": "food_indep",
+    "base": 86.35,
+    "wider": 66.32,
+    "ok": true
+   },
+   {
+    "seg": "fresh",
+    "base": 82.32,
+    "wider": 73.18,
+    "ok": true
+   },
+   {
+    "seg": "gastro",
+    "base": 78.08,
+    "wider": 76.79,
+    "ok": true
+   },
+   {
+    "seg": "nonfood",
+    "base": 115.39,
+    "wider": 94.99,
+    "ok": true
+   },
+   {
+    "seg": "pharmacy",
+    "base": 193.71,
+    "wider": 180.67,
+    "ok": true
+   },
+   {
+    "seg": "post",
+    "base": 59.03,
+    "wider": 52.11,
+    "ok": true
+   }
+  ],
+  "half_empty": [
+   {
+    "seg": "bakery",
+    "fill_full": null,
+    "fill_half": null,
+    "cost_full": null,
+    "cost_half": null,
+    "dur_model": null,
+    "dur_by_hand": null,
+    "ok": false
+   },
+   {
+    "seg": "construction",
+    "fill_full": null,
+    "fill_half": 0.18,
+    "cost_full": null,
+    "cost_half": 198.8,
+    "dur_model": null,
+    "dur_by_hand": null,
+    "ok": false
+   },
+   {
+    "seg": "food_chain",
+    "fill_full": null,
+    "fill_half": 0.58,
+    "cost_full": null,
+    "cost_half": 228.8,
+    "dur_model": null,
+    "dur_by_hand": null,
+    "ok": false
+   },
+   {
+    "seg": "food_indep",
+    "fill_full": null,
+    "fill_half": 0.17,
+    "cost_full": null,
+    "cost_half": 177.5,
+    "dur_model": null,
+    "dur_by_hand": null,
+    "ok": false
+   },
+   {
+    "seg": "fresh",
+    "fill_full": 0.28,
+    "fill_half": 0.52,
+    "cost_full": 254.7,
+    "cost_half": 92.1,
+    "dur_model": 1.782,
+    "dur_by_hand": 1.782,
+    "ok": true
+   },
+   {
+    "seg": "gastro",
+    "fill_full": 0.59,
+    "fill_half": 0.19,
+    "cost_full": 136.3,
+    "cost_half": 102.7,
+    "dur_model": 1.43,
+    "dur_by_hand": 1.43,
+    "ok": true
+   },
+   {
+    "seg": "nonfood",
+    "fill_full": 0.95,
+    "fill_half": 0.78,
+    "cost_full": 135.2,
+    "cost_half": 107.7,
+    "dur_model": 1.698,
+    "dur_by_hand": 1.698,
+    "ok": true
+   },
+   {
+    "seg": "pharmacy",
+    "fill_full": 0.38,
+    "fill_half": 0.19,
+    "cost_full": 181.0,
+    "cost_half": 113.5,
+    "dur_model": 1.866,
+    "dur_by_hand": 1.866,
+    "ok": true
+   },
+   {
+    "seg": "post",
+    "fill_full": null,
+    "fill_half": 0.48,
+    "cost_full": null,
+    "cost_half": 133.2,
+    "dur_model": null,
+    "dur_by_hand": null,
+    "ok": false
+   }
+  ],
+  "eup_conservation": {
+   "bakery": {
+    "points_eup": 164.2,
+    "seg_eup": 164.2
+   },
+   "construction": {
+    "points_eup": 302.4,
+    "seg_eup": 302.4
+   },
+   "food_chain": {
+    "points_eup": 971.7,
+    "seg_eup": 971.7
+   },
+   "food_indep": {
+    "points_eup": 115.1,
+    "seg_eup": 115.1
+   },
+   "fresh": {
+    "points_eup": 62.1,
+    "seg_eup": 62.1
+   },
+   "gastro": {
+    "points_eup": 1012.9,
+    "seg_eup": 1012.9
+   },
+   "nonfood": {
+    "points_eup": 658.0,
+    "seg_eup": 658.0
+   },
+   "pharmacy": {
+    "points_eup": 50.5,
+    "seg_eup": 50.5
+   },
+   "post": {
+    "points_eup": 144.0,
+    "seg_eup": 144.0
+   }
+  }
+ },
+ "tags": {
+  "wage": "[CST 8 staff cost/h as driver-cost proxy, OURS]",
+  "volume": "[OURS] clones 0-300 m away",
+  "distance": "[OURS] road origin and trunk follow the consolidation hub distance; chains keep their own DC at 30 km"
+ },
+ "runtime_s": 18
+}

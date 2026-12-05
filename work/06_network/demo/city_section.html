@@ -1,0 +1,83 @@
+<style>
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,330px);gap:clamp(18px,3vw,36px);align-items:start;margin-top:22px}
+@media(max-width:900px){.ct{grid-template-columns:minmax(0,1fr)}}
+.ct2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(18px,3vw,36px);margin-top:26px}
+@media(max-width:820px){.ct2{grid-template-columns:minmax(0,1fr)}}
+.ctk{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:16px}
+.ctk div{background:var(--bg);padding:11px 13px}.ctk b{display:block;font:600 clamp(20px,2.4vw,26px) "Inter Tight",Inter,sans-serif}.ctk span{font-size:13px;color:var(--mute)}
+.ctk .hi b{color:var(--cst)}
+#city h3{font-size:19px}
+.cchk{display:flex;align-items:center;gap:9px;min-height:36px;font-size:15px;cursor:pointer}
+.cchk input{width:18px;height:18px;accent-color:var(--cst)}
+.cchk i{width:11px;height:11px;border-radius:2px;flex:none}
+.cchk small{margin-left:auto;color:var(--mute);font-variant-numeric:tabular-nums}
+.cchk.out{opacity:.5}
+#ctP,#ctS{width:100%;accent-color:var(--cst);min-height:44px}
+.ctt{width:100%;border-collapse:collapse;font-size:14.5px}
+.ctt th{text-align:right;font-weight:600;font-size:13px;color:var(--mute);padding:6px 7px;border-bottom:1px solid var(--line)}
+.ctt th:first-child,.ctt td:first-child{text-align:left}
+.ctt td{text-align:right;padding:7px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ctt td:first-child{white-space:normal}
+.ctt .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:7px}
+.ctt tr.off td{color:var(--mute);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--mute) 50%,transparent)}
+.ctt tfoot td{font-weight:600;border-bottom:0}
+.ctleg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mute);margin-top:6px}
+.ctleg i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.cth{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px;margin-top:12px}
+.cth div{border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:14px}
+.cth b{display:block;font:600 16px "Inter Tight",Inter,sans-serif;margin-bottom:4px}
+.ctmap{position:relative;height:min(78vw,440px);min-height:300px;border:1px solid var(--line);border-radius:10px;background:var(--panel);overflow:hidden}
+.ctmap svg{position:absolute;inset:0;width:100%;height:100%}
+#city .fig svg text,.ctmap svg text{font:13px Inter,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+</style>
+<section class="band" style="border-top:1px solid var(--line)" id="city">
+ <div class="wrap">
+  <h2 id="ctTitle">The whole city on one network</h2>
+  <p class="mute" style="margin:6px 0 0;max-width:82ch">Every real delivery point in the City of Zurich from OpenStreetMap: pharmacies, post offices, restaurants and cafés, bakeries, fresh food, grocery, supermarket chains, non-food retail and construction sites. Each segment runs on its own schedule from three CST hubs and shares their staff and a pooled fleet. Move the main-haul price: segments that leave less than that per pallet stay on the road.</p>
+  <div class="ctk" id="ctK"><div><b>…</b><span>loading the city</span></div></div>
+  <div class="ct">
+   <div>
+    <h3 id="ctChartT">Containers on the line, hour by hour</h3>
+    <p class="mute" style="margin:4px 0 8px;font-size:14px">Above the axis: containers leaving the consolidation hub for the city. Below: returns going back up. The frame is the line's capacity, 1,800 containers per hour each way <span class="tag">CST</span>.</p>
+    <div class="fig" style="height:320px"><svg id="ctDay" role="img" aria-label="Hourly containers into and out of the city by segment against the line capacity"></svg></div>
+    <div class="ctleg" id="ctLeg"></div>
+   </div>
+   <form class="ctl" onsubmit="return false">
+    <fieldset><legend>Main-haul price: <span class="val nums" id="ctPV"></span></legend>
+     <input type="range" id="ctP" min="0" max="80" step="1" value="0" aria-label="Main-haul price per pallet">
+     <p class="hint">A segment joins only if it leaves at least this much per pallet against today's road.</p></fieldset>
+    <fieldset><legend>Volume: <span class="val nums" id="ctSV"></span></legend>
+     <input type="range" id="ctS" min="1" max="12" step="1" value="1" aria-label="Volume multiple of Zurich">
+     <p class="hint">1 = the City of Zurich today. Higher = more cities on the line, linear <span class="tag">OURS</span>.</p></fieldset>
+    <fieldset><legend>Pharmacy passes a day</legend><div class="seg" id="ctFp"></div></fieldset>
+    <fieldset style="margin:0"><legend>Segments</legend><div id="ctSeg"></div></fieldset>
+   </form>
+  </div>
+  <h3 style="margin-top:26px">Per segment: what the city sends, what CST costs, what is left for the funicular</h3>
+  <div class="scroll" style="margin-top:8px"><table class="ctt" id="ctTab"></table></div>
+  <p class="hint" id="ctTabNote"></p>
+  <div class="ct2">
+   <div>
+    <h3>5,721 delivery points, three hubs</h3>
+    <p class="mute" style="margin:4px 0 8px;font-size:14px">Each dot is a real point from OpenStreetMap, coloured by segment; squares are the hubs chosen by a weighted p-median over 88 industrial sites within 9 km of the main station.</p>
+    <div class="ctmap"><svg id="ctMap" role="img" aria-label="Map of delivery points by segment and the three CST hubs"></svg></div>
+   </div>
+   <div>
+    <h3>What price earns the funicular most</h3>
+    <p class="mute" style="margin:4px 0 8px;font-size:14px">CHF a day = price × pallets of the segments that still join at that price. Cheap prices fill the line with base load; high prices keep only pharmacies, bakeries and non-food.</p>
+    <div class="fig" style="height:300px"><svg id="ctRev" role="img" aria-label="Funicular revenue per day against main-haul price"></svg></div>
+   </div>
+  </div>
+  <h3 style="margin-top:26px">The three hubs</h3>
+  <div class="cth" id="ctHubs"></div>
+  <details style="margin-top:20px"><summary style="cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center">How the whole-city model works, and its limits</summary>
+   <div style="font-size:15px;max-width:90ch" id="ctMeth">
+    <p><b>Points [OSM].</b> Overpass, City of Zurich, 2026-12-05: 6,739 objects. Services that receive no goods (hairdressers, beauty, car repair, travel agencies…) are dropped (1,339); node/building duplicates within 20 m are merged. Retail volume is scaled ×1.38 so the 3,027 OSM retail points stand for the city study's 4,178 retail sites; gastro has more points in OSM (2,221) than the city counts restaurants (1,727), so it is not scaled. Construction: modello1's 337 OSM sites.</p>
+    <p><b>Volumes, windows, returns [OURS].</b> One assumption per segment, shown in the table tooltip: e.g. pharmacy 0.5 EUP/day with 80 % returns, post 4 EUP, restaurant 0.6, café 0.25, fashion 0.15, supermarket chain 4. Return shares 20–80 % (totes, crates, roll cages, packaging, waste).</p>
+    <p><b>CST side [CALC].</b> Each segment's runs leave the nearest hub in waves inside its window; sweep sectors, nearest neighbour + 2-opt; each run takes the cheapest e-bike / e-van / e-truck that fits floor, kg and 2 h; runs of different segments are not mixed (they rarely pay, see the previous section); a city-wide pool per hub, paid ≥ 4 h. Hub: 2 handling moves on deliveries and returns [CST 4], staff 36.52 CHF/h [CST 8] at 70 % utilisation + 8 h dispatcher + one worker 04–20, rent by zone [CST 3], chargers, cool boxes 8 CHF per chilled pallet. Same CST rates and surcharges as every other section.</p>
+    <p><b>Road side [CALC].</b> Each segment alone, at its own frequency, every wave from the consolidation hub 50 km out (supermarket chains: their own DC ~30 km out [OURS]), cheapest diesel van or 18 t per sector, city part inside the segment's window. One virtual shipper per segment, which flatters road: in reality several wholesalers serve the same streets.</p>
+    <p><b>Limits.</b> Heuristic routing, linear volume scaling, all points active every day, no OSRM distances, no mixing of segments on one run, hub capacity checked by area and unloading points only. Supermarket chains are base load: they fill the line but leave little per pallet.</p>
+   </div>
+  </details>
+ </div>
+</section>

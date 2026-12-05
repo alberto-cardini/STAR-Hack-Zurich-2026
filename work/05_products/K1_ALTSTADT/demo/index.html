@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CST Altstadt demo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a pitch-ready cost tool for the CST partner, newspaper-graphics calm
+   IDEA a freight tariff sheet: what each pallet costs on the way from the portal to the shop
+   PICTURE the live cost bars, CST chain vs road, with the room left for the funicular hatched
+   COLOUR CST night ink band, mint as CST, slate for road, post yellow / pharmacy blue / bakery brown on the map
+   TYPE Inter Tight for figures and titles, Inter for text
+   LAYOUT laptop: controls left third, result right; map + operations below; phone: title, result, controls */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b111c);--ink:light-dark(#0e1726,#e6edf5);--mute:light-dark(#566173,#9aa7b8);--line:light-dark(#dfe4ea,#243042);--panel:light-dark(#f4f7f9,#121b29);--cst:light-dark(#0e9e6e,#35d49a);--cstsoft:light-dark(#c9efe0,#164b3a);--road:light-dark(#5b6577,#8b97a8);--night:#0e1726;--water:light-dark(#b9dcf2,#1d3a55);--street:light-dark(#ffffff,#2a3647);--streetbig:light-dark(#f7e7b4,#4a4a38);--pedc:light-dark(#f2b8a0,#6b4234);--railc:light-dark(#9aa3ad,#4f5b6b);--land:light-dark(#eef0ec,#141c28);--ph:#2f6fde;--po:#e0a800;--ca:#9a5b2e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+h2{font-size:clamp(24px,3vw,32px);font-weight:600;text-wrap:balance}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.mute{color:var(--mute)}
+.nums{font-variant-numeric:tabular-nums;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--night);color:#e6edf5}
+.top h1{font-size:clamp(32px,4.4vw,50px);font-weight:600;max-width:21ch;text-wrap:balance}
+.top p{max-width:68ch;color:#b8c4d3;margin:14px 0 0}
+.tag{display:inline-block;font-size:13px;padding:2px 8px;border-radius:4px;background:#1b2840;color:#9fe8c9;margin-right:6px}
+.conf{font-size:13px;color:#8fa0b6;margin-top:14px}
+</style>
+<header class="band top">
+ <div class="wrap">
+  <h1>What the CST funicular may charge per pallet in Zurich's Altstadt</h1>
+  <p>Pharmacies, post points and a bakery chain in Kreis 1, served from a CST portal at Zurich HB. Change a lever and the model recomputes the CST chain, today's road delivery and the room left for the main haul.</p>
+  <p class="conf"><span class="tag">CST</span>data from the CST data pack · <span class="tag">OURS</span>own assumptions, labelled · Prepared for Cargo sous terrain, START Hack Zurich 2026. Contains CST data pack values: do not publish.</p>
+ </div>
+</header>
+
+<style>
+.tool{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+@media(max-width:860px){.tool{grid-template-columns:minmax(0,1fr)}.res{order:-1}}
+.ctl{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}
+.ctl fieldset{border:0;margin:0 0 16px;padding:0}
+.ctl legend{font-weight:600;font-size:15px;margin-bottom:6px;padding:0}
+.ctl .hint{font-size:13px;color:var(--mute);margin:4px 0 0}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button,.presets button{font:500 15px Inter,sans-serif;min-height:44px;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.seg button:focus-visible,.presets button:focus-visible,.chk input:focus-visible{outline:3px solid var(--cst);outline-offset:2px}
+.chk{display:flex;align-items:center;gap:10px;min-height:44px;font-size:15px;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--cst)}
+.dot{width:12px;height:12px;border-radius:50%;flex:none}
+.presets{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.presets button{background:transparent;font-size:14px;min-height:40px}
+details.more summary{cursor:pointer;font-weight:600;font-size:15px;min-height:44px;display:flex;align-items:center}
+.res .lead{font-size:17px;color:var(--mute);margin:0 0 4px}
+.res .big{font-size:clamp(56px,9vw,96px);font-weight:600;color:var(--cst)}
+.res .big small{font-size:.35em;color:var(--ink);font-weight:500;letter-spacing:0}
+.res .verdict{font-size:17px;margin:8px 0 22px;max-width:60ch}
+.bars{display:grid;gap:14px}
+.bar .lab{display:flex;justify-content:space-between;gap:12px;font-size:15px;margin-bottom:5px}
+.bar .lab b{font-weight:600}
+.track{position:relative;height:34px;border-radius:5px;background:color-mix(in srgb,var(--line) 45%,transparent);display:flex;overflow:hidden}
+.track span{height:100%;transition:width .35s ease}
+.room{background:repeating-linear-gradient(135deg,var(--cstsoft) 0 7px,transparent 7px 12px);border-left:2px solid var(--cst)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:12px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:24px}
+.kpis div{background:var(--bg);padding:12px 14px}
+.kpis b{display:block;font:600 24px "Inter Tight",Inter,sans-serif}
+.kpis span{font-size:13px;color:var(--mute)}
+.warn{font-size:14px;color:#b45309;margin-top:10px}
+#status{font-size:14px;color:var(--mute)}
+</style>
+<main class="band">
+ <div class="wrap tool">
+  <form class="ctl" id="ctl" onsubmit="return false">
+   <div class="presets" aria-label="Scenarios">
+    <button type="button" data-p="pharma">Pharmacies alone</button>
+    <button type="button" data-p="pilot">Pilot bundle</button>
+    <button type="button" data-p="stress">Stress test</button>
+   </div>
+   <fieldset>
+    <legend>Shippers on the same tours</legend>
+    <label class="chk"><input type="checkbox" id="sh1" checked><span class="dot" style="background:var(--ph)"></span>Pharma wholesaler · 21 pharmacies</label>
+    <label class="chk"><input type="checkbox" id="sh2" checked><span class="dot" style="background:var(--po)"></span>Swiss Post · 3 access points</label>
+    <label class="chk"><input type="checkbox" id="sh4" checked><span class="dot" style="background:var(--ca)"></span>Bakery chain · 10 shops</label>
+   </fieldset>
+   <fieldset><legend>Pallets per pharmacy and day</legend><div class="seg" id="pharma"></div><p class="hint">Roll containers of totes, 0.5 = one roll container. Six high-turnover sites get double. <span class="tag" style="background:var(--panel);color:var(--mute)">OURS</span></p></fieldset>
+   <fieldset><legend>Consolidation hub to city</legend><div class="seg" id="km"></div><p class="hint">Same distance for the funicular and the road truck. CST reference 50 km.</p></fieldset>
+   <fieldset><legend>Compare against</legend><div class="seg" id="cmp"></div></fieldset>
+   <details class="more" open>
+    <summary>More levers</summary>
+    <fieldset><legend>Load carrier</legend><div class="seg" id="roll"></div><p class="hint">Roll containers rolled straight into the vehicle count as 1 handling step: to confirm with CST.</p></fieldset>
+    <fieldset><legend>Chilled goods</legend><div class="seg" id="passive"></div></fieldset>
+    <fieldset><legend>Handling cost level</legend><div class="seg" id="level"></div></fieldset>
+    <fieldset><legend>Staff wage basis</legend><div class="seg" id="staff"></div></fieldset>
+    <fieldset><legend>Night permit for road trucks</legend><div class="seg" id="permit"></div></fieldset>
+    <fieldset><legend>Last-mile fleet</legend><div class="seg" id="truck75"></div></fieldset>
+   </details>
+  </form>
+
+  <section class="res" aria-live="polite">
+   <p class="lead" id="leadtxt">Maximum main-haul price, CHF per Euro-pallet</p>
+   <div class="big nums" id="mh">…</div>
+   <p class="verdict" id="verdict"><span id="status">Loading 16,128 pre-computed scenarios…</span></p>
+   <div class="bars" id="bars"></div>
+   <div class="legend" id="legend"></div>
+   <div class="kpis" id="kpis"></div>
+   <p class="warn" id="warn" hidden></p>
+  </section>
+ </div>
+</main>
+
+<style>
+.ops{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+@media(max-width:860px){.ops{grid-template-columns:minmax(0,1fr)}}
+.map{position:relative;height:min(70vw,520px);min-height:340px;border:1px solid var(--line);border-radius:10px;background:var(--land);overflow:hidden}
+.map svg .pl{font-weight:500;fill:var(--mute)}
+.mlegend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:10px}
+.mlegend i{display:inline-block;width:18px;height:6px;border-radius:3px;margin-right:6px;vertical-align:2px}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.map svg text{font:13px Inter,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--land);stroke-width:4px}
+.steps{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+.steps li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:12px;font-size:15px;border-top:1px solid var(--line);padding-top:10px}
+.steps .t{font:600 18px "Inter Tight",Inter,sans-serif}
+</style>
+<section class="band" style="border-top:1px solid var(--line)">
+ <div class="wrap ops">
+  <div>
+   <h2>34 stops within 1.5 km of the HB portal</h2>
+   <p class="mute" style="margin:8px 0 14px">Real locations and streets from OpenStreetMap: Kreis 1 quarters Rathaus, Lindenhof, Hochschulen and City. Dot size = pallets per day; hover a dot for its name.</p>
+   <div class="map"><svg id="map" role="img" aria-label="Map of the customer stops in Zurich Kreis 1 and the CST portal"></svg></div>
+   <div class="mlegend"><span><span class="dot" style="display:inline-block;background:var(--ph);vertical-align:-1px;margin-right:6px"></span>Pharmacy</span><span><span class="dot" style="display:inline-block;background:var(--po);vertical-align:-1px;margin-right:6px"></span>Post</span><span><span class="dot" style="display:inline-block;background:var(--ca);vertical-align:-1px;margin-right:6px"></span>Bakery</span><span><i style="background:var(--pedc)"></i>Pedestrian zone (deliveries in morning windows only)</span><span><i style="background:var(--railc);height:2px"></i>Railway</span><span><i style="border:2px dashed var(--cst);height:10px;width:10px;border-radius:50%;background:none"></i>1.5 km from the portal</span></div>
+  </div>
+  <div>
+   <h2 id="opsTitle">One morning at the portal</h2>
+   <ol class="steps" id="steps"></ol>
+  </div>
+ </div>
+</section>
+
+<style>
+.sens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+@media(max-width:760px){.sens{grid-template-columns:minmax(0,1fr)}}
+.fig{position:relative;height:300px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.fig svg text{font:13px Inter,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.sens h3{font:600 19px "Inter Tight",Inter,sans-serif;margin:0 0 4px}
+.sens p{margin:0 0 10px;font-size:15px}
+</style>
+<section class="band" style="border-top:1px solid var(--line)">
+ <div class="wrap">
+  <h2 id="sensTitle">Where the room for the funicular comes from</h2>
+  <p class="mute" style="margin:8px 0 22px;max-width:70ch">Both charts keep every other lever as set above. Mint = against the chosen road comparator; grey = against the other one.</p>
+  <div class="sens">
+   <div><h3>Distance to the consolidation hub</h3><p class="mute">The road truck pays for every kilometre twice (out and empty back); the chain does not, so the room grows with distance.</p><div class="fig"><svg id="figKm"></svg></div></div>
+   <div><h3>Pallets per pharmacy</h3><p class="mute">Bigger drops make the direct van efficient; small, frequent drops are where bundling pays.</p><div class="fig"><svg id="figPh"></svg></div></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.meth{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);font-size:15px}
+@media(max-width:860px){.meth{grid-template-columns:minmax(0,1fr)}}
+.meth h3{font:600 18px "Inter Tight",Inter,sans-serif;margin:0 0 6px}
+.meth ul{margin:0;padding-left:18px}
+.meth li{margin-bottom:6px}
+footer{font-size:13px;color:var(--mute)}
+</style>
+<section class="band" style="background:var(--panel);border-top:1px solid var(--line)">
+ <div class="wrap">
+  <h2 style="margin-bottom:20px">How the numbers are made</h2>
+  <div class="meth">
+   <div><h3>The two chains</h3><ul>
+    <li><b>Road:</b> each shipper sends its own vehicle 50 km from the consolidation hub, drops, and returns empty. 18 t trucks may not drive 22:00–05:00 <span class="tag" style="background:var(--bg);color:var(--mute)">CST</span>. "Best road" is the cheapest of e-van, diesel van, 18 t e and 18 t diesel per shipper: here always the e-van.</li>
+    <li><b>CST:</b> funicular to a portal at HB, container unloaded (step 1), vehicle loaded (step 2), then bikes and e-vans on shared tours. Main haul cost = the unknown we solve for.</li>
+    <li>Max main haul = road cost per pallet − CST chain cost excluding the main haul.</li></ul></div>
+   <div><h3>Data</h3><ul>
+    <li><span class="tag" style="background:var(--bg);color:var(--mute)">CST</span> vehicle rates incl. driver, surcharges (congestion 7.28 %, off-hours +50 %, chilled +20 %), handling cost, staff 36.51 CHF/h, rents, funicular 36 km/h.</li>
+    <li><span class="tag" style="background:var(--bg);color:var(--mute)">OURS</span> drop sizes, delivery windows (05:00–07:30 pharmacies, 05:00–08:00 post, before 07:00 bakery), 150–250 kg per pallet, cargo bike and 7.5 t e-truck costs, straight line × 1.5 for distances.</li>
+    <li>Locations: OpenStreetMap contributors, ODbL.</li></ul></div>
+   <div><h3>Limits</h3><ul>
+    <li>Pre-computed with the team's S0 model (heuristic tours, ±5 CHF per pallet).</li>
+    <li>Volumes per pharmacy and post point are our estimates: to validate with a wholesaler.</li>
+    <li>Loading the container at the consolidation hub sits inside the main haul.</li>
+    <li>CO₂ excludes the main haul.</li></ul></div>
+  </div>
+  <footer style="margin-top:28px">Model: work/02_scenarios/S0/s0_model.py, customers: work/05_products/K1_ALTSTADT. All money CHF excl. VAT, full-cost basis.</footer>
+ </div>
+</section>
+
+<script>
+{
+const AX={mix:[1,2,3,4,5,6,7],pharma:[0.25,0.5,0.75,1],km:[20,30,40,50,60,75],roll:[0,1],passive:[0,1],level:["low","mid","high"],staff:[0,1],permit:[0,1],truck75:[0,1]};
+const ORDER=["mix","pharma","km","roll","passive","level","staff","permit","truck75"];
+const PTS=[["P",47.36767,8.54528,"Odeon Apotheke",0.5],["P",47.36811,8.54589,"Sonnen-Apotheke",0.5],["P",47.37669,8.53995,"Amavita Bahnhofstrasse",0.5],["P",47.37331,8.53846,"Löwen Apotheke",0.5],["P",47.36987,8.54031,"Apotheke Paradeplatz",0.5],["P",47.3668,8.54614,"Bellevue Apotheke",1],["P",47.36609,8.54823,"Apotheke Stadelhofen",0.5],["P",47.37764,8.54359,"TopPharm Stampfenbach",0.5],["P",47.36661,8.54888,"Amavita Stadelhofen",1],["P",47.37428,8.5383,"Victoria Apotheke",0.5],["P",47.37587,8.5391,"Coop Vitality",1],["P",47.37516,8.53798,"Apotheke Lintheschergasse",0.5],["P",47.37617,8.53726,"Victoria Apotheke Löwenstrasse",0.5],["P",47.373,8.53432,"City Apotheke Sihlporte",0.5],["P",47.37743,8.54002,"Bahnhof Apotheke",1],["P",47.37733,8.53967,"Amavita HB Shopville",1],["P",47.37835,8.53966,"Medbase Apotheke HB",1],["P",47.37537,8.53596,"Amavita Löwenstrasse",0.5],["P",47.37109,8.53802,"St. Peter Apotheke",0.5],["P",47.37158,8.53673,"Pelikan Apotheke",0.5],["P",47.37451,8.54371,"Drogerie Nature First",0.5],["S",47.3743,8.53984,"Post office Urania",2],["S",47.36897,8.54529,"Post partner Zumstein",0.5],["S",47.37547,8.53627,"PickMup locker",0.5],["C",47.3671,8.54723,"Bakery Stadelhoferstrasse 22",2],["C",47.36733,8.54735,"Bakery Stadelhoferstrasse 28",2],["C",47.36578,8.54769,"Bakery Goethestrasse",2],["C",47.37248,8.54014,"Bakery Rennweg",2],["C",47.37397,8.53873,"Bakery Lindenhof",2],["C",47.37253,8.53504,"Bakery Talacker",2],["C",47.37876,8.53979,"Bakery HB north",2],["C",47.37818,8.53804,"Bakery HB west",2],["C",47.37709,8.5392,"Bakery HB Shopville",2],["C",47.37809,8.54034,"Bakery HB east",2]];
+const PORTAL=[47.3805,8.5325];
+const OSM={major:"gbb`Hifes@a@jHg@lD }db`Hauds@vBxB {mb`Hy_ds@kAyC scb`Ho|bs@|AzD mdb`Hc~bs@Xr@ _~b`Huuds@}@y@YG aeb`Hc~cs@kAW udb`Hamas@wBfB w`c`Hwwds@h@yD sib`Hwhas@oHbL sob`Hk|cs@oCzC _mb`Hi_ds@[O {kb`Hyxcs@NA oib`Hwlcs@NdB {~a`Hejas@YG mdc`Hi{ds@iCcCo@] chb`Hiias@tBiB a{a`H{`as@i@_B k|a`H{cas@e@eA mdb`Hslas@hAe@ {gb`H}has@b@c@ oya`Hgsas@mBz@ }db`Hc_cs@A[i@_B ekb`Hovcs@t@vH {hb`H_mcs@s@wH aeb`Hc~cs@dEqB ype`H{pds@~BE wfb`Hclas@_Az@ w}c`Hsxds@y@Z ukd`Hsqds@jFmB ejb`Hmycs@^e@ qdb`Howds@Mr@ ixb`Hgpds@uDmD sfb`Hkacs@t@fA qod`Hwpds@`@D orb`Huz`s@jIsM _db`Henas@VZ m_b`Hkods@rA~A sgb`Hoics@g@oB ifb`H_ccs@_@}C _ib`Hqics@L~@ }db`Hc_cs@N^ {kb`Hyxcs@J! eib`Hszcs@h@e@ yub`H}mds@oAiA gpb`Hsdds@_AgC grb`H{hds@a@gA kbb`Hgnas@iAd@ cbb`Hymas@nEmB _nb`Ho~cs@ON _jb`Hgbds@SP ktb`Hiucs@rAq@ _ub`Hsvcs@?VRP y|a`Hklds@T! u`b`Hsvbs@hBpE g}a`Hyobs@f@nA m_c`Hq}ds@hA{I kkb`H{xcs@PG _nb`Ho~cs@HR mgb`H{~cs@c@oA mgb`He|cs@jA}@ eib`Hebds@YA }|a`Hkqas@mDbB ojb`Hwvcs@HuA _hb`Hmdcs@Jt@^j@ u_b`Hmjas@aB}AO@ q{a`Hkjds@f@fC {{d`H{pds@QOaAAMN ckd`Hesds@YJ }~d`H}pds@LNf@@X?PO }kd`Hyrds@sAd@ whb`Hgjas@[n@ gib`Hugas@j@g@ s~a`Hgias@G] q}a`Hafas@Me@ s~a`Hcgas@P! _~a`Hggas@S_A g`b`Hsias@r@nA gcb`Himas@FTvA~A enc`Hs_es@oB~@ uqc`Hs}ds@PFfBo@ {mc`H{~ds@rBo@ gjc`Hk`es@OSM?_Bj@ a{c`Hwyds@uAb@ idd`Hauds@zAi@ odd`H}uds@sEvA o~b`Hauds@^RxCrC w`c`Hwwds@Nn@v@d@ wpb`Hkdds@vAzD ixb`Hgpds@KL qod`Hwpds@iKC }~d`H}pds@{LC yle`Haqds@WQeBA uxb`Hyods@jCfCpBdF yjb`Hcycs@RI kyc`Hozds@u@V uqc`Hs}ds@uFbB mad`Hkvds@`@OX[ w`c`Hwwds@uBqB umb`H{}cs@x@`D okb`H{wcs@Hj@ qnd`Hsqds@_@Z q_d`Hwwds@k@? isb`Hckds@oAyA {~a`Huads@fCkA _db`Henas@wA`A wqb`H{vcs@tBy@ ylb`H}xcs@!B sjb`Huads@o@x@[P onb`H_~cs@c@r@ s{a`Hgqas@h@U ond`Hqpds@xAa@ ctb`Howcs@[Z mhb`Hyias@e@`@ whb`Huads@MO {gb`Hy{cs@LK _eb`H{uds@@X }|a`Hqcas@h@|A a~a`Hefas@b@rA s{a`Hs`as@p@xA eab`Hgqds@v@z@ c|a`Hmkds@P`@ wfb`Hajas@`BoALW _|a`Himbs@d@jA igb`H}gcs@Iq@ qhb`Hqgcs@PbB qhb`Hkads@EI sad`Hkwds@{Al@ }`d`Hwwds@UJ anb`Huxcs@f@G k}a`Hapbs@BF",water:"{|b`Hi|`s@{AmBkC_C{EyBgJ_FuBuA{CuCiD}EiB}CwDgEcAg@n@cDt@jAjBtBfAj@Cd@KFn@~AEDVR`BhD~AnBbGhFtA~@bDzAP^z@j@zGrCvAz@|B`CnAdBrBpD qfc`Hewas@?? y_e`Hgsbs@?? iod`Hiibs@?? }bb`Hc}bs@?? gac`Hq{as@?? }}b`Hcbcs@?? a~b`Huacs@?? yyc`Hcpds@?? yjb`Hc~bs@?? oqc`Hkqds@?? aic`Hk_bs@?? _~b`Hkzbs@?? _yb`Hm~bs@?? amc`Hkucs@?? _kc`H_~cs@?? ane`Hydbs@?? _{a`Heqbs@mEoKi@TYm@HIKW]uCDs@Q]Gg@K@Ai@QFO_BWDWYy@gILa@TUZOBJ~C_B@FjH{D _ie`Hezbs@{AhDoAfAm@x@Ib@V~@_@h@ {le`H_}bs@jPqKtHkCvFeCTThAM@Qp@Wr@A~IlBXBFGjFp@LKpA??!HHbA??GnA@pASDEI_@|AIvCg@RVVE|F}BBR!GpDwA@Fv@O`@f@j@OBQr@tHu@REj@]!}AN}GQIKo@CUHaBSSDB^_I@wBFGHqAMqBDeC[M@?LaAReFk@]e@_C]?IwBDwA!EXqBF_JrCoLlHe@^_@t@ gqe`Hkrbs@hCkFUJsA`C kqe`H_wbs@nC_E {jb`H{gcs@??",river:"eib`Hyqcs@aFt@g[fCyHi@{K_BsB?oDv@gLxD}MjIoI~P snd`H_lbs@}HaE qxd`Harbs@wDcByEKkEdAsCtB wyb`Hoy`s@{BkDsDqDcJkEcHqEoC_CuAyA}F_I_A{B_E}D",ped:"grb`H}bds@kBtAqAlB etc`Hyzcs@Oo@ a`c`Hqecs@e@A cnd`H{obs@E`@ aqb`Hy~cs@HI syb`Hcucs@_@aA o~d`Hkzas@a@] a|a`Hyias@l@D eya`Hclas@oAS[JNpA egc`H_mcs@?? qsb`H{{cs@?? _lc`Hmtbs@?! sjc`Hu{bs@g@kB wkc`He_cs@@q@PeA src`Hkbcs@DxAx@pC spc`H_{bs@bArD@`A ogc`Hyics@?? icc`H}dcs@?G {ic`Hwccs@fCK enc`Hg`cs@?? moc`Hsbcs@hCI mac`H{ics@PlC iic`H{wbs@?? gsc`Hm}cs@Xh@V`A arc`Hc{cs@t@s@ amc`Ho`ds@@hBb@dF yhc`Hkqcs@eA@ chc`Hgycs@PG wec`H}wcs@l@~B {ic`Hegcs@AJ whc`Hcfcs@KUm@OGq@SI cic`Hyfcs@AwA wjc`H_dcs@WOEq@ woc`Hshcs@~@Vb@h@PxB cuc`Hi}`s@Xa@ mvc`H{`cs@ZKd@i@p@C gqc`Hugcs@R] gdc`Hmbds@Rn@ZvD izd`Hsibs@{@c@ cbc`H_gds@wArDiAjBEj@s@v@ gzb`Hcads@gAaD cbc`Hwgds@l@S gzb`Hcads@wAtAGh@]b@ _fd`Hyybs@d@_D akd`Hknbs@u@{@i@S wuc`Huqbs@_Dl@ wod`Hgibs@Fj@`AhA cbc`H_gds@|@jD wkc`He_cs@{CdC spc`H_{bs@mDfC src`Hkbcs@D? onc`Hkubs@pAK }kc`Hwubs@NaB!wA _~b`Hsybs@?? atc`Ha|`s@Iy@MNBNg@r@ ghc`Hkacs@MXe@H egc`Haacs@Bf@}@x@ _ic`H_~bs@VhAxAy@JN sbb`H_}bs@?? m{b`Hwycs@?? kgc`H}fcs@L|@ sic`Hq}bs@EKAyD }qd`H_dbs@?? uwb`Hmwcs@w@{B y}b`Hwdds@`A`D q|b`H}~cs@e@_B qnb`Hifds@BD opc`Hkqcs@?? kad`Hk}as@?? mqc`Hyrcs@!A _wd`Hwfas@?? i`d`Hu`bs@?? ecc`Hands@?? szb`Haybs@?? c}b`H_ccs@f@d@ wcd`Huobs@f@gD kcd`Hsccs@UqC slc`Hmtcs@WB wkc`Hgqcs@g@? _kc`Hiqcs@W@ ind`Hynbs@m@pD _zc`Hsycs@Aa@ asc`Hsvcs@Ci@_@{A evc`Hmwcs@X? {bc`Hofcs@HiB gtc`Hqics@?? s`c`Hk~bs@YiAA{BFa@ qec`Hwgcs@m@EC}@ a~c`Hmwbs@?? avc`Hmwbs@?? khc`Humcs@CaA cic`Humcs@?? wmc`Hsucs@Jh@DzA ske`Hwuds@|@eA ske`Hwuds@s@aC _qc`Hsgds@^Q qjc`Hwwcs@GEYaE {gc`Hqrcs@MgB wbc`He{cs@Bj@ sbc`Hyycs@@L y~b`Hgtds@?? ccc`H}bcs@?? ujc`Hghcs@?? ivb`Hkycs@b@c@HFpBiC kxb`Hsvcs@MP iqb`Hq~cs@FG }xb`H}ucs@g@|@ yic`H}}bs@?? cdc`Hcebs@?d@GN }fc`Hogbs@GVAlAFN i{b`Hucas@|@tB mhb`Hemds@w@wA ejb`H}ods@a@w@ gpb`Hsdds@vEgFfAeB e~b`H_|cs@s@|@u@N ysb`H}ads@jAfE qwb`Hswcs@?? }tb`H_ads@p@tC gcc`Hajds@PeB amc`Ho`ds@?? mpc`Hejds@VzB }jc`Hieds@t@LbAx@ usc`Hs~cs@]aB egc`Hmvcs@]yAqAmD k_d`Hsvcs@KtA cqc`H{vcs@@n@ wbd`Hewcs@IgB c`d`H{vcs@AwB itc`Haucs@?? s{c`Hyucs@MeD azc`Huzcs@?M _zc`Hsycs@NvB e{c`Hqqcs@DiC kqc`Hqjbs@Ne@AoE obd`H}tbs@uFaC uzc`H{pbs@yFaC ywc`Hygcs@@U ebc`Hsids@@rA yjc`Ha_ds@|AuArBsE exb`Hy|cs@z@lB qvb`Hc_ds@~@lC wkb`Hgeds@f@hA }zb`Hwwcs@PU wnb`Hydcs@?? igd`Hidds@?? mgd`Hoeds@?? wdd`Hctds@?? omd`Haxas@?? }ld`Hisas@uDgE end`Hifbs@i@vA}B|KcBvMZ`@ }pd`H{las@mB}C srd`Hqyas@s@u@ ayd`H}}`s@cBiB e|d`Hgaas@hBwE svc`H}}cs@?? ktd`Hyqas@iAkB oyc`H{ucs@^B s{c`Hyucs@bAA ied`Hmeds@?? skc`Hkgcs@D_@PY msd`Hsvas@NH mnb`Hcfds@L! s{b`H{_ds@|@xC ewc`Hucds@n@c@ yuc`Haeds@nCsBH`@ ewc`Huhcs@t@] wwc`Hohcs@PE cjc`Hefcs@]bB cjc`Hs|bs@b@k@ ckc`Hw_cs@S? acc`Hefcs@@M gcc`Hmecs@BS grc`Hmbcs@xAE {pc`Hqbcs@GlB _cc`Hkccs@SI src`Hkbcs@Gg@TcA egc`Hmvcs@c@R oac`Hqycs@aBTsAlA uoc`Hifds@X~@r@lA gmc`H{ads@Dj@ aqc`Hkucs@zCU k_d`Hsvcs@vBX stc`Huads@s@uC ouc`Hsics@zC^ spc`Hshcs@zAKHM sec`Hcdcs@hAYx@J ckc`H}bcs@f@Y {ic`Hwccs@b@kAj@YL[ _uc`Hc|cs@v@i@Me@ w|b`H}ics@CfA _ic`Haxbs@!QTlB _ic`Haxbs@c@eB cjc`Hg{bs@OM s{d`Ha{cs@?? ehc`Hkacs@?? ufc`H}ccs@?B ihc`Hwccs@?C yrd`Hobcs@?? izd`Hsibs@^{B qgd`Hesbs@!}B sfd`Hcwbs@Ly@ qgc`Hmycs@`@lA a|b`Hwdas@V`@ klc`Hmsbs@LdC iwc`Hwfcs@Oa@ }qb`Hocds@IP k_d`Hsvcs@kBQsANMN yid`H_bcs@cAzF@`@ _}c`Hizbs@UxA kuc`Heucs@`@B yvc`Hurcs@HsA {uc`Hkpcs@NyC _mc`Hwocs@Eu@ woc`Huocs@CeC gqc`Huocs@Aq@ whc`Hapcs@Ai@ }dc`Hwpcs@{@}D aac`Hwucs@LCI{B _pb`He}cs@EM ivb`Hkycs@aAvA ivb`Hkycs@!bA s{b`H}ucs@^g@ }xb`H}ucs@m@oAa@i@ szb`Hewcs@IQ {kc`H_vcs@IA _cc`Hsfcs@qAc@ m}b`H{tcs@CKd@gAPgA q}b`Hgucs@Y^KO y~b`Hytcs@_@c@M_C itb`Hwucs@?? {|b`Hugcs@CzBi@hC {|b`Hwfcs@}@b@g@@ _~b`Hi`cs@o@gD gac`Hsecs@w@_@ gvc`Hurbs@?? {xd`H_has@DI m{d`Hq_es@|AkB epb`Hs}cs@aAiD e|d`Hckds@?? }gc`H{yds@?? goc`Hyscs@HbC cjc`Hs|bs@K`@ ckc`Hw_cs@ZRLd@ gjc`Hc_cs@J] ihc`Hwccs@@jA _nb`Heeds@h@vA imb`H}gds@p@tA _sc`Heucs@Am@ asc`Hcvcs@|@E ivc`Hiucs@BmC iqc`Hmxcs@Dp@ uqc`Hazcs@Jr@ itc`Haucs@h@C eic`Hsucs@uAK apc`Hihds@nAU qmc`H_ids@rAtB iqc`Hgqcs@Cq@ mqc`Hyrcs@EoA yhc`Hkqcs@KgC ycc`Hgrcs@j@G mbc`Horcs@F?@f@ uyb`Ha{cs@w@h@ exb`Hy|cs@o@v@ w_c`H{hds@nAg@ o|b`Hefds@Js@Sy@OO u`c`Hkhds@!O e~b`H_|cs@l@t@h@P e`c`Hsads@~@rD _sc`Heucs@|@E skc`H_~cs@!U spc`H_kds@DX k{b`Hetcs@Gw@ yzd`Hygbs@Ny@ {~d`Hayas@^}B _xc`Hqucs@n@F ovc`Hiucs@b@B ihc`Hyucs@[D o|b`Hefds@i@l@ utd`Huras@?? }kc`Hwubs@Ah@ ajd`Hcmbs@_@g@ q_e`Hi{as@EM y_e`Hyzas@FO yxb`Havcs@CB gxb`Hktcs@Uq@ gkb`Huqds@IQ _kc`Hwcds@?? __c`Haxbs@?? khd`Hk}bs@?? usc`Hs~cs@u@h@ q`e`Hu}bs@?? efd`H}xbs@D[ i|c`H}ucs@?? ejc`Hoycs@Y@ ujc`H}qcs@A`A kpc`Hw|cs@^[ uwc`H}tcs@?? cwc`H}pcs@Hw@ kuc`Hawcs@?? ujc`Hu~cs@CK }kd`Hyebs@?? axb`H_}cs@eAcC obd`H}tbs@ZqB",mid:"add`Hsabs@L] qhd`Hsics@QI }rd`Hgfcs@MlDsApH]dA syd`Hmnbs@JF {hd`Hyrcs@@f@ mtb`Hsaes@bB}C qyc`Hs}bs@BgB kec`Hebas@m@bA ukd`Hsqds@^zCRb@ ebd`Hewas@]n@ {{d`Hcw`s@dAgD ucc`Hygas@I! cdc`Hkfas@[~A knc`Ho{as@g@tC oed`Hs~as@l@_B a_d`Hukds@kAuI kid`Hggds@VArAe@ _fd`Hohds@ZP|@YRi@ qbd`Hajds@nBs@ ucc`Hygas@TMx@gB@[ kid`Hqxcs@gAE cnd`H{obs@dDbEbAl@ qpc`H_ras@nCrBfAnA ucc`Hygas@j@XfClClDxE wyc`H_ybs@UrD knc`Ho{as@TR }vd`Haubs@GZ cvd`Hwtbs@jBiKHeA ard`Hkdcs@Gc@WC sjd`Hqrcs@v@G qgd`H_xcs@@o@Ni@ ogd`Hwrcs@RSv@Q oid`Hmwcs@QZ}Bh@ }}d`Hcpcs@QT qmd`Hchcs@p@J uod`Hkgcs@!Q aob`Hk|`s@kAuB emd`Hgqcs@Y_C mqd`Hshcs@YEKS ihd`Hqocs@JcA osd`H_ncs@MF e{b`Hmvas@v@u@ ubd`Heebs@d@wC mnc`Hs~`s@m@uE ccc`Hyqds@NDfAo@ _ec`Hwkds@bA|@r@B {uc`Hisbs@EO egb`Huabs@bHwE wfc`Hybas@iFkCaAW opc`Hkabs@r@S icd`Hkcbs@dDjEnDlD y{d`Hwncs@cAk@ o~d`Hmocs@fA|@ {ud`Hypcs@aDdA[C msd`Hcmcs@A[ ckd`Hesds@IV exd`Hmxcs@LHzAS itd`Hwlcs@X`C osd`Huhcs@F^ ape`Hq}bs@Vo@ yfd`Hihbs@|@b@^l@ atc`Hwsas@nBv@ }jd`Hogcs@~AQ }gd`Hahcs@dDo@ cad`Hcjcs@WG]F {gd`Hyhcs@wAU sjd`Hoics@_CC osd`H_ncs@hEgB uid`Hcjcs@KbA _rd`Hahcs@W! ioe`Ha_cs@`@eA {~c`Hwsas@`DzC umc`H{zas@x@R mkb`Ho|bs@`A}@ gje`Hw|`s@mEmD qgd`H_xcs@IQ {hd`Hyrcs@R@ {nc`H_bbs@iAiG{@e@ omc`He|as@k@yD gyd`Henbs@PCHS eyd`Hkobs@M! {kc`Hgzas@fBX k`c`Hecbs@tCmF wtb`H_tbs@bB{A wxc`H{pcs@A`@ wbd`Hqics@r@Q ybd`Hcjcs@aDh@ yod`Hqics@s@! uid`Hcjcs@kBI kec`Hebas@FW sfb`Hkacs@Hs@ cmc`H_mds@rDe@ eld`H}wbs@k@bD yhd`Hqqcs@KdD }gd`Huqcs@La@ {}a`Haias@rAT qhd`Hsics@?}A _gd`Hyzcs@]J eyb`H}qas@q@yB ixb`Heoas@f@dB myb`Hcxas@hI{B woe`Hi_cs@IR gne`Hgacs@YTUf@ gne`Hgacs@dA}@ ioe`Ha_cs@MG kyc`H_bcs@BmC myc`H{`cs@@c@ a~d`Hypbs@lCjA gsd`Hugcs@NP a~d`Hypbs@WK uod`Hkgcs@~@An@Lp@d@Rf@ mtd`Homcs@BV _jd`Hqdcs@DdB osd`H_ncs@Kw@ kid`Hqxcs@Cb@ acd`Hctcs@U[g@U srd`Hmics@YuB wxc`H{pcs@JkB {`d`Helbs@Mg@YY }je`Hofes@w@lB ovd`Hwsbs@J_@ kxd`H}nbs@z@yC mwd`Hksbs@w@~B _gd`Hyzcs@jK{F eid`Hklcs@OfA ced`H}scs@`AE spc`H_kds@T@`Ac@V] umc`H{zas@Di@ ydc`H{ods@f@[La@ khb`Hg_cs@v@cA cme`Hebes@eBnE kid`Hggds@Ao@S{A y|b`H_z`s@sAkB{AuA mtd`Homcs@qDlA gvc`Hkfds@rDsC oid`Hmwcs@DZ _nd`Hgucs@qFb@kG~B amd`Hmjcs@wAZ wed`H_~as@FS sfd`Hm}as@Vr@ _xd`H_ycs@?a@FU g{a`Hkhas@LH awb`H_las@bAvD uyd`Hencs@dCu@VVHr@ wrd`Hcgcs@EZ wrd`Hcgcs@n@P omc`He|as@[T avc`Hysbs@uAq@Ye@ }tc`H_lbs@I]SkE eyc`Hsgcs@?] yxc`Hyocs@I`E oad`H}ibs@RgA wzc`Hymbs@!lBZl@v@v@ cmc`H_mds@UKi@Fa@^Mb@ }jd`Hmvbs@|@eF k`c`Hcsds@z@}@ s~a`Hgias@VD gqd`Hqfcs@p@Y sfd`Hm}as@NI kqd`H_bas@{AtD ebd`Hewas@Gi@iBoD _wd`Hq|cs@nAaB _wd`Hq|cs@i@ZQv@ {xd`H}ycs@Y`@ ozd`Hexcs@hAG }_e`H}vcs@gH~@ _zd`Hakcs@qBbA }}d`Huhcs@mLtH g`b`Hsias@r@J yzc`Hg|ds@GnA {cd`Hwebs@Jv@ szc`Hubds@jCuB }ae`Hkrbs@}@B acd`H{cbs@Ji@ ced`H}scs@HSEc@ _ed`Huucs@YO ale`Heccs@JK uke`Hqccs@~@aB }hd`Hsdcs@DsA {}a`H_jas@_@E a{a`Hqias@yAM exd`Hmxcs@DQ {td`Hwxcs@]M sxd`H}xcs@a@@ kyc`Hozds@m@w@ mad`Hkvds@E_@ cac`Hklas@HO cac`Hklas@a@Z soc`Hyvas@EZ {nc`H{vas@d@_C eoc`Houas@Hk@ irc`Hwias@MY wrc`Hqjas@Hr@ urc`Hgias@FH mrc`H}has@t@p@Z`A wrc`Hqjas@aAg@O@ mrc`H}has@BY }qc`Hukas@XeB sqc`Heoas@[dB irc`Hwias@J}@ mpc`Hysas@e@rC cqc`H{nas@V_B orc`H_las@Gl@ {oc`Hieas@GsA iuc`Hwkas@JV`@Z k_d`Hetas@yA_B _ud`Hefas@bAqB ghd`Hwrcs@V? whe`Haics@eB!aDhC mxc`Hi|cs@eAkE kxc`Hgtcs@V{D o~b`Hauds@NS yyc`H{nas@nCbB {ed`Hy{as@rAbC gcd`Huwas@`@N wgd`Hirbs@WY {cd`Haobs@o@_@kAgA csb`Hebas@_@_A ebc`Hokas@o@tA?^ asc`Hokbs@i@A ktc`Hqkbs@QM }oc`Houas@Ot@ yoc`H}uas@CL mob`H{xbs@~BsB epc`Hk`bs@j@f@ etc`Hedbs@j@j@ ewc`Hegbs@bAdA yrc`Hybbs@p@l@ wzc`Hcpbs@?hA syc`H{{bs@@w@ wyc`H_ybs@B{A qyc`Hqvbs@EmA mzc`Hksbs@IfB gqc`Hkabs@V? ync`Hc_bs@Jd@@lA a_d`H{sas@II cpc`H}gas@eAy@ swc`Hczcs@YeA kdc`Hm}as@Z[ mwb`Hoqbs@tAoA {xb`Heobs@l@iA cbc`Hi`bs@v@{A }sd`Hwmcs@OF ewd`Hetbs@GX ccc`Hyqds@RSn@gBFaA w`c`Hwwds@_AhCKr@ uyd`H{xcs@YT {xd`H}ycs@F^ _xd`H_ycs@S@ sxd`H}xcs@LN skd`Hwxcs@gH? g{c`H}des@LtG cob`H_|as@vCiB e`d`Hcscs@`Ez@ agd`H{vcs@Oc@ }gd`Hmzcs@]XO`@ otd`Hs_ds@bH{D yud`Heycs@eAD wwd`Hwzcs@Vy@ iid`Hqvcs@LvB i{c`H_fes@@`@ yed`Hevcs@g@U ajd`H_hcs@@lB gkd`Hyzbs@]zA {hd`Hyyas@t@uA uie`Hsfcs@Xo@B] qhd`Hqlcs@F_B scd`Hqbbs@HY g|d`Homcs@`@@n@W o~d`Hmocs@}DfC mde`Hekcs@eAn@cAR mqd`Hshcs@QP gzc`Hyhcs@cD_@ acd`Hctcs@zA^ ogc`Hends@nAlA ogc`Hends@tAu@ whd`Hcbcs@EoA _id`Hs}bs@HmB cbd`Hgnbs@w@Y sxc`Hqwas@`BzA ocd`H_dbs@DR cyc`Hwics@Ad@ qyc`Haqcs@XD u{b`Hsjbs@xAqC ohd`Hcsbs@}@}@Ok@ snd`Hsics@e@@ ard`Hkdcs@XeA mrd`Hgccs@Jc@ ccd`Huuas@gB~B_JtN gdc`Hmaas@c@W {gd`Hqxcs@o@? egd`Ho|as@P] y`c`H{las@rDqH yfc`Ha`as@mAvAg@Z cec`H}bas@BM _dc`H{fas@CN {~c`Hwsas@EC czc`Hgqcs@PD whd`Hggcs@DkA sqb`H{vbs@dA_A shc`Hmyas@fC_C occ`Hi~as@j@_A auc`H_ebs@ZX gqc`Hkabs@`@^ icd`Hkcbs@FO yic`H{kas@pArApBl@ y~d`Heqbs@UI {ce`Hgrbs@s@J uje`Huobs@w@b@{BrB oee`H{qbs@mAT whe`Hypbs@}@b@ kke`H__cs@o@XmA[ ule`Haces@MZ wnd`H}gcs@NE gnd`Hchcs@T? {mc`Hg{`s@QkB }ld`Hisas@`CoE q|b`Hswds@bG_I qmd`Hyrbs@Q|A yid`Hkacs@G~@e@pC uhd`Haacs@Aa@ _~b`Huuds@l@}@ mqb`Ha`as@u@cA }tb`Hgfas@X`A ojc`Hm|`s@UH a~a`Hmhbs@fBoA kpc`H{qas@d@sB emd`Hgqcs@pAi@ shb`Hs`bs@l@a@ kjb`Hi_bs@v@i@ y}b`H}kds@!S {|b`Hqlds@dCgB gac`Huids@lBgA kib`Hm~bs@^Y cxd`H_`as@bBeE ayd`H}}`s@!aA uyd`Hk|`s@Rq@ {rd`Hwias@!q@ }pd`H{las@dBaD }qd`Hikas@^q@ wmd`H}qas@Xk@ ixb`Heoas@[wA wzb`Hwuas@MU kkd`Hoeds@~@w@ cfd`Hw}as@JG eie`H}tcs@g@H mje`Hstcs@_Ef@ ozd`Hexcs@mDf@ quc`Hutas@n@! gyc`Hmfcs@@e@ qie`Hc|`s@US ibc`Ha`as@}@k@ kec`Hebas@k@S iae`Herbs@SE k`e`H}qbs@]G o_e`Hoqbs@[M {sc`Hcjas@d@Z }ge`Heqbs@YJ k_d`Hyics@w@I eyc`Hqhcs@a@G cid`H}ics@QE mkd`Hmrds@GX {sd`Hwocs@]_@a@A q}d`H}hcs@KF _ld`Hwgcs@`@F",rail:"m`b`Hy_as@~DgB s_e`Hcnas@x@uF ggb`Ho{`s@xEiC wcb`Hm`es@[`B wxb`Hy}`s@`Ar@ m{d`H{`bs@ZeB ood`Hwjcs@DO ejd`Hsecs@bAuE sdb`Hk}ds@{@zCwAzCgDlD wnb`H_ods@kBnAmCv@ kab`Heies@gAnH knb`H{mds@oB~@iB`@ wab`Heies@{@nH geb`Hy}ds@kBnFeBlC}AzA idb`He}ds@}@zC{A~CgDlD }qb`Helds@gBj@ izd`H{cbs@Y|A s_e`H{}`s@Kv@ _}d`Hocas@_ArD cde`Hsu`s@tA{H }`e`Hmbas@e@lB ede`H_|`s@r@sJj@yC cde`H}{`s@hAcM!eBh@sA ode`Hq{`s@@_@ uzd`Hq{as@e@lB w}d`Hasas@oAfDe@pBgA|L q_e`H{oas@x@eB i}d`Hufas@e@lC o~d`Hgbas@UpA s_e`H{}`s@Ly@ a|d`Hooas@UtB w_e`Hw`as@O|A __e`Hocas@WvA w|d`Hykas@_@pB o{d`Hmpas@Oz@ o`e`H_~`s@_@tA w{d`Hezas@[zC wxd`Husas@kAhC y}d`H_fas@VwA god`Hgxbs@uFj[_BdF ixd`Hkwas@Qf@ g`e`Hy}`s@QzA o`e`H_~`s@WxA i}d`H{has@OzA {xd`Hcvas@{@dC cnd`Hqwbs@cHv_@ wzd`Hcnas@w@|B wxd`Husas@}@zB{@dD q_e`Hq`as@UvA a~d`Hcfas@]rA w}d`Hghas@g@vC knd`Huwbs@kFfZ}@lD _|d`Hqnas@WvA q~d`Hecas@_@rA a}d`Hwhas@_@rA eae`Ho`as@G^ a}d`Hwhas@Pm@ g`e`Hy}`s@{@zE w_e`Hw`as@WvA q|d`Hskas@e@jB uwd`H_was@mBrF utd`Ho|as@dFoY {xd`Hcvas@uAxF i}d`H{has@WvA q{d`Hinas@_@tB wzd`Hcnas@qAlF }zd`Hu{as@]pB q|d`Hskas@WvA c{d`Hkoas@M`@ wzd`H}qas@g@jB wzd`H}qas@y@hE _od`Haxbs@oFnZy@dD a~d`Hcfas@o@pD y}d`H_fas@UvB _|d`Hqnas@_@rA gmd`H_wbs@eFvY_AnD yvd`Havas@}B|F }yd`Hutas@q@fC i}d`Hufas@g@nB q{d`Hinas@_@tA q~d`Hecas@VyA y`e`H}z`s@fAgG __e`Hocas@_@rA gwd`Hyvas@o@bB w|d`Hykas@Q|A eyd`Hwxas@g@lB o|d`Hejas@fA}DhBmE }vd`Hqvas@y@zA q|d`Hsjas@Oz@ q_e`Hq`as@]pA w`e`Ha~`s@WvA _ae`Hg~`s@]pB __e`Hufas@]rA u`e`Hgaas@oA`H _}d`H}kas@_@rA ypd`Heybs@}Gd`@ g`e`H_aas@WvA e~d`Hmias@YvA gae`Hk~`s@MrA _}d`H}kas@gAhG }_e`Hadas@g@pB o}d`Helas@]pA aqd`Hiybs@aHp`@ w_e`H}cas@O|A _`e`H{`as@WxA m~d`Hsias@WxA mzd`Hiuas@_@nB mzd`Hiuas@e@hB g|d`Huoas@g@nB _ae`Hg~`s@_@rA gae`Hk~`s@WvA w`e`Ha~`s@OzA o}d`Helas@UvA w~d`Hofas@o@nD e_e`Hyfas@QzA g_e`Hscas@OzA g|d`Huoas@w@jE wyd`H_xas@UtA __e`Hufas@WvA m~d`Hsias@_@rA g`e`H_aas@O|A u}d`Hklas@O|A u}d`Hklas@WvA }od`Hoxbs@eFxY_ApD g_e`Hscas@WvA cyd`Hcxas@c@|A w_e`H}cas@o@pD _`e`H{`as@_@rA izd`H_was@eBxI gzd`Heuas@e@jB epd`Hwxbs@mFnZq@nC _~d`Hiias@WxA e_e`Hyfas@WvA e~d`Hmias@Q|A qzd`Haxas@cBtJ izd`H_was@i@~C a|d`Hooas@]pB }_e`Hadas@WxA _~d`Hiias@_@rA czd`Hwwas@EV eyd`Hwxas@a@pB w~d`Hofas@OzA u`e`Hgaas@QzA s{d`H_ras@ShA gzd`Heuas@g@vC s{d`H}was@K~@ obe`Hobas@zAsJ _|d`H}uas@u@lE u|d`Heras@o@rD {{d`Hcxas@WxA u}d`Hooas@m@nD cbe`H__as@WxA yzd`Hcxas@kAzG u~d`Hwias@O|A e}d`Hkras@OzA e`e`Hedas@_@tB }zd`Hu{as@UvB s|d`Hiuas@Q|A s`e`Hqcas@Ib@ s{d`H}was@Q|@ _|d`H}uas@UvB {{d`Hcxas@k@tB e~d`Hqlas@OxA }`e`Hmbas@u@hE s|d`Hiuas@Y|A c_e`H_jas@_B~I {|d`Hyuas@Kj@ e}d`Hgoas@o@nD e|d`H_vas@_@rB e}d`Hgoas@OzA e`e`Hedas@O|A i~d`Hgnas@YfC _be`Hgaas@KbA u}d`Hooas@O|A u_e`Hagas@OzA w{d`Hezas@c@jC wsd`H}zbs@}ExXeAhJ c{d`H}`bs@o@hE m_e`H_gas@WxA e~d`Hqlas@o@nD u_e`Hagas@]nB u~d`Hwias@WvA u|d`Heras@O|A c_e`H_jas@Q|A y}d`Haqas@eCxN {rd`Hgzbs@aGp] osd`Hyzbs@{EfXk@jF uqd`Huybs@AB __e`H_nas@_BvK kbe`Hc_as@_@pB g}d`Hmtas@w@lE cbe`H__as@a@~A i~d`Hgnas@aCbN }qd`H{ybs@AB kbe`Hc_as@O|A m}d`Hkras@Kh@ g}d`Hmtas@Oj@ mae`Ho_as@e@jB uzd`Hq{as@]rB m_e`H_gas@e@lB e}d`Hkras@c@bC }zd`Hoxas@w@hE srd`Hgzbs@aGt] cod`H_kcs@h@}C q}d`Hwuas@V}C y}d`Hyuas@^{C amd`Hupcs@aAtD y}d`Hyuas@d@yC q}d`Hwuas@{@vF iod`Hkjcs@}Fd]{BfJ iod`Hgkcs@fAmD qvb`Hwjds@rCm@ m{d`H{`bs@fAaJnCsOb@yB`CkI eub`Hyjds@}BTkBEqB_@kEyAiC]wDLqE~@cCbA_CxAgEjEcBlDoCdJ iod`Hgkcs@n@uC s|d`Hszas@]zC y|d`Huzas@j@eE cod`H_kcs@ER }sc`Hooas@DD yhc`Hwhas@nCXhBt@bGvG yhc`Huias@dDr@tAn@dGvG old`Hgubs@KfCHrBn@lCt@vA woc`Hkmas@zAx@ uhd`Hoecs@q@vF amd`Hqvbs@QfCNfDd@nBjArB }oc`Hqlas@|Az@ iwc`Hqras@t@p@ iwc`Hqras@h@`@ ymd`H}ocs@lBqHpBqEbEuE`F_DlFyAbE[xD^zGrBjBJlBI }qb`Helds@lB_A scb`Hu_es@UnA kab`Heies@kAvG wab`Heies@_AvG icb`Hafes@}@fG {xb`Ho}`s@j@d@ i`b`Ho_as@}DtB gza`Hwbas@aEfB ckd`Hs}bs@EP sjd`Hk|bs@Kl@ o`e`Hsz`s@ZgB y~d`Hu}`s@S`A _}d`Hocas@y@xD m_e`H_nas@yArJ mdd`Hm`bs@aAeA mdd`Hm`bs@b@f@ khd`Hqdbs@x@`A __e`H{}`s@rBgK cyb`Hcjds@gCU {cc`Hkmds@aCg@ yyd`Hynas@Kj@ _jd`Hoecs@qDtPgI|c@ mzd`Hqmas@Jm@ azd`H_oas@|BiPtCoPfFyR ofd`H{ges@bAfEt@xE^nEJlEAvDa@pGi@dEmA`G ahd`Hilcs@z@_D wid`Hifcs@p@oD k{d`Hcjas@!mB s_e`Hw{`s@RcA w|d`Hcdas@j@_E gbe`Hkbas@k@dF uce`Hc|`s@d@kE ahd`Hilcs@|CkOn@oJBwD[{Hs@}FuA_G efd`Hiqcs@yBxJ w|d`Hcdas@GR ezd`Hmmas@qAhH suc`H_qas@t@n@ wxc`Husas@l@b@ wsc`Hioas@xBvA evc`Hgqas@fAv@ _vc`Hoqas@jAx@ mfd`Hwbbs@~@hA qid`H}ebs@d@j@ ofd`Hsbbs@{@}@ icd`He_bs@|DxE qfd`Hobbs@rA~A gjd`Hw}bs@Kj@ kid`Hkccs@LcA ujd`Hk_cs@Mv@ _kd`H}zbs@o@tD ikd`Ha}bs@w@nE {lc`Hqkas@`Cz@ _mc`Hujas@dC|@ m{d`Hyqas@ShA ssc`Huoas@zBhA kzc`Hwtas@TR k}c`Hkxas@|@dA kid`Hefbs@|AlB uyc`Hctas@nBzA m{c`Hevas@tAnA }cd`Ho_bs@lElF wxd`H{pas@yAzIqBvI wxd`H{pas@kErT _jd`Hoecs@_Ibd@yDpP azd`H_oas@hHw`@pE{S mzd`Hqmas@Jm@ yyd`H{nas@Kl@ o}c`Haxas@bBhB _yd`Hqhbs@i@tC iod`Hkjcs@kBjIiElV qzd`Hadbs@h@uC gyd`Hwhbs@vEsW~AkH qzd`Hadbs@p@oC izd`H{cbs@`@{C mvd`Hwvas@KT }vd`Hqvas@fA}D yvd`Havas@}@dD mvd`Hwvas@v@wD mde`Hq|`s@f@eHf@mC mmd`Hcwbs@AB {rd`Hkzbs@?B }od`Hsxbs@?B cjd`Hkacs@Q~@ wqd`Hqybs@aHl`@ _rd`Hwybs@}Gf`@ wqd`Hqybs@aHl`@ _rd`Hwybs@}Gf`@",minor:"edb`Howds@f@g@ mnb`H{rbs@Iy@ ofd`Heibs@IZ oxd`Huvds@u@b@m@p@GbB {hd`Hetds@GY i~b`Ho_cs@Yf@^`A qhb`H{ees@e@vA _tb`Ho|ds@n@mA _zb`H{rds@lA{B {yb`H}zds@hAdC m_c`Hq}ds@cAq@AeAN_A add`Hy}`s@lAvB ekd`Hc{`s@eE{E eed`He|`s@vCeF cuc`Hi}`s@_@n@ mvc`Hi`as@}B~C }he`Haycs@YoB ajd`Hskds@aAZcEzB knd`Hybes@fAmB _pd`H}ces@i@X aed`Ho}cs@oAZkEN kmd`Hugas@qBeD mvc`Hi`as@aAiC ozc`Hebas@jA|B srb`Hohds@c@d@ i{b`H{scs@AI yrc`Hkhas@JQ mvc`Hi`as@f@i@ euc`Hsaas@b@q@ {{b`Hyacs@!K {ee`H_ocs@nHmETc@?k@ _he`Hatcs@b@pD kqd`H_bas@sBeC ood`Hc|`s@d@kA kfd`Huqas@_CwD {bd`Hsjcs@iCf@k@G }ae`Hkrbs@Uz@ moe`Hypas@gBhC ehe`He`bs@_BwC _le`He~`s@y@bC kac`Hqkbs@aAsC cuc`Hqxas@zByG whd`Hggcs@tDo@ acd`Hwhcs@TrC shb`Hs`bs@iC_L a~a`Hefas@_A`Bm@hB eab`Hc`bs@`G{D afb`Heeas@rDsC i{a`Ha|as@Z~B w_b`Hcpas@aAkF {mc`H{~ds@x@tC`A~@ yyc`H{nas@}@jCuCbF uxd`Hmucs@}@V {yd`Hircs@@Wb@Q?y@ uxd`Hmucs@zBu@ {td`Hwxcs@@r@f@CAs@ gdc`Hmaas@WvA ccb`Hu}`s@yChB imb`H_|`s@gAgB wnb`Hutbs@UeC a{b`Hgzbs@AS i_c`He|as@`@p@ k~d`H{lbs@!l@f@T cvb`Hi~as@pDyA utb`Hembs@z@zB }kc`Hgobs@MDgBvCk@L ixb`Heoas@SV y`c`H{las@dBdD }xb`Hmfas@vAzC u}b`Heras@~BxC }xb`Hmfas@kAvA irb`Hqmbs@{@j@ }lb`Hsmbs@{DhC clb`Hk_cs@TzA _xb`Hcics@x@pL mob`H{xbs@_@{C ydb`Hmjbs@sAeF kad`Hkybs@H{@iAkG cwa`H__bs@qLnH ogc`Hends@aBgE {bc`Hoibs@m@~@ qhe`Hkmds@Op@ epe`H_ncs@bAKJDJZLB~Di@ }md`Hc|cs@Do@VWfBIbA[ ide`Hyces@p@|B aje`Hm|ds@aBwD _qe`Hctds@jDs@ mhe`Haqds@FY~EoF coe`Hk_ds@m@dA g|d`Homcs@q@`@ ktc`Hqkbs@WJ mtc`Hmdbs@u@vB g}c`Hugbs@Ne@D{A q|c`Hwkbs@f@]V? avc`Hwvbs@?|A wwb`Hq_as@p@_A gbb`Hw~`s@mEkIc@Q{CY ewc`Hegbs@{@tB utc`Hkfbs@IaBWM auc`H_ebs@Za@rBeA }lb`Hwhcs@@hA clb`Hk_cs@cM`D _~b`Hsabs@mAxB }~b`Hoebs@hBjC c}b`Hccbs@zAuC oib`Hsias@Nc@r@o@ cib`Hmias@e@z@oCtBO!U`B uqc`Hs}ds@PbB gcb`Hutbs@pA}@ ydb`Hmjbs@l@~B ybb`H{dbs@r@vC e}a`Hiqas@w@gG _bb`Hslas@L]tCkA gxc`He`cs@kAE gxc`He`cs@v@B i~c`Hwccs@c@N {}d`H_}as@`ByI kvc`Habcs@Dq@KmAcAu@ ydd`Hy~bs@!qC khd`H_`bs@v@pA ofd`Heibs@qB}B {gd`H}qbs@eAxC qkc`Hynbs@dBbD a{c`Hoaas@mCpD kwd`Hc|`s@GI g}c`Hw~`s@eBsC qjc`Hmtds@WkAV_@ wsb`Higds@M?s@r@ s`c`Hk~bs@g@ZQQsA`@ cob`H_|as@xEbH yfc`Ha`as@x@j@ gbe`H{_bs@oDtHyB|C {|a`H}oas@VjB ihb`H{ras@rBsA wrb`Hesas@qD~B ojb`Hefbs@tDgC ydb`Hmjbs@lFsD eld`H}wbs@Db@ uhd`Hknas@{BmD swd`Hm|`s@WY swb`Hatcs@rAqA kke`H}{as@xGhM qbe`Hsmas@JD oge`H_|`s@Nw@ cje`Hwfes@dBpE s{b`Hcabs@vAkC }wb`Hwxas@rAjF _db`Henas@E[cBoB_@I _me`Higcs@QUoAU qjc`H{~as@i@b@ ugc`Hujbs@fCoD {nc`H_bbs@t@[xCyE khc`Huibs@t@rA wec`Hoebs@j@`A guc`Huhes@bAtB csc`H_ees@LA eoe`Hqmds@Ed@o@tA ege`Hemds@nFd@ ose`Hydds@~F_D mpe`H}mds@f@JtDB kpd`Hkods@mIlG {{d`Hskds@|BZXR m~d`Hukds@Kv@_HtC }qb`Hocds@d@[ _ed`Hglbs@o@`B qoe`Hqgas@We@ ine`Hqeas@lCxB soe`Hevas@nBrD yle`H_zas@pBvD aqe`H_jas@dBiC ine`Hqeas@MS wne`Hefas@O[ goe`Hagas@IO wqe`Hk_ds@jIEP! age`He_ds@Fg@gAkJ sme`Hghds@nBpFHd@ yfe`Hs~cs@oBpAyD|E knd`Hybes@e@a@ qjc`Hmtds@SX eae`Hkyds@vDeE mbb`Hunas@QLG! kqb`Haecs@G_C g~b`Hszas@Xd@ gbe`H{_bs@yAqC ope`Hmbas@hDqF w_e`Hw{as@oAcC {me`Hinas@tAhC ahe`Hcibs@uB}D {cd`Haobs@c@xA kvc`Habcs@C~@ wza`Hssds@uCfC wgd`Hirbs@D[ }bb`Hwxds@rCsCzDwF wbe`H{_es@pFwE {zc`Hg{`s@kAoB cme`Hebes@oAwC gme`Hyyds@qBhA _sd`Hofds@aEzB grd`H{fds@WJ qtb`H_hes@p@fC ahe`Hcibs@uGtJ kee`Hwlbs@uArB _pb`H{_as@O^ ctb`Hedas@|@kA unb`Hojas@`DuE qkb`Hgrds@eB|@KV eyc`Hqhcs@Yd@ k{b`H{jas@wBwC uyb`Hkmas@i@~@ y}d`Hmlcs@WP q~d`H{kcs@wI|F mmb`H_dbs@b@Y mqb`Hgnbs@GD apb`Hgbbs@x@a@ mtb`Hsaes@zA~B {ib`Hq{ds@f@|@?V}ArE e_c`Hc{bs@m@gB wsb`Higds@x@xB eyc`Hwnds@vBw@x@I!Lb@j@Vp@@! q}c`Hw`ds@n@vD afd`Hk{cs@V^fL] knc`Ho{as@_@@gA_@ sqc`Hm|as@gE}D ohc`Hwocs@wGJsAG{Cg@ mpc`Hwkds@IW _zc`Hkgcs@}@KMlC kbd`Hcdcs@_@N {cd`Hkccs@gBt@s@M s|c`H{}bs@`BF s|c`H{}bs@KpB kbd`Hcdcs@n@Cd@P`BxD abc`Hewbs@Hx@jBxD }ld`H_ebs@vBbC svb`Hu_bs@x@xD qpb`Hcabs@!|BNd@ qrb`Hksas@h@|B ytb`H{yas@fAnE gdc`Hkhds@^u@ {|b`H{jcs@QqD m}b`Hmpcs@OkA _ib`Hqics@g@TuAB _xb`Hcics@eCM }}b`Hyrcs@eC|@kEb@ uvb`Hutcs@XDn@Y kub`Hmnbs@Tf@ mwb`Hoqbs@`A`B mwb`H_~ds@_@qA q{a`Hkjds@NK cid`H_uds@Uy@ yob`Hgkas@Nb@ gqb`Hmoas@l@dC eke`H_jas@`GkJhBmD eab`Hc`bs@cJ`G eae`Hkyds@fAfF?d@ _ec`Hu~`s@SrE swb`Hatcs@uBDeAX gyb`H}sbs@x@lA {zb`Hetbs@HW ovc`Ha`cs@Cz@PlF efe`H_qds@?Vy@zA mbe`H_hbs@sApB }ie`Huccs@i@O _dc`Hmvbs@a@qE mcc`Hepbs@a@aE kgc`Heubs@jBg@ _dc`Hmvbs@|@W _lc`Hosbs@mAD mnc`Hisbs@_CB qqb`Hs}ds@dAxA qwb`Hwvds@pBwD s}c`Hqccs@f@FAj@Nb@h@L i~c`Hwccs@TD mpb`Hw}bs@]iF c{b`H{zbs@[kEBQ k{b`H{jas@gAdB evb`Hqaas@`AsA cbc`Hi`bs@t@nA myb`Hsbcs@zO}C }zb`Hebcs@n@M o}b`Hascs@MF {wc`Hkbbs@e@c@ ayc`Hocbs@iFkF w|b`H}ics@C] uxc`Hwgcs@OB e|b`Hqics@QK cuc`Hekbs@Sh@ wuc`H{ibs@m@tA wzc`Hcpbs@cD~B_@A cee`Hcdas@`@qAz@wE sfe`Ha_as@n@aD _ld`Hyvbs@`@J e_e`Hklbs@gBjC qzb`H}tbs@h@^ k~b`Hqobs@nBsC atc`Hecas@f@eD o~d`Hmpds@rAxC gud`H}yds@LT yud`H}zds@P^ kvd`Hy{ds@PZ iqd`Hcces@eDvEBP sde`Hymbs@W`@ sbe`Hopbs@_AtA aee`Hmdbs@_BuC aee`Hmdbs@sJtN qod`Hwpds@Yj@ _ge`Hw}`s@Ji@ gzb`Hizbs@Y@ ebe`Hmmas@hBsJ gbb`Hynas@mAuE _hb`H_ras@vAbB s{c`Hkmds@lAk@ a_d`Hukds@lBu@ _kd`Hakas@u@kA wec`Hoebs@yCrE {cd`Haobs@BS sad`Hoxbs@F[ cee`Hcdas@cA}@ {ie`Hwaas@fBtA gbb`Hw~`s@[`@ erb`Hqfas@zAqB qob`Hg_as@QA k{b`H{jas@lAlC arb`Higbs@VdA iqb`Hcebs@LfA {pb`H{bbs@Hv@ wgd`Hirbs@CJ kgc`Heubs@sCt@ qkc`Hynbs@KM gzb`Hygbs@?Mm@kA {xb`Hoebs@k@iA c}b`Hccbs@[n@ kcb`Hmfbs@Pp@ {hb`Heras@FK }~a`Hqyas@gAqE mgb`Hsqbs@dCaB _gb`H}{as@s@uC {pb`H{bbs@XR mgb`Hsqbs@oD~B ozc`Hebas@QT oxc`Hsdas@_AlA iuc`Hwkas@Mf@ wuc`Hojas@wAzD idc`Hogbs@m@~@ {kc`Hw}as@s@p@ kdc`Hmcbs@fAbB kqe`Haeas@x@oA gge`Hafas@wCzF _ne`Hsias@t@cA qoe`Hqgas@p@aA gge`Hafas@}B}B wpe`H{ras@zApC m~d`Hombs@EF {ld`H{_es@KD qod`H{ces@MA spd`Hm}ds@oArA csd`Hyzds@yAjB]Ps@D }fe`He`es@rAsB aje`Hm|ds@eBrA }fe`He`es@cBvB eoc`Hebes@^pA }md`Hc|cs@wABs@aD ide`Hyces@bCeC m~d`Hukds@pA@ gza`He}ds@q@iB kob`Hyzds@nByB~@`B }ae`Hu|cs@wAp@ ude`Hc{cs@gC`A u_e`H_lds@f@H _he`Hkmds@XD oie`Hmmds@n@@ ekc`Hssds@{AbC wpc`Holds@WHiHxFgIzE anc`Hoods@W`@Bb@ iie`H}ccs@SF c~b`He|bs@a@`@ {fe`Honcs@^O oke`Hyids@lA_A {ad`Hkjcs@_@G mrc`Hesbs@mBC k`d`H{jbs@Oi@ kad`Hkjbs@^O sjd`H}xds@aAkEu@oB yid`Hyvds@YcA _ub`Hsvcs@QA}@bACN sob`Hk|cs@KY mqb`Hu{cs@JZ kub`Hgwcs@JR axb`H}scs@EM _ac`Hgqcs@AK cbc`H{pcs@?K }dc`Hwpcs@@L whc`Hapcs@?J _mc`Hwocs@?L woc`Huocs@?J gqc`Huocs@?H {rc`Hyocs@?J ysc`H_pcs@AJ e|d`Hwjbs@aEzI gpb`Hsdds@OF qbe`Hsmas@a@t@ s}b`Hugas@p@|A iob`Hcjas@RK {|a`H}oas@f@i@ mmd`Hqebs@NP wic`Hy{`s@I[ yrb`Hiibs@V~@ inb`Harbs@CY m}b`Hmyas@fA~A oxd`H}bes@jBkC uie`H}wds@|E}F qdb`Howds@J? ilb`Haxas@cDxB mqb`Hgtas@i@`@ cac`Hices@^_B _jc`Hexds@zEjE qpc`Hcfes@j@|B urc`Haees@l@c@ enc`Hs_es@HV ygc`Hojbs@BE khc`Huibs@PY cqc`Hozds@aFrB _nb`Hypbs@mBpA k~b`Hqobs@oC`E }xb`Hmnas@W`@ _{b`Hkkas@KN m`c`Hy}as@b@r@ otc`Hyebs@EQ kcd`Hsccs@OF yzd`H}fds@_KhG gmd`Hu_es@kBfA eid`H{`bs@XZ }lb`Hsmbs@k@mC ilb`Hydbs@x@k@ udb`Houas@iAmE geb`H{nas@f@T gnb`Hicbs@XU ihb`H{ras@HZ oab`Hy_as@W`@ ayb`H}aes@Qm@ syb`Hkces@]cA qzb`Hoees@m@mB mxb`Hq`es@Sk@ ayd`Hsbds@{G|D ufc`Hagbs@!p@ k~d`H{lbs@GK s~d`Hgmbs@QZ e_e`Hklbs@XO sce`H}kas@sBzD sib`Heqas@V_@ shb`Hqras@HI }lb`Hwhcs@wIWIJ }|a`Hkqas@oDtA qke`Hgqas@iA|A wbe`H{_es@p@nE ytd`Hgyds@DJ uqb`Hanbs@KH arb`Hwmbs@GD q|c`Hwkbs@[iA"};
+const decode=str=>{const pts=[];let i=0,la=0,lo=0;str=str.replace(/!/g,"\\");while(i<str.length){for(const w of [0,1]){let r=0,sh=0,b;do{b=str.charCodeAt(i++)-63;r|=(b&31)<<sh;sh+=5}while(b>=32);const d=(r&1)?~(r>>1):(r>>1);if(w===0)la+=d;else lo+=d}pts.push([la/1e5,lo/1e5])}return pts};
+const GEO={};for(const k in OSM)GEO[k]=OSM[k].split(" ").map(decode);
+const SEG={pharma:[["0.25","0.25"],["0.5","0.5"],["0.75","0.75"],["1","1"]],km:AX.km.map(v=>[String(v),v+" km"]),cmp:[["best","Best road (e-van)"],["ref","CST ref. 18 t diesel"]],roll:[["0","Euro-pallet"],["1","Roll container"]],passive:[["0","Chilled vehicle"],["1","Insulated covers"]],level:[["low","Low"],["mid","Mid"],["high","High"]],staff:[["0","Cost 36.51/h"],["1","Market 94/h"]],permit:[["0","No (today)"],["1","Yes"]],truck75:[["0","CST vehicles"],["1","+ 7.5 t e-truck"]]};
+const st={pharma:"0.5",km:"50",cmp:"best",roll:"0",passive:"0",level:"mid",staff:"0",permit:"0",truck75:"0"};
+const PRE={pharma:{sh:[1,0,0],pharma:"0.5",km:"50",cmp:"best",roll:"0",passive:"0",level:"mid",staff:"0",permit:"0",truck75:"0"},
+ pilot:{sh:[1,1,1],pharma:"0.5",km:"50",cmp:"best",roll:"0",passive:"1",level:"mid",staff:"0",permit:"0",truck75:"0"},
+ stress:{sh:[1,1,1],pharma:"0.5",km:"50",cmp:"best",roll:"0",passive:"0",level:"high",staff:"1",permit:"1",truck75:"0"}};
+let G=null,KI={};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const hm=h=>{const t=Math.round(h*60);return String(Math.floor(t/60)).padStart(2,"0")+":"+String(t%60).padStart(2,"0")};
+const chf=v=>(v<0?"−":"")+Math.abs(v).toFixed(0);
+
+for(const k in SEG){$(k).innerHTML=SEG[k].map(([v,l])=>`<button type="button" data-k="${k}" data-v="${v}" aria-pressed="${st[k]===v}">${esc(l)}</button>`).join("")}
+document.querySelectorAll(".seg button").forEach(b=>b.addEventListener("click",()=>{st[b.dataset.k]=b.dataset.v;sync();render()}));
+["sh1","sh2","sh4"].forEach(id=>$(id).addEventListener("change",render));
+document.querySelectorAll(".presets button").forEach(b=>b.addEventListener("click",()=>{const p=PRE[b.dataset.p];[1,2,4].forEach((bit,i)=>$("sh"+bit).checked=!!p.sh[i]);for(const k in st)st[k]=p[k];sync();render()}));
+function sync(){document.querySelectorAll(".seg button").forEach(b=>b.setAttribute("aria-pressed",String(st[b.dataset.k]===b.dataset.v)))}
+function mix(){return ($("sh1").checked?1:0)+($("sh2").checked?2:0)+($("sh4").checked?4:0)}
+function idx(o){let i=0;for(const k of ORDER){const a=AX[k];const v=a.findIndex(x=>String(x)===String(o[k]));i=i*a.length+v}return i}
+function row(o){const r=G.rows[idx(o)];const d={};G.keys.forEach((k,j)=>d[k]=r[j]);return d}
+function cur(extra){return Object.assign({mix:mix(),pharma:st.pharma,km:st.km,roll:st.roll,passive:st.passive,level:st.level,staff:st.staff,permit:st.permit,truck75:st.truck75},extra||{})}
+
+function render(){
+ if(!G)return;
+ const m=mix();
+ if(!m){$("mh").textContent="–";$("verdict").textContent="Pick at least one shipper.";$("bars").innerHTML="";$("kpis").innerHTML="";drawMap(0);return}
+ document.querySelectorAll("#pharma button").forEach(b=>b.disabled=!(m&1));
+ const d=row(cur());
+ const road=st.cmp==="best"?d.road_best:d.road_ref, other=st.cmp==="best"?d.road_ref:d.road_best;
+ const roadName=st.cmp==="best"?"Best road today (e-van from 50 km)":"CST reference: 18 t diesel truck";
+ const otherName=st.cmp==="best"?"CST reference: 18 t diesel truck":"Best road today (e-van)";
+ const mh=road-d.chain;
+ $("leadtxt").textContent="Maximum main-haul price, CHF per Euro-pallet, against "+(st.cmp==="best"?"the best road option":"the CST 18 t reference");
+ $("mh").innerHTML=(mh>=0?"CHF "+chf(mh):"CHF "+chf(mh))+" <small>per pallet</small>";
+ $("mh").style.color=mh>=0?"var(--cst)":"#c2410c";
+ $("verdict").textContent=mh>=10?`The CST chain delivers ${d.eup.toFixed(1)} pallets a day for CHF ${chf(d.chain)} each before the main haul; the funicular can charge up to CHF ${chf(mh)} per pallet and the whole chain still matches road.`:
+  mh>=0?`Only CHF ${chf(mh)} per pallet is left for the funicular: the chain barely matches road at this setting.`:
+  `Here the last mile and handling alone cost CHF ${chf(-mh)} more than road: the chain cannot compete, whatever the funicular costs.`;
+ const comp=[["Handling rates",d.h_rate+d.h_chill,"var(--cst)"],["Portal staff",d.h_staff,"color-mix(in srgb,var(--cst) 75%,var(--bg))"],["Space, bays, chargers",d.h_space+d.h_bays,"color-mix(in srgb,var(--cst) 55%,var(--bg))"],["Last-mile vehicles + drivers",d.lm_time+d.lm_dist,"#0b6b4b"],["Early-hours surcharge",d.lm_night,"#4c8b74"],["Chilled + congestion",d.lm_chill+d.cool+d.lm_cong,"#7fae9c"]];
+ const mx=Math.max(road,other,d.chain)*1.04;
+ const pct=v=>(Math.max(0,v)/mx*100).toFixed(2)+"%";
+ $("bars").innerHTML=
+  `<div class="bar"><div class="lab"><b>CST chain, excluding the main haul</b><span class="nums">CHF ${chf(d.chain)}</span></div><div class="track">${comp.map(c=>`<span title="${esc(c[0])}: CHF ${c[1].toFixed(1)}" style="width:${pct(c[1])};background:${c[2]}"></span>`).join("")}${mh>0?`<span class="room" title="Room for the funicular" style="width:${pct(mh)}"></span>`:""}</div></div>
+  <div class="bar"><div class="lab"><b>${esc(roadName)}</b><span class="nums">CHF ${chf(road)}</span></div><div class="track"><span style="width:${pct(road)};background:var(--road)"></span></div></div>
+  <div class="bar"><div class="lab"><span class="mute">${esc(otherName)}</span><span class="nums mute">CHF ${chf(other)}</span></div><div class="track" style="height:14px"><span style="width:${pct(other)};background:color-mix(in srgb,var(--road) 45%,var(--bg))"></span></div></div>`;
+ $("legend").innerHTML=comp.map(c=>`<span><i style="background:${c[2]}"></i>${esc(c[0])} ${c[1].toFixed(0)}</span>`).join("")+(mh>0?`<span><i class="room" style="border:0"></i>Room for the funicular ${chf(mh)}</span>`:"");
+ const fleet=[d.bikes?d.bikes+" cargo bike"+(d.bikes>1?"s":""):"",d.vans?d.vans+" e-van"+(d.vans>1?"s":""):"",d.trucks?d.trucks+" e-truck"+(d.trucks>1?"s":""):""].filter(Boolean).join(" + ");
+ $("kpis").innerHTML=[[d.eup.toFixed(1),"pallets per day"],[fleet||"–","last-mile fleet"],[d.lt_chain.toFixed(1)+" h / "+d.lt_road.toFixed(1)+" h","lead time CST / road"],[d.co2_chain.toFixed(1)+" / "+d.co2_road.toFixed(0)+" kg","CO₂ per pallet, last mile / road"]].map(([a,b])=>`<div><b class="nums">${esc(a)}</b><span>${esc(b)}</span></div>`).join("");
+ $("warn").hidden=!(d.late>0);$("warn").textContent=d.late>0?`${d.late} pallets miss their window in this plan.`:"";
+ const n=PTS.filter(p=>(p[0]==="P"&&m&1)||(p[0]==="S"&&m&2)||(p[0]==="C"&&m&4)).length;
+ $("steps").innerHTML=[[hm(4.5-0.4-st.km/36),`First containers leave the consolidation hub ${st.km} km out, loaded in tour order (last stop first); ${(st.km/36*60).toFixed(0)} min on the funicular.`],["04:15",`Portal shift starts: ${d.workers} worker${d.workers>1?"s":""} unload containers onto the bay lanes.`],["04:30",`${d.drivers} driver${d.drivers>1?"s":""} and rider${d.drivers>1?"s":""} load their own vehicle: ${fleet||"–"}.`],["05:00",`Tours start inside Kreis 1. ${n} stops; road would need ${d.road_tours} separate vehicle tours from 50 km out.`],["07:30","All drops done. Empty roll containers and totes go back up in the same CST containers."]].map(([t,s])=>`<li><span class="t nums">${t}</span><span>${esc(s)}</span></li>`).join("");
+ drawMap(m);drawSens();
+}
+
+let mapRO,figRO;
+function drawMap(m){
+ const s=$("map");const W=s.clientWidth,H=s.clientHeight;if(!W)return;
+ const kx=Math.cos(47.373*Math.PI/180);
+ const la0=47.3652,la1=47.3818,lo0=8.5312,lo1=8.5498;
+ const sc=Math.min(W/((lo1-lo0)*kx),H/(la1-la0))*0.98;
+ const cx=(lo0+lo1)/2,cy=(la0+la1)/2;
+ const X=lon=>W/2+(lon-cx)*kx*sc,Y=lat=>H/2-(lat-cy)*sc;
+ const km=sc/111.32;
+ const path=(pts,close)=>pts.map(([a,b],i)=>(i?"L":"M")+X(b).toFixed(1)+" "+Y(a).toFixed(1)).join("")+(close?"Z":"");
+ const lay=(k,attr,close)=>`<path d="${GEO[k].filter(p=>p.length>(close?2:1)).map(p=>path(p,close)).join("")}" ${attr}/>`;
+ const col={P:"var(--ph)",S:"var(--po)",C:"var(--ca)"};
+ const on=p=>(p[0]==="P"&&m&1)||(p[0]==="S"&&m&2)||(p[0]==="C"&&m&4);
+ const r=e=>4+Math.sqrt(e)*4.2;
+ const pts=PTS.slice().sort((a,b)=>b[4]-a[4]).map(p=>`<circle cx="${X(p[2]).toFixed(1)}" cy="${Y(p[1]).toFixed(1)}" r="${r(p[4]*(p[0]==="P"?st.pharma/0.5:1)).toFixed(1)}" fill="${col[p[0]]}" fill-opacity="${on(p)?0.92:0.15}" stroke="var(--bg)" stroke-width="1.5"><title>${esc(p[3])}</title></circle>`).join("");
+ const px=X(PORTAL[1]),py=Y(PORTAL[0]);
+ const lbl=(t,lat,lon,anchor)=>`<text class="pl" x="${X(lon).toFixed(0)}" y="${Y(lat).toFixed(0)}" text-anchor="${anchor||"middle"}">${t}</text>`;
+ s.innerHTML=`
+ ${lay("water",'fill="var(--water)" stroke="none"',true)}
+ ${lay("river",`fill="none" stroke="var(--water)" stroke-width="${Math.max(6,km*0.045).toFixed(1)}" stroke-linecap="round" stroke-linejoin="round"`)}
+ ${lay("rail",`fill="none" stroke="var(--railc)" stroke-width="1"`)}
+ ${lay("minor",`fill="none" stroke="var(--street)" stroke-width="${Math.max(1.6,km*0.008).toFixed(1)}" stroke-linecap="round" stroke-linejoin="round"`)}
+ ${lay("mid",`fill="none" stroke="var(--street)" stroke-width="${Math.max(2.6,km*0.012).toFixed(1)}" stroke-linecap="round" stroke-linejoin="round"`)}
+ ${lay("major",`fill="none" stroke="var(--streetbig)" stroke-width="${Math.max(3.6,km*0.016).toFixed(1)}" stroke-linecap="round" stroke-linejoin="round"`)}
+ ${lay("ped",`fill="none" stroke="var(--pedc)" stroke-width="${Math.max(2.6,km*0.011).toFixed(1)}" stroke-linecap="round" stroke-linejoin="round"`)}
+ <circle cx="${px}" cy="${py}" r="${(1.5*km).toFixed(0)}" fill="none" stroke="var(--cst)" stroke-opacity=".55" stroke-dasharray="5 6"/>
+ ${lbl("Limmat",47.3712,8.5432)}${lbl("Hauptbahnhof",47.3790,8.5418,"start")}${lbl("Paradeplatz",47.3693,8.5388)}${lbl("Bellevue",47.3662,8.5455)}${lbl("Niederdorf",47.3735,8.5458,"start")}${lbl("Bahnhofstrasse",47.3722,8.5372,"end")}
+ ${pts}
+ <rect x="${px-11}" y="${py-11}" width="22" height="22" rx="4" fill="var(--night)" stroke="var(--cst)" stroke-width="3"/>
+ <text x="${px+16}" y="${py+4}" style="fill:var(--ink);font-weight:600">CST portal</text>
+ <line x1="16" x2="${16+km*0.5}" y1="${H-18}" y2="${H-18}" stroke="var(--ink)" stroke-width="2"/><text x="16" y="${H-26}">500 m</text>
+ <text x="${W-12}" y="${H-12}" text-anchor="end">© OpenStreetMap contributors</text>`;
+}
+
+function line(svg,xs,ys1,ys2,xl,fmtX){
+ const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;
+ const L=44,R=16,T=18,B=34;
+ const all=ys1.concat(ys2);let lo=Math.min(0,...all),hi=Math.max(10,...all);const step=hi-lo>120?40:hi-lo>60?20:10;lo=Math.floor(lo/step)*step;hi=Math.ceil(hi/step)*step;
+ const x=i=>L+(W-L-R)*i/(xs.length-1),y=v=>T+(H-T-B)*(hi-v)/(hi-lo);
+ let g="";for(let v=lo;v<=hi;v+=step)g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="${v===0?"var(--ink)":"var(--line)"}" stroke-width="${v===0?1.2:1}"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${v}</text>`;
+ xs.forEach((v,i)=>{if(W<520&&i%2&&i!==xs.length-1)return;g+=`<text x="${x(i)}" y="${H-12}" text-anchor="middle">${fmtX(v)}</text>`});
+ const pth=ys=>ys.map((v,i)=>(i?"L":"M")+x(i).toFixed(1)+" "+y(v).toFixed(1)).join(" ");
+ const sel=xs.findIndex(v=>String(v)===String(xl));
+ g+=`<path d="${pth(ys2)}" fill="none" stroke="var(--road)" stroke-width="2" stroke-dasharray="5 4"/><path d="${pth(ys1)}" fill="none" stroke="var(--cst)" stroke-width="3"/>`;
+ ys1.forEach((v,i)=>g+=`<circle cx="${x(i)}" cy="${y(v)}" r="${i===sel?6:3.5}" fill="${i===sel?"var(--cst)":"var(--bg)"}" stroke="var(--cst)" stroke-width="2"/>`);
+ if(sel>=0)g+=`<text x="${Math.min(x(sel),W-R-40)}" y="${y(ys1[sel])-12}" text-anchor="middle" style="fill:var(--ink);font-weight:600">${chf(ys1[sel])}</text>`;
+ g+=`<text x="${L}" y="12">CHF per pallet for the funicular</text>`;
+ svg.innerHTML=g;
+}
+function drawSens(){
+ if(!G||!mix())return;
+ const a=st.cmp==="best"?"road_best":"road_ref",b=st.cmp==="best"?"road_ref":"road_best";
+ const ser=(k,vals)=>[vals.map(v=>{const d=row(cur({[k]:v}));return d[a]-d.chain}),vals.map(v=>{const d=row(cur({[k]:v}));return d[b]-d.chain})];
+ const [k1,k2]=ser("km",AX.km);line($("figKm"),AX.km,k1,k2,st.km,v=>v+" km");
+ if(mix()&1){const [p1,p2]=ser("pharma",AX.pharma);line($("figPh"),AX.pharma,p1,p2,st.pharma,v=>v+" EUP")}
+ else $("figPh").innerHTML=`<text x="12" y="30">Add the pharma wholesaler to see this chart.</text>`;
+}
+mapRO=new ResizeObserver(()=>drawMap(mix()));mapRO.observe($("map"));
+figRO=new ResizeObserver(()=>drawSens());figRO.observe($("figKm"));figRO.observe($("figPh"));
+
+(async()=>{
+ try{
+  const res=await fetch("grid.json");const rd=res.body.getReader();const chunks=[];let n=0;
+  for(;;){const {done,value}=await rd.read();if(done)break;chunks.push(value);n+=value.length;$("status").textContent=`Loading scenarios… ${(n/1e6).toFixed(1)} MB`}
+  const txt=new TextDecoder().decode(await new Blob(chunks).arrayBuffer());
+  G=JSON.parse(txt);
+  // start in the pilot bundle
+  const p=PRE.pilot;[1,2,4].forEach((bit,i)=>$("sh"+bit).checked=!!p.sh[i]);for(const k in st)st[k]=p[k];sync();render();
+ }catch(e){$("verdict").textContent="The scenario data could not be loaded ("+e.message+").";}
+})();
+}
+</script>
+</body>
+</html>

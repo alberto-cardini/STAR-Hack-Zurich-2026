@@ -1,0 +1,774 @@
+{
+ "about": "A1 fair road comparison, City of Zurich, K = 3 hubs (Binz/Giesshuebel, Schlachthofareal, Oerlikon), pharmacy at 2 passes on both chains (today's service). CHF per EUP excl. VAT, COST basis, main haul excluded.",
+ "tags": {
+  "rates": "[CST 2_Vehicle_Costs, 1_Road_Baseline surcharges, 4_Handling A, 8_Staff via modello1 params]",
+  "points": "[OSM zh_pois.json + osm_construction.json]",
+  "volumes_windows_exemption_platform": "[OURS] see citymodel.py SEG, ROAD_WIN, NIGHT_EXEMPT, PLATFORM_KM",
+  "night_rule": "[FINDINGS W01] VRV Art. 91a: fresh food (>= 75 % of load) exempt from the 22-05 ban"
+ },
+ "variants": {
+  "a": "one shipper per segment from the consolidation hub (50 km; chains from own DC 30 km) - handbook rule 3",
+  "b": "2/3/5 shippers per segment over the same streets (today's fragmentation)",
+  "c": "today's real network for pharmacy, post, non-food: 40 t semi to a platform ~12 km out + 2 handling moves + city vehicles from the platform"
+ },
+ "interval": {
+  "low": "cheapest road of {a, c} and CST handling at the top of the CST 4_Handling range",
+  "base": "road c where it exists (how these goods travel today), else a; CST at mid handling",
+  "high": "road b with 3 shippers and CST handling at the bottom of the CST range",
+  "handling_delta_per_moved_eup": {
+   "down": 3.05,
+   "up": 3.05
+  }
+ },
+ "segments": {
+  "bakery": {
+   "label": "Bakery and pastry shops",
+   "f": 1,
+   "points": 119,
+   "eup_day": 164.2,
+   "ret_day": 82.1,
+   "night_exempt_road": true,
+   "road_window": [
+    5.0,
+    7.0
+   ],
+   "road": {
+    "a": {
+     "road": 100.72,
+     "road_day": 16543,
+     "vehicles": 23,
+     "what": "one shipper per segment, every wave from 50 km"
+    },
+    "b2": {
+     "road": 96.76,
+     "road_day": 15892,
+     "vehicles": 22,
+     "what": "2 shippers, each its own vehicles over the same streets"
+    },
+    "b3": {
+     "road": 96.86,
+     "road_day": 15908,
+     "vehicles": 22,
+     "what": "3 shippers, each its own vehicles over the same streets"
+    },
+    "b5": {
+     "road": 105.58,
+     "road_day": 17341,
+     "vehicles": 24,
+     "what": "5 shippers, each its own vehicles over the same streets"
+    }
+   },
+   "road_base_variant": "a",
+   "road_base": 100.72,
+   "cst": 58.71,
+   "cst_fleet_equiv": 13.9,
+   "cst_runs": 61,
+   "margin": {
+    "low": 37.43,
+    "base": 42.01,
+    "high": 42.72
+   },
+   "margin_day": {
+    "low": 6146,
+    "base": 6898,
+    "high": 7015
+   }
+  },
+  "construction": {
+   "label": "Construction sites",
+   "f": 1,
+   "points": 336,
+   "eup_day": 302.4,
+   "ret_day": 121.0,
+   "night_exempt_road": false,
+   "road_window": [
+    7.0,
+    11.0
+   ],
+   "road": {
+    "a": {
+     "road": 86.81,
+     "road_day": 26253,
+     "vehicles": 34,
+     "what": "one shipper per segment, every wave from 50 km"
+    },
+    "b2": {
+     "road": 87.94,
+     "road_day": 26593,
+     "vehicles": 34,
+     "what": "2 shippers, each its own vehicles over the same streets"
+    },
+    "b3": {
+     "road": 88.14,
+     "road_day": 26653,
+     "vehicles": 34,
+     "what": "3 shippers, each its own vehicles over the same streets"
+    },
+    "b5": {
+     "road": 93.12,
+     "road_day": 28160,
+     "vehicles": 36,
+     "what": "5 shippers, each its own vehicles over the same streets"
+    }
+   },
+   "road_base_variant": "a",
+   "road_base": 86.81,
+   "cst": 75.41,
+   "cst_fleet_equiv": 38.4,
+   "cst_runs": 77,
+   "margin": {
+    "low": 7.13,
+    "base": 11.4,
+    "high": 17.0
+   },
+   "margin_day": {
+    "low": 2156,
+    "base": 3447,
+    "high": 5141
+   }
+  },
+  "food_chain": {
+   "label": "Supermarket chains (base load)",
+   "f": 2,
+   "points": 239,
+   "eup_day": 971.7,
+   "ret_day": 485.8,
+   "night_exempt_road": false,
+   "road_window": [
+    5.0,
+    8.0
+   ],
+   "road": {
+    "a": {
+     "road": 63.89,
+     "road_day": 62082,
+     "vehicles": 54,
+     "what": "one shipper per segment, every wave from 30 km"
+    },
+    "b2": {
+     "road": 63.15,
+     "road_day": 61366,
+     "vehicles": 52,
+     "what": "2 shippers, each its own vehicles over the same streets"
+    },
+    "b3": {
+     "road": 62.63,
+     "road_day": 60857,
+     "vehicles": 51,
+     "what": "3 shippers, each its own vehicles over the same streets"
+    },
+    "b5": {
+     "road": 62.35,
+     "road_day": 60582,
+     "vehicles": 50,
+     "what": "5 shippers, each its own vehicles over the same streets"
+    }
+   },
+   "road_base_variant": "a",
+   "road_base": 63.89,
+   "cst": 52.33,
+   "cst_fleet_equiv": 57.0,
+   "cst_runs": 126,
+   "margin": {
+    "low": 6.98,
+    "base": 11.56,
+    "high": 14.88
+   },
+   "margin_day": {
+    "low": 6782,
+    "base": 11233,
+    "high": 14459
+   }
+  },
+  "food_indep": {
+   "label": "Independent grocery and convenience",
+   "f": 1,
+   "points": 139,
+   "eup_day": 115.1,
+   "ret_day": 34.5,
+   "night_exempt_road": false,
+   "road_window": [
+    6.0,
+    9.0
+   ],
+   "road": {
+    "a": {
+     "road": 86.35,
+     "road_day": 9939,
+     "vehicles": 12,
+     "what": "one shipper per segment, every wave from 50 km"
+    },
+    "b2": {
+     "road": 87.31,
+     "road_day": 10050,
+     "vehicles": 12,
+     "what": "2 shippers, each its own vehicles over the same streets"
+    },
+    "b3": {
+     "road": 98.14,
+     "road_day": 11297,
+     "vehicles": 14,
+     "what": "3 shippers, each its own vehicles over the same streets"
+    },
+    "b5": {
+     "road": 104.43,
+     "road_day": 12020,
+     "vehicles": 15,
+     "what": "5 shippers, each its own vehicles over the same streets"
+    }
+   },
+   "road_base_variant": "a",
+   "road_base": 86.35,
+   "cst": 63.17,
+   "cst_fleet_equiv": 9.5,
+   "cst_runs": 19,
+   "margin": {
+    "low": 19.21,
+    "base": 23.18,
+    "high": 38.94
+   },
+   "margin_day": {
+    "low": 2211,
+    "base": 2668,
+    "high": 4482
+   }
+  },
+  "fresh": {
+   "label": "Butchers, delis, greengrocers",
+   "f": 1,
+   "points": 90,
+   "eup_day": 62.1,
+   "ret_day": 18.6,
+   "night_exempt_road": true,
+   "road_window": [
+    5.0,
+    8.0
+   ],
+   "road": {
+    "a": {
+     "road": 82.32,
+     "road_day": 5113,
+     "vehicles": 6,
+     "what": "one shipper per segment, every wave from 50 km"
+    },
+    "b2": {
+     "road": 93.8,
+     "road_day": 5826,
+     "vehicles": 7,
+     "what": "2 shippers, each its own vehicles over the same streets"
+    },
+    "b3": {
+     "road": 113.24,
+     "road_day": 7033,
+     "vehicles": 9,
+     "what": "3 shippers, each its own vehicles over the same streets"
+    },
+    "b5": {
+     "road": 125.81,
+     "road_day": 7814,
+     "vehicles": 10,
+     "what": "5 shippers, each its own vehicles over the same streets"
+    }
+   },
+   "road_base_variant": "a",
+   "road_base": 82.32,
+   "cst": 68.89,
+   "cst_fleet_equiv": 5.7,
+   "cst_runs": 14,
+   "margin": {
+    "low": 9.46,
+    "base": 13.43,
+    "high": 48.31
+   },
+   "margin_day": {
+    "low": 587,
+    "base": 834,
+    "high": 3000
+   }
+  },
+  "gastro": {
+   "label": "Gastro (restaurants, caf\u00e9s, bars)",
+   "f": 1,
+   "points": 2221,
+   "eup_day": 1012.9,
+   "ret_day": 303.9,
+   "night_exempt_road": false,
+   "road_window": [
+    6.0,
+    10.0
+   ],
+   "road": {
+    "a": {
+     "road": 78.08,
+     "road_day": 79082,
+     "vehicles": 84,
+     "what": "one shipper per segment, every wave from 50 km"
+    },
+    "b2": {
+     "road": 78.47,
+     "road_day": 79486,
+     "vehicles": 84,
+     "what": "2 shippers, each its own vehicles over the same streets"
+    },
+    "b3": {
+     "road": 78.12,
+     "road_day": 79125,
+     "vehicles": 83,
+     "what": "3 shippers, each its own vehicles over the same streets"
+    },
+    "b5": {
+     "road": 80.35,
+     "road_day": 81385,
+     "vehicles": 86,
+     "what": "5 shippers, each its own vehicles over the same streets"
+    }
+   },
+   "road_base_variant": "a",
+   "road_base": 78.08,
+   "cst": 72.43,
+   "cst_fleet_equiv": 100.2,
+   "cst_runs": 211,
+   "margin": {
+    "low": 1.68,
+    "base": 5.65,
+    "high": 9.66
+   },
+   "margin_day": {
+    "low": 1702,
+    "base": 5723,
+    "high": 9785
+   }
+  },
+  "nonfood": {
+   "label": "Non-food retail",
+   "f": 1,
+   "points": 2440,
+   "eup_day": 658.0,
+   "ret_day": 131.6,
+   "night_exempt_road": false,
+   "road_window": [
+    7.0,
+    10.0
+   ],
+   "road": {
+    "a": {
+     "road": 115.39,
+     "road_day": 75933,
+     "vehicles": 165,
+     "what": "one shipper per segment, every wave from 50 km"
+    },
+    "b2": {
+     "road": 118.68,
+     "road_day": 78097,
+     "vehicles": 132,
+     "what": "2 shippers, each its own vehicles over the same streets"
+    },
+    "b3": {
+     "road": 118.66,
+     "road_day": 78081,
+     "vehicles": 138,
+     "what": "3 shippers, each its own vehicles over the same streets"
+    },
+    "b5": {
+     "road": 117.15,
+     "road_day": 77089,
+     "vehicles": 141,
+     "what": "5 shippers, each its own vehicles over the same streets"
+    },
+    "c": {
+     "road": 114.34,
+     "road_day": 75238,
+     "vehicles": 124,
+     "trunk_trips": 20,
+     "parts": {
+      "trunk": 11.59,
+      "platform_handling": 13.08,
+      "city_from_platform": 89.67
+     },
+     "what": "today's network: semi to a platform 12 km out, 2 handling moves, vans/18 t from there"
+    }
+   },
+   "road_base_variant": "c",
+   "road_base": 114.34,
+   "cst": 72.17,
+   "cst_fleet_equiv": 91.5,
+   "cst_runs": 195,
+   "margin": {
+    "low": 38.51,
+    "base": 42.17,
+    "high": 50.15
+   },
+   "margin_day": {
+    "low": 25340,
+    "base": 27748,
+    "high": 32999
+   }
+  },
+  "pharmacy": {
+   "label": "Pharmacies",
+   "f": 2,
+   "points": 101,
+   "eup_day": 50.5,
+   "ret_day": 40.4,
+   "night_exempt_road": false,
+   "road_window": [
+    7.0,
+    9.0
+   ],
+   "road": {
+    "a": {
+     "road": 193.71,
+     "road_day": 9782,
+     "vehicles": 11,
+     "what": "one shipper per segment, every wave from 50 km"
+    },
+    "b2": {
+     "road": 223.9,
+     "road_day": 11307,
+     "vehicles": 13,
+     "what": "2 shippers, each its own vehicles over the same streets"
+    },
+    "b3": {
+     "road": 223.84,
+     "road_day": 11304,
+     "vehicles": 13,
+     "what": "3 shippers, each its own vehicles over the same streets"
+    },
+    "b5": {
+     "road": 268.89,
+     "road_day": 13579,
+     "vehicles": 16,
+     "what": "5 shippers, each its own vehicles over the same streets"
+    },
+    "c": {
+     "road": 164.83,
+     "road_day": 8324,
+     "vehicles": 11,
+     "trunk_trips": 2,
+     "parts": {
+      "trunk": 18.12,
+      "platform_handling": 19.61,
+      "city_from_platform": 127.09
+     },
+     "what": "today's network: semi to a platform 12 km out, 2 handling moves, vans/18 t from there"
+    }
+   },
+   "road_base_variant": "c",
+   "road_base": 164.83,
+   "cst": 113.81,
+   "cst_fleet_equiv": 10.3,
+   "cst_runs": 22,
+   "margin": {
+    "low": 45.53,
+    "base": 51.02,
+    "high": 115.52
+   },
+   "margin_day": {
+    "low": 2299,
+    "base": 2577,
+    "high": 5834
+   }
+  },
+  "post": {
+   "label": "Post offices",
+   "f": 2,
+   "points": 36,
+   "eup_day": 144.0,
+   "ret_day": 43.2,
+   "night_exempt_road": false,
+   "road_window": [
+    8.0,
+    10.0
+   ],
+   "road": {
+    "a": {
+     "road": 59.03,
+     "road_day": 8501,
+     "vehicles": 7,
+     "what": "one shipper per segment, every wave from 50 km"
+    },
+    "b2": {
+     "road": 66.07,
+     "road_day": 9514,
+     "vehicles": 8,
+     "what": "2 shippers, each its own vehicles over the same streets"
+    },
+    "b3": {
+     "road": 72.58,
+     "road_day": 10452,
+     "vehicles": 9,
+     "what": "3 shippers, each its own vehicles over the same streets"
+    },
+    "b5": {
+     "road": 80.13,
+     "road_day": 11539,
+     "vehicles": 10,
+     "what": "5 shippers, each its own vehicles over the same streets"
+    },
+    "c": {
+     "road": 66.45,
+     "road_day": 9568,
+     "vehicles": 7,
+     "trunk_trips": 6,
+     "parts": {
+      "trunk": 15.89,
+      "platform_handling": 14.17,
+      "city_from_platform": 36.39
+     },
+     "what": "today's network: semi to a platform 12 km out, 2 handling moves, vans/18 t from there"
+    }
+   },
+   "road_base_variant": "c",
+   "road_base": 66.45,
+   "cst": 40.84,
+   "cst_fleet_equiv": 7.4,
+   "cst_runs": 16,
+   "margin": {
+    "low": 14.22,
+    "base": 25.61,
+    "high": 35.7
+   },
+   "margin_day": {
+    "low": 2048,
+    "base": 3688,
+    "high": 5141
+   }
+  }
+ },
+ "pharmacy_at_4_passes": {
+  "label": "Pharmacies",
+  "f": 4,
+  "points": 101,
+  "eup_day": 50.5,
+  "ret_day": 40.4,
+  "night_exempt_road": false,
+  "road_window": [
+   7.0,
+   9.0
+  ],
+  "road": {
+   "a": {
+    "road": 321.01,
+    "road_day": 16211,
+    "vehicles": 9,
+    "what": "one shipper per segment, every wave from 50 km"
+   },
+   "b2": {
+    "road": 385.96,
+    "road_day": 19491,
+    "vehicles": 11,
+    "what": "2 shippers, each its own vehicles over the same streets"
+   },
+   "b3": {
+    "road": 387.62,
+    "road_day": 19575,
+    "vehicles": 11,
+    "what": "3 shippers, each its own vehicles over the same streets"
+   },
+   "b5": {
+    "road": 476.71,
+    "road_day": 24074,
+    "vehicles": 14,
+    "what": "5 shippers, each its own vehicles over the same streets"
+   },
+   "c": {
+    "road": 267.87,
+    "road_day": 13527,
+    "vehicles": 9,
+    "trunk_trips": 4,
+    "parts": {
+     "trunk": 36.25,
+     "platform_handling": 19.61,
+     "city_from_platform": 212.01
+    },
+    "what": "today's network: semi to a platform 12 km out, 2 handling moves, vans/18 t from there"
+   }
+  },
+  "road_base_variant": "c",
+  "road_base": 267.87,
+  "cst": 156.2,
+  "cst_fleet_equiv": 29.2,
+  "cst_runs": 104,
+  "margin": {
+   "low": 106.18,
+   "base": 111.67,
+   "high": 236.91
+  },
+  "margin_day": {
+   "low": 5362,
+   "base": 5639,
+   "high": 11964
+  }
+ },
+ "city": {
+  "points": 5721,
+  "eup_day": 3480.9,
+  "ret_day": 1261.1,
+  "cst_day": 227323,
+  "road_day": {
+   "a": 293228,
+   "b2": 298131,
+   "b3": 300710,
+   "b5": 309509,
+   "c": 292142
+  },
+  "margin_day": {
+   "low": 49271,
+   "base": 64816,
+   "high": 87856
+  },
+  "cst_vehicles": 334,
+  "hubs": [
+   "way/28453108",
+   "Schlachthofareal",
+   "way/426426108"
+  ]
+ },
+ "revenue_max": {
+  "low": {
+   "price": 37.4,
+   "revenue_day": 32639,
+   "segments": [
+    "bakery",
+    "nonfood",
+    "pharmacy"
+   ],
+   "eup_day": 872.7
+  },
+  "base": {
+   "price": 42.0,
+   "revenue_day": 36653,
+   "segments": [
+    "bakery",
+    "nonfood",
+    "pharmacy"
+   ],
+   "eup_day": 872.7
+  },
+  "high": {
+   "price": 35.7,
+   "revenue_day": 42622,
+   "segments": [
+    "bakery",
+    "food_indep",
+    "fresh",
+    "nonfood",
+    "pharmacy",
+    "post"
+   ],
+   "eup_day": 1193.9
+  }
+ },
+ "notes": [
+  "road_day for variant c uses a where a segment has no platform path",
+  "no off-hours surcharge on either chain in this engine, so a night departure is never dearer",
+  "pharmacy CST fp=2 from the K=3 system run at fp=2"
+ ],
+ "runtime_s": 2,
+ "road_d": {
+  "what": "shared courier tours from the ~12 km platform: non-food + post (morning wave) + independent grocery in the same streets, window 07-10 [OURS]; trunk + 2 handling moves as (c); shared sector cost split 0.5 stops / 0.5 EUP",
+  "per_segment": {
+   "nonfood": {
+    "road": 114.14,
+    "city_from_platform": 89.48,
+    "trunk": 11.59,
+    "platform_handling": 13.08,
+    "cst": 72.17,
+    "margin": 41.97
+   },
+   "post": {
+    "road": 67.19,
+    "city_from_platform": 37.13,
+    "trunk": 15.89,
+    "platform_handling": 14.17,
+    "cst": 40.84,
+    "margin": 26.35
+   },
+   "food_indep": {
+    "road": 84.7,
+    "city_from_platform": 54.64,
+    "trunk": 15.9,
+    "platform_handling": 14.17,
+    "cst": 63.17,
+    "margin": 21.53
+   }
+  },
+  "shared_vehicles": 148,
+  "nonfood_margin_day": 27616
+ },
+ "van425": {
+  "spec": {
+   "c_km": 0.54,
+   "c_h": 70.24,
+   "payload_t": 1.35,
+   "floor_eup": 8,
+   "heavy": false,
+   "diesel": false,
+   "why": "[OURS, FINDINGS W02] 4.25 t e-van, box body + tail lift: 8 floor positions, ~1.35 t payload (6 EUP at 200 kg); rates built bottom-up and calibrated to the CST pack level; category B; exempt from the 22-05 ban (VRV Art. 91a let. m)"
+  },
+  "before": {
+   "cst_vehicles": 334,
+   "fleet": {
+    "way/28453108": {
+     "e-truck 18t": 96,
+     "e-van 3.5t": 77
+    },
+    "Schlachthofareal": {
+     "e-truck 18t": 68,
+     "e-van 3.5t": 33
+    },
+    "way/426426108": {
+     "e-truck 18t": 47,
+     "e-van 3.5t": 13
+    }
+   },
+   "cst_day": 227334,
+   "city_margin_day": 64815,
+   "cst_by_segment": {
+    "bakery": 58.71,
+    "construction": 75.41,
+    "food_chain": 52.33,
+    "food_indep": 63.17,
+    "fresh": 68.89,
+    "gastro": 72.43,
+    "nonfood": 72.17,
+    "pharmacy": 113.81,
+    "post": 40.84
+   }
+  },
+  "after": {
+   "cst_vehicles": 358,
+   "fleet": {
+    "way/28453108": {
+     "e-truck 18t": 35,
+     "e-van 3.5t": 77,
+     "e-van 4.25t": 78
+    },
+    "Schlachthofareal": {
+     "e-truck 18t": 59,
+     "e-van 3.5t": 23,
+     "e-van 4.25t": 25
+    },
+    "way/426426108": {
+     "e-truck 18t": 44,
+     "e-van 3.5t": 9,
+     "e-van 4.25t": 8
+    }
+   },
+   "cst_day": 221146,
+   "city_margin_day": 70994,
+   "cst_by_segment": {
+    "bakery": 57.42,
+    "construction": 75.95,
+    "food_chain": 51.99,
+    "food_indep": 59.65,
+    "fresh": 62.88,
+    "gastro": 69.28,
+    "nonfood": 69.65,
+    "pharmacy": 110.96,
+    "post": 40.64
+   }
+  },
+  "note": "CST chain only; road keeps the CST-pack vehicles (diesel van 3.5 t, 18 t)"
+ }
+}

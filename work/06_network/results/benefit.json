@@ -1,0 +1,1120 @@
+{
+ "about": "Public benefit, City of Zurich, base case (K = 3 hubs, pharmacy fp = 2; road c for pharmacy/post/nonfood, else a). Vehicle-km per day from the engine (benefit_engine_snapshot = frozen copy of citymodel.py). Per EUP delivered (outbound EUP/day), excl. VAT.",
+ "tags": {
+  "vehicle classes, rates, km, runs, trunk trips": "[CST] via engine/modello1 params + [CALC] engine routing",
+  "emission factors": {
+   "diesel truck 18t": "[src mobitool v3.1]",
+   "diesel semi 40t": "[src mobitool v3.1]",
+   "diesel van 3.5t": "[CST pack van ICE, via W06]",
+   "e-truck 18t": "[src mobitool v3.1; Zurich mix rescaled OURS in W06]",
+   "e-van 3.5t": "[src mobitool v3.1; Zurich mix rescaled OURS in W06]",
+   "e-cargo bike": "[src mobitool v3.1]"
+  },
+  "funicular_kwh_per_eup_km": "[OURS, W06] 0.10 (0.02-0.55); applied to outbound + return EUP over 50 km",
+  "kwh_factor": "[CST pack via W06] 0.017 kg/kWh Zurich mix; no Swiss-mix kWh factor in W06, Zurich mix kept for the funicular in the 'ch' variant",
+  "climate_cost": "[src ARE 2023 via W06] CHF 452 per t CO2-eq",
+  "local_external_cost": "[CALC proxy from W06 bakery case] 9.1 CHF / 10.37 kg diesel CO2-eq = CHF 0.878 per kg of diesel CO2-eq removed; in_city local = proxy on diesel km inside the city, added e-van km not charged (upper bound)",
+  "net_of_lsva": "[CALC from W06] x 11.4/13.5",
+  "year": "[OURS] 300 days",
+  "before_7": "[CALC] first road wave only; planned = window opening (after 05:00 + haul for heavy non-exempt) < 07:00; forced = window end - city hours < 07:00",
+  "city_vs_corridor": "[CALC] road: city = engine km_city from the city entry L.ENTRY, corridor = 2 x origin per wave + trunk semi; CST: all last-mile run km are city, funicular is corridor"
+ },
+ "factors_kg_per_vkm": {
+  "diesel truck 18t": {
+   "zh": 0.99,
+   "ch": 0.99
+  },
+  "diesel semi 40t": {
+   "zh": 1.685,
+   "ch": 1.685
+  },
+  "diesel van 3.5t": {
+   "zh": 0.38,
+   "ch": 0.38
+  },
+  "e-truck 18t": {
+   "zh": 0.221,
+   "ch": 0.345
+  },
+  "e-van 3.5t": {
+   "zh": 0.143,
+   "ch": 0.181
+  },
+  "e-cargo bike": {
+   "zh": 0.013,
+   "ch": 0.013
+  }
+ },
+ "total": {
+  "eup_day": 3481.0,
+  "eup_day_sum_of_rounded_segments": 3480.9,
+  "eup_day_headline": 3480.9,
+  "eup_ok": true,
+  "road_vkm_by_type": {
+   "diesel truck 18t": {
+    "city": 6197.7,
+    "corridor": 25596.0,
+    "trips": 401
+   },
+   "diesel van 3.5t": {
+    "city": 448.0,
+    "corridor": 624.0,
+    "trips": 26
+   },
+   "diesel semi 40t": {
+    "city": 0.0,
+    "corridor": 2128.0,
+    "trips": 28
+   }
+  },
+  "cst_vkm_by_type": {
+   "e-van 3.5t": {
+    "city": 1803.1,
+    "runs": 252
+   },
+   "e-truck 18t": {
+    "city": 3678.3,
+    "runs": 489
+   }
+  },
+  "cst_fleet_engine": {
+   "e-truck 18t": 211,
+   "e-van 3.5t": 123
+  },
+  "cst_vehicles_engine": 334,
+  "cst_vehicles_headline": 334,
+  "funicular": {
+   "kwh_day": 23711,
+   "eup_km_day": 237108,
+   "co2_kg_day": 403.1,
+   "co2_kg_day_high": 2217.0
+  },
+  "co2_kg_per_eup": {
+   "zh": {
+    "road": 10.19,
+    "cst": 0.42,
+    "saving": 9.77
+   },
+   "ch": {
+    "road": 10.19,
+    "cst": 0.57,
+    "saving": 9.62
+   }
+  },
+  "co2_kg_day": {
+   "zh": {
+    "road": 35469,
+    "cst": 1474
+   },
+   "ch": {
+    "road": 35469,
+    "cst": 1998
+   }
+  },
+  "co2_t_year_saving": {
+   "zh": 10198,
+   "ch": 10041
+  },
+  "co2_saving_pct": {
+   "zh": 95.8,
+   "ch": 94.4
+  },
+  "heavy_entries_before_7": {
+   "road_planned": 179,
+   "road_forced": 179,
+   "cst_heavy_runs_before_7": 201
+  },
+  "small_vehicle_trips": {
+   "road": 26,
+   "cst": 252,
+   "added": 226
+  },
+  "small_vehicles_fleet": {
+   "road": 15,
+   "cst": 123
+  },
+  "heavy_vehicles_fleet": {
+   "road": 340,
+   "cst": 211
+  },
+  "city_vkm": {
+   "road": 6646,
+   "cst": 5482,
+   "ratio_cst_to_road": 0.82
+  },
+  "corridor_vkm": {
+   "road": 28348,
+   "cst": 0
+  },
+  "city_share_co2_saving": 0.154,
+  "ext_cost_chf_per_eup": {
+   "climate": 4.41,
+   "local_proxy": 8.94,
+   "total": 13.36,
+   "net_of_lsva": 11.28,
+   "in_city": 2.27,
+   "in_city_share": 0.17,
+   "per_year_chf": 13947000.0
+  }
+ },
+ "segments": {
+  "bakery": {
+   "label": "Bakery and pastry shops",
+   "eup_day": 164.2,
+   "ret_day": 82.1,
+   "f": 1,
+   "road_variant": "a",
+   "road_origin_km": 50,
+   "check": {
+    "eup_day_headline": 164.2,
+    "eup_ok": true,
+    "road_trace_day": 16543,
+    "road_engine_day": 16543,
+    "road_trace_ok": true,
+    "cst_engine": 58.71,
+    "cst_headline": 58.71,
+    "cst_ok": true,
+    "cst_runs": 61,
+    "cst_runs_headline": 61
+   },
+   "road_vkm": {
+    "diesel truck 18t": {
+     "city": 331.9,
+     "corridor": 2300.0,
+     "trips": 23,
+     "vehicles": 23
+    }
+   },
+   "cst_vkm": {
+    "e-van 3.5t": {
+     "city": 352.7,
+     "runs": 61
+    }
+   },
+   "funicular_kwh_day": 1231.8,
+   "funicular_eup_km_day": 12318,
+   "co2_kg_day": {
+    "zh": {
+     "road_city": 328.6,
+     "road_corridor": 2277.0,
+     "cst_city": 50.4,
+     "cst_corridor": 20.9
+    },
+    "ch": {
+     "road_city": 328.6,
+     "road_corridor": 2277.0,
+     "cst_city": 63.8,
+     "cst_corridor": 20.9
+    }
+   },
+   "co2_kg_per_eup": {
+    "zh": {
+     "road": 15.86,
+     "cst": 0.43,
+     "saving": 15.43
+    },
+    "ch": {
+     "road": 15.86,
+     "cst": 0.52,
+     "saving": 15.35
+    }
+   },
+   "co2_t_year_saving": {
+    "zh": 760.3,
+    "ch": 756.2
+   },
+   "cst_co2_per_eup_funicular_high": 1.01,
+   "heavy_entries_before_7": {
+    "road_planned": 23,
+    "road_forced": 23,
+    "cst_heavy_runs_before_7": 0
+   },
+   "small_vehicle_trips": {
+    "road": 0,
+    "cst": 61
+   },
+   "city_vkm": {
+    "road": 331.9,
+    "cst": 352.7
+   },
+   "corridor_vkm_road": 2300.0,
+   "ext_cost_chf_per_eup": {
+    "climate": 6.97,
+    "local_proxy": 13.92,
+    "total": 20.9,
+    "net_of_lsva": 17.64,
+    "in_city": 2.52
+   },
+   "city_share_co2_saving": 0.11
+  },
+  "construction": {
+   "label": "Construction sites",
+   "eup_day": 302.4,
+   "ret_day": 121.0,
+   "f": 1,
+   "road_variant": "a",
+   "road_origin_km": 50,
+   "check": {
+    "eup_day_headline": 302.4,
+    "eup_ok": true,
+    "road_trace_day": 26253,
+    "road_engine_day": 26251,
+    "road_trace_ok": true,
+    "cst_engine": 75.41,
+    "cst_headline": 75.41,
+    "cst_ok": true,
+    "cst_runs": 77,
+    "cst_runs_headline": 77
+   },
+   "road_vkm": {
+    "diesel truck 18t": {
+     "city": 543.0,
+     "corridor": 3400.0,
+     "trips": 34,
+     "vehicles": 34
+    }
+   },
+   "cst_vkm": {
+    "e-truck 18t": {
+     "city": 539.1,
+     "runs": 77
+    }
+   },
+   "funicular_kwh_day": 2116.8,
+   "funicular_eup_km_day": 21168,
+   "co2_kg_day": {
+    "zh": {
+     "road_city": 537.6,
+     "road_corridor": 3366.0,
+     "cst_city": 119.2,
+     "cst_corridor": 36.0
+    },
+    "ch": {
+     "road_city": 537.6,
+     "road_corridor": 3366.0,
+     "cst_city": 186.0,
+     "cst_corridor": 36.0
+    }
+   },
+   "co2_kg_per_eup": {
+    "zh": {
+     "road": 12.91,
+     "cst": 0.51,
+     "saving": 12.4
+    },
+    "ch": {
+     "road": 12.91,
+     "cst": 0.73,
+     "saving": 12.17
+    }
+   },
+   "co2_t_year_saving": {
+    "zh": 1124.5,
+    "ch": 1104.5
+   },
+   "cst_co2_per_eup_funicular_high": 1.05,
+   "heavy_entries_before_7": {
+    "road_planned": 0,
+    "road_forced": 0,
+    "cst_heavy_runs_before_7": 0
+   },
+   "small_vehicle_trips": {
+    "road": 0,
+    "cst": 0
+   },
+   "city_vkm": {
+    "road": 543.0,
+    "cst": 539.1
+   },
+   "corridor_vkm_road": 3400.0,
+   "ext_cost_chf_per_eup": {
+    "climate": 5.6,
+    "local_proxy": 11.33,
+    "total": 16.93,
+    "net_of_lsva": 14.3,
+    "in_city": 2.19
+   },
+   "city_share_co2_saving": 0.112
+  },
+  "food_chain": {
+   "label": "Supermarket chains (base load)",
+   "eup_day": 971.7,
+   "ret_day": 485.8,
+   "f": 2,
+   "road_variant": "a",
+   "road_origin_km": 30,
+   "check": {
+    "eup_day_headline": 971.7,
+    "eup_ok": true,
+    "road_trace_day": 62082,
+    "road_engine_day": 62081,
+    "road_trace_ok": true,
+    "cst_engine": 52.33,
+    "cst_headline": 52.33,
+    "cst_ok": true,
+    "cst_runs": 126,
+    "cst_runs_headline": 126
+   },
+   "road_vkm": {
+    "diesel truck 18t": {
+     "city": 1456.1,
+     "corridor": 6480.0,
+     "trips": 108,
+     "vehicles": 54
+    }
+   },
+   "cst_vkm": {
+    "e-truck 18t": {
+     "city": 894.2,
+     "runs": 126
+    }
+   },
+   "funicular_kwh_day": 7287.7,
+   "funicular_eup_km_day": 72877,
+   "co2_kg_day": {
+    "zh": {
+     "road_city": 1441.5,
+     "road_corridor": 6415.2,
+     "cst_city": 197.6,
+     "cst_corridor": 123.9
+    },
+    "ch": {
+     "road_city": 1441.5,
+     "road_corridor": 6415.2,
+     "cst_city": 308.5,
+     "cst_corridor": 123.9
+    }
+   },
+   "co2_kg_per_eup": {
+    "zh": {
+     "road": 8.09,
+     "cst": 0.33,
+     "saving": 7.75
+    },
+    "ch": {
+     "road": 8.09,
+     "cst": 0.44,
+     "saving": 7.64
+    }
+   },
+   "co2_t_year_saving": {
+    "zh": 2260.6,
+    "ch": 2227.3
+   },
+   "cst_co2_per_eup_funicular_high": 0.9,
+   "heavy_entries_before_7": {
+    "road_planned": 54,
+    "road_forced": 54,
+    "cst_heavy_runs_before_7": 80
+   },
+   "small_vehicle_trips": {
+    "road": 0,
+    "cst": 0
+   },
+   "city_vkm": {
+    "road": 1456.1,
+    "cst": 894.2
+   },
+   "corridor_vkm_road": 6480.0,
+   "ext_cost_chf_per_eup": {
+    "climate": 3.51,
+    "local_proxy": 7.1,
+    "total": 10.6,
+    "net_of_lsva": 8.95,
+    "in_city": 1.88
+   },
+   "city_share_co2_saving": 0.165
+  },
+  "food_indep": {
+   "label": "Independent grocery and convenience",
+   "eup_day": 115.1,
+   "ret_day": 34.5,
+   "f": 1,
+   "road_variant": "a",
+   "road_origin_km": 50,
+   "check": {
+    "eup_day_headline": 115.1,
+    "eup_ok": true,
+    "road_trace_day": 9939,
+    "road_engine_day": 9939,
+    "road_trace_ok": true,
+    "cst_engine": 63.17,
+    "cst_headline": 63.17,
+    "cst_ok": true,
+    "cst_runs": 19,
+    "cst_runs_headline": 19
+   },
+   "road_vkm": {
+    "diesel truck 18t": {
+     "city": 223.6,
+     "corridor": 1200.0,
+     "trips": 12,
+     "vehicles": 12
+    }
+   },
+   "cst_vkm": {
+    "e-truck 18t": {
+     "city": 174.6,
+     "runs": 19
+    }
+   },
+   "funicular_kwh_day": 748.2,
+   "funicular_eup_km_day": 7482,
+   "co2_kg_day": {
+    "zh": {
+     "road_city": 221.4,
+     "road_corridor": 1188.0,
+     "cst_city": 38.6,
+     "cst_corridor": 12.7
+    },
+    "ch": {
+     "road_city": 221.4,
+     "road_corridor": 1188.0,
+     "cst_city": 60.2,
+     "cst_corridor": 12.7
+    }
+   },
+   "co2_kg_per_eup": {
+    "zh": {
+     "road": 12.24,
+     "cst": 0.45,
+     "saving": 11.8
+    },
+    "ch": {
+     "road": 12.24,
+     "cst": 0.63,
+     "saving": 11.61
+    }
+   },
+   "co2_t_year_saving": {
+    "zh": 407.4,
+    "ch": 400.9
+   },
+   "cst_co2_per_eup_funicular_high": 0.94,
+   "heavy_entries_before_7": {
+    "road_planned": 12,
+    "road_forced": 12,
+    "cst_heavy_runs_before_7": 10
+   },
+   "small_vehicle_trips": {
+    "road": 0,
+    "cst": 0
+   },
+   "city_vkm": {
+    "road": 223.6,
+    "cst": 174.6
+   },
+   "corridor_vkm_road": 1200.0,
+   "ext_cost_chf_per_eup": {
+    "climate": 5.33,
+    "local_proxy": 10.74,
+    "total": 16.08,
+    "net_of_lsva": 13.58,
+    "in_city": 2.41
+   },
+   "city_share_co2_saving": 0.135
+  },
+  "fresh": {
+   "label": "Butchers, delis, greengrocers",
+   "eup_day": 62.1,
+   "ret_day": 18.6,
+   "f": 1,
+   "road_variant": "a",
+   "road_origin_km": 50,
+   "check": {
+    "eup_day_headline": 62.1,
+    "eup_ok": true,
+    "road_trace_day": 5113,
+    "road_engine_day": 5113,
+    "road_trace_ok": true,
+    "cst_engine": 68.89,
+    "cst_headline": 68.89,
+    "cst_ok": true,
+    "cst_runs": 14,
+    "cst_runs_headline": 14
+   },
+   "road_vkm": {
+    "diesel truck 18t": {
+     "city": 120.7,
+     "corridor": 600.0,
+     "trips": 6,
+     "vehicles": 6
+    }
+   },
+   "cst_vkm": {
+    "e-truck 18t": {
+     "city": 101.1,
+     "runs": 9
+    },
+    "e-van 3.5t": {
+     "city": 28.1,
+     "runs": 5
+    }
+   },
+   "funicular_kwh_day": 403.7,
+   "funicular_eup_km_day": 4037,
+   "co2_kg_day": {
+    "zh": {
+     "road_city": 119.5,
+     "road_corridor": 594.0,
+     "cst_city": 26.4,
+     "cst_corridor": 6.9
+    },
+    "ch": {
+     "road_city": 119.5,
+     "road_corridor": 594.0,
+     "cst_city": 40.0,
+     "cst_corridor": 6.9
+    }
+   },
+   "co2_kg_per_eup": {
+    "zh": {
+     "road": 11.49,
+     "cst": 0.54,
+     "saving": 10.95
+    },
+    "ch": {
+     "road": 11.49,
+     "cst": 0.75,
+     "saving": 10.73
+    }
+   },
+   "co2_t_year_saving": {
+    "zh": 204.1,
+    "ch": 200.0
+   },
+   "cst_co2_per_eup_funicular_high": 1.03,
+   "heavy_entries_before_7": {
+    "road_planned": 6,
+    "road_forced": 6,
+    "cst_heavy_runs_before_7": 5
+   },
+   "small_vehicle_trips": {
+    "road": 0,
+    "cst": 5
+   },
+   "city_vkm": {
+    "road": 120.7,
+    "cst": 129.3
+   },
+   "corridor_vkm_road": 600.0,
+   "ext_cost_chf_per_eup": {
+    "climate": 4.95,
+    "local_proxy": 10.08,
+    "total": 15.03,
+    "net_of_lsva": 12.69,
+    "in_city": 2.37
+   },
+   "city_share_co2_saving": 0.137
+  },
+  "gastro": {
+   "label": "Gastro (restaurants, caf\u00e9s, bars)",
+   "eup_day": 1012.9,
+   "ret_day": 303.9,
+   "f": 1,
+   "road_variant": "a",
+   "road_origin_km": 50,
+   "check": {
+    "eup_day_headline": 1012.9,
+    "eup_ok": true,
+    "road_trace_day": 79082,
+    "road_engine_day": 79087,
+    "road_trace_ok": true,
+    "cst_engine": 72.43,
+    "cst_headline": 72.43,
+    "cst_ok": true,
+    "cst_runs": 211,
+    "cst_runs_headline": 211
+   },
+   "road_vkm": {
+    "diesel truck 18t": {
+     "city": 1453.1,
+     "corridor": 8400.0,
+     "trips": 84,
+     "vehicles": 84
+    }
+   },
+   "cst_vkm": {
+    "e-truck 18t": {
+     "city": 1593.1,
+     "runs": 211
+    }
+   },
+   "funicular_kwh_day": 6583.9,
+   "funicular_eup_km_day": 65838,
+   "co2_kg_day": {
+    "zh": {
+     "road_city": 1438.5,
+     "road_corridor": 8316.0,
+     "cst_city": 352.1,
+     "cst_corridor": 111.9
+    },
+    "ch": {
+     "road_city": 1438.5,
+     "road_corridor": 8316.0,
+     "cst_city": 549.6,
+     "cst_corridor": 111.9
+    }
+   },
+   "co2_kg_per_eup": {
+    "zh": {
+     "road": 9.63,
+     "cst": 0.46,
+     "saving": 9.17
+    },
+    "ch": {
+     "road": 9.63,
+     "cst": 0.65,
+     "saving": 8.98
+    }
+   },
+   "co2_t_year_saving": {
+    "zh": 2787.2,
+    "ch": 2727.9
+   },
+   "cst_co2_per_eup_funicular_high": 0.96,
+   "heavy_entries_before_7": {
+    "road_planned": 84,
+    "road_forced": 84,
+    "cst_heavy_runs_before_7": 106
+   },
+   "small_vehicle_trips": {
+    "road": 0,
+    "cst": 0
+   },
+   "city_vkm": {
+    "road": 1453.1,
+    "cst": 1593.1
+   },
+   "corridor_vkm_road": 8400.0,
+   "ext_cost_chf_per_eup": {
+    "climate": 4.15,
+    "local_proxy": 8.45,
+    "total": 12.6,
+    "net_of_lsva": 10.64,
+    "in_city": 1.73
+   },
+   "city_share_co2_saving": 0.117
+  },
+  "nonfood": {
+   "label": "Non-food retail",
+   "eup_day": 658.0,
+   "ret_day": 131.6,
+   "f": 1,
+   "road_variant": "c",
+   "road_origin_km": 12.0,
+   "check": {
+    "eup_day_headline": 658.0,
+    "eup_ok": true,
+    "road_trace_day": 59010,
+    "road_engine_day": 59006,
+    "road_trace_ok": true,
+    "cst_engine": 72.17,
+    "cst_headline": 72.17,
+    "cst_ok": true,
+    "cst_runs": 195,
+    "cst_runs_headline": 195
+   },
+   "road_vkm": {
+    "diesel truck 18t": {
+     "city": 1819.5,
+     "corridor": 2880.0,
+     "trips": 120,
+     "vehicles": 120
+    },
+    "diesel van 3.5t": {
+     "city": 52.1,
+     "corridor": 96.0,
+     "trips": 4,
+     "vehicles": 4
+    },
+    "diesel semi 40t": {
+     "city": 0.0,
+     "corridor": 1520.0,
+     "trips": 20,
+     "vehicles": null
+    }
+   },
+   "cst_vkm": {
+    "e-van 3.5t": {
+     "city": 1159.8,
+     "runs": 164
+    },
+    "e-truck 18t": {
+     "city": 192.6,
+     "runs": 31
+    }
+   },
+   "funicular_kwh_day": 3948.2,
+   "funicular_eup_km_day": 39482,
+   "co2_kg_day": {
+    "zh": {
+     "road_city": 1821.1,
+     "road_corridor": 5448.9,
+     "cst_city": 208.4,
+     "cst_corridor": 67.1
+    },
+    "ch": {
+     "road_city": 1821.1,
+     "road_corridor": 5448.9,
+     "cst_city": 276.4,
+     "cst_corridor": 67.1
+    }
+   },
+   "co2_kg_per_eup": {
+    "zh": {
+     "road": 11.05,
+     "cst": 0.42,
+     "saving": 10.63
+    },
+    "ch": {
+     "road": 11.05,
+     "cst": 0.52,
+     "saving": 10.53
+    }
+   },
+   "co2_t_year_saving": {
+    "zh": 2098.3,
+    "ch": 2078.0
+   },
+   "cst_co2_per_eup_funicular_high": 0.88,
+   "heavy_entries_before_7": {
+    "road_planned": 0,
+    "road_forced": 0,
+    "cst_heavy_runs_before_7": 0
+   },
+   "small_vehicle_trips": {
+    "road": 4,
+    "cst": 164
+   },
+   "city_vkm": {
+    "road": 1871.6,
+    "cst": 1352.4
+   },
+   "corridor_vkm_road": 4496.0,
+   "ext_cost_chf_per_eup": {
+    "climate": 4.8,
+    "local_proxy": 9.69,
+    "total": 14.5,
+    "net_of_lsva": 12.24,
+    "in_city": 3.54
+   },
+   "city_share_co2_saving": 0.231
+  },
+  "pharmacy": {
+   "label": "Pharmacies",
+   "eup_day": 50.5,
+   "ret_day": 40.4,
+   "f": 2,
+   "road_variant": "c",
+   "road_origin_km": 12.0,
+   "check": {
+    "eup_day_headline": 50.5,
+    "eup_ok": true,
+    "road_trace_day": 6418,
+    "road_engine_day": 6418,
+    "road_trace_ok": true,
+    "cst_engine": 113.81,
+    "cst_headline": 113.81,
+    "cst_ok": true,
+    "cst_runs": 22,
+    "cst_runs_headline": 22
+   },
+   "road_vkm": {
+    "diesel van 3.5t": {
+     "city": 395.9,
+     "corridor": 528.0,
+     "trips": 22,
+     "vehicles": 11
+    },
+    "diesel semi 40t": {
+     "city": 0.0,
+     "corridor": 152.0,
+     "trips": 2,
+     "vehicles": null
+    }
+   },
+   "cst_vkm": {
+    "e-van 3.5t": {
+     "city": 262.5,
+     "runs": 22
+    }
+   },
+   "funicular_kwh_day": 454.5,
+   "funicular_eup_km_day": 4545,
+   "co2_kg_day": {
+    "zh": {
+     "road_city": 150.4,
+     "road_corridor": 456.8,
+     "cst_city": 37.5,
+     "cst_corridor": 7.7
+    },
+    "ch": {
+     "road_city": 150.4,
+     "road_corridor": 456.8,
+     "cst_city": 47.5,
+     "cst_corridor": 7.7
+    }
+   },
+   "co2_kg_per_eup": {
+    "zh": {
+     "road": 12.02,
+     "cst": 0.9,
+     "saving": 11.13
+    },
+    "ch": {
+     "road": 12.02,
+     "cst": 1.09,
+     "saving": 10.93
+    }
+   },
+   "co2_t_year_saving": {
+    "zh": 168.6,
+    "ch": 165.6
+   },
+   "cst_co2_per_eup_funicular_high": 1.58,
+   "heavy_entries_before_7": {
+    "road_planned": 0,
+    "road_forced": 0,
+    "cst_heavy_runs_before_7": 0
+   },
+   "small_vehicle_trips": {
+    "road": 22,
+    "cst": 22
+   },
+   "city_vkm": {
+    "road": 395.9,
+    "cst": 262.5
+   },
+   "corridor_vkm_road": 680.0,
+   "ext_cost_chf_per_eup": {
+    "climate": 5.03,
+    "local_proxy": 10.55,
+    "total": 15.58,
+    "net_of_lsva": 13.16,
+    "in_city": 3.62
+   },
+   "city_share_co2_saving": 0.201
+  },
+  "post": {
+   "label": "Post offices",
+   "eup_day": 144.0,
+   "ret_day": 43.2,
+   "f": 2,
+   "road_variant": "c",
+   "road_origin_km": 12.0,
+   "check": {
+    "eup_day_headline": 144.0,
+    "eup_ok": true,
+    "road_trace_day": 5240,
+    "road_engine_day": 5240,
+    "road_trace_ok": true,
+    "cst_engine": 40.84,
+    "cst_headline": 40.84,
+    "cst_ok": true,
+    "cst_runs": 16,
+    "cst_runs_headline": 16
+   },
+   "road_vkm": {
+    "diesel truck 18t": {
+     "city": 249.8,
+     "corridor": 336.0,
+     "trips": 14,
+     "vehicles": 7
+    },
+    "diesel semi 40t": {
+     "city": 0.0,
+     "corridor": 456.0,
+     "trips": 6,
+     "vehicles": null
+    }
+   },
+   "cst_vkm": {
+    "e-truck 18t": {
+     "city": 183.6,
+     "runs": 16
+    }
+   },
+   "funicular_kwh_day": 936.0,
+   "funicular_eup_km_day": 9360,
+   "co2_kg_day": {
+    "zh": {
+     "road_city": 247.3,
+     "road_corridor": 1101.0,
+     "cst_city": 40.6,
+     "cst_corridor": 15.9
+    },
+    "ch": {
+     "road_city": 247.3,
+     "road_corridor": 1101.0,
+     "cst_city": 63.3,
+     "cst_corridor": 15.9
+    }
+   },
+   "co2_kg_per_eup": {
+    "zh": {
+     "road": 9.36,
+     "cst": 0.39,
+     "saving": 8.97
+    },
+    "ch": {
+     "road": 9.36,
+     "cst": 0.55,
+     "saving": 8.81
+    }
+   },
+   "co2_t_year_saving": {
+    "zh": 387.5,
+    "ch": 380.7
+   },
+   "cst_co2_per_eup_funicular_high": 0.89,
+   "heavy_entries_before_7": {
+    "road_planned": 0,
+    "road_forced": 0,
+    "cst_heavy_runs_before_7": 0
+   },
+   "small_vehicle_trips": {
+    "road": 0,
+    "cst": 0
+   },
+   "city_vkm": {
+    "road": 249.8,
+    "cst": 183.6
+   },
+   "corridor_vkm_road": 792.0,
+   "ext_cost_chf_per_eup": {
+    "climate": 4.05,
+    "local_proxy": 8.22,
+    "total": 12.27,
+    "net_of_lsva": 10.36,
+    "in_city": 2.16
+   },
+   "city_share_co2_saving": 0.16
+  }
+ },
+ "checks": {
+  "all_eup_ok": true,
+  "all_road_trace_ok": true,
+  "all_cst_ok": true,
+  "cst_vehicles_ok": true,
+  "per_segment": {
+   "bakery": {
+    "eup_day_headline": 164.2,
+    "eup_ok": true,
+    "road_trace_day": 16543,
+    "road_engine_day": 16543,
+    "road_trace_ok": true,
+    "cst_engine": 58.71,
+    "cst_headline": 58.71,
+    "cst_ok": true,
+    "cst_runs": 61,
+    "cst_runs_headline": 61
+   },
+   "construction": {
+    "eup_day_headline": 302.4,
+    "eup_ok": true,
+    "road_trace_day": 26253,
+    "road_engine_day": 26251,
+    "road_trace_ok": true,
+    "cst_engine": 75.41,
+    "cst_headline": 75.41,
+    "cst_ok": true,
+    "cst_runs": 77,
+    "cst_runs_headline": 77
+   },
+   "food_chain": {
+    "eup_day_headline": 971.7,
+    "eup_ok": true,
+    "road_trace_day": 62082,
+    "road_engine_day": 62081,
+    "road_trace_ok": true,
+    "cst_engine": 52.33,
+    "cst_headline": 52.33,
+    "cst_ok": true,
+    "cst_runs": 126,
+    "cst_runs_headline": 126
+   },
+   "food_indep": {
+    "eup_day_headline": 115.1,
+    "eup_ok": true,
+    "road_trace_day": 9939,
+    "road_engine_day": 9939,
+    "road_trace_ok": true,
+    "cst_engine": 63.17,
+    "cst_headline": 63.17,
+    "cst_ok": true,
+    "cst_runs": 19,
+    "cst_runs_headline": 19
+   },
+   "fresh": {
+    "eup_day_headline": 62.1,
+    "eup_ok": true,
+    "road_trace_day": 5113,
+    "road_engine_day": 5113,
+    "road_trace_ok": true,
+    "cst_engine": 68.89,
+    "cst_headline": 68.89,
+    "cst_ok": true,
+    "cst_runs": 14,
+    "cst_runs_headline": 14
+   },
+   "gastro": {
+    "eup_day_headline": 1012.9,
+    "eup_ok": true,
+    "road_trace_day": 79082,
+    "road_engine_day": 79087,
+    "road_trace_ok": true,
+    "cst_engine": 72.43,
+    "cst_headline": 72.43,
+    "cst_ok": true,
+    "cst_runs": 211,
+    "cst_runs_headline": 211
+   },
+   "nonfood": {
+    "eup_day_headline": 658.0,
+    "eup_ok": true,
+    "road_trace_day": 59010,
+    "road_engine_day": 59006,
+    "road_trace_ok": true,
+    "cst_engine": 72.17,
+    "cst_headline": 72.17,
+    "cst_ok": true,
+    "cst_runs": 195,
+    "cst_runs_headline": 195
+   },
+   "pharmacy": {
+    "eup_day_headline": 50.5,
+    "eup_ok": true,
+    "road_trace_day": 6418,
+    "road_engine_day": 6418,
+    "road_trace_ok": true,
+    "cst_engine": 113.81,
+    "cst_headline": 113.81,
+    "cst_ok": true,
+    "cst_runs": 22,
+    "cst_runs_headline": 22
+   },
+   "post": {
+    "eup_day_headline": 144.0,
+    "eup_ok": true,
+    "road_trace_day": 5240,
+    "road_engine_day": 5240,
+    "road_trace_ok": true,
+    "cst_engine": 40.84,
+    "cst_headline": 40.84,
+    "cst_ok": true,
+    "cst_runs": 16,
+    "cst_runs_headline": 16
+   }
+  }
+ },
+ "caveats": [
+  "Pre-haul to the consolidation hub is excluded on both chains (same for a/c; food_chain road starts at its own DC 30 km).",
+  "Factors are per vehicle-km regardless of load; part-loaded vans and trucks get the full factor.",
+  "Funicular energy is our wide assumption (no published figure; ask CST); infrastructure emissions not included.",
+  "Road vehicles: CST-pack diesel van 3.5 t / diesel 18 t; an electric road benchmark shrinks the saving strongly (W06: about -80 %).",
+  "CST adds small electric vehicles and city vehicle-km: say 'fewer heavy vehicles before 07:00', not 'fewer vehicles'.",
+  "Local external cost is a proxy scaled from the W06 bakery case; NOx and noise are qualitative only."
+ ],
+ "notes_nox_noise": "[W06] electric vs diesel truck -4 dB(A) at 30 km/h, -12 dB(A) accelerating (src MAN / Peutz 2023); all CST last-mile vehicles are electric, so tailpipe NOx and PM in the city go to zero for these flows, the road chain's diesel NOx is spread over the corridor (most km) and the city part."
+}

@@ -1,0 +1,46 @@
+<style>
+.lp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:clamp(18px,3vw,36px);align-items:start}
+@media(max-width:900px){.lp{grid-template-columns:minmax(0,1fr)}}
+.lp2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,36px);margin-top:22px}
+@media(max-width:760px){.lp2{grid-template-columns:minmax(0,1fr)}}
+.lk{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:14px}
+.lk div{background:var(--bg);padding:10px 12px}.lk b{display:block;font:600 22px "Inter Tight",Inter,sans-serif}.lk span{font-size:13px;color:var(--mute)}
+.lk .hi b{color:var(--cst)}
+.lp h3{font-size:19px}
+</style>
+<section class="band" style="border-top:1px solid var(--line);background:color-mix(in srgb,var(--cst) 6%,var(--bg))" id="continuous">
+ <div class="wrap">
+  <h2 id="lpTitle">Little but constantly: freight loops every hour</h2>
+  <p class="mute" style="margin:6px 0 0;max-width:78ch">The city is cut into fixed loops around the CST hub. One bike, van or e-truck drives each loop every T minutes from 07:00 to 19:00, dropping and collecting at every stop like a bus line. Road at the same frequency needs a vehicle from 50 km away for every wave.</p>
+  <div class="lk" id="lpK"></div>
+  <div class="lp" style="margin-top:22px">
+   <div>
+    <h3 id="lpC1">Cost per pallet as deliveries per day rise</h3>
+    <p class="mute" style="margin:4px 0 8px;font-size:14px">Same stops, same daily volume, same cost basis. The gap between the lines is what each pallet leaves for the main haul.</p>
+    <div class="fig" style="height:300px"><svg id="lpCost" role="img" aria-label="Cost per pallet versus deliveries per day, CST loops and road"></svg></div>
+   </div>
+   <form class="ctl" onsubmit="return false">
+    <fieldset><legend>Stops on the loops</legend><div class="seg" id="lpSet"></div></fieldset>
+    <fieldset><legend>Deliveries per stop per day: <span class="val nums" id="lpFV"></span></legend>
+     <input type="range" id="lpF" min="0" max="6" step="1" value="4"></fieldset>
+    <fieldset><legend>Extra volume with continuous service</legend><div class="seg" id="lpUp"></div>
+     <p class="hint">Same-day restock, parcel lockers, shop top-ups and returns that join once service is continuous (applies from 4 deliveries a day). <span class="tag">OURS</span></p></fieldset>
+    <fieldset style="margin:0"><legend>Value of frequency per pharmacy</legend><div class="seg" id="lpVal"></div>
+     <p class="hint">Less stock, fewer lost sales and urgent couriers: CHF 5k / 12k / 25k a year for 2 → 4 deliveries, half as much again towards 24 (mentor brief, labelled). <span class="tag">OURS</span></p></fieldset>
+   </form>
+  </div>
+  <div class="lp2">
+   <div>
+    <h3>Flat instead of a 03:00 spike</h3>
+    <p class="mute" style="margin:4px 0 8px;font-size:14px">Containers per hour leaving the consolidation hub: the chosen frequency (bars) against two waves a day (outline). Returns go up the line after each run.</p>
+    <div class="fig" style="height:260px"><svg id="lpDay" role="img" aria-label="Hourly containers for continuous flow and for two waves a day"></svg></div>
+   </div>
+   <div>
+    <h3>Margin a day against today's road (2 waves)</h3>
+    <p class="mute" style="margin:4px 0 8px;font-size:14px">Today's road cost for the same volume + value of the extra frequency − CST loop cost. This is the daily budget for the funicular.</p>
+    <div class="fig" style="height:260px"><svg id="lpMargin" role="img" aria-label="Daily margin for the funicular versus delivery frequency"></svg></div>
+   </div>
+  </div>
+  <p class="note" id="lpNote"></p>
+ </div>
+</section>

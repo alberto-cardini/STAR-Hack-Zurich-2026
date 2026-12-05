@@ -1,0 +1,10 @@
+- **Day plan** [CALC + OURS] (`python dayplan.py` -> `results/dayplan.json`, `results/dayplan_before_after.png`): same engine; at today's schedules it reproduces headline.json (max diff 0.0 CHF/EUP, revenue diff 0, check ok = True).
+- **Saturation**: inbound peak 834 -> 309 containers/h, the line (1,800/h [CST 5]) fills at **2.16x -> 5.82x** Zurich's volume; outbound 5.62x -> 27.12x.
+- Non-food to 09:30-14:00, construction to 09-14, chains' 2nd wave to 10:30/15:00, returns levelled: **0** containers off the 03:00 peak (it is gastro + chains' 1st wave + bakery). Gastro spread 06/07/08/09: -220; evening pre-load (677 EUP ambient): -304.
+- City vehicles 334 -> 241 (non-food -60, construction -13, gastro -20); peak in use 274 -> 146; peak handling workers 121 -> 73 (not priced: model pays staff per pallet).
+- CST cost 65.31 -> 63.26 CHF/EUP: day moves -13,783 CHF/day, pre-load +5,453, return buffer +1,184.
+- Fair road in daytime: non-food road 114.34 -> 86.95 CHF/EUP (6.5 h window; night ban never bound non-food), margin 42.17 -> 25.12; city base margin 64,816 -> 51,249 CHF/day.
+- Revenue today (base): 1 price 36,653 (42.0 CHF), 2 bands 39,305 (42.0/1.0 CHF), 3 bands 39,305 (42.0/1.0/0.0 CHF) CHF/day.
+- Revenue after the plan (base): 1 price 25,824 (25.4 CHF), 2 bands 26,477 (48.2/23.1 CHF), 3 bands 31,839 (1.2/26.5/0.0 CHF); low/high 3 bands 23,084 / 43,403.
+- Plan B (non-food stays 07:00/08:30 and is pre-loaded instead): 7.0x, 302 vehicles, base margin 49,758 CHF/day, revenue 1/2/3 bands 30,108 / 31,472 / 36,980 CHF/day.
+- Does not work: moving flows into the day does not touch the dawn peak; pre-load costs 8.05 CHF per EUP (+1 move, +1 night of floor, 6,120 m2 incl. return buffer); levelling returns buys no capacity (outbound never binding).
