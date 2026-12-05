@@ -80,6 +80,21 @@
     prova 7 lo mette a 3 min: la "+1 handling" alla stazione di partenza che il modello base non conta).
     `auto_restock_gain` estratta in demo_data (usata da demo e sensitivita'). Risultati in overview §10b: decidono costo reale del camion (±20% -> ±85%) e distanza
     (30/70 km -> -78%/+74%); +1 handling partenza -40%; CST vince con drop piccoli; bundling sottostimato (anche la strada raggruppa).
+  - **Demo what-if** (idea utente: slider su tutte le assunzioni con stima "catchy"): `python model/whatif_data.py`
+    (dopo sensitivity.py e demo_data.py) -> `out/whatif.html` + `out/whatif_data.json`. Template `model/whatif_template.html`.
+    Effetti interpolati linearmente fra i 2-3 punti di sensitivity.csv e SOMMATI (niente interazioni); restock/giorno
+    dalla griglia esatta, effetti sui restock scalati n/3. v2: 24 slider (sensitivity.py ora 24 prove, 47 casi, 8 processi in parallelo ~10 min, con CO2 per prodotto),
+    slider continui (500 passi, snap alla base entro mezzo passo), tile CO2, grafico CO2 per prodotto, barre HTML
+    con transizioni, numeri animati. Verificato con stub node + screenshot Chrome headless.
+    v3 (richiesta utente): tema bianco solo chiaro, colori neutri (barre grigio scuro, negativi rosso spento), font
+    Inter/Helvetica leggero; tolti trattini della base e il grafico emissioni per prodotto (restano i tile CO2).
+    v4: font Space Grotesk, colori soffici per prodotto (validati), slider mostrano valori reali o +/-%
+    (DISPLAY in whatif_data.py), mappa Leaflet (tile OSM in grigio) con animazione dei giri del mattino.
+    3 hub: model/hubs.py -> out/hubs.json (base completa + giri). Schlachthofareal 24'968, Swissmill (centro)
+    23'982, periferia ovest Dietikon 4'146 CHF/g. Per Swissmill/Dietikon le variazioni degli slider sono quelle
+    dello Schlachthofareal (shortcut). evaluate() di sensitivity.py accetta routes={} per i giri; compare()
+    restituisce routes/xy/node_prod. Tolto "(mattino)" da Farmacie.
+    Limite: due assunzioni forti insieme si sommano troppo (camion -20% + 30 km = -15'836, irrealistico).
   - **Fonti:** `docs/fonti.md` (CST / EXT / ASS) — aggiornarlo a ogni nuovo dato o assunzione.
   - **Demo con slider:** `python model/demo_data.py` (griglia 10-50 km × 0-5 restock × alimenti sì/no × Posta sì/no, solver 4 s,
     ~10 min; `--quick` = 10/50 km × 0/2 restock) → `out/demo.html` autonomo e offline (template `model/demo_template.html`).
@@ -115,3 +130,31 @@
 
 ## Prossimi passi
 - Validare volumi (pacchi/ufficio, quota cantieri attivi) con i mentor; distanze OSRM; Streamlit per la demo live; SimPy opzionale.
+
+## Stato al 2026-12-05 (fine sessione what-if v4)
+- Test: model/test_model.py "ok"; JS di out/whatif.html passa node --check; screenshot Chrome headless verificato (mappa, tile, barre).
+- File nuovi non committati: model/hubs.py, model/whatif_data.py, model/whatif_template.html, out/hubs.json, out/whatif*.
+- Ordine di rigenerazione: sensitivity.py (~10 min) -> demo_data.py -> hubs.py (~2 min) -> whatif_data.py.
+- Pendenti: commit/push solo su ordine esplicito; Data Pack nel repo (rendere privato).
+- v5: mappa e animazione TOLTE su richiesta utente (non piaceva). Restano i 3 pulsanti hub in una card "Sito dell'hub".
+  Codice dei giri per la mappa rimosso (pack/routes in sensitivity.py, chain.py, hubs.py); hubs.json senza routes;
+  overview §10b descrive i 3 hub. whatif.html rigenerato, test_model ok.
+- v6 (richiesta utente): stile di whatif come pi.website/blog/pi05: sfondo carta #f5f4ef, titoli serif (Newsreader al
+  posto di Signifier, commerciale), testo Source Sans 3, etichette mono, riquadri bordo nero + ombra 3px, palette
+  pastello dei grafici del sito. Solo CSS e intestazione cambiati in whatif_template.html; demo.html non toccata.
+- **Pagina-racconto `out/story.html`** v2 (richiesta utente: le 6 domande non piacevano). 7 sezioni: 1 mappa (SEGNAPOSTO,
+  da fare), 2 margine = whatif.html incorporata in iframe (`?embed` nasconde intestazione e CO2, altezza via postMessage),
+  3 handling (slider + scenari, stessa formula del modello: story_data.handling_check la verifica con assert),
+  4 tempi camion vs CST per distanza 20-70 km + restock in giornata, 5 norme (anche "niente robot/veicoli autonomi")
+  + emissioni, 6 Gantt dei giri e turni hub, 7 partner (ricerca web: Galexis/Amedis/Voigt, Coop/Migros, Transgourmet/
+  Pistor, SAG/ESA, Debrunner/Wurth, Posta, Planzer/Galliker/Camion Transport/Cargo Domizil) e tecnologie.
+  `python model/story_data.py` (~3 min, base + 5 distanze) o `--html`. Fonti partner nelle schede (alcune del 2018-2021).
+- **Verifica norme (2026-12-05, ricerca web):** lavoro notturno 23-06 regolare (>=25 notti/anno) = permesso SECO + visita
+  medica; compensazione = 10% di TEMPO (art. 17b cpv. 2), il 25% di salario vale solo per il notturno temporaneo.
+  Il modello usa +25% salario (NIGHT_SUPPLEMENT_COST): l'utente ha deciso di NON cambiarlo e di non scriverlo nell'html.
+  Patente: C oltre 3.5 t (+ certificato di capacita' CZV per merci), B fino a 3.5 t, 4.25 t se elettrico. Pagina corretta.
+- story.html: tolto il footer delle fonti; whatif ?embed con pannello assunzioni compatto, alto quanto i grafici e scorrevole.
+- **Stato fine sessione (2026-12-05):** whatif ?embed misura .viz-root (non documentElement, che in iframe non scende)
+  per l'altezza; footer e CSS footer tolti da story.html. Test: test_model "ok", JS di whatif/story passa node --check,
+  screenshot Chrome headless controllati. Pendenti: mappa della sezione 1 (segnaposto), prova a larghezza telefono,
+  commit/push solo su ordine esplicito (tutto nel working tree: story_data.py, story_template.html, whatif_*, hubs.py).
