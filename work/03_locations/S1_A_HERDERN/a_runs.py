@@ -116,8 +116,11 @@ def build():
 if __name__ == "__main__":
     T = build(); print(len(T), "tasks", flush=True)
     (HERE / "results").mkdir(exist_ok=True)
-    res = []
+    out = HERE / "results" / "runs.json"
+    res = json.load(open(out)) if out.exists() else []   # resume: skip (hub, label) already done
+    done = {(r["hub"], r["label"]) for r in res}
+    T = [t for t in T if (t[1], t[0]) not in done]; print(len(T), "remaining", flush=True)
     with Pool(3) as pool:
         for r in pool.imap_unordered(task, sorted(T, key=lambda t: "300" not in t[2])):
             res.append(r); print(r["hub"], r["label"], r["chain"], r["max_mh"], r["lt_avg"], r["vehicles"], f"{r['secs']}s", flush=True)
-            json.dump(res, open(HERE / "results" / "runs.json", "w"), indent=1)
+            json.dump(res, open(out, "w"), indent=1)

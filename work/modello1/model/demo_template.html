@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CST Zurigo – demo ultimo miglio</title>
+<style>
+.viz-root {
+  color-scheme: light;
+  --surface-0: #f6f6f4; --surface-1: #ffffff; --border: #e3e3e0;
+  --text-primary: #191919; --text-secondary: #666666; --grid: #ececea;
+  --series-1: #257de0; --series-2: #f47230; --series-3: #00b894; --series-4: #f2a600; --series-5: #ee7fac; --series-6: #008a17; --series-7: #6a4ce2;
+  --neutral: #9c9c9c; --neg: #ec4647;
+}
+@media (prefers-color-scheme: dark) {
+  .viz-root {
+    color-scheme: dark;
+    --surface-0: #111111; --surface-1: #191919; --border: #2e2e2e;
+    --text-primary: #efefef; --text-secondary: #9c9c9c; --grid: #2a2a2a;
+    --series-1: #338ced; --series-2: #e76624; --series-3: #00a888; --series-4: #d28e05; --series-5: #e24d8b; --series-6: #0aac23; --series-7: #9887ef;
+    --neutral: #6b6b6b; --neg: #eb6263;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+.viz-root { background: var(--surface-0); color: var(--text-primary); min-height: 100vh; padding: 20px 28px 40px; }
+h1 { font-size: 20px; margin: 0 0 2px; }
+.sub { color: var(--text-secondary); margin: 0 0 16px; }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; background: var(--surface-1);
+  border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; position: sticky; top: 0; z-index: 5; }
+.controls label { display: flex; flex-direction: column; gap: 2px; font-size: 12px; color: var(--text-secondary); }
+.controls output { color: var(--text-primary); font-weight: 600; font-size: 14px; }
+.controls input[type=range] { width: 190px; accent-color: var(--series-1); }
+.check { flex-direction: row !important; align-items: center; gap: 6px !important; font-size: 14px !important; color: var(--text-primary) !important; }
+.checks { display: flex; flex-wrap: wrap; gap: 8px 22px; max-width: 760px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 16px 0; }
+.tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+.tile .k { font-size: 12px; color: var(--text-secondary); }
+.tile .v { font-size: 26px; font-weight: 650; letter-spacing: -0.5px; font-variant-numeric: tabular-nums; }
+.tile .d { font-size: 12px; color: var(--text-secondary); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(520px, 1fr)); gap: 12px; }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px 8px; }
+.card h2 { font-size: 14px; margin: 0; }
+.card p { margin: 2px 0 6px; color: var(--text-secondary); font-size: 12px; }
+.legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+svg { width: 100%; height: auto; display: block; overflow: visible; }
+svg text { fill: var(--text-secondary); font-size: 11px; font-variant-numeric: tabular-nums; }
+.tip { position: fixed; pointer-events: none; background: var(--surface-1); color: var(--text-primary);
+  border: 1px solid var(--border); border-radius: 8px; padding: 6px 9px; font-size: 12px;
+  box-shadow: 0 4px 14px rgba(0,0,0,.12); display: none; z-index: 10; white-space: nowrap; }
+.note { color: var(--text-secondary); font-size: 12px; margin-top: 14px; }
+.neg { color: var(--neg); }
+</style>
+</head>
+<body>
+<div class="viz-root">
+  <h1>CST Zurigo – catena funicolare + hub vs camion diretto</h1>
+  <p class="sub" id="sub"></p>
+
+  <div class="controls">
+    <label>Distanza consolidation hub → città (camion su strada)
+      <input type="range" id="km" min="0" max="4" step="1"><output id="km-o"></output></label>
+    <label>Restock extra al giorno (farmacie e officine)
+      <input type="range" id="rs" min="0" max="5" step="1"><output id="rs-o"></output></label>
+    <span id="checks" class="checks"></span>
+  </div>
+
+  <div class="tiles">
+    <div class="tile"><div class="k">Margine massimo al giorno vs strada</div><div class="v" id="t-margin"></div><div class="d" id="t-margin-d"></div></div>
+    <div class="tile"><div class="k">Pallet al giorno in funicolare</div><div class="v" id="t-eup"></div><div class="d" id="t-eup-d"></div></div>
+    <div class="tile"><div class="k">Magazzino hub</div><div class="v" id="t-space"></div><div class="d" id="t-space-d"></div></div>
+    <div class="tile"><div class="k">Camion diesel evitati in città</div><div class="v" id="t-trucks"></div><div class="d">al giorno, giro del mattino</div></div>
+  </div>
+
+  <div class="grid">
+    <div class="card"><h2>Margine al giorno rispetto al camion su strada</h2>
+      <p>Budget massimo per la funicolare: risparmio sul giro del mattino + guadagno netto dei restock extra. Linea verticale = distanza scelta.</p>
+      <div class="legend" id="lg-margin"></div><svg id="c-margin" viewBox="0 0 560 260"></svg></div>
+    <div class="card"><h2>Costo per pallet: camion diretto vs catena CST</h2>
+      <p>CHF per pallet. Catena CST = ultimo miglio + handling + spazio hub + freddo, senza funicolare. "max" = differenza = massimo pagabile per la funicolare.</p>
+      <div class="legend"><span><i style="background:var(--neutral)"></i>Camion diretto</span><span><i style="background:var(--series-1)"></i>Catena CST (senza funicolare)</span></div>
+      <svg id="c-cost" viewBox="0 0 560 260"></svg></div>
+    <div class="card"><h2>Magazzino hub: spazio usato e libero nella giornata</h2>
+      <p>Pallet presenti in hub × m² per pallet. Il magazzino è dimensionato sul picco (al massimo la capacità oraria della funicolare).</p>
+      <div class="legend"><span><i style="background:var(--series-1)"></i>Spazio usato</span><span><i style="background:var(--grid);border:1px solid var(--neutral)"></i>Spazio libero</span></div>
+      <svg id="c-space" viewBox="0 0 560 240"></svg></div>
+    <div class="card"><h2>Pallet in arrivo dalla funicolare, ora per ora</h2>
+      <p>Arrivi in hub. Giro del mattino distribuito fra apertura notturna dell'hub e partenze; restock all'arrivo della funicolare.</p>
+      <div class="legend" id="lg-funi"></div><svg id="c-funi" viewBox="0 0 560 240"></svg></div>
+  </div>
+  <p class="note" id="note"></p>
+  <div class="tip" id="tip"></div>
+</div>
+<script>
+const D = /*DATA*/null;
+const $ = id => document.getElementById(id);
+const fmt = (x, d = 0) => x.toLocaleString("de-CH", { maximumFractionDigits: d, minimumFractionDigits: d });
+const chf = x => (x < 0 ? "−" : "") + "CHF " + fmt(Math.abs(x));
+const NS = "http://www.w3.org/2000/svg";
+// [nome, colore, nome breve, etichetta del checkbox]
+const SER = { total: ["Totale", "var(--text-primary)", "Totale"],   // somma: inchiostro neutro, le tinte restano ai prodotti
+              food: ["Alimenti", "var(--series-2)", "Alimenti", "Alimenti freschi (supermercati e mercati)"],
+              pharmacy: ["Farmacie (mattino)", "var(--series-3)", "Farmacie"],
+              restock: ["Restock extra", "var(--series-4)", "Restock"],
+              parcels: ["Posta", "var(--series-5)", "Posta", "Pacchi, lettere, giornali (uffici postali)"],
+              construction: ["Edilizia (componenti)", "var(--series-6)", "Edilizia", "Edilizia: solo componenti minori (cantieri)"],
+              auto_parts: ["Ricambi auto", "var(--series-7)", "Ricambi", "Ricambi auto (officine)"],
+              gastro: ["Gastronomia", "var(--series-1)", "Gastro", "Gastronomia: ristoranti, bar, ospedali, mense"] };
+$("checks").innerHTML = D.optional.map(k => `<label class="check"><input type="checkbox" id="${k}" checked> ${SER[k][3]}</label>`).join("");
+$("km").max = D.kms.length - 1; $("km").value = D.kms.length - 1;
+$("rs").max = D.restocks.length - 1; $("rs").value = 0;
+
+function rec(km, rs, on) { return D.records.find(r => r.km === km && r.restocks === rs && r.on.join() === on.join()); }
+function el(svg, tag, attrs, title) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (title) e.dataset.tip = title;
+  svg.appendChild(e); return e;
+}
+function text(svg, x, y, s, anchor = "start", extra = {}) { const t = el(svg, "text", { x, y, "text-anchor": anchor, ...extra }); t.textContent = s; return t; }
+function scale(lo, hi) {   // tacche tonde: passo 1/2/2.5/5 x 10^n, estremi multipli del passo
+  const raw = (hi - lo) / 4 || 1, p = Math.pow(10, Math.floor(Math.log10(raw))), m = raw / p;
+  const step = (m <= 1 ? 1 : m <= 2 ? 2 : m <= 2.5 ? 2.5 : m <= 5 ? 5 : 10) * p;
+  return { lo: Math.floor(lo / step) * step, hi: Math.ceil(hi / step) * step, step };
+}
+function legend(id, keys) { $(id).innerHTML = keys.map(k => `<span><i style="background:${SER[k][1]}"></i>${SER[k][0]}</span>`).join(""); }
+
+// tooltip condiviso
+const tip = $("tip");
+document.addEventListener("mousemove", e => {
+  const t = e.target.closest("[data-tip]");
+  if (!t) { tip.style.display = "none"; return; }
+  tip.innerHTML = t.dataset.tip; tip.style.display = "block";
+  tip.style.left = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8) + "px"; tip.style.top = (e.clientY + 14) + "px";
+});
+
+function yAxis(svg, L, T, W, H, sc, unit) {
+  for (let v = sc.lo; v <= sc.hi + 1e-9; v += sc.step) {
+    const y = T + H - (v - sc.lo) / (sc.hi - sc.lo) * H;
+    el(svg, "line", { x1: L, x2: L + W, y1: y, y2: y, stroke: v === 0 ? "var(--text-secondary)" : "var(--grid)", "stroke-width": 1 });
+    text(svg, L - 6, y + 4, fmt(v) + unit, "end");
+  }
+}
+
+function drawMargin(rs, on, kmSel) {
+  const svg = $("c-margin"); svg.innerHTML = "";
+  const L = 62, T = 12, W = 400, H = 210;
+  const keys = ["total", "pharmacy", "restock", ...on];
+  legend("lg-margin", keys);
+  const pts = D.kms.map(km => { const r = rec(km, rs, on); return { km, total: r.margin_day, ...r.margins }; });
+  const vals = pts.flatMap(p => keys.map(k => p[k]));
+  const sc = scale(Math.min(0, ...vals), Math.max(0, ...vals));
+  const x = km => L + (km - D.kms[0]) / (D.kms.at(-1) - D.kms[0]) * W, y = v => T + H - (v - sc.lo) / (sc.hi - sc.lo) * H;
+  yAxis(svg, L, T, W, H, sc, "");
+  D.kms.forEach(km => text(svg, x(km), T + H + 16, km + " km", "middle"));
+  el(svg, "line", { x1: x(kmSel), x2: x(kmSel), y1: T, y2: T + H, stroke: "var(--text-secondary)", "stroke-dasharray": "3 3" });
+  const ends = [];
+  keys.forEach(k => {
+    el(svg, "polyline", { points: pts.map(p => x(p.km) + "," + y(p[k])).join(" "), fill: "none", stroke: SER[k][1], "stroke-width": k === "total" ? 2.5 : 2, "stroke-linejoin": "round" });
+    pts.forEach(p => el(svg, "circle", { cx: x(p.km), cy: y(p[k]), r: p.km === kmSel ? 5 : 3, fill: SER[k][1], stroke: "var(--surface-1)", "stroke-width": 2 }));
+    ends.push({ k, y: y(pts.at(-1)[k]) });
+  });
+  ends.sort((a, b) => a.y - b.y).forEach((e, i, a) => { if (i && e.y - a[i - 1].y < 13) e.y = a[i - 1].y + 13; text(svg, L + W + 10, e.y + 4, SER[e.k][0], "start", { fill: "var(--text-primary)" }); });
+  // colonne di hover
+  pts.forEach(p => el(svg, "rect", { x: x(p.km) - 40, y: T, width: 80, height: H, fill: "transparent" },
+    `<b>${p.km} km su strada</b><br>` + keys.map(k => `${SER[k][0]}: ${chf(p[k])}/g`).join("<br>")));
+}
+
+function drawCost(r) {
+  const svg = $("c-cost"); svg.innerHTML = "";
+  const L = 62, T = 12, W = 470, H = 200;
+  const groups = Object.entries(r.cost).map(([k, [road, cst]]) => [SER[k][2], road, cst]);
+  const sc = scale(0, Math.max(...groups.flatMap(g => [g[1], g[2]]))), hi = sc.hi;
+  yAxis(svg, L, T, W, H, sc, "");
+  const gw = W / groups.length, bw = Math.min(70, gw / 3.2);
+  groups.forEach(([name, road, cst], i) => {
+    const cx = L + gw * i + gw / 2;
+    [[road, "var(--neutral)", -1, "Camion diretto"], [cst, "var(--series-1)", 1, "Catena CST senza funicolare"]].forEach(([v, c, s, lab]) => {
+      const h = v / hi * H, bx = cx + (s < 0 ? -bw - 1 : 1);
+      el(svg, "path", { d: `M${bx},${T + H} v${-(h - 4)} q0,-4 4,-4 h${bw - 8} q4,0 4,4 v${h - 4} z`, fill: c },
+        `<b>${name}</b><br>${lab}: ${chf(v)} per pallet`);
+      text(svg, bx + bw / 2, T + H - h - 6, fmt(v, 1), "middle", { fill: "var(--text-primary)" });
+    });
+    text(svg, cx, T + H + 16, name, "middle");
+    text(svg, cx, T + H + 31, `max ${chf(road - cst)}`, "middle", { fill: road - cst < 0 ? "var(--neg)" : "var(--text-primary)" });
+  });
+}
+
+function drawSpace(r) {
+  const svg = $("c-space"); svg.innerHTML = "";
+  const L = 62, T = 12, W = 470, H = 190;
+  const used = r.occupancy.map(e => e * D.m2_per_eup), cap = r.storage_m2, sc = scale(0, cap * 1.05), hi = sc.hi;
+  yAxis(svg, L, T, W, H, sc, " m²");
+  const x = i => L + i / 96 * W, y = v => T + H - v / hi * H;
+  for (let h = 0; h <= 24; h += 3) text(svg, x(h * 4), T + H + 16, String(h).padStart(2, "0") + ":00", "middle");
+  el(svg, "rect", { x: L, y: y(cap), width: W, height: y(0) - y(cap), fill: "var(--grid)" });
+  el(svg, "path", { d: `M${x(0)},${y(0)} ` + used.map((v, i) => `L${x(i)},${y(v)} L${x(i + 1)},${y(v)}`).join(" ") + ` L${x(96)},${y(0)} Z`, fill: "var(--series-1)", opacity: 0.85 });
+  el(svg, "line", { x1: L, x2: L + W, y1: y(cap), y2: y(cap), stroke: "var(--text-secondary)", "stroke-dasharray": "4 3" });
+  text(svg, L + W, y(cap) - 5, `magazzino ${fmt(cap)} m²`, "end", { fill: "var(--text-primary)" });
+  used.forEach((v, i) => el(svg, "rect", { x: x(i), y: T, width: W / 96, height: H, fill: "transparent" },
+    `<b>${String(Math.floor(i / 4)).padStart(2, "0")}:${String(i % 4 * 15).padStart(2, "0")}</b><br>usato ${fmt(v)} m² · libero ${fmt(Math.max(0, cap - v))} m²`));
+}
+
+function drawFuni(r) {
+  const svg = $("c-funi"); svg.innerHTML = "";
+  const L = 62, T = 12, W = 470, H = 190;
+  const keys = ["pharmacy", "food", "parcels", "construction", "auto_parts", "gastro", "restock"].filter(k => r.arrivals[k]);
+  legend("lg-funi", keys);
+  const hours = [...Array(24).keys()].map(h => Object.fromEntries(keys.map(k => [k, r.arrivals[k].slice(h * 4, h * 4 + 4).reduce((a, b) => a + b, 0)])));
+  const sc = scale(0, Math.max(1, ...hours.map(o => keys.reduce((a, k) => a + o[k], 0)))), hi = sc.hi;
+  yAxis(svg, L, T, W, H, sc, "");
+  const bw = W / 24;
+  hours.forEach((o, h) => {
+    let acc = 0;
+    keys.forEach(k => { if (o[k] <= 0) return;
+      const y0 = T + H - acc / hi * H, hh = o[k] / hi * H; acc += o[k];
+      el(svg, "rect", { x: L + h * bw + 2, y: y0 - hh, width: bw - 4, height: Math.max(0, hh - 2), rx: 2, fill: SER[k][1] }); });
+    if (acc > 0) el(svg, "rect", { x: L + h * bw, y: T, width: bw, height: H, fill: "transparent" },
+      `<b>${String(h).padStart(2, "0")}:00–${String(h + 1).padStart(2, "0")}:00</b><br>` + keys.filter(k => o[k] > 0).map(k => `${SER[k][0]}: ${fmt(o[k], 1)} pallet`).join("<br>") + `<br>totale ${fmt(acc, 1)} (capacità ${fmt(D.funicular_per_hour)}/h)`);
+    if (h % 3 === 0) text(svg, L + h * bw + bw / 2, T + H + 16, String(h).padStart(2, "0"), "middle");
+  });
+}
+
+function update() {
+  const km = D.kms[+$("km").value], rs = D.restocks[+$("rs").value], on = D.optional.filter(k => $(k).checked);
+  $("km-o").textContent = km + " km"; $("rs-o").textContent = rs;
+  const r = rec(km, rs, on);
+  $("t-margin").textContent = chf(r.margin_day); $("t-margin").className = "v" + (r.margin_day < 0 ? " neg" : "");
+  $("t-margin-d").textContent = `${chf(r.margin_year)} all'anno (250-300 giorni per prodotto) · in media max ${chf(r.margin_day / r.eup_day)}/pallet`;
+  $("t-eup").textContent = fmt(r.eup_day);
+  $("t-eup-d").textContent = `${fmt(100 * r.eup_day / D.funicular_per_day, 2)}% della capacità (${fmt(D.funicular_per_day)}/g) · restock: ${r.restock_deliveries} consegne`;
+  const usedAvg = r.occupancy.reduce((a, b) => a + b, 0) / 96 * D.m2_per_eup;
+  $("t-space").textContent = fmt(r.storage_m2 + r.parking_m2) + " m²";
+  $("t-space-d").textContent = `stoccaggio ${fmt(r.storage_m2)} + parcheggi ${fmt(r.parking_m2)} · in media è libero il ${fmt(100 * (1 - usedAvg / Math.max(1, r.storage_m2)))}% dello stoccaggio`;
+  $("t-trucks").textContent = fmt(r.trucks_avoided);
+  drawMargin(rs, on, km); drawCost(r); drawSpace(r); drawFuni(r);
+}
+$("sub").textContent = `Hub: ${D.hub} (${D.hub_zone}) · Zurigo da OpenStreetMap: ${D.poi.pharmacy} farmacie, ${D.poi.food} supermercati e mercati, ${D.poi.parcels} uffici postali, ${D.poi.construction} cantieri, ${D.poi.auto_parts} officine, ${D.poi.horeca} locali, ${D.poi.institutions} ospedali/case di cura/mense · base a costi pieni`;
+$("note").textContent = "Scenari precalcolati con il modello (OR-Tools VRPTW). Distanze in linea d'aria × 1.3. Volumi, ricavo dei restock (50 CHF/consegna) e cargo bike sono assunzioni del team. Dati CST riservati: non pubblicare.";
+["km", "rs", ...D.optional].forEach(id => $(id).addEventListener("input", update));
+update();
+</script>
+</body>
+</html>
