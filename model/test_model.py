@@ -10,9 +10,9 @@ assert 94 < haversine_km((47.3779, 8.5403), (46.9490, 7.4391)) < 97
 # quadrato di ~100 m di lato
 sq = [dict(lat=47.0, lon=8.0), dict(lat=47.0009, lon=8.0), dict(lat=47.0009, lon=8.00132), dict(lat=47.0, lon=8.00132)]
 assert 9500 < _area_m2(sq) < 10500
-# capacita': il peso limita i camion con i pallet da cantiere, la superficie no
+# capacita': con i componenti da cantiere (0.5 t/EUP) il peso limita l'e-truck, la superficie il diesel
 c, pk = PRODUCTS["construction"], PRODUCTS["parcels"]
-assert capacity_eup("e-truck 18t", c) == 8 and capacity_eup("diesel truck 18t", c) == 10
+assert capacity_eup("e-truck 18t", c) == 13.5 and capacity_eup("diesel truck 18t", c) == 15
 assert capacity_eup("e-van 3.5t", pk) == 2 and capacity_eup("e-cargo bike", pk) == 0.5
 assert p.zone(1.0) == "inner city" and p.zone(5) == "city edge" and p.zone(20) == "periphery"
 assert p.rent("city edge") == 130

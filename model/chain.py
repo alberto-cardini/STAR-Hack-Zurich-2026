@@ -23,9 +23,10 @@ def active_stops(p, prod, pts):
 def restock_waves(p, prod, pts):
     """Restock EXTRA: consegne che oggi non si fanno e che la funicolare rende possibili.
     La giornata (restock_hours) e' divisa in `restocks` fasce uguali; in ognuna la richiesta arriva a un'ora
-    casuale, e ogni farmacia chiede 1 roll container con probabilita' restock_prob. Le fasce non si
-    sovrappongono, quindi i veicoli del mattino possono fare tutte le onde. Seed fisso: scenari riproducibili."""
-    waves, (t0, t1) = [], p.restock_hours
+    casuale, e ogni farmacia chiede 1 roll container con probabilita' restock_prob. Seed fisso: scenari riproducibili.
+    shortcut: oltre ~3 onde le finestre di 3 h si sovrappongono; il nolo e' pagato a ore per giro (corretto), ma la
+    flotta (max per tipo fra le onde) e i parcheggi possono essere sottostimati. Contare i veicoli in parallelo se serve."""
+    waves, (t0, t1) = [], p.products[prod].get("restock_hours", p.restock_hours)   # fascia per prodotto se indicata
     slot = (t1 - t0) / max(1, p.restocks)
     for k in range(p.restocks):
         rng = random.Random(1000 * p.restocks + k)
@@ -82,7 +83,7 @@ def run_chain(p, prod, pts, hub_xy, road, wave=None):
     # il costo fisso per veicolo spinge il solver a usarne il meno possibile.
     # shortcut: un solo giro per veicolo al giorno; aggiungere multi-trip se la finestra si allarga.
     fleet = [dict(name=v, cap=round(2 * caps[v]), fixed_cost=VEHICLES[v]["c_h"] * p.vehicle_prep_h,
-                  earliest_s=round(max(ready_h, p.heavy_earliest_h if VEHICLES[v]["heavy"] else 0) * 3600))
+                  earliest_s=round(max(ready_h, night_ban_h(p, v, cfg)) * 3600))
              for v in names for _ in range(n - 1)]
     routes, unserved = solve(dist, time_s, demand, windows, service, fleet,
                              round(p.max_shift_h * 3600), p.solver_seconds)
@@ -98,6 +99,13 @@ def run_chain(p, prod, pts, hub_xy, road, wave=None):
     return dict(routes=routes, xy=xy, unserved=len(unserved), eup=eup, lead_min=lead,
                 km=sum(r["km"] for r in routes), co2=sum(VEHICLES[r["vehicle"]]["co2_km"] * r["km"] for r in routes),
                 vehicles={v: sum(r["vehicle"] == v for r in routes) for v in {r["vehicle"] for r in routes}})
+
+
+def night_ban_h(p, vehicle, cfg):
+    """Ora da cui un veicolo puo' partire. Divieto notturno 22-05 per i veicoli > 3.5 t [CST 1], salvo i prodotti
+    esenti: VRV art. 91a cpv. 1 lett. g (alimenti con data di consumo <= 30 giorni) e lett. i (beni deperibili
+    entro 24 h, dal 1.7.2026). Farmaci, pacchi e merce a lunga conservazione non sono esenti."""
+    return p.heavy_earliest_h if VEHICLES[vehicle]["heavy"] and not cfg.get("night_ban_exempt") else 0.0
 
 
 def funicular_min(p):
@@ -162,7 +170,7 @@ def compare(p, prod, pts, hub_row):
     eup, days, night = h["eup"], cfg["days_per_year"], cfg["hub_night_share"]
 
     # ---- restock extra: solo catena CST; i veicoli del mattino si riusano (flotta = massimo per tipo)
-    rs = dict(eup=0.0, ships=0, freight=0.0, lead=0.0, unserved=0, km=0.0)
+    rs = dict(eup=0.0, ships=0, freight=0.0, lead=0.0, unserved=0, km=0.0, co2=0.0)
     h["waves"] = []   # per la demo: (ora di arrivo in hub, [(partenza giro, EUP)])
     fleet = dict(h["vehicles"])
     for w in restock_waves(p, prod, pts):
@@ -173,6 +181,7 @@ def compare(p, prod, pts, hub_row):
         rs["lead"] += hw["lead_min"] * hw["eup"]
         rs["unserved"] += hw["unserved"]
         rs["km"] += hw["km"]
+        rs["co2"] += hw["co2"]
         h["waves"].append((w["t_h"] + funicular_min(p) / 60,
                            [(rt["start_s"] / 3600, rt["eup"]) for rt in hw["routes"]]))
         for v, k in hw["vehicles"].items():
@@ -222,8 +231,9 @@ def compare(p, prod, pts, hub_row):
     # Niente spazio in piu' (passano dall'hub senza sosta lunga). Il main haul si paga dopo, sul margine totale.
     rs_handling = (p.handling_cost_move(0, p.unload_min_per_container) / SYSTEM["eup_per_container"]
                    + p.handling_cost_move(0, p.min_per_move)) * chill
-    rs_revenue = rs["ships"] * p.restock_fee_chf
-    day_h = (p.restock_hours[1] + p.restock_ops_extra_h - p.restock_hours[0]) if p.restocks else 0.0
+    rs_revenue = rs["ships"] * cfg.get("restock_fee_chf", p.restock_fee_chf)   # ricavo per prodotto se indicato
+    rh = cfg.get("restock_hours", p.restock_hours)
+    day_h = (rh[1] + p.restock_ops_extra_h - rh[0]) if p.restocks else 0.0
     rs_crew_extra = max(0.0, p.hub_min_crew * day_h * STAFF_COST_H - rs["eup"] * min_per_eup / 60 * STAFF_COST_H)
     rs_cost = rs["freight"] + rs["eup"] * (rs_handling + cool_box) + rs_crew_extra
     rs_gain = rs_revenue - rs_cost
@@ -264,6 +274,8 @@ def compare(p, prod, pts, hub_row):
         funicular_share_pct=100 * (eup + rs["eup"]) / SYSTEM["per_day"],
         # pubblico
         road_co2_kg_eup=r["co2"] / r["eup"], hub_co2_kg_eup=h["co2"] / eup,
+        # emissioni al giorno (solo calcolate): giro diretto, giro CST del mattino, restock (solo CST, oggi non esistono)
+        road_co2_kg_day=r["co2"], hub_co2_kg_day=h["co2"], restock_co2_kg_day=rs["co2"],
         road_trucks=sum(r["vehicles"].values()), road_vehicles=str(r["vehicles"]), hub_vehicles=str(fleet),
         hub_heavy_vehicles=sum(n for v, n in fleet.items() if VEHICLES[v]["heavy"]),
         # operativo
@@ -312,15 +324,16 @@ def food_on_shared_fleet(p, ph_pts, food_pts, hub_row, ph_morning):
     service = [0] + [round((c["service_fixed_min"] + c["service_min_per_eup"] * u / 2) * 60)
                      for c, u in zip(cfgs[1:], demand[1:])]
 
-    def earliest(v):
-        return round(p.heavy_earliest_h * 3600) if VEHICLES[v]["heavy"] else 0
+    def earliest(v, cfg):
+        return round(night_ban_h(p, v, cfg) * 3600)
 
-    fleet = [dict(name=v, cap=round(2 * cap(v)), fixed_cost=0.0, earliest_s=earliest(v)) for v in a_names]
+    # flotta A = veicoli farmacie: il farmaco non e' esente, quindi il carico misto resta sotto divieto (prudente)
+    fleet = [dict(name=v, cap=round(2 * cap(v)), fixed_cost=0.0, earliest_s=earliest(v, ph)) for v in a_names]
     food_u = sum(u for _, u, prod in jobs if prod == "food")
     for v in fd["hub_fleet"]:
         copies = min(sum(prod == "food" for _, _, prod in jobs), 2 * round(food_u / (2 * cap(v))) + 2)
         fleet += [dict(name=v, cap=round(2 * cap(v)), fixed_cost=VEHICLES[v]["c_h"] * p.vehicle_prep_h,
-                       earliest_s=earliest(v))] * copies
+                       earliest_s=earliest(v, fd))] * copies
     n_a = len(a_names)
     allowed = [None] + [list(range(n_a)) if prod == "pharmacy" else None for _, _, prod in jobs]
     routes, unserved = solve(dist, time_s, demand, windows, service, fleet,
