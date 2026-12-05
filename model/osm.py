@@ -18,6 +18,9 @@ QUERIES = {
     "post_offices": f'[out:json][timeout:180];{ZURICH}nwr["amenity"="post_office"](area.z);out center tags;',
     # farmacie nel comune di Zurigo
     "pharmacies": f'[out:json][timeout:180];{ZURICH}nwr["amenity"="pharmacy"](area.z);out center tags;',
+    # alimentari: supermercati e mercati del fresco nel comune di Zurigo
+    "food": f'[out:json][timeout:180];{ZURICH}(nwr["shop"="supermarket"](area.z);'
+            f'nwr["amenity"="marketplace"](area.z););out center tags;',
     # cantieri: aree in costruzione + edifici in costruzione
     "construction": f'[out:json][timeout:180];{ZURICH}(nwr["landuse"="construction"](area.z);'
                     f'nwr["building"="construction"](area.z););out center tags;',

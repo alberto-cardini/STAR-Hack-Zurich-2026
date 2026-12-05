@@ -15,7 +15,7 @@ Stato al 2026-12-05. Codice in `model/`, lancio con `python model/run.py` (`--qu
 Il sito si sceglie con tre filtri in sequenza.
 1. **Equità.** Per ogni sito si calcola la distanza stradale dalla farmacia più lontana. Restano solo i siti al
    massimo il 25% peggiori del sito più equo possibile (il "1-center").
-2. **Grandezza.** Il lotto deve contenere la superficie necessaria: pallet al giorno per m² per pallet, più posti
+2. **Grandezza** (si dimensiona sul picco, al massimo la capacità oraria della funicolare, 1'800 container). Il lotto deve contenere la superficie necessaria: pallet al giorno per m² per pallet, più posti
    e colonnine per i veicoli.
 3. **Costo.** Tra i siti rimasti vince quello con il costo annuo più basso: affitto della sua zona (centro,
    city edge, periferia) per la superficie, più il costo dei tragitti hub → farmacie. I tragitti sono stimati
@@ -54,12 +54,18 @@ In entrambe le basi il risultato centrale è:
 Sotto quel valore la catena CST costa meno del camion diretto. La base COST dà il numero ufficiale. La base
 PRICE dice quanto CST potrebbe farsi pagare a prezzi di mercato.
 
+**Squadra minima in hub.** Il personale costa almeno una persona presente per tutte le ore di apertura: dalle 03
+alle 08 per il giro del mattino (con il supplemento notturno fino alle 06) e, se ci sono restock, per tutta la
+fascia dei restock più 2 ore. Il personale calcolato a minuti per pallet è già nello handling; il modello aggiunge
+solo la differenza, sul giro del mattino e sui restock. Gli autisti dei restock sono invece on-call: si pagano
+solo le ore di giro più la preparazione.
+
 Il modello calcola anche:
 - **lead time:** viaggio in funicolare, attesa per spedire il volume del giorno, sosta in hub, giro;
 - **CO₂** per pallet, per le due catene;
 - **personale dell'hub** in FTE;
 - **investimento nella flotta** e utilizzo annuo dei veicoli;
-- **quota della capacità della funicolare** usata.
+- **pallet e container al giorno in funicolare** (mattino più restock) e quota della capacità usata.
 
 ### 1.5 Catena del freddo
 - **Veicoli a temperatura controllata per tutti**, sia per il camion diretto sia per l'ultimo miglio: per le
@@ -100,7 +106,23 @@ Il margine giornaliero diventa:
 (mattino più restock) dà il costo massimo di funicolare per pallet. Il modello riporta anche il costo di una
 consegna extra: è il prezzo minimo che CST deve chiedere perché il restock non sia in perdita.
 
-### 1.7 Scenari (`run.py`)
+### 1.7 Alimenti freschi in parallelo (volume per la funicolare)
+Gli alimenti non servono per il margine ma per **riempire la funicolare**, riusando la catena del freddo delle
+farmacie.
+- **Clienti:** supermercati (Coop, Migros, Denner, Aldi, Lidl…) e mercati del fresco di Zurigo, da OpenStreetMap.
+- **Merce:** freschi a 2–8 °C su roll container, che arrivano in hub con la funicolare nella stessa notte delle
+  farmacie. Sulla funicolare viaggiano con coperture isotermiche; in hub stanno in cella fredda.
+- **Consegna:** prima dell'apertura dei negozi.
+- **Flotta in due livelli, in un unico VRPTW del mattino:**
+  - **flotta A** = i veicoli del giro farmacie, già pagati. Caricano alimenti dove resta spazio, con un vano
+    multi-temperatura; le farmacie possono essere servite solo da questa flotta;
+  - **flotta B** = e-truck refrigerati dedicati, per tutto quello che la flotta A non riesce a smaltire.
+- **Costo degli alimenti, incrementale:** giro congiunto meno giro delle sole farmacie, più handling con
+  supplemento freddo, cella fredda, coperture isotermiche e colonnine della flotta B.
+- **Output:** pallet di alimenti al giorno, quanti viaggiano sulla flotta farmacie e quanti sulla flotta
+  dedicata, pallet totali in funicolare; come informazione anche il confronto con il camion diretto refrigerato.
+
+### 1.8 Scenari (`run.py`)
 - **Base:** un grossista, un roll container per farmacia, un giro al mattino.
 - **Restock extra:** il giro del mattino più da 1 a 5 restock in giornata.
 - **Sensitività:**

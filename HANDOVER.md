@@ -18,9 +18,27 @@
     Guadagno netto = 50 CHF/consegna (proxy Post finestra 2 h) − (ultimo miglio + handling + box isotermici).
     Margine giornaliero = risparmio mattino + guadagno restock. Quick: una consegna extra costa ~44 CHF → guadagno
     sottile. Giro completo (`out/run_pharmacy.txt`): margine giornaliero 2376 (0) → 2508 / 2688 / 2983 / 3349 / 3669 CHF (1-5 restock); costo per consegna extra 44 → 42 CHF. Prossimo: sensitività sul ricavo per consegna, stock in hub.
+  - **Squadra minima hub** (1 persona 03-08 + 9-20 con restock): margine giornaliero 2358 / 2137 / 2366 / 2707 /
+    3133 / 3494 CHF (0-5 restock): 1 restock è in perdita, 2 in pari, da 3 in su conviene. Funicolare
+    50.5 → 131 EUP/g (= container). Autisti restock on-call pagati a ore di giro (deciso con l'utente).
+  - Spazio hub (decisione utente): dimensionato sul picco, al massimo la capacità oraria della funicolare;
+    lo spazio libero per ora NON si valorizza.
+  - Da fare: costi fissi GDP (licenza Swissmedic, persona responsabile, data logger, audit) non ancora nel modello.
+  - **Alimenti freschi** (richiesta utente: per il VOLUME della funicolare, non per il margine): 174 supermercati
+    e mercati OSM, 2 EUP/punto a 2-8 °C. VRPTW congiunto: flotta A = veicoli farmacie (alimenti se c'è spazio),
+    flotta B = e-truck refrigerati dedicati. Giro completo: 348 EUP/g (42 su A, 306 su B con 22 e-truck), max main haul
+    alimenti +21.3 CHF/EUP, funicolare 50 → ~398 EUP/g. Output `out/food.csv`. Default run = pharmacy,food.
+    Hub ricalcolato su farmacie + alimenti (275 punti, ~3'100 m²): resta Busgarage Hardau (Schlachthofareal a
+    +1k CHF/anno). L'utente ha confermato: non cambiarlo.
+  - **Demo con slider:** `python model/demo_data.py` (griglia 10-50 km × 0-5 restock × alimenti sì/no, solver 4 s,
+    ~10 min; `--quick` = 10/50 km × 0/2 restock) → `out/demo.html` autonomo e offline (template `model/demo_template.html`).
+    KPI: margine/g vs strada (+ grafico per distanza), incasso CST con slider prezzo funicolare, pallet/g in funicolare,
+    magazzino usato/libero nella giornata, arrivi funicolare ora per ora, camion evitati. Non pubblicare (dati CST).
+    Griglia completa generata (60 scenari). Margine/g con alimenti, 0 restock: 10 km -4608, 20 km -1568,
+    30 km +1810, 40 km +5541, 50 km +9587 CHF. Pareggio ~27 km (farmacie ~11 km, alimenti ~29 km).
   - Report scritto: `docs/02_modello_farmacie.md` (come funziona, dati CST non usati, limiti). Prossimo: leggere docx mobitool, uso complementare hub.
 - Prima: costruzioni (cantieri) e pacchi (uffici postali), risultati sotto.
-- **Modello Python in `model/`** (nessun commit fatto):
+- **Modello Python in `model/`**: committato e pushato su `origin/modello1` (693682e, 5 dic, su richiesta utente). Nessun commit successivo.
   - `osm.py` Overpass → cache `data/osm_*.json` (36 uffici postali, 337 cantieri, 100 aree industriali candidate con superficie).
   - `params.py` tutti i parametri, etichettati [CST <foglio>] / [ASS]. **Tutti i dati dell'xlsx sono nel modello**,
     divisi in due basi mai sommate (regola 6): COST (ASTAG, +25% notturno di legge sul solo autista, handling A con

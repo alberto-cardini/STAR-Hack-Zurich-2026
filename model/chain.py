@@ -163,6 +163,7 @@ def compare(p, prod, pts, hub_row):
 
     # ---- restock extra: solo catena CST; i veicoli del mattino si riusano (flotta = massimo per tipo)
     rs = dict(eup=0.0, ships=0, freight=0.0, lead=0.0, unserved=0, km=0.0)
+    h["waves"] = []   # per la demo: (ora di arrivo in hub, [(partenza giro, EUP)])
     fleet = dict(h["vehicles"])
     for w in restock_waves(p, prod, pts):
         hw = run_chain(p, prod, pts, hub_xy, False, w)
@@ -172,11 +173,15 @@ def compare(p, prod, pts, hub_row):
         rs["lead"] += hw["lead_min"] * hw["eup"]
         rs["unserved"] += hw["unserved"]
         rs["km"] += hw["km"]
+        h["waves"].append((w["t_h"] + funicular_min(p) / 60,
+                           [(rt["start_s"] / 3600, rt["eup"]) for rt in hw["routes"]]))
         for v, k in hw["vehicles"].items():
             fleet[v] = max(fleet.get(v, 0), k)
     n_veh = sum(h["vehicles"].values())
     n_ev = sum(n for v, n in fleet.items() if not VEHICLES[v]["diesel"])
-    area = hub_area_m2(p, eup, n_veh)   # lo spazio si dimensiona sul giro del mattino
+    # spazio: l'hub contiene il picco (giro del mattino, l'onda piu' grande), ma mai piu' di quanto la
+    # funicolare scarica in un'ora [CST 5]. Lo spazio libero non si valorizza (decisione del team).
+    area = hub_area_m2(p, min(eup, SYSTEM["per_hour_dir"] * SYSTEM["eup_per_container"]), n_veh)
     shipments_day = len(active_stops(p, prod, pts)) * p.shippers
     chill = 1 + S["chilled"] * cfg["chilled_share"]
 
@@ -188,6 +193,15 @@ def compare(p, prod, pts, hub_row):
     road_cost = freight(p, r, cfg, "cost") / r["eup"]
     lm_cost = freight(p, h, cfg, "cost") / eup
     cool_box = cfg["chilled_share"] * cfg["cool_box_chf_eup"]   # solo catena CST (funicolare non refrigerata)
+    # squadra minima: il personale costa almeno hub_min_crew persone per tutte le ore di apertura.
+    # Il personale "a minuti" e' gia' nell'handling: qui si aggiunge solo la differenza.
+    min_per_eup = p.unload_min_per_container + p.min_per_move
+    m0, m1 = p.morning_ops_h
+    m_night_h = max(0.0, min(m1, NIGHT_END_H) - m0)
+    crew_morning = p.hub_min_crew * STAFF_COST_H * ((m1 - m0) + NIGHT_SUPPLEMENT_COST * m_night_h)
+    crew_extra_morning = max(0.0, crew_morning - eup * min_per_eup / 60 * STAFF_COST_H * (1 + NIGHT_SUPPLEMENT_COST * night))
+    crew_morning_eup = crew_extra_morning / eup
+    crew_morning_price_eup = crew_extra_morning / STAFF_COST_H * STAFF["market_h"] / eup
     vf = vehicle_chill(cfg)
 
     # ---- PRICE basis
@@ -209,7 +223,9 @@ def compare(p, prod, pts, hub_row):
     rs_handling = (p.handling_cost_move(0, p.unload_min_per_container) / SYSTEM["eup_per_container"]
                    + p.handling_cost_move(0, p.min_per_move)) * chill
     rs_revenue = rs["ships"] * p.restock_fee_chf
-    rs_cost = rs["freight"] + rs["eup"] * (rs_handling + cool_box)
+    day_h = (p.restock_hours[1] + p.restock_ops_extra_h - p.restock_hours[0]) if p.restocks else 0.0
+    rs_crew_extra = max(0.0, p.hub_min_crew * day_h * STAFF_COST_H - rs["eup"] * min_per_eup / 60 * STAFF_COST_H)
+    rs_cost = rs["freight"] + rs["eup"] * (rs_handling + cool_box) + rs_crew_extra
     rs_gain = rs_revenue - rs_cost
 
     # ---- flotta [CST 2] e personale [CST 8]
@@ -223,11 +239,12 @@ def compare(p, prod, pts, hub_row):
         # COST
         road_eup=road_cost, lastmile_eup=lm_cost, handling_eup=handling_cost, hub_space_eup=space_cost,
         cool_box_eup=cool_box,
-        max_main_haul_eup=road_cost - lm_cost - handling_cost - space_cost - cool_box,
+        hub_crew_extra_eup=crew_morning_eup, restock_crew_extra_day=rs_crew_extra,
+        max_main_haul_eup=road_cost - lm_cost - handling_cost - space_cost - cool_box - crew_morning_eup,
         # PRICE
         road_price_eup=road_price, lastmile_price_eup=lm_price, handling_price_eup=handling_price,
         hub_space_price_eup=space_price,
-        max_main_haul_price_eup=road_price - lm_price - handling_price - space_price - cool_box,
+        max_main_haul_price_eup=road_price - lm_price - handling_price - space_price - cool_box - crew_morning_price_eup,
         # catena del freddo (COST), gia' inclusa nelle voci sopra: qui solo per mostrarla
         cold_road_vehicle_eup=road_cost * (1 - 1 / vf), cold_hub_vehicle_eup=lm_cost * (1 - 1 / vf),
         cold_handling_eup=handling_cost * (1 - 1 / chill),
@@ -242,13 +259,16 @@ def compare(p, prod, pts, hub_row):
         restock_cost_ship=rs_cost / rs["ships"] if rs["ships"] else 0.0,
         restock_lead_min=rs["lead"] / rs["eup"] if rs["eup"] else 0.0,
         restock_unserved=rs["unserved"],
-        funicular_share_pct=100 * eup / SYSTEM["per_day"],
+        funicular_eup_day=eup + rs["eup"],
+        funicular_containers_day=(eup + rs["eup"]) / SYSTEM["eup_per_container"],
+        funicular_share_pct=100 * (eup + rs["eup"]) / SYSTEM["per_day"],
         # pubblico
         road_co2_kg_eup=r["co2"] / r["eup"], hub_co2_kg_eup=h["co2"] / eup,
         road_trucks=sum(r["vehicles"].values()), road_vehicles=str(r["vehicles"]), hub_vehicles=str(fleet),
         hub_heavy_vehicles=sum(n for v, n in fleet.items() if VEHICLES[v]["heavy"]),
         # operativo
-        hub_area_m2=area, hub_staff_fte=staff_h_day * days / STAFF["hours_year"],
+        hub_area_m2=area,
+        hub_staff_fte=max(staff_h_day, p.hub_min_crew * ((m1 - m0) + day_h)) * days / STAFF["hours_year"],
         hub_staff_cost_check_eup=STAFF_COST_H * (p.unload_min_per_container + p.min_per_move) / 60,
         fleet_capex_chf=capex, max_fleet_km_use_pct=100 * km_use,
         unserved=h["unserved"] + r["unserved"],
@@ -259,3 +279,87 @@ def compare(p, prod, pts, hub_row):
     out["margin_day_chf"] = out["morning_margin_day_chf"] + rs_gain
     out["max_main_haul_all_eup"] = out["margin_day_chf"] / (eup + rs["eup"])
     return out, h, r
+
+
+def food_on_shared_fleet(p, ph_pts, food_pts, hub_row, ph_morning):
+    """Alimenti freschi in parallelo alle farmacie, per riempire la funicolare.
+    Un solo VRPTW del mattino: le farmacie le serve solo la flotta A (i veicoli del giro farmacie, gia' pagati);
+    gli alimenti salgono sulla flotta A se c'e' posto, altrimenti sulla flotta B dedicata (e-truck refrigerati).
+    Costo alimenti = costo del giro congiunto - costo del giro farmacie da solo (incrementale)."""
+    ph, fd = p.products["pharmacy"], p.products["food"]
+    hub_xy = (hub_row["lat"], hub_row["lon"])
+    a_names = [v for v, k in ph_morning["vehicles"].items() for _ in range(k)]
+
+    def cap(v):  # carico misto: vale la capacita' piu' prudente fra i due prodotti
+        return min(capacity_eup(v, ph), capacity_eup(v, fd))
+
+    max_u = round(2 * max(cap(v) for v in a_names + fd["hub_fleet"]))
+    jobs = []   # (poi, unita' da mezzo EUP, prodotto)
+    for prod, pts in (("pharmacy", active_stops(p, "pharmacy", ph_pts)), ("food", active_stops(p, "food", food_pts))):
+        for x in pts:
+            left = round(demand_per_stop(p, prod) * 2)
+            while left > 0:
+                jobs.append((x, min(left, max_u), prod))
+                left -= min(left, max_u)
+
+    xy = [hub_xy] + [(x["lat"], x["lon"]) for x, _, _ in jobs]
+    n = len(xy)
+    dist = [[road_km(xy[i], xy[j], p) if i != j else 0.0 for j in range(n)] for i in range(n)]
+    time_s = [[round(d / p.v_urban_kmh * 3600) for d in row] for row in dist]
+    cfgs = [None] + [p.products[prod] for _, _, prod in jobs]
+    demand = [0] + [u for _, u, _ in jobs]
+    windows = [(0, 24 * 3600)] + [(round(c["window"][0] * 3600), round(c["window"][1] * 3600)) for c in cfgs[1:]]
+    service = [0] + [round((c["service_fixed_min"] + c["service_min_per_eup"] * u / 2) * 60)
+                     for c, u in zip(cfgs[1:], demand[1:])]
+
+    def earliest(v):
+        return round(p.heavy_earliest_h * 3600) if VEHICLES[v]["heavy"] else 0
+
+    fleet = [dict(name=v, cap=round(2 * cap(v)), fixed_cost=0.0, earliest_s=earliest(v)) for v in a_names]
+    food_u = sum(u for _, u, prod in jobs if prod == "food")
+    for v in fd["hub_fleet"]:
+        copies = min(sum(prod == "food" for _, _, prod in jobs), 2 * round(food_u / (2 * cap(v))) + 2)
+        fleet += [dict(name=v, cap=round(2 * cap(v)), fixed_cost=VEHICLES[v]["c_h"] * p.vehicle_prep_h,
+                       earliest_s=earliest(v))] * copies
+    n_a = len(a_names)
+    allowed = [None] + [list(range(n_a)) if prod == "pharmacy" else None for _, _, prod in jobs]
+    routes, unserved = solve(dist, time_s, demand, windows, service, fleet,
+                             round(p.max_shift_h * 3600), p.solver_seconds, allowed)
+
+    food_on = dict(A=0, B=0)
+    for r in routes:
+        r["eup"] = sum(demand[nd] for nd in r["nodes"]) / 2
+        food_on["A" if r["index"] < n_a else "B"] += sum(demand[nd] for nd in r["nodes"] if jobs[nd - 1][2] == "food") / 2
+    food_eup = food_on["A"] + food_on["B"]
+    b_fleet = {}
+    for r in routes:
+        if r["index"] >= n_a:
+            b_fleet[r["vehicle"]] = b_fleet.get(r["vehicle"], 0) + 1
+    days = fd["days_per_year"]
+
+    # ---- costi alimenti (COST), tutti incrementali rispetto alle sole farmacie
+    lm = (freight(p, dict(routes=routes), fd, "cost") - freight(p, ph_morning, ph, "cost")) / food_eup
+    chill = 1 + S["chilled"] * fd["chilled_share"]
+    handling = (p.handling_cost_move(fd["hub_night_share"], p.unload_min_per_container)
+                + p.handling_cost_move(fd["hub_night_share"], p.min_per_move)) * chill
+    n_b = sum(b_fleet.values())
+    cold_rent = max(hub_row["rent_m2"], COLD_STORAGE_MIN)   # tutto in cella fredda [CST 3]
+    space = (hub_area_m2(p, food_eup, n_b) * cold_rent + n_b * p.charger_chf_year) / (food_eup * days)
+    cover = fd["chilled_share"] * fd["cool_box_chf_eup"]
+    road = run_chain(p, "food", food_pts, hub_xy, road=True)
+    # per la demo: ogni giro del mattino con partenza e pallet di farmacie / alimenti
+    profile = [(r["start_s"] / 3600,
+                sum(demand[nd] for nd in r["nodes"] if jobs[nd - 1][2] == "pharmacy") / 2,
+                sum(demand[nd] for nd in r["nodes"] if jobs[nd - 1][2] == "food") / 2) for r in routes]
+    road_eup = freight(p, road, fd, "cost") / road["eup"]
+    return dict(
+        profile=profile,
+        food_stops=len(active_stops(p, "food", food_pts)), food_eup_day=food_eup,
+        food_on_pharmacy_fleet_eup=food_on["A"], food_on_dedicated_fleet_eup=food_on["B"],
+        dedicated_fleet=str(b_fleet), unserved=len(unserved),
+        lastmile_incr_eup=lm, handling_eup=handling, cold_space_eup=space, cover_eup=cover,
+        road_eup=road_eup, road_trucks=sum(road["vehicles"].values()),
+        max_main_haul_eup=road_eup - lm - handling - space - cover,
+        road_co2_kg_day=road["co2"],
+        hub_co2_kg_day=sum(VEHICLES[r["vehicle"]]["co2_km"] * r["km"] for r in routes) - ph_morning["co2"],
+    )
